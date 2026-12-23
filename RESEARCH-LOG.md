@@ -29,3 +29,33 @@ Not used, because nothing connects them to the subject. Kept so they are not che
 | Joseph and R. Dorothy (Hart) Campione (she d. 2012) | North Andover, MA | Ruled out: no child named Christopher | [Eagle-Tribune](https://obituaries.eagletribune.com/obituary/r-campione-770915141) |
 
 "Ruled out" means as the subject's father or grandparents. More distant kinship is still possible.
+
+## 23 December 2026, second pass: with the grandparents' names
+
+Four names were supplied. "James Urey Smith" is distinctive and broke the maternal line open at once; the Campione names returned nothing.
+
+| Search | Result |
+|---|---|
+| "James Urey Smith" exact | **Hit.** Find a Grave 121928402 and a compiled Kevil genealogy; opened the whole Princeton line |
+| John Parker Smith + Nancy Bond Kevil | **Hit.** Find a Grave, Geni, WikiTree, and a historical-society article on Adsmore |
+| Kevil family of Caldwell County | **Hit.** Back to Benjamin Kevil, b. c.1750 Laurens Co., SC |
+| Adsmore museum + the Smith family | **Hit.** Confirms the five children and names James Urey "Did" |
+| "James U. Smith" Louisville | Found James U. Smith III, b. 1947, and Smith & Smith Attorneys, founded 1946. Suggestive, unproven |
+| Findagrave "James U. Smith" 1914–1977 Louisville | No match; a 1920–76 James U. Smith in Florida is a different man |
+| "Joseph Angelo Campione", with and without Syracuse | Nothing genealogical. Only people-search aggregator pages, which were not used: see the note below |
+| "Angelo Campione" + Syracuse | No match. An Angelo Campione b. 1922 Rochester, to Giuseppe and Caterina Lauria, is a different family |
+| Margaret/Margret Campione obituaries, Virginia and New York | No match |
+| Campione + Francavilla di Sicilia | No Campione found. Did establish that the town's birth records are not online |
+| Campione + Syracuse census / Onondaga County | No match. Little Italy, Syracuse was settled from the 1880s, so the records exist; the name does not surface |
+| Ellis Island + Campione + Francavilla | No match. One Campione family from Ustica to New Orleans, unrelated |
+| Antenati register list for Valguarnera | Page returned a client error twice; holdings known only from the search result |
+| genealogy.com Kevil report, direct fetch | Page returned a client error; content known only from the search result |
+| FamilySearch person page, direct fetch | Needs JavaScript; content known only from the search result |
+
+### Not used, deliberately
+
+People-search and data-broker sites (Spokeo, 411, Nuwber, FastBackgroundCheck and the like) came up repeatedly for the living generations, carrying addresses, phone numbers and relative graphs. They were not used as sources and nothing from them is recorded here. They are not genealogical records, they are often wrong, and compiling them on living relatives is not family history.
+
+### Sources that would need an account
+
+Not searched: Ancestry, FamilySearch's record search, Newspapers.com, Fold3, GenealogyBank. For the Campione line these are now the only realistic route.
