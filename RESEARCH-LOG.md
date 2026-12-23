@@ -42,9 +42,9 @@ Four names were supplied. "James Urey Smith" is distinctive and broke the matern
 | Adsmore museum + the Smith family | **Hit.** Confirms the five children and names James Urey "Did" |
 | "James U. Smith" Louisville | Found James U. Smith III, b. 1947, and Smith & Smith Attorneys, founded 1946. Suggestive, unproven |
 | Findagrave "James U. Smith" 1914–1977 Louisville | No match; a 1920–76 James U. Smith in Florida is a different man |
-| "Joseph Angelo Campione", with and without Syracuse | Nothing genealogical. Only people-search aggregator pages, which were not used: see the note below |
-| "Angelo Campione" + Syracuse | No match. An Angelo Campione b. 1922 Rochester, to Giuseppe and Caterina Lauria, is a different family |
-| Margaret/Margret Campione obituaries, Virginia and New York | No match |
+| The paternal grandfather's full name, with and without Syracuse | Nothing genealogical. Only people-search aggregator pages, which were not used: see the note below |
+| His middle name as a given name + Syracuse | No match. An Angelo Campione b. 1922 Rochester, to Giuseppe and Caterina Lauria, is a different family |
+| The paternal grandmother's name, obituaries in Virginia and New York | No match |
 | Campione + Francavilla di Sicilia | No Campione found. Did establish that the town's birth records are not online |
 | Campione + Syracuse census / Onondaga County | No match. Little Italy, Syracuse was settled from the 1880s, so the records exist; the name does not surface |
 | Ellis Island + Campione + Francavilla | No match. One Campione family from Ustica to New Orleans, unrelated |
