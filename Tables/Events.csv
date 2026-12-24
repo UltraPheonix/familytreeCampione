@@ -85,7 +85,7 @@ E083,P116,Death,7 May 1873,1873,New York City,supported,S070,
 E084,P008,Birth,4 March 1875,1875,"Valguarnera Caropepe, Sicily",supported,S005|S006|S009|S013,The draft card says 1 March. Two Giuseppe Campiones were registered that year; act 97 falls earlier in the year and is the likelier one.
 E085,P012,Birth,about 1879,1879,"Valguarnera Caropepe, Sicily",supported,S014,
 E086,P045,Birth,18 February 1879,1879,"Princeton, Kentucky",supported,S040,
-E087,P009,Birth,about 1883-1885,1884,"Valguarnera Caropepe, Sicily",supported,S007|S008|S012,A Catharina Lauria baptised 21 October 1886 is too young for the age given at marriage and is not assumed to be her.
+E087,P009,Birth,20 October 1886,1886,"Valguarnera Caropepe, Sicily",supported,S007|S008|S012|S126,From her baptism (image read). Earlier estimates of about 1883-1884 came from ages in later records.
 E088,P013,Birth,about 1886,1886,"Valguarnera Caropepe, Sicily",supported,S015,
 E089,P046,Birth,22 February 1888,1888,"Marion, Kentucky",supported,S047|S048,
 E090,P015,Birth,16 February 1890,1890,"Valguarnera Caropepe, Sicily",supported,S018,
@@ -280,3 +280,32 @@ E906,P902|P202,Marriage,21 August 1897,1897,"Strongoli, Calabria",lead,S507|S504
 E907,P024|P025,Marriage,3 April 1920,1920,"Barnesboro, Cambria County, Pennsylvania",lead,S507,Unsourced Family Tree claim. It fits a Pennsylvania destination in 1915 (S502) and a first child born in March 1921 (S503). A Cambria County marriage license would settle it.
 E908,P024,Death,22 December 1976,1976,"Danbury, Fairfield County, Connecticut",lead,S507,"Family Tree claim, with burial 24 December 1976. Agrees with the SSDI snippet (1976, last residence Fairfield County, Connecticut; E717)."
 E181,P044|P224|P225,Census,1930 and 1940,1930,"Fairfield, Connecticut",supported,S125,
+E300,P048,Death,Tuesday 23 May 1916 (Tuesday before 25 May),1916,"Princeton, Caldwell County, Kentucky",supported,S202,Refines E104 (1916). The day is worked out from the date of the issue.
+E301,P047,Funeral,Saturday 4 March 1911,1911,"Princeton, Caldwell County, Kentucky",supported,S204,Attended by his brother-in-law J. Bell Kevil.
+E302,P055|P300,Marriage,1843,1843,,lead,S203,Year from Bassett only. Their eldest son was born Jan 1844 (S201).
+E303,P300,Birth,about 1826,1826,Ireland,supported,S200,"Aged 78 in 1904. S203 says Northern Ireland, 1826."
+E304,P300,Death,1905,1905,Kentucky,lead,S203,Bassett only; she was living in 1904 (S200).
+E305,P300,Immigration,about 1842 (at sixteen),1842,United States,lead,S200|S203,Came with her mother at sixteen (S200). Bassett says the family moved to Philadelphia when she was fourteen and she came to Princeton on a visit (S203). Approximate.
+E306,P301,Birth,23 January 1844,1844,"Caldwell County, Kentucky",supported,S201,OCR of the year is poor; 'in his 74th year' in March 1917 fits 1844.
+E307,P301,Death,10 March 1917,1917,"Sikeston, Missouri",supported,S201,"Buried at Mapleview Cemetery, Marion, Ky."
+E308,P302,Birth,28 August 1845,1845,"Caldwell County, Kentucky",supported,S200,
+E309,P056,Birth,20 April 1784,1784,"Laurens County, South Carolina",lead,S203,Refines E052. S200 says North Carolina.
+E310,P056,Death,4 December 1862,1862,"Caldwell County, Kentucky",lead,S203|S213,Refines E079. A curator of Thomas Kevil's estate was appointed 8 Jun 1864 (S213).
+E311,P056|P057,Marriage,1807,1807,,lead,S203,"His first marriage, per Bassett."
+E312,P056|P311,Marriage,7 December 1821,1821,"Hopkins County, Kentucky",lead,S203,"His second marriage, per Bassett."
+E313,P311,Birth,18 August 1803,1803,,lead,S203,
+E314,P311,Death,12 April 1872,1872,,lead,S203,
+E315,P312|P313,Marriage,20 October 1798,1798,"Bertie County, North Carolina",lead,S203,
+E316,P053,Birth,1856,1856,"Columbia, Adair County, Kentucky",supported,S206|S208,S208 says he was born in Columbia; S206 says Lebanon. Age 67 at death in Jan 1923 (S207).
+E317,P053,Death,January 1923,1923,"St. Joseph's Infirmary, Louisville, Kentucky",supported,S207|S206,"Of nephritis, per the Harrodsburg Herald of 26 Jan 1923 as transcribed (S207)."
+E318,P053|P054,Marriage,17 July 1878,1878,,supported,S206,Place not given.
+E319,P054,Birth,1853,1853,,supported,S206,
+E320,P054,Death,1895,1895,,supported,S206,"Before the 1900 census, where the wife is Alice."
+E321,P320,Birth,1830,1830,,supported,S206,
+E322,P320,Death,1900,1900,,supported,S206,He was 'the late' Judge W. E. Russell by 1918 (S208).
+E323,P321,Death,about 8 January 1918 (Tuesday of the week before 16 January),1918,"St. Louis, Missouri",supported,S208,"Aged 84; buried at Lebanon, Ky. S206 gives 1913."
+E324,P320|P321|P053,Residence,before and during the Civil War; moved to Lebanon soon after,1865,"Columbia, Adair County, Kentucky",supported,S208,
+E325,P173,Birth,21 June 1845,1845,"near Hillman's Rolling Mill, Kentucky",supported,S210,His own statement in 1912. Refines the 1845 in P173's notes.
+E326,P323,Birth,30 July 1838,1838,"Caldwell (now Lyon) County, Kentucky",supported,S205,
+E327,P050|P324,Marriage,24 January 1822,1822,,lead,S211,Find a Grave contributor.
+E328,P302,Marriage,19 July 1865,1865,,supported,S200,"To Laura Holloway, daughter of Robert and Catherine (Boyd) Holloway of Lyon County."

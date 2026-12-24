@@ -15,8 +15,8 @@ R013,P008,P022,parent,supported,S002,
 R014,P009,P022,parent,supported,S002,
 R017,P024,P007,parent,supported,S003|S033,
 R018,P025,P007,parent,supported,S003|S033,
-R019,P019,P009,parent,supported,S007,
-R020,P020,P009,parent,supported,S007,
+R019,P019,P009,parent,supported,S007|S126,
+R020,P020,P009,parent,supported,S007|S126,
 R021,P010,P008,parent,supported,S005|S007,Two different kinds of record agree: his 1906 marriage and his 1937 Social Security application.
 R022,P011,P008,parent,supported,S005|S007,Two different kinds of record agree.
 R023,P010,P011,spouse,supported,S021,
@@ -75,7 +75,7 @@ R075,P053,P046,parent,supported,S047,
 R076,P054,P046,parent,supported,S047,
 R077,P047,P060,parent,supported,S041,
 R078,P048,P060,parent,supported,S041,
-R079,P055,P048,parent,lead,S050,
+R079,P055,P048,parent,supported,S050|S074|S200|S202,
 R080,P056,P055,parent,lead,S050,
 R081,P057,P055,parent,lead,S050,
 R082,P058,P056,parent,lead,S050,
@@ -521,3 +521,54 @@ R433,P224,P270,parent,supported,S125,
 R434,P225,P270,parent,supported,S125,
 R435,P224,P271,parent,supported,S125,
 R436,P225,P271,parent,supported,S125,
+R1306,P055,P300,spouse,supported,S200|S203,"Married 1843 (S203). Supported per the 1904 sketch (S200), which names Nancy Bell as James E. Kevil's wife; this assumes P055 is upgraded to supported (see report)."
+R1307,P300,P048,parent,supported,S074|S200|S201|S202,"Pettit names Nancy Bell as Nannie Smith's mother (S074). Independently: Nannie Smith was a sister of J. B. Kevil (S202); J. B.'s surviving brothers included Urey Kevil of Princeton (S201); R. U. Kevil was a son of James E. Kevil and Nancy Bell, who had two daughters (S200)."
+R1308,P055,P301,parent,supported,S200|S201|S203,"Brother of R. U. Kevil (S201), whose parents are named in S200; Bassett names both parents (S203)."
+R1309,P300,P301,parent,supported,S200|S201|S203,"Brother of R. U. Kevil (S201), whose parents are named in S200; Bassett names both parents (S203)."
+R1310,P055,P302,parent,supported,S200,Named as son of James E. Kevil and Nancy Bell (S200).
+R1311,P300,P302,parent,supported,S200,Named as son of James E. Kevil and Nancy Bell (S200).
+R1312,P055,P304,parent,supported,S201|S200,"Brother of J. Bell and R. U. Kevil (S201), whose parents are named in S200."
+R1313,P300,P304,parent,supported,S201|S200,"Brother of J. Bell and R. U. Kevil (S201), whose parents are named in S200."
+R1314,P055,P303,parent,lead,S201|S203,Child named by Bassett (S203); OCR or compiled only.
+R1315,P300,P303,parent,lead,S201|S203,Child named by Bassett (S203); OCR or compiled only.
+R1316,P055,P305,parent,lead,S201|S203,Child named by Bassett (S203); OCR or compiled only.
+R1317,P300,P305,parent,lead,S201|S203,Child named by Bassett (S203); OCR or compiled only.
+R1318,P055,P306,parent,lead,S203,Child named by Bassett (S203); OCR or compiled only.
+R1319,P300,P306,parent,lead,S203,Child named by Bassett (S203); OCR or compiled only.
+R1320,P055,P307,parent,lead,S203,Child named by Bassett (S203); OCR or compiled only.
+R1321,P300,P307,parent,lead,S203,Child named by Bassett (S203); OCR or compiled only.
+R1322,P055,P308,parent,lead,S203,Child named by Bassett (S203); OCR or compiled only.
+R1323,P300,P308,parent,lead,S203,Child named by Bassett (S203); OCR or compiled only.
+R1324,P055,P309,parent,lead,S203,Child named by Bassett (S203); OCR or compiled only.
+R1325,P300,P309,parent,lead,S203,Child named by Bassett (S203); OCR or compiled only.
+R1326,P055,P310,parent,lead,S203,Child named by Bassett (S203); OCR or compiled only.
+R1327,P300,P310,parent,lead,S203,Child named by Bassett (S203); OCR or compiled only.
+R1328,P056,P311,spouse,lead,S203|S205,Married 7 Dec 1821 in Hopkins County (S203). The 1885 history names a couple 'Thomas and Sarah Kevil of Caldwell County' (S205); that this Thomas is P056 rests on Bassett.
+R1329,P311,P055,parent,lead,S203,"Bassett makes Sarah Nichols the mother of James Early Kevil, born 28 Nov 1822, after the Dec 1821 marriage. Conflicts with R081 (Lucretia Mitchusson, S050). See Q100."
+R1330,P056,P316,parent,lead,S205|S203,Daughter of Thomas Kevil per the 1885 history (S205); identified with P056 by Bassett (S203).
+R1331,P056,P317,parent,lead,S205|S203,Daughter of Thomas Kevil per the 1885 history (S205); identified with P056 by Bassett (S203).
+R1332,P056,P318,parent,lead,S205|S203,Daughter of Thomas Kevil per the 1885 history (S205); identified with P056 by Bassett (S203).
+R1333,P311,P317,parent,lead,S205|S203,The 1885 history names her parents as Thomas and Sarah Kevil (S205).
+R1334,P311,P318,parent,lead,S205|S203,The 1885 history names her parents as Thomas and Sarah Kevil (S205).
+R1335,P311,P316,parent,lead,S203,Bassett lists Macy among the children of Thomas and Sarah; the 1885 history names only her father (S205).
+R1336,P312,P311,parent,lead,S203,Compiled account only.
+R1337,P313,P311,parent,lead,S203,Compiled account only.
+R1338,P312,P313,spouse,lead,S203,"Married 20 Oct 1798, Bertie County, NC (S203). Her second marriage."
+R1339,P314,P313,parent,lead,S203,Compiled account only.
+R1340,P315,P312,parent,lead,S203,Compiled account only.
+R1341,P053,P054,spouse,supported,S206,"Married 17 Jul 1878 (S206, finding aid seen as a search extract). She is named as Lucinda Caldwell, his wife, in Elizabeth's Social Security record too (S047)."
+R1342,P320,P053,parent,supported,S206|S207,"The 1923 obituary calls him 'a son of the late Judge W. E. Russell' (S207); the finding aid names both parents (S206). Identity of P053: the lawyer of Lebanon matches Lucinda Caldwell as wife (S047, S206), sons Edwin, Sylvester A. Jr. and Gabriel (as in the 1900 household) and Elizabeth's birthplace 'Marion, Kentucky', which fits Marion County, whose seat is Lebanon."
+R437,P321,P053,parent,supported,S206|S208,"'her son, Mr. S. A. Russell' (S208); finding aid (S206)."
+R438,P320,P321,spouse,supported,S206|S208,She is called the widow of Judge W. E. Russell (S208).
+R439,P322,P320,parent,supported,S209,"'Mr Andrew Russell, the father of the late Judge W. E. Russell' (S209)."
+R440,P054,P185,parent,supported,S206,"The finding aid names W. Edwin Russell (1882-1932) as a child of Sylvester and Lula (Lucinda) Caldwell, so he is a full brother of Elizabeth, not a half-brother."
+R441,P054,P187,parent,supported,S206,The finding aid's list of the four children of Sylvester and Lula Caldwell continues 'Sylvester A. Ru...' (cut off in the extract).
+R442,P054,P186,parent,lead,S207,"Find a Grave contributor: Sylvester and Lucinda were the parents of Gabriel C. Russell, 1890-1962 (S207). The 1900 census index reads Gabriel S."
+R443,P323,P174,spouse,supported,S205,"James M. Early married second 'Miss Fannie E. Smith, a daughter of Ransford Smith' (S205). Matches P174 (Frances Elizabeth Smith, 1848-1933, married James Madison Early) by name, father and place."
+R444,P324,P050,spouse,lead,S211,"Married 24 Jan 1822 (Find a Grave contributor, S211)."
+R445,P324,P325,parent,lead,S211,Find a Grave contributor (S211).
+R446,P050,P325,parent,lead,S211,Find a Grave contributor (S211). Half-sibling of John Parker Smith.
+R447,P324,P326,parent,lead,S211,Find a Grave contributor (S211).
+R448,P050,P326,parent,lead,S211,Find a Grave contributor (S211). Half-sibling of John Parker Smith.
+R449,P324,P327,parent,lead,S211,Find a Grave contributor (S211).
+R450,P050,P327,parent,lead,S211,Find a Grave contributor (S211). Half-sibling of John Parker Smith.
