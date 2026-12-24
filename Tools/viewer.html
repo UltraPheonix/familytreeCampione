@@ -283,6 +283,33 @@ body[data-view="fan"] #world,body[data-view="life"] #world,body[data-view="fan"]
 .noprint{margin:0 auto 16px;max-width:880px;display:flex;gap:8px}
 @media print{.top,.noprint,#treeView,#panel{display:none!important}#pageView{position:static;overflow:visible}body,#pageView{background:#fff}.page{padding:0}.sheet{border:0;padding:0}}
 
+
+/* family page */
+body[data-view="family"] #alt{display:block}
+body[data-view="family"] #world,body[data-view="family"] .hud,body[data-view="family"] #panel,body[data-view="family"] .notes .tip{display:none}
+body[data-view="family"] #treeView{right:0}
+.fampage{max-width:980px;margin:0 auto;padding:24px 22px 80px}
+.fhead{background:var(--sheet);border:1px solid var(--rule);border-left:6px solid var(--line);border-radius:14px;padding:20px 24px;margin:0 0 22px}
+.fhead h1{font:700 32px/1.1 var(--serif);margin:0 0 4px}
+.fhead .kin{margin:0 0 10px;font-size:18px}
+.fhead .facts{margin:12px 0 0;grid-template-columns:70px 1fr}
+.fsec{margin:0 0 22px}
+.fsec>h2{font:700 15px var(--sans);color:var(--muted);margin:0 0 8px;letter-spacing:.01em}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.fc{display:block;background:var(--sheet);border:1px solid var(--rule);border-left:4px solid var(--line);border-radius:10px;padding:10px 14px;text-decoration:none;color:inherit;transition:border-color .15s,box-shadow .15s}
+.fc:hover{border-color:#9AA5B8;border-left-color:var(--line);box-shadow:0 4px 14px rgba(28,43,74,.1)}
+.fc .nm{font:700 17px/1.2 var(--serif)}
+.fc .mt{font-size:14px;color:var(--muted);margin-top:2px}
+.fc .rl{font-size:13.5px;font-weight:500;color:var(--line);margin-top:3px}
+.fc.lead{border-style:dashed}.fc.lead .nm::after{content:" ?";color:var(--faint)}
+.fc .gp{font-size:13px;color:var(--muted);margin-top:6px;border-top:1px solid var(--hair);padding-top:6px}
+.fc .gp span{color:var(--ink)}
+.couple{background:rgba(255,255,255,.5);border:1px solid var(--hair);border-radius:12px;padding:10px;margin:0 0 10px}
+.couple .ch{margin-top:8px;padding-left:16px;border-left:2px solid var(--rule)}
+.couple .lbl{font-size:13px;color:var(--muted);margin:8px 0 6px}
+.fmore{background:var(--sheet);border:1px solid var(--rule);border-radius:12px;padding:4px 18px 14px}
+.fempty{font-size:14px;color:var(--faint);padding:6px 0}
+@media (max-width:900px){.fampage{padding:14px 12px 60px}.fhead{padding:14px 16px}.fhead h1{font-size:25px}.fgrid{grid-template-columns:1fr}}
 /* tree chrome */
 .optbtn{border:1px solid var(--rule);background:var(--sheet);border-radius:10px;height:40px;padding:0 14px;font-weight:500;cursor:pointer;box-shadow:0 2px 8px rgba(28,43,74,.08)}
 .optbtn:hover,.optbtn[aria-expanded="true"]{border-color:var(--ink)}
@@ -391,7 +418,7 @@ body.pages #pageView{display:block}
     <button class="tb-back" id="back" aria-label="Go back">&#8592;</button>
     <div class="tb-title"><b id="tname"></b><span id="tkin"></span></div>
     <div class="seg vseg" role="radiogroup" aria-label="Chart style">
-      <button data-v="tree" role="radio">Tree</button><button data-v="fan" role="radio">Fan</button><button data-v="life" role="radio">Timeline</button>
+      <button data-v="family" role="radio">Family</button><button data-v="tree" role="radio">Tree</button><button data-v="fan" role="radio">Fan</button><button data-v="life" role="radio">Timeline</button>
     </div>
   </div>
   <div class="notes"><div class="tip" id="tip" hidden>Click anyone to put them in the centre. Drag to move around, and scroll or pinch to zoom. <button id="tipx" aria-label="Dismiss">Got it</button></div><div class="hint" id="hint" hidden></div><div class="hint pick" id="pickbar" hidden></div></div>
@@ -544,7 +571,7 @@ const JBC={};
 function jbSet(L){const k=L?1:0;if(JBC[k])return JBC[k];const out=new Set(MEUP[k].keys());const q=[...out];
   while(q.length){const x=q.shift();for(const c of children(x,L)) if(!out.has(c)){out.add(c);q.push(c)}}JBC[k]=out;return out}
 /* ---------- state ---------- */
-const st={view:store.get('view','tree'),mode:store.get('mode','auto'),focus:ME,up:store.get('up2',2),dn:store.get('dn2',1),leads:store.get('leads',false),trail:[],k:store.get('k',0.9),tx:0,ty:0,first:true};
+const st={view:store.get('view2','family'),mode:store.get('mode','auto'),focus:ME,up:store.get('up2',2),dn:store.get('dn2',1),leads:store.get('leads',false),trail:[],k:store.get('k',0.9),tx:0,ty:0,first:true};
 
 /* ---------- tree layout ---------- */
 const isMobile=()=>matchMedia('(max-width:900px)').matches;
@@ -700,7 +727,7 @@ function zoomAt(f,cx,cy,anim){const k2=Math.min(2.2,Math.max(0.2,st.k*f));const 
 /* pan, zoom, click */
 (function(){
   const pts=new Map();let start=null,moved=false,pinch=null;
-  tv.addEventListener('pointerdown',e=>{if(e.target.closest('.hud'))return;tv.setPointerCapture(e.pointerId);pts.set(e.pointerId,{x:e.clientX,y:e.clientY});
+  tv.addEventListener('pointerdown',e=>{if(e.target.closest('.hud,#alt,.tbar,.notes'))return;tv.setPointerCapture(e.pointerId);pts.set(e.pointerId,{x:e.clientX,y:e.clientY});
     if(pts.size===1){start={x:e.clientX,y:e.clientY,tx:st.tx,ty:st.ty,card:e.target.closest('.card')};moved=false}
     else if(pts.size===2){const [a,b]=[...pts.values()];pinch={d:Math.hypot(a.x-b.x,a.y-b.y),k:st.k,tx:st.tx,ty:st.ty,cx:(a.x+b.x)/2,cy:(a.y+b.y)/2};moved=true}});
   tv.addEventListener('pointermove',e=>{if(!pts.has(e.pointerId))return;pts.set(e.pointerId,{x:e.clientX,y:e.clientY});const r=tv.getBoundingClientRect();
@@ -711,7 +738,7 @@ function zoomAt(f,cx,cy,anim){const k2=Math.min(2.2,Math.max(0.2,st.k*f));const 
   const end=e=>{if(!pts.has(e.pointerId))return;pts.delete(e.pointerId);if(pts.size<2)pinch=null;
     if(pts.size===0){tv.classList.remove('drag');if(start&&!moved&&start.card&&e.type==='pointerup'){go(start.card.dataset.id)}start=null;store.set('k',st.k)}};
   tv.addEventListener('pointerup',end);tv.addEventListener('pointercancel',end);
-  tv.addEventListener('wheel',e=>{e.preventDefault();const r=tv.getBoundingClientRect();
+  tv.addEventListener('wheel',e=>{if(e.target.closest('#alt,.tbar,.notes,.hud'))return;e.preventDefault();const r=tv.getBoundingClientRect();
     if(e.ctrlKey||Math.abs(e.deltaY)>Math.abs(e.deltaX)&&!e.shiftKey&&Math.abs(e.deltaY)>=40&&e.deltaMode===0&&Number.isInteger(e.deltaY)){zoomAt(Math.exp(-e.deltaY*0.0018),e.clientX-r.left,e.clientY-r.top,false)}
     else{st.tx-=e.deltaX;st.ty-=e.deltaY;applyCam(false)}},{passive:false});
   nodesEl.addEventListener('keydown',e=>{const c=e.target.closest('.card');if(c&&(e.key==='Enter'||e.key===' ')){e.preventDefault();go(c.dataset.id)}});
@@ -734,17 +761,51 @@ $('#optbtn').onclick=e=>{e.stopPropagation();const o=$('#opts');o.hidden=!o.hidd
 document.addEventListener('pointerdown',e=>{if(!e.target.closest('.hud.bl')){$('#opts').hidden=true;$('#optbtn').setAttribute('aria-expanded',false)}});
 $('#back').onclick=()=>{if(history.length>1)history.back();else go(ME)};
 $('#tipx').onclick=()=>{store.set('tip',1);$('#tip').hidden=true};if(!store.get('tip',0))$('#tip').hidden=false;
-document.querySelectorAll('.vseg button').forEach(b=>b.onclick=()=>{st.view=b.dataset.v;store.set('view',st.view);syncControls();renderView()});
+document.querySelectorAll('.vseg button').forEach(b=>b.onclick=()=>{st.view=b.dataset.v;store.set('view2',st.view);syncControls();renderView()});
 $('#grab').onclick=()=>document.body.classList.toggle('open');
+
+/* ---------- family page ---------- */
+function renderFamily(){
+  const id=st.focus,p=P.get(id);const L=st.leads||isLeadP(id);
+  const rel=(x,k)=>k?k.charAt(0).toUpperCase()+k.slice(1):'';
+  const card=(x,role,extra)=>{const q=P.get(x);if(!q)return'';return `<a class="fc${isLeadP(x)?' lead':''}" href="#/p/${x}" style="--line:${lineVar(x)}"><div class="nm">${esc(q.name)}</div><div class="mt">${esc(cardMeta(x))||'&nbsp;'}</div><div class="rl">${esc(role)}</div>${extra||''}</a>`};
+  const pars=parents(id,L).sort((a,b)=>(sex(a)==='F')-(sex(b)==='F')),sps=spouses(id,L),kids=children(id,L),sibs=siblings(id,L);
+  const parCards=pars.map(x=>{const gp=parents(x,L);return card(x,rel(x,words(1,0,x)),gp.length?`<div class="gp">Their parents: ${gp.map(g=>`<span>${esc(P.get(g).name)}</span>`).join(' and ')}</div>`:'')}).join('');
+  const fams=sps.map(s=>({s,k:kids.filter(c=>parents(c,L).includes(s))}));const other=kids.filter(c=>!fams.some(f=>f.k.includes(c)));
+  const kidCards=ks=>ks.map(c=>card(c,rel(c,words(0,1,c)))).join('');
+  const famHTML=fams.map(f=>`<div class="couple">${card(f.s,rel(f.s,W(f.s,'husband','wife','spouse')))}${f.k.length?`<div class="ch"><div class="lbl">Their children</div><div class="fgrid">${kidCards(f.k)}</div></div>`:''}</div>`).join('')+(other.length?`<div class="couple"><div class="lbl">Children (other parent not recorded)</div><div class="fgrid">${kidCards(other)}</div></div>`:'');
+  const lf=life(id);const ev=EV.get(id)||[];const exactD=e=>/\b\d{1,2}\s+[A-Za-z]+\s+\d{4}\b/.test(e.date_text||'');const findE=re=>{const c=ev.filter(e=>re.test(e.event||''));return c.find(e=>e.status!=='lead'&&exactD(e))||c.find(e=>e.status!=='lead')||c[0]};
+  const born=findE(/^(birth|baptism|christening)/i),died=findE(/^death/i),bur=findE(/^burial/i);
+  const fact=(l,e)=>e?`<dt>${l}</dt><dd>${esc(e.date_text||e.sort_year||'')}${e.place?`, <span style="color:var(--muted)">${esc(e.place)}</span>`:''}</dd>`:'';
+  const living=p.privacy==='living';
+  const stb=p.status==='lead'?'<span class="badge lead">Unproven</span>':p.status==='family'?'<span class="badge fam">Family account</span>':'<span class="badge ok">Supported by records</span>';
+  $('#alt').innerHTML=`<div class="fampage">
+   <div class="fhead" style="--line:${lineVar(id)}"><h1>${esc(p.name)}</h1><p class="kin">${esc(id===ME?'This is you':kinLabel(id,true))}</p><div class="badges">${stb}</div>
+     ${living?'<p class="living" style="margin:8px 0 0">Living. Only the name is kept here, for privacy.</p>':((born||died||bur)?`<dl class="facts">${fact(born&&/bapt|christ/i.test(born.event)?'Baptised':'Born',born)}${fact('Died',died)}${fact('Buried',bur)}</dl>`:'')}
+     <div class="acts" style="margin:14px 0 0"><button class="act" data-v="tree">See on the tree</button><button class="act" id="ftrace">Trace a path from here</button>${id!==ME?`<a class="act" href="#/path/${ME}/${id}">How you're connected</a>`:''}<a class="act" href="#/sheet/${id}">Printable sheet</a></div></div>
+   <section class="fsec"><h2>Parents</h2>${parCards?`<div class="fgrid">${parCards}</div>`:'<div class="fempty">No parents recorded yet.</div>'}</section>
+   <section class="fsec"><h2>${sps.length>1?'Marriages and children':'Spouse and children'}</h2>${famHTML||'<div class="fempty">No spouse or children recorded.</div>'}</section>
+   <section class="fsec"><h2>Brothers and sisters</h2>${sibs.length?`<div class="fgrid">${sibs.map(x=>card(x,rel(x,words(1,1,x)))).join('')}</div>`:'<div class="fempty">None recorded.</div>'}</section>
+   <section class="fsec"><h2>More about ${esc(p.name.split(' ')[0])}</h2><div class="fmore pin" id="fmore"></div></section>
+  </div>`;
+  // reuse the panel's details (notes, connection path, events, questions, sources) without the family lists
+  renderPanel();const tmp=document.createElement('div');tmp.innerHTML=$('#pin').innerHTML;
+  tmp.querySelectorAll('h1,.aka,.kin,.badges,.acts,.living,.facts,.rel').forEach(e=>e.remove());
+  tmp.querySelectorAll('h2').forEach(h=>{if(!/How Joseph/.test(h.textContent))h.remove()});
+  $('#fmore').innerHTML=tmp.innerHTML.trim()||'<div class="fempty">Nothing more recorded.</div>';
+  $('#alt').querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{st.view=b.dataset.v;store.set('view2',st.view);syncControls();renderView()});
+  $('#ftrace').onclick=()=>{setPick(id);st.view='tree';store.set('view2','tree');syncControls();renderView()};
+  $('#alt').scrollTop=0;
+}
 
 /* ---------- alternative views ---------- */
 function ahnen(id,gens,L){const A=new Map([[1,id]]);for(let n=1;n<2**gens;n++){const x=A.get(n);if(!x)continue;const ps=parents(x,L).slice(0,2).sort((a,b)=>(sex(a)==='F')-(sex(b)==='F'));
   if(ps.length===2){A.set(2*n,ps[0]);A.set(2*n+1,ps[1])}else if(ps.length===1){A.set(sex(ps[0])==='F'?2*n+1:2*n,ps[0])}}return A}
 function renderView(prev){
-  syncControls();const fp=P.get(st.focus);$('#tname').textContent=st.view==='tree'?'Family of '+fp.name:st.view==='fan'?'Ancestors of '+fp.name:'Lifetimes of '+fp.name+'’s ancestors';$('#tkin').textContent=st.focus===ME?'This is you':kinLabel(st.focus);$('.tbar').style.setProperty('--line',lineVar(st.focus));
+  syncControls();const fp=P.get(st.focus);$('#tname').textContent=st.view==='family'?fp.name:st.view==='tree'?'Family of '+fp.name:st.view==='fan'?'Ancestors of '+fp.name:'Lifetimes of '+fp.name+'’s ancestors';$('#tkin').textContent=st.focus===ME?'This is you':kinLabel(st.focus);$('.tbar').style.setProperty('--line',lineVar(st.focus));
   if(st.view==='tree'){renderTree(prev);return}
   $('#hint').hidden=true;
-  if(st.view==='fan')renderFan();else renderLife();
+  if(st.view==='family')renderFamily();else if(st.view==='fan')renderFan();else renderLife();
 }
 const LINEHEX={campione:['#A8412F','#C25B47','#D1786A','#DC958A','#E5AEA6','#ECC4BE','#F1D5D1','#F5E2DF'],papa:['#A9761A','#BE8C2F','#CC9F4D','#D8B26B','#E2C48C','#EAD4AA','#F0E1C3','#F5EBD7'],smith:['#2F6690','#447BA4','#5F92B6','#7DA8C6','#9BBDD4','#B6CFE0','#CCDEEA','#DEE9F2'],gunther:['#4C7A47','#5F8F59','#77A26F','#91B48A','#AAC6A3','#C1D6BB','#D4E3CF','#E4EDE1'],none:['#5B6780','#6E7A92','#8590A6','#9DA6B9','#B4BCCB','#C9CFDA','#D9DEE6','#E6E9EE']};
 function renderFan(){
