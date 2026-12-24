@@ -571,7 +571,7 @@ R2203,P702,P1504,parent,supported,S002,
 R2204,P1502,P1503,partner,supported,S002,
 R2205,P1504,P1505,partner,supported,S002,
 R2206,P1500,P1501,partner,supported,S002,
-R2207,P004,P1500,parent,lead,S002|S003,"Lori is a grandchild of Angelo and Mickey, and her married name is not DelVecchio; which of their two children is her parent is not stated (Q400)."
+R2207,P004,P1500,parent,family,S002|S003|S807,"Joseph calls Lori his aunt (S807), which makes her a child of Joseph Angelo Campione; she is also among Angelo and Mickey Campione's grandchildren (S002, S003)."
 R2210,P233,P1510,partner,supported,S800,
 R2211,P234,P1511,partner,supported,S800,
 R2212,P235,P1512,partner,supported,S800,
@@ -591,8 +591,8 @@ R2225,P235,P1518,parent,lead,S800,Named between the Summ grandchildren; parent i
 R2226,P1512,P1518,parent,lead,S800,Named between the Summ grandchildren; parent inferred from the order of the list (Q402).
 R2227,P042,P1520,parent,supported,S800,Grandchild of Eileen Gunther with the Smith surname and the Fitzpatrick family name of James III's mother.
 R2228,P041,P1520,parent,supported,S800,Grandchild of Eileen Gunther with the Smith surname and the Fitzpatrick family name of James III's mother.
-R2229,P042,P1521,parent,lead,S800,Named between the Smith grandchildren; parent inferred from the order of the list (Q402).
-R2230,P041,P1521,parent,lead,S800,Named between the Smith grandchildren; parent inferred from the order of the list (Q402).
+R2229,P042,P1521,parent,family,S800|S807,Joseph confirms that Emily is his mother's sister (S807); she is also among Eileen Gunther's grandchildren (S800).
+R2230,P041,P1521,parent,family,S800|S807,Joseph confirms that Emily is his mother's sister (S807); she is also among Eileen Gunther's grandchildren (S800).
 R2231,P233,P1522,parent,supported,S800,Grandchild of Eileen Gunther with the Gunther surname; Frederick is her only son.
 R2232,P1510,P1522,parent,supported,S800,Grandchild of Eileen Gunther with the Gunther surname; Frederick is her only son.
 R2233,P233,P1523,parent,supported,S800,Grandchild of Eileen Gunther with the Gunther surname; Frederick is her only son.
