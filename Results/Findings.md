@@ -216,3 +216,11 @@ An independent check of the tables found no cycles and no duplicates. All living
 - Wives added for Thomas, Charles and Stephen Ingram.
 - **Sylvester Russell Smith** (brother of Joseph's great-grandfather James Urey Smith Jr.) married Jean Gray Olive at Fern Creek, Kentucky, 26 July 1947.
 - The 1930 Louisville census confirms James Urey Smith Jr. had only one brother, Sylvester ("Russel").
+
+## Update: Sims, Settles, Spalding and Bryan families, deeper and wider (helper AF, 24 Dec 2026)
+This is Kevin Norris's mother's side (Rosemary Sims's ancestry), from FamilySearch indexes for 1850-1940: censuses, Kentucky deaths, county marriages, NUMIDENT, the WWI draft and Confederate pensions. 72 people were added, none of them living.
+- **Sims:** all 8 siblings of James Timothy Sims. John Pius Sims's 1916 death certificate names his parents, Alford Sims and a Miss Hagan, which takes the line back to about 1810.
+- **Settles:** Benjamin Cooper Settle(s) is now proved. He married Olivia A. Masterson in February 1879, he is named in his son's NUMIDENT, and his widow drew a Confederate pension in 1912. Olivia's parents were George W. Masterson and Rebecca Craven. Benjamin's own probable parents, Joseph E. and Susan G. Settle, are leads.
+- **Spalding:** "Jessie" Spalding is Martin Jesse Spalding (1877-1946), born at Howardstown. He was the son of Thomas R. Spalding and Helena Howard (married 1871, Montgomery County, Tennessee). Added 6 siblings of Jesse and 11 of Francis Hugh Spalding, with their spouses.
+- **Bryan and Burch:** Joseph Aloysius Bryan's parents were John Milton Bryan and Mary Ellen Wimsett. Christina Burch's parents were John Raymond Burch and Catherine Greenwell. Mary Catherine Bryan had 10 siblings. One of them, Joseph Raymond Bryan, married Hugh Spalding's sister in 1924, so the families are joined twice.
+- **Open:** whether Anna M. Sims and Mary Euthalia Simms are one person (Q1404); Joseph A. vs Arthur Spalding (Q1405).

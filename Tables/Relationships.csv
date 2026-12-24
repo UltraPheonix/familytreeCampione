@@ -1362,8 +1362,8 @@ R11102,P7001,P6301,parent,supported,S2903|S2904,
 R11103,P7002,P7003,spouse,supported,S2913|S2914,Both records name them as James Timothy Sims's parents; no marriage record seen.
 R11104,P7002,P7000,parent,supported,S2913|S2914,
 R11105,P7003,P7000,parent,supported,S2913|S2914,
-R11106,P7004,P7005,spouse,lead,S2915,Only from the Find a Grave biography.
-R11107,P7004,P7001,parent,lead,S2915,Only from the Find a Grave biography.
+R11106,P7004,P7005,spouse,supported,S2915|S3364|S3367|S3370,"Proved by the 1879 marriage, the son's NUMIDENT and Mary Lee's death index."
+R11107,P7004,P7001,parent,supported,S2915|S3364|S3367|S3370,"Proved by the 1879 marriage, the son's NUMIDENT and Mary Lee's death index."
 R11108,P7005,P7001,parent,supported,S2916,"Mother-in-law of the head (James Sims) in 1940, i.e. mother of his wife Minnie Lee."
 R11109,P7000,P7006,parent,lead,S2915,
 R11110,P7001,P7006,parent,lead,S2915,
@@ -2070,3 +2070,126 @@ R15010,P9606,P9607,spouse,supported,S3657,
 R15011,P1855,P9608,spouse,supported,S3658,
 R15012,P1856,P9609,spouse,supported,S3655,
 R15013,P1857,P9610,spouse,supported,S3654,
+R13500,P7002,P8600,parent,supported,S3355,Death index names both parents.
+R13501,P7003,P8600,parent,supported,S3355,Death index names both parents.
+R13502,P7002,P8605,parent,supported,S3355,Death index names both parents.
+R13503,P7003,P8605,parent,supported,S3355,Death index names both parents.
+R13504,P7002,P8608,parent,supported,S3355,Death index names both parents.
+R13505,P7003,P8608,parent,supported,S3355,Death index names both parents.
+R13506,P7002,P8609,parent,supported,S3355,Death index names both parents.
+R13507,P7003,P8609,parent,supported,S3355,Death index names both parents.
+R13508,P7002,P8610,parent,supported,S3355,Death index names both parents.
+R13509,P7003,P8610,parent,supported,S3355,Death index names both parents.
+R13510,P7002,P8604,parent,supported,S3350,Son/daughter of the head in the 1900 census.
+R13511,P7003,P8604,parent,supported,S3350,Son/daughter of the head in the 1900 census.
+R13512,P7002,P8607,parent,supported,S3350,Son/daughter of the head in the 1900 census.
+R13513,P7003,P8607,parent,supported,S3350,Son/daughter of the head in the 1900 census.
+R13514,P8600,P8601,spouse,supported,S3356,Married 20 Nov 1900.
+R13515,P8600,P8602,spouse,supported,S3356,Married 1920.
+R13516,P8600,P8603,parent,supported,S3359,
+R13517,P8601,P8603,parent,supported,S3359,
+R13518,P8605,P8606,spouse,supported,S3355,
+R13519,P8611,P8612,spouse,supported,S3353,Named together as parents of John Pius Sims.
+R13520,P8611,P7002,parent,supported,S3353,
+R13521,P8612,P7002,parent,supported,S3353,
+R13522,P8613,P8614,spouse,lead,S3361|S3362,Inferred from shared households.
+R13523,P8613,P7004,parent,lead,S3361|S3362,Pre-1880 census; relationships not stated.
+R13524,P8614,P7004,parent,lead,S3361|S3362,Pre-1880 census; relationships not stated.
+R13525,P8613,P8615,parent,lead,S3361|S3362,Pre-1880 census; relationships not stated.
+R13526,P8614,P8615,parent,lead,S3361|S3362,Pre-1880 census; relationships not stated.
+R13527,P8613,P8616,parent,lead,S3361|S3362,Pre-1880 census; relationships not stated.
+R13528,P8614,P8616,parent,lead,S3361|S3362,Pre-1880 census; relationships not stated.
+R13529,P8613,P8617,parent,lead,S3361|S3362,Pre-1880 census; relationships not stated.
+R13530,P8614,P8617,parent,lead,S3361|S3362,Pre-1880 census; relationships not stated.
+R13531,P7004,P8618,parent,supported,S3368|S3367,Nannie and Evan are Olivia Settle's children in 1900; Evan's NUMIDENT names both parents.
+R13532,P7005,P8618,parent,supported,S3368|S3367,Nannie and Evan are Olivia Settle's children in 1900; Evan's NUMIDENT names both parents.
+R13533,P7004,P8619,parent,supported,S3368|S3367,Nannie and Evan are Olivia Settle's children in 1900; Evan's NUMIDENT names both parents.
+R13534,P7005,P8619,parent,supported,S3368|S3367,Nannie and Evan are Olivia Settle's children in 1900; Evan's NUMIDENT names both parents.
+R13535,P8620,P8621,spouse,supported,S3373,
+R13536,P8620,P7005,parent,supported,S3368,Daughter/son of the head in the 1900 census.
+R13537,P8621,P7005,parent,supported,S3368,Daughter/son of the head in the 1900 census.
+R13538,P8620,P8622,parent,supported,S3368,Daughter/son of the head in the 1900 census.
+R13539,P8621,P8622,parent,supported,S3368,Daughter/son of the head in the 1900 census.
+R13540,P8620,P8623,parent,supported,S3373,Birth registers name both parents.
+R13541,P8621,P8623,parent,supported,S3373,Birth registers name both parents.
+R13542,P8620,P8624,parent,supported,S3373,Birth registers name both parents.
+R13543,P8621,P8624,parent,supported,S3373,Birth registers name both parents.
+R13544,P8620,P8625,parent,lead,S3372,1870 census household only.
+R13545,P8621,P8625,parent,lead,S3372,1870 census household only.
+R13546,P8620,P8626,parent,lead,S3372,1870 census household only.
+R13547,P8621,P8626,parent,lead,S3372,1870 census household only.
+R13548,P8627,P8628,spouse,supported,S3384|S3383,
+R13549,P8627,P7014,parent,supported,S3375|S3383,
+R13550,P8628,P7014,parent,supported,S3375|S3383,
+R13551,P8627,P8629,parent,supported,S3385,Records name both parents.
+R13552,P8628,P8629,parent,supported,S3385,Records name both parents.
+R13553,P8627,P8630,parent,supported,S3385,Records name both parents.
+R13554,P8628,P8630,parent,supported,S3385,Records name both parents.
+R13555,P8627,P8631,parent,supported,S3385,Records name both parents.
+R13556,P8628,P8631,parent,supported,S3385,Records name both parents.
+R13557,P8627,P8633,parent,supported,S3385,Records name both parents.
+R13558,P8628,P8633,parent,supported,S3385,Records name both parents.
+R13559,P8627,P8635,parent,supported,S3385,Records name both parents.
+R13560,P8628,P8635,parent,supported,S3385,Records name both parents.
+R13561,P8627,P8637,parent,supported,S3385,Records name both parents.
+R13562,P8628,P8637,parent,supported,S3385,Records name both parents.
+R13563,P8631,P8632,spouse,supported,S3385,
+R13564,P8633,P8634,spouse,supported,S3385,
+R13565,P8635,P8636,spouse,supported,S3385,
+R13566,P8637,P8638,spouse,supported,S3385,
+R13567,P8639,P8640,spouse,supported,S3379,
+R13568,P8641,P8642,spouse,supported,S3379,
+R13569,P8645,P8646,spouse,supported,S3379,
+R13570,P8647,P8648,spouse,supported,S3379,
+R13571,P8649,P8650,spouse,supported,S3379,
+R13572,P8651,P8652,spouse,supported,S3379,
+R13573,P8663,P8664,spouse,supported,S3391,
+R13574,P8666,P8667,spouse,supported,S3391,
+R13575,P8668,P8669,spouse,supported,S3391,
+R13576,P8670,P8643,spouse,supported,S3391,
+R13577,P7014,P8639,parent,supported,S3379,Marriage index names both parents.
+R13578,P7015,P8639,parent,supported,S3379,Marriage index names both parents.
+R13579,P7014,P8641,parent,supported,S3379,Marriage index names both parents.
+R13580,P7015,P8641,parent,supported,S3379,Marriage index names both parents.
+R13581,P7014,P8643,parent,supported,S3379,Marriage index names both parents.
+R13582,P7015,P8643,parent,supported,S3379,Marriage index names both parents.
+R13583,P7014,P8644,parent,supported,S3379,Marriage index names both parents.
+R13584,P7015,P8644,parent,supported,S3379,Marriage index names both parents.
+R13585,P7014,P8645,parent,supported,S3379,Marriage index names both parents.
+R13586,P7015,P8645,parent,supported,S3379,Marriage index names both parents.
+R13587,P7014,P8647,parent,supported,S3379,Marriage index names both parents.
+R13588,P7015,P8647,parent,supported,S3379,Marriage index names both parents.
+R13589,P7014,P8649,parent,supported,S3379,Marriage index names both parents.
+R13590,P7015,P8649,parent,supported,S3379,Marriage index names both parents.
+R13591,P7014,P8651,parent,supported,S3379,Marriage index names both parents.
+R13592,P7015,P8651,parent,supported,S3379,Marriage index names both parents.
+R13593,P7014,P8653,parent,supported,S3379,Marriage index names both parents.
+R13594,P7015,P8653,parent,supported,S3379,Marriage index names both parents.
+R13595,P7014,P8654,parent,supported,S3379,Marriage index names both parents.
+R13596,P7015,P8654,parent,supported,S3379,Marriage index names both parents.
+R13597,P7014,P8655,parent,supported,S3379,Marriage index names both parents.
+R13598,P7015,P8655,parent,supported,S3379,Marriage index names both parents.
+R13599,P8656,P8657,spouse,supported,S3389,Named together as Joseph A. Bryan's parents.
+R13600,P8656,P7016,parent,supported,S3389,
+R13601,P8657,P7016,parent,supported,S3389,
+R13602,P8658,P8659,spouse,supported,S3390,Named together as Christina's parents.
+R13603,P8658,P7017,parent,supported,S3390,
+R13604,P8659,P7017,parent,supported,S3390|S3387,
+R13605,P7016,P8661,parent,supported,S3391|S3387,Records name both parents; all in the 1910 household.
+R13606,P7017,P8661,parent,supported,S3391|S3387,Records name both parents; all in the 1910 household.
+R13607,P7016,P8662,parent,supported,S3391|S3387,Records name both parents; all in the 1910 household.
+R13608,P7017,P8662,parent,supported,S3391|S3387,Records name both parents; all in the 1910 household.
+R13609,P7016,P8663,parent,supported,S3391|S3387,Records name both parents; all in the 1910 household.
+R13610,P7017,P8663,parent,supported,S3391|S3387,Records name both parents; all in the 1910 household.
+R13611,P7016,P8665,parent,supported,S3391|S3387,Records name both parents; all in the 1910 household.
+R13612,P7017,P8665,parent,supported,S3391|S3387,Records name both parents; all in the 1910 household.
+R13613,P7016,P8666,parent,supported,S3391|S3387,Records name both parents; all in the 1910 household.
+R13614,P7017,P8666,parent,supported,S3391|S3387,Records name both parents; all in the 1910 household.
+R13615,P7016,P8668,parent,supported,S3391|S3387,Records name both parents; all in the 1910 household.
+R13616,P7017,P8668,parent,supported,S3391|S3387,Records name both parents; all in the 1910 household.
+R13617,P7016,P8670,parent,supported,S3391|S3387,Records name both parents; all in the 1910 household.
+R13618,P7017,P8670,parent,supported,S3391|S3387,Records name both parents; all in the 1910 household.
+R13619,P7016,P8660,parent,supported,S3387,Son of the head and his wife in the 1910 census.
+R13620,P7017,P8660,parent,supported,S3387,Son of the head and his wife in the 1910 census.
+R13621,P7016,P8671,parent,supported,S3387,Son of the head and his wife in the 1910 census.
+R13622,P7017,P8671,parent,supported,S3387,Son of the head and his wife in the 1910 census.

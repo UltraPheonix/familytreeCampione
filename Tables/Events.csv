@@ -1293,3 +1293,92 @@ E9310,P9606,Birth,16 October 1836,1836,Indiana,supported,S3657,
 E9311,P9606,Death,3 March 1925,1925,"Hutton, Coles County, Illinois",supported,S3657,
 E9312,P1856|P9609,Marriage,20 September 1885,1885,"Coles County, Illinois",supported,S3655,
 E9313,P1857|P9610,Marriage,27 January 1900,1900,"Paris, Edgar County, Illinois",supported,S3654,
+E8300,P7002|P7003,marriage,14 January 1868,1868,"Nelson County, Kentucky",supported,S3352,
+E8301,P7002,birth,24 August 1839,1839,Kentucky,lead,S3354|S3353,Day from Find a Grave; year 1839 also in the state death index.
+E8302,P7002|P7003|P8600|P8604,census,1870,1870,"New Haven, Nelson County, Kentucky",supported,S3351,
+E8303,P7002|P7003|P7000|P8604|P8605|P8607|P8608|P8610,census,1 June 1900,1900,"Athertonville, LaRue County, Kentucky",supported,S3350,
+E8304,P7002,death,28 November 1916,1916,"New Haven, Nelson County, Kentucky",supported,S3353,
+E8305,P7002,burial,1916,1916,"St. Catherine Cemetery, New Haven, Nelson County, Kentucky",lead,S3354,
+E8306,P8600,birth,9 October 1868,1868,Kentucky,lead,S3358,Find a Grave; age 2 in 1870 agrees.
+E8307,P8600|P8601,marriage,20 November 1900,1900,"New Haven, Nelson County, Kentucky",supported,S3356,
+E8308,P8600|P8602,marriage,18 November 1920,1920,"Nelson County, Kentucky",supported,S3356,Some index copies give 18 October 1920.
+E8309,P8600,death,1932,1932,"Louisville, Jefferson County, Kentucky",supported,S3355,
+E8310,P8600,burial,1932,1932,"St. Catherine Cemetery, New Haven, Nelson County, Kentucky",lead,S3358,
+E8311,P8603,death,1918,1918,"New Haven, Nelson County, Kentucky",supported,S3359,
+E8312,P8604,birth,January 1870,1870,Kentucky,supported,S3350,1900 census month and year.
+E8313,P8605,death,1944,1944,"Athertonville, LaRue County, Kentucky",supported,S3355,
+E8314,P8608,birth,25 October 1878,1878,"LaRue County, Kentucky",supported,S3357,
+E8315,P8608,death,8 April 1950,1950,"LaRue County, Kentucky",supported,S3355,
+E8316,P8609,death,22 May 1941,1941,"Loretto, Marion County, Kentucky",supported,S3355,Birth year 1881 in the index.
+E8317,P8610,death,1956,1956,"New Haven, Nelson County, Kentucky",supported,S3355,Born 1884 per index; buried New Haven.
+E8318,P7004|P8613|P8614|P8615,census,1850,1850,"Nelson County, Kentucky",lead,S3361,
+E8319,P7004|P8613|P8614|P8615|P8616|P8617,census,1860,1860,"District 1, Nelson County, Kentucky",lead,S3362,
+E8320,P7004,birth,about 1847,1847,Kentucky,supported,S3361|S3362,"Age 3 in 1850, 13 in 1860; 1847 also on Find a Grave. "
+E8321,P7004|P8615,census,1870,1870,"New Haven, Nelson County, Kentucky",lead,S3363,Index summary only.
+E8322,P7004|P7005,marriage,1 or 4 February 1879,1879,"Nelson County, Kentucky",supported,S3364,
+E8323,P7004,death,21 June 1887,1887,"Nelson County, Kentucky",lead,S3365,Find a Grave; consistent with Olivia being widowed by 1900.
+E8324,P7004,burial,1887,1887,"Settles-Willett Cemetery, New Hope, Nelson County, Kentucky",lead,S3365,
+E8325,P7004|P7005,military pension,14 August 1912,1912,"New Hope, Nelson County, Kentucky",supported,S3366,Widow Olevia A. Settle's Confederate pension application for Ben C. Settle's service. 
+E8326,P8619,birth,26 August 1882,1882,"New Hope, Nelson County, Kentucky",supported,S3367,
+E8327,P8620|P8621|P8622|P7005|P8618|P8619|P7001,census,1 June 1900,1900,"Magisterial District 1, Nelson County, Kentucky (indexed as Nicholas County)",supported,S3368,Index places the household in Nicholas County; probably a standardisation error.
+E8328,P7005|P8621|P8622,census,1910,1910,"Magisterial District 1, Nelson County, Kentucky",supported,S3369,
+E8329,P7005,birth,August 1861 (census); 24 August 1860 (Find a Grave),1860,Kentucky,supported,S3368|S3371,Month and year from the 1900 census; exact day from Find a Grave (lead).
+E8330,P7005,death,4 or 14 March 1941,1941,"Nelson County, Kentucky",lead,S3371,
+E8331,P7005,burial,March 1941,1941,"St. Vincent de Paul Cemetery, New Hope, Nelson County, Kentucky",lead,S3371,
+E8332,P8620|P8621|P8623|P8624|P7005,census,1870,1870,"New Haven, Nelson County, Kentucky",supported,S3372,"Also in the household: Riley 21, Lucy 27, Fanny 5, Julia 2 (not all proven children)."
+E8333,P8623,birth,28 December 1855,1855,"Nelson County, Kentucky",supported,S3373,
+E8334,P8624,birth,5 April 1858,1858,"Nelson County, Kentucky",supported,S3373,
+E8335,P8622,birth,August 1854,1854,Kentucky,supported,S3368,
+E8336,P8627|P8628,marriage,31 July 1871,1871,"Montgomery County, Tennessee",supported,S3384,
+E8337,P8627|P8628|P8629|P8630|P7014|P8631,census,1880,1880,"Magisterial District 1, Hodgenville, LaRue County, Kentucky",supported,S3383,
+E8338,P8629,birth,1 May 1873,1873,"Howardstown, Nelson County, Kentucky",supported,S3385,
+E8339,P8629,death,24 March 1949,1949,"Louisville, Jefferson County, Kentucky",supported,S3385,
+E8340,P8630,birth,21 January 1875,1875,"Nelson County, Kentucky",supported,S3385,
+E8341,P8630,death,1916,1916,"Howardstown, Nelson County, Kentucky",lead,S3385,"Death index of an Arthur Spalding, son of Thomas and Helena; identity with Joseph A. not proven."
+E8342,P8631|P8632,marriage,26 December 1906,1906,"Hodgenville, LaRue County, Kentucky",supported,S3385,
+E8343,P8633|P8634,marriage,14 February 1928,1928,"New Haven, Nelson County, Kentucky",supported,S3385,
+E8344,P8633,death,1940,1940,"Jefferson County, Kentucky",supported,S3385,
+E8345,P8635,birth,1 April 1894,1894,"Hodgenville, LaRue County, Kentucky",supported,S3385,NUMIDENT; marriage index gives 1884.
+E8346,P8635|P8636,marriage,21 November 1916,1916,"Howardstown, Nelson County, Kentucky",supported,S3385,
+E8347,P8637|P8638,marriage,29 April 1926,1926,"New Haven, Nelson County, Kentucky",supported,S3385,
+E8348,P8637,death,1928,1928,"LaRue County, Kentucky",lead,S3385,"Index of 'Ferdia Spaulding', son of Thos. and Helena; probably him."
+E8349,P7014,birth,28 July 1877,1877,"Howardstown, Nelson County, Kentucky",supported,S3376|S3377,
+E8350,P7014|P7015,marriage,6 February 1899,1899,"Nelson County, Kentucky",supported,S3374,
+E8351,P7014|P7015|P8639|P8641|P8643|P8644|P8645|P8647|P7012,census,1910,1910,"Magisterial District 1, Nelson County, Kentucky",supported,S3378,
+E8352,P7014|P7015|P7012|P8654|P8645|P8653|P8649|P8647|P8643|P8644|P8651|P8641,census,1920,1920,"Howardstown, Nelson County, Kentucky",supported,S3378,
+E8353,P7014,death,17 June 1946,1946,"Owensboro, Daviess County, Kentucky (as indexed)",supported,S3375|S3377,Year and place from the state death index; day from Find a Grave.
+E8354,P7014,burial,June 1946,1946,"St. Ann Cemetery, Howardstown, Nelson County, Kentucky",lead,S3377,
+E8355,P7015,birth,18 December 1875,1875,Kentucky,lead,S3377,
+E8356,P7015,death,3 April 1947,1947,"Nelson County, Kentucky",lead,S3377,
+E8357,P7015,burial,April 1947,1947,"St. Ann Cemetery, Howardstown, Nelson County, Kentucky",lead,S3377,
+E8358,P8639|P8640,marriage,4 February 1919,1919,"Jefferson County, Kentucky",supported,S3379,
+E8359,P8639,marriage,25 January 1947,1947,"Louisville, Jefferson County, Kentucky",supported,S3379,"Second marriage, to Dorothy Hill (not added)."
+E8360,P8641|P8642,marriage,21 June 1932,1932,"Howardstown, Nelson County, Kentucky",supported,S3379,
+E8361,P8643|P8670,marriage,15 May 1924,1924,"Howardstown, Nelson County, Kentucky",supported,S3379|S3391,
+E8362,P8644,marriage,17 June 1947,1947,"Howardstown, Nelson County, Kentucky",supported,S3379,To Mary Regina Greenwell (not added).
+E8363,P8645|P8646,marriage,29 January 1929,1929,"Louisville, Jefferson County, Kentucky",supported,S3379,
+E8364,P8647|P8648,marriage,21 May 1931,1931,"Howardstown, Nelson County, Kentucky",supported,S3379,
+E8365,P8649,birth,7 March 1911,1911,Kentucky,supported,S3382,
+E8366,P8649|P8650,marriage,30 September 1930,1930,"Howardstown, Nelson County, Kentucky",supported,S3379,
+E8367,P8649,death,18 December 1943,1943,"Howardstown, Nelson County, Kentucky",supported,S3381,
+E8368,P8651,birth,5 March 1913,1913,"Howardstown, Nelson County, Kentucky",supported,S3382|S3380,
+E8369,P8651|P8652,marriage,28 July 1931,1931,"Howardstown, Nelson County, Kentucky",supported,S3379,
+E8370,P8651,death,26 August 1991,1991,,supported,S3380,NUMIDENT entry 'Joe Spalding/Whelan' with her birth date.
+E8371,P8653,birth,11 January 1915,1915,Kentucky,supported,S3382,
+E8372,P8653,marriage,27 December 1947,1947,"Howardstown, Nelson County, Kentucky",supported,S3379,To Joseph Raphel Smith (not added).
+E8373,P8654,birth,12 July 1916,1916,"Howardstown, Nelson County, Kentucky",supported,S3380|S3382,
+E8374,P8654,marriage,3 October 1940,1940,"Howardstown, Nelson County, Kentucky",supported,S3379,To Amanda Rose Boone (not added).
+E8375,P8654,death,26 February 1997,1997,,supported,S3380,
+E8376,P8655,birth,2 February 1921,1921,"Howardstown, Nelson County, Kentucky",supported,S3380|S3382,
+E8377,P8655,marriage,12 June 1941,1941,"Howardstown, Nelson County, Kentucky",supported,S3379,To Francis Michael Head (not added).
+E8378,P8655,death,7 November 1997,1997,,supported,S3380,
+E8379,P7016|P7017,marriage,26 January 1887,1887,"Nelson County, Kentucky",supported,S3388,Other index copies give 1 February 1887.
+E8380,P7016|P7017|P8659|P8660|P8661|P8662|P8663|P8665|P8666|P7013|P8668|P8670|P8671,census,1910,1910,"Magisterial District 1, Nelson County, Kentucky",supported,S3387,
+E8381,P7016,death,1928,1928,"Nelson County, Kentucky",supported,S3389,
+E8382,P7017,death,1943,1943,"New Haven, Nelson County, Kentucky",supported,S3390,
+E8383,P8661,death,1949,1949,"New Haven, Nelson County, Kentucky",supported,S3391,
+E8384,P8662,death,9 February 1964,1964,"St. Catherine's [New Haven], Nelson County, Kentucky",supported,S3391,"Indexed place reads Dublin, Ireland - a standardisation error; burial New Haven."
+E8385,P8663|P8664,marriage,4 or 9 February 1915,1915,"New Haven, Nelson County, Kentucky",supported,S3391,
+E8386,P8665,death,1913,1913,"Nelson County, Kentucky",supported,S3391,
+E8387,P8666|P8667,marriage,31 March 1921,1921,"New Haven, Nelson County, Kentucky",supported,S3391,
+E8388,P8668|P8669,marriage,19 June 1926,1926,"Louisville, Jefferson County, Kentucky",supported,S3391,
