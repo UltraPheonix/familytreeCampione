@@ -3,7 +3,7 @@ P001,Joseph Campione,,living,family,S001,The tree starts here.
 P002,Christopher Campione,,living,supported,S001|S002,
 P003,Meghan Smith Campione,,living,supported,S001|S002,
 P004,Joseph Angelo Campione,,living,supported,S001|S002|S003,Living: name only.
-P005,Margret Caldwell Campione,Margret Papa,living,family,S001|S080,"Born Papa, of Rochester, New York; the Papa family came from Francavilla (S080). Living."
+P005,Margret Papa Campione,Margret Caldwell Campione|Margaret Campione|Margret Papa,living,supported,S001|S080|S112,"Born Papa, daughter of Samuel J. Papa and Margaret Gillespie (S112, confirmed by Joseph). Of Rochester, New York; the Papa family came from Francavilla (S080). Living."
 P006,Angelo Campione,Angelo F. Campione,deceased,supported,S001|S002|S004|S008,Identified by the family; the obituary's household matches.
 P007,Michaelina Interlicchio,Mickey; Michaelina P. Campione,deceased,supported,S002|S003,
 P008,Giuseppe Angelo Campione,Joseph Campione; Josephum Campione,deceased,supported,S001|S002|S005|S007|S008|S009|S010|S011,The one who came to America. Married in Valguarnera in 1906 and living in Rochester by 1917-18. The middle name Angelo is from family memory.
@@ -279,3 +279,22 @@ P232,James Caldwell,,deceased,supported,S110|S111,"Eileen's brother, aged 13 in 
 P233,Frederick Gunther,,unknown,supported,S110,"Catherine's brother or sister, named in their mother Eileen's obituary (S110). Name only."
 P234,Carleen Kunkel,,unknown,supported,S110,"Catherine's brother or sister, named in their mother Eileen's obituary (S110). Name only."
 P235,Gwen Summ,,unknown,supported,S110,"Catherine's brother or sister, named in their mother Eileen's obituary (S110). Name only."
+P236,"Salvatore ""Samuel"" J. Papa",Samuel J. Papa|Salvatore Papa|Sam Papa,deceased,supported,S112|S113|S117,"Margret's father. Born in Italy on 29 February or 3 March 1916 (S117, S112); in rural Monroe County in 1935 and in Syracuse in 1940 with his wife Margaret and baby Diana (S113); lived in Greece, New York, by 1949. US Army. Married Margaret Gillespie for 51 years. Died at Greece on 27 November 2017, aged 101 (S112)."
+P237,Margaret Gillespie,Margaret Gillespie Papa,deceased,supported,S112|S113|S117,Born in Illinois about 1917 (S113); 1917-1989 per the shared tree (S117). Wife of Samuel Papa for 51 years (S112).
+P238,Richard Papa,,deceased,supported,S112,"Son of Samuel and Margaret; died before his father, in 2009 per the shared tree (S112, S117)."
+P239,Diana Lee Papa,Diana Janes,deceased,supported,S112|S113|S117,"Born 1939-1940 (aged under 1 in April 1940, S113); married Robert Janes; died before her father, in 2011 per the shared tree (S112, S117)."
+P240,Jeanette P. Papa,Jeanette P. Yeager,unknown,supported,S112,"Daughter of Samuel and Margaret, married name Yeager (S112). Name only."
+P241,Peter Embrey,,living,supported,S112,Named with Margret in her father's obituary (S112). Living: name only.
+P242,"Filippo ""Philip Francis"" Papa",Philip Papa|Philip Francis Papa,deceased,supported,S114|S115|S117,"Born 9 March 1887 at Castiglione di Sicilia, son of Antonino Papa and Isabella Laviano (S114). In Rochester by 1942 (S115). Probably Samuel's father (see R link and S116). Died about June 1972 in Italy per the shared tree (S117)."
+P243,Antonino Papa,,deceased,supported,S114|S117,"Father of Filippo (S114). Born about 1839; married Isabella Laviano on 29 April 1872, per the shared tree (S117)."
+P244,Isabella Laviano,,deceased,supported,S114|S117,Mother of Filippo (S114). Born about 1848 per the shared tree (S117).
+P245,Vincenza Santoro,,deceased,lead,S117,"Wife of Filippo Papa and mother of Salvatore, per the shared tree (1887-1973; married 1911). Perhaps the 'Virginia' of the 1930 census (S116)."
+P246,Antonino Santoro,,deceased,lead,S117,"Father of Vincenza Santoro, per the shared tree; born about 1864."
+P247,Giuseppa Tati,,deceased,lead,S117,"Mother of Vincenza Santoro, per the shared tree."
+P248,Harrison Van Osdel Gillespie,,deceased,lead,S117,"1889-1965, per the shared tree."
+P249,Hazel Biddle,,deceased,lead,S117,"1894-1983, per the shared tree."
+P250,George Robertson Gillespie,,deceased,lead,S117,"1860-1938, per the shared tree."
+P251,Margaret Valaria VanOsdol,,deceased,lead,S117,"1863-1949, per the shared tree."
+P252,Henry Bidle,,deceased,lead,S117,"1857-1893, per the shared tree."
+P253,Sarah Elizabeth Ingram,,deceased,lead,S117,"1862-1934, per the shared tree."
+P254,Robert William Janes,,deceased,supported,S112|S117,Husband of Diana Papa; 1937-2014 per the shared tree; died before his father-in-law (S112).
