@@ -1517,3 +1517,200 @@ R12714,P8058,P8060,parent,lead,S3207,
 R12715,P266,P8060,parent,lead,S3207,
 R12716,P8058,P8061,parent,lead,S3207,
 R12717,P266,P8061,parent,lead,S3207,
+R11400,P7000,P7200,parent,supported,S2916|S2915,Daughter of the head in 1940 (S2916); listed among Mary Lee's children (S2915).
+R11401,P7001,P7200,parent,supported,S2916|S2915,Head's wife Minnie Lee in the same 1940 household; listed among her children on her memorial (S2915).
+R11402,P7012,P7201,parent,supported,S2908|S2921,Child of the head in 1940 (S2908); parents Hugh and Catherine named in the 2025 obituary index of a brother (S2921).
+R11403,P7013,P7201,parent,supported,S2908|S2921,As above.
+R11404,P7012,P7202,parent,supported,S2908|S2921,Child of the head in 1940 (S2908); parents Hugh and Catherine named in the 2025 obituary index of a brother (S2921).
+R11405,P7013,P7202,parent,supported,S2908|S2921,As above.
+R11406,P7012,P7203,parent,supported,S2908|S2921,Child of the head in 1940 (S2908); parents Hugh and Catherine named in the 2025 obituary index of a brother (S2921).
+R11407,P7013,P7203,parent,supported,S2908|S2921,As above.
+R11408,P7012,P7204,parent,supported,S2908|S2921,Child of the head in 1940 (S2908); parents Hugh and Catherine named in the 2025 obituary index of a brother (S2921).
+R11409,P7013,P7204,parent,supported,S2908|S2921,As above.
+R11410,P7012,P7205,parent,supported,S2908|S2921,Child of the head in 1940 (S2908); parents Hugh and Catherine named in the 2025 obituary index of a brother (S2921).
+R11411,P7013,P7205,parent,supported,S2908|S2921,As above.
+R11412,P7012,P7206,parent,supported,S2921,Parents named in his obituary index (S2921).
+R11413,P7013,P7206,parent,supported,S2921,Parents named in his obituary index (S2921).
+R11414,P7210,P317,spouse,supported,S3000|S2302,"'He married Miss Mary A. Kevil, a daughter of Thomas and Sarah Kevil' (S3000); 1851 per Bassett (S203)."
+R11415,P7210,P7211,parent,supported,S3000,Named among the seven living children of Noah N. Rice and his wife Mary A. Kevil (S3000).
+R11416,P317,P7211,parent,supported,S3000,As above.
+R11417,P7210,P7212,parent,supported,S3000,Named among the seven living children of Noah N. Rice and his wife Mary A. Kevil (S3000).
+R11418,P317,P7212,parent,supported,S3000,As above.
+R11419,P7210,P7213,parent,supported,S3000,Named among the seven living children of Noah N. Rice and his wife Mary A. Kevil (S3000).
+R11420,P317,P7213,parent,supported,S3000,As above.
+R11421,P7210,P7214,parent,supported,S3000,Named among the seven living children of Noah N. Rice and his wife Mary A. Kevil (S3000).
+R11422,P317,P7214,parent,supported,S3000,As above.
+R11423,P7210,P7215,parent,supported,S3000,Named among the seven living children of Noah N. Rice and his wife Mary A. Kevil (S3000).
+R11424,P317,P7215,parent,supported,S3000,As above.
+R11425,P7210,P7216,parent,supported,S3000,Named among the seven living children of Noah N. Rice and his wife Mary A. Kevil (S3000).
+R11426,P317,P7216,parent,supported,S3000,As above.
+R11427,P7210,P7217,parent,supported,S3000,Named among the seven living children of Noah N. Rice and his wife Mary A. Kevil (S3000).
+R11428,P317,P7217,parent,supported,S3000,As above.
+R11429,P7210,P7218,parent,lead,S203,Bassett only.
+R11430,P317,P7218,parent,lead,S203,Bassett only.
+R11431,P7210,P7219,parent,lead,S203,Bassett only.
+R11432,P317,P7219,parent,lead,S203,Bassett only.
+R11433,P7220,P7211,spouse,supported,S3000,
+R11434,P7221,P7213,spouse,supported,S3000,
+R11435,P7222,P7218,spouse,lead,S203,
+R11436,P7223,P7214,spouse,lead,S203,
+R11437,P7224,P7216,spouse,lead,S203,
+R11438,P7221,P7225,parent,lead,S203,Bassett only.
+R11439,P7213,P7225,parent,lead,S203,Bassett only.
+R11440,P7226,P7225,spouse,lead,S203,
+R11441,P7227,P7210,parent,supported,S3000,
+R11442,P7228,P7210,parent,supported,S3000,
+R11443,P7227,P7228,spouse,supported,S3000,"'James R. and Elizabeth (Nichols) Rice' (S3000); married Nov 1822 in Hopkins County per Bassett (S203, lead)."
+R11444,P312,P7228,parent,lead,S203,Bassett only.
+R11445,P313,P7228,parent,lead,S203,Bassett lists her in Noah Nichols's family; she does not name the mother of each child.
+R11446,P7227,P7229,parent,supported,S3000,Named as a living child in 1885 (S3000).
+R11447,P7228,P7229,parent,supported,S3000,
+R11448,P7227,P7230,parent,supported,S3000,Named as a living child in 1885 (S3000).
+R11449,P7228,P7230,parent,supported,S3000,
+R11450,P7227,P7231,parent,supported,S3000,Named as a living child in 1885 (S3000).
+R11451,P7228,P7231,parent,supported,S3000,
+R11452,P7227,P7232,parent,supported,S3000,Named as a living child in 1885 (S3000).
+R11453,P7228,P7232,parent,supported,S3000,
+R11454,P7227,P7233,parent,lead,S203,Bassett only.
+R11455,P7228,P7233,parent,lead,S203,
+R11456,P7227,P7234,parent,lead,S203,Bassett only.
+R11457,P7228,P7234,parent,lead,S203,
+R11458,P7227,P7235,parent,lead,S203,Bassett only.
+R11459,P7228,P7235,parent,lead,S203,
+R11460,P7240,P318,spouse,lead,S3001|S203,"The 1885 sketch states the marriage (6 June 1866) to Mrs. P. F. Pettit, daughter of Thomas and Sarah Kevil (S3001). Lead only because P318 is a lead in the tables; see Q1324."
+R11461,P7240,P7241,parent,supported,S3001,
+R11462,P318,P7241,parent,lead,S3001,Stated in S3001; lead only because P318 is a lead (Q1324).
+R11463,P7240,P7242,parent,supported,S3001,
+R11464,P318,P7242,parent,lead,S3001,Stated in S3001; lead only because P318 is a lead (Q1324).
+R11465,P7240,P7243,parent,supported,S3001,
+R11466,P318,P7243,parent,lead,S3001,Stated in S3001; lead only because P318 is a lead (Q1324).
+R11467,P7240,P7244,parent,supported,S3001,
+R11468,P318,P7244,parent,lead,S3001,Stated in S3001; lead only because P318 is a lead (Q1324).
+R11469,P318,P7245,parent,lead,S3001|S203,Stated in S3001; lead only because P318 is a lead (Q1324).
+R11470,P7250,P316,spouse,lead,S3002|S203,"Marriage in 1862 to Mrs. Macy M. Bond, daughter of Thomas Kevil, stated in S3002. Lead only because P316 is a lead (Q1324)."
+R11471,P7250,P7251,parent,supported,S3002,
+R11472,P316,P7251,parent,lead,S3002,Stated in S3002; lead only because P316 is a lead (Q1324).
+R11473,P7250,P7252,parent,supported,S3002,
+R11474,P316,P7252,parent,lead,S3002,Stated in S3002; lead only because P316 is a lead (Q1324).
+R11475,P7250,P7253,parent,supported,S3002,
+R11476,P316,P7253,parent,lead,S3002,Stated in S3002; lead only because P316 is a lead (Q1324).
+R11477,P7250,P7254,parent,supported,S3002,
+R11478,P316,P7254,parent,lead,S3002,Stated in S3002; lead only because P316 is a lead (Q1324).
+R11479,P7250,P7255,parent,supported,S3002,
+R11480,P316,P7255,parent,lead,S3002,Stated in S3002; lead only because P316 is a lead (Q1324).
+R11481,P7256,P316,spouse,lead,S203|S3002,
+R11482,P7256,P7257,parent,lead,S203,
+R11483,P316,P7257,parent,lead,S203,
+R11484,P7256,P7258,parent,lead,S203,
+R11485,P316,P7258,parent,lead,S203,
+R11486,P7256,P7259,parent,lead,S203,
+R11487,P316,P7259,parent,lead,S203,
+R11488,P7256,P7260,parent,lead,S203,
+R11489,P316,P7260,parent,lead,S203,
+R11490,P302,P7265,spouse,supported,S200,Married 19 July 1865 (S200); the marriage event is E328.
+R11491,P302,P7266,parent,supported,S200,'Mr. and Mrs. Kevil have six children' (S200).
+R11492,P7265,P7266,parent,supported,S200,
+R11493,P302,P7267,parent,supported,S200,'Mr. and Mrs. Kevil have six children' (S200).
+R11494,P7265,P7267,parent,supported,S200,
+R11495,P302,P7268,parent,supported,S200,'Mr. and Mrs. Kevil have six children' (S200).
+R11496,P7265,P7268,parent,supported,S200,
+R11497,P302,P7269,parent,supported,S200,'Mr. and Mrs. Kevil have six children' (S200).
+R11498,P7265,P7269,parent,supported,S200,
+R11499,P302,P7270,parent,supported,S200,'Mr. and Mrs. Kevil have six children' (S200).
+R11500,P7265,P7270,parent,supported,S200,
+R11501,P302,P7271,parent,supported,S200,'Mr. and Mrs. Kevil have six children' (S200).
+R11502,P7265,P7271,parent,supported,S200,
+R11503,P7272,P7267,spouse,supported,S200,
+R11504,P7273,P7269,spouse,supported,S200,
+R11505,P7274,P7270,spouse,supported,S200,
+R11506,P301,P7280,spouse,supported,S3005|S203,His wife per the obituary (S3005); marriage date from Bassett (S203).
+R11507,P301,P7281,parent,supported,S3005|S203,Named among his seven children in the obituary (S3005) and by Bassett (S203).
+R11508,P7280,P7281,parent,supported,S3005|S203,'Their union was blessed with seven children' (S3005).
+R11509,P301,P7282,parent,supported,S3005|S203,Named among his seven children in the obituary (S3005) and by Bassett (S203).
+R11510,P7280,P7282,parent,supported,S3005|S203,'Their union was blessed with seven children' (S3005).
+R11511,P301,P7283,parent,supported,S3005|S203,Named among his seven children in the obituary (S3005) and by Bassett (S203).
+R11512,P7280,P7283,parent,supported,S3005|S203,'Their union was blessed with seven children' (S3005).
+R11513,P301,P7284,parent,supported,S3005|S203,Named among his seven children in the obituary (S3005) and by Bassett (S203).
+R11514,P7280,P7284,parent,supported,S3005|S203,'Their union was blessed with seven children' (S3005).
+R11515,P301,P7285,parent,supported,S3005|S203,Named among his seven children in the obituary (S3005) and by Bassett (S203).
+R11516,P7280,P7285,parent,supported,S3005|S203,'Their union was blessed with seven children' (S3005).
+R11517,P301,P7286,parent,supported,S3005|S203,Named among his seven children in the obituary (S3005) and by Bassett (S203).
+R11518,P7280,P7286,parent,supported,S3005|S203,'Their union was blessed with seven children' (S3005).
+R11519,P301,P7287,parent,supported,S3005|S203,Named among his seven children in the obituary (S3005) and by Bassett (S203).
+R11520,P7280,P7287,parent,supported,S3005|S203,'Their union was blessed with seven children' (S3005).
+R11521,P7288,P7282,spouse,supported,S3005|S203,
+R11522,P7289,P7285,spouse,supported,S3005|S203,
+R11523,P7290,P7283,spouse,lead,S3005,Mrs. E. S. Sanders is named as a daughter; the identification with Delia Dale is by elimination.
+R11524,P7291,P7287,spouse,lead,S203,
+R11525,P323,P7300,parent,supported,S205,'Of this union there are seven children living' (S205).
+R11526,P174,P7300,parent,supported,S205,As above: children of James M. Early and Fannie E. Smith.
+R11527,P323,P7301,parent,supported,S205,'Of this union there are seven children living' (S205).
+R11528,P174,P7301,parent,supported,S205,As above: children of James M. Early and Fannie E. Smith.
+R11529,P323,P7302,parent,supported,S205,'Of this union there are seven children living' (S205).
+R11530,P174,P7302,parent,supported,S205,As above: children of James M. Early and Fannie E. Smith.
+R11531,P323,P7303,parent,supported,S205,'Of this union there are seven children living' (S205).
+R11532,P174,P7303,parent,supported,S205,As above: children of James M. Early and Fannie E. Smith.
+R11533,P323,P7304,parent,supported,S205,'Of this union there are seven children living' (S205).
+R11534,P174,P7304,parent,supported,S205,As above: children of James M. Early and Fannie E. Smith.
+R11535,P323,P7305,parent,supported,S205,'Of this union there are seven children living' (S205).
+R11536,P174,P7305,parent,supported,S205,As above: children of James M. Early and Fannie E. Smith.
+R11537,P323,P7306,parent,supported,S205,'Of this union there are seven children living' (S205).
+R11538,P174,P7306,parent,supported,S205,As above: children of James M. Early and Fannie E. Smith.
+R11539,P323,P7307,spouse,supported,S205,First marriage (S205).
+R11540,P323,P7308,parent,supported,S205,
+R11541,P7307,P7308,parent,supported,S205,
+R11542,P7309,P7308,spouse,supported,S205,
+R11543,P7310,P7311,spouse,supported,S205,
+R11544,P7310,P323,parent,supported,S205,
+R11545,P7311,P323,parent,supported,S205,
+R11546,P7310,P7312,parent,supported,S205,
+R11547,P7311,P7312,parent,supported,S205,
+R11548,P7313,P7312,spouse,supported,S205,
+R11549,P7310,P7314,parent,supported,S205,
+R11550,P7311,P7314,parent,supported,S205,
+R11551,P7315,P7314,spouse,supported,S205,
+R11552,P5124,P7320,parent,supported,S2301,Named as heirs of Owen Howard deceased in his father's will (S2301).
+R11553,P5124,P7321,parent,supported,S2301,Named as heirs of Owen Howard deceased in his father's will (S2301).
+R11554,P5124,P7322,parent,supported,S2301,Named as heirs of Owen Howard deceased in his father's will (S2301).
+R11555,P5124,P7323,parent,supported,S2301,Named as heirs of Owen Howard deceased in his father's will (S2301).
+R11556,P5122,P7324,parent,supported,S2301,
+R11557,P5126,P7330,spouse,lead,S3003|S3004,"'Franklin and Martha E. Howard' (S3003, S3004); identification of this Franklin with P5126 is a lead (Q1323)."
+R11558,P5126,P7331,parent,lead,S3003,This Franklin = P5126 is a lead (Q1323).
+R11559,P7330,P7331,parent,supported,S3003,
+R11560,P7331,P7332,spouse,supported,S3003,
+R11561,P7331,P7333,parent,supported,S3003,
+R11562,P7332,P7333,parent,supported,S3003,
+R11563,P7331,P7334,parent,supported,S3003,
+R11564,P7332,P7334,parent,supported,S3003,
+R11565,P7331,P7335,parent,supported,S3003,
+R11566,P7332,P7335,parent,supported,S3003,
+R11567,P7331,P7336,parent,supported,S3003,
+R11568,P7332,P7336,parent,supported,S3003,
+R11569,P7331,P7337,parent,supported,S3003,
+R11570,P7332,P7337,parent,supported,S3003,
+R11571,P7331,P7338,parent,supported,S3003,
+R11572,P7332,P7338,parent,supported,S3003,
+R11573,P7331,P7339,parent,supported,S3003,
+R11574,P7332,P7339,parent,supported,S3003,
+R11575,P5126,P7340,parent,lead,S3004,This Franklin = P5126 is a lead (Q1323).
+R11576,P7330,P7340,parent,supported,S3004,
+R11577,P7341,P7340,spouse,supported,S3004,Married 2 January 1873 (S3004).
+R11578,P7341,P7342,parent,supported,S3004,
+R11579,P7340,P7342,parent,supported,S3004,
+R11580,P7341,P7343,parent,supported,S3004,
+R11581,P7340,P7343,parent,supported,S3004,
+R11582,P7341,P7344,parent,supported,S3004,
+R11583,P7340,P7344,parent,supported,S3004,
+R11584,P7341,P7345,parent,supported,S3004,
+R11585,P7340,P7345,parent,supported,S3004,
+R11586,P7341,P7346,parent,supported,S3004,
+R11587,P7340,P7346,parent,supported,S3004,
+R11588,P7341,P7347,parent,supported,S3004,
+R11589,P7340,P7347,parent,supported,S3004,
+R11590,P7350,P165,spouse,lead,S042,Contributed Find a Grave biography only.
+R11591,P7351,P168,spouse,lead,S042,Contributed Find a Grave biography only.
+R11592,P7352,P172,spouse,lead,S042,Contributed Find a Grave biography only.
+R11593,P7353,P176,spouse,lead,S041,Contributed Find a Grave biography only.
+R11594,P7354,P178,spouse,lead,S041,Contributed Find a Grave biography only.
+R11595,P7355,P179,spouse,lead,S041,Contributed Find a Grave biography only.
+R11596,P7353,P183,parent,lead,S041|S074,Mayme's only child (S074); her husband's name from the contributed biography (S041).

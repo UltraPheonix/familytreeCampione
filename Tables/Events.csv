@@ -908,3 +908,61 @@ E7803,P8059,Death,1953,1953,,lead,S3207,"Year only, from the FamilySearch tree."
 E7804,P8060,Birth,1919,1919,,lead,S3207,"Year only, from the FamilySearch tree."
 E7805,P8060,Death,1990,1990,,lead,S3207,"Year only, from the FamilySearch tree."
 E7806,P8061,Birth,1925,1925,,lead,S3207,"Year only, from the FamilySearch tree."
+E6900,P7200,Birth,about 1928-1929,1929,Kentucky,lead,S2916|S2915,"Age 12 in April 1940 (S2916); 1929 per Find a Grave (S2915, contributed)."
+E6901,P7200,Death,1989,1989,,lead,S2915,"Year only, from the contributed family links on her mother's memorial."
+E6902,P7201,Birth,about 1927,1927,Kentucky,lead,S2908|S2906,"Census age (Leo, 12) fits; year 1927 from Find a Grave links (S2906)."
+E6903,P7201,Death,1979,1979,,lead,S2906,"Year only, from contributed Find a Grave sibling links."
+E6904,P7202,Birth,about 1930,1930,Kentucky,lead,S2908|S2906,"Census age (Thurman, 10) fits; year 1930 from Find a Grave links (S2906)."
+E6905,P7202,Death,2008,2008,,lead,S2906,"Year only, from contributed Find a Grave sibling links."
+E6906,P7203,Birth,about 1932,1932,Kentucky,lead,S2908|S2906,"Census age (Joan, 8) fits; year 1932 from Find a Grave links (S2906)."
+E6907,P7203,Death,1997,1997,,lead,S2906,"Year only, from contributed Find a Grave sibling links."
+E6908,P7204,Birth,about 1934,1934,Kentucky,lead,S2908|S2906,"Census age (Juanita, 6) fits; year 1934 from Find a Grave links (S2906)."
+E6909,P7204,Death,2012,2012,,lead,S2906,"Year only, from contributed Find a Grave sibling links."
+E6910,P7205,Birth,about 1936,1936,Kentucky,lead,S2908|S2906,"Census age (Barth, 3) fits; year 1936 from Find a Grave links (S2906)."
+E6911,P7205,Death,1959,1959,,lead,S2906,"Year only, from contributed Find a Grave sibling links."
+E6912,P7206,Birth,1944,1944,,supported,S2921,Year as given in the obituary index entry.
+E6913,P7206,Death,2025 (obituary published 5 April 2025),2025,"Bardstown, Nelson County, Kentucky (residence)",supported,S2921,Place is where the obituary index places him; place of death not stated in the index.
+E6914,P7210,Birth,23 December 1830,1830,"Hopkins (now Webster) County, Kentucky",supported,S3000,
+E6915,P7210|P317,Marriage,1851,1851,,lead,S203,Year from Bassett only; the 1885 sketch gives no date.
+E6916,P7210,Death,1906,1906,,lead,S203,Bassett only.
+E6917,P7210,Residence,1885,1885,"Lamasco, Lyon County, Kentucky",supported,S3000,Police judge of Lamasco.
+E6918,P7218,Marriage,3 December 1873,1873,,lead,S203,To Alexander Ramsey (P7222); Bassett only.
+E6919,P7225,Birth,1878,1878,,lead,S203,
+E6920,P7225,Death,1971,1971,,lead,S203,
+E6921,P7213,Birth,1858,1858,,lead,S203,Bassett gives 1858-1895.
+E6922,P7213,Death,1895,1895,,lead,S203,
+E6923,P7216,Birth,1869,1869,,lead,S203,
+E6924,P7227,Birth,1 December 1792,1792,North Carolina,lead,S203|S3000,Birthplace North Carolina is also in S3000; the date is Bassett's.
+E6925,P7227,Death,7 September 1852,1852,Kentucky,lead,S203,
+E6926,P7228,Death,5 September 1873,1873,Kentucky,lead,S203,
+E6927,P7227|P7228,Marriage,November 1822,1822,"Hopkins County, Kentucky",lead,S203,
+E6928,P7229,Birth,6 March 1838,1838,,lead,S203,
+E6929,P7230,Birth,1824,1824,,lead,S203,
+E6930,P7230,Death,1886,1886,,lead,S203,
+E6931,P7240,Birth,12 March 1840,1840,"Henry County, Missouri",supported,S3001,
+E6932,P7240|P318,Marriage,6 June 1866,1866,,lead,S3001,OCR reads 1806; 1866 fits his return from the war and Bassett's 1866 (S203).
+E6933,P7250,Birth,3 September 1824,1824,"Garrard County, Kentucky",supported,S3002,
+E6934,P7250|P316,Marriage,1862,1862,,lead,S3002,
+E6935,P7256|P316,Marriage,1842,1842,,lead,S203,
+E6936,P301|P7280,Marriage,27 April 1870,1870,,lead,S203,Bassett only.
+E6937,P7280,Birth,27 March 1845,1845,,lead,S203,
+E6938,P7280,Death,July 1911 (14 July per Bassett),1911,"Crittenden County, Kentucky",supported,S3005|S203,Month and year from the obituary; day and county from Bassett.
+E6939,P7282,Birth,1873,1873,,lead,S203,
+E6940,P7283,Birth,1876,1876,,lead,S203,
+E6941,P7283,Death,1920,1920,,lead,S203,
+E6942,P7284,Birth,1878,1878,,lead,S203,
+E6943,P7284,Death,1917 (after 10 March),1917,,lead,S203|S3005,Living at Sikeston on 15 Mar 1917 (S3005); year of death from Bassett.
+E6944,P7286,Birth,1884,1884,,lead,S203,
+E6945,P7307,Death,1863,1863,,supported,S205,
+E6946,P7331,Birth,2 January 1834,1834,"Caldwell County, Kentucky (probably)",supported,S3003,Place not stated; the sketch is in the Caldwell County section.
+E6947,P7331|P7332,Marriage,22 December 1857,1857,,supported,S3003,
+E6948,P7332,Birth,13 April 1842,1842,,supported,S3003,
+E6949,P7341|P7340,Marriage,2 January 1873,1873,,supported,S3004,
+E6950,P7341,Birth,27 October 1847,1847,"near Scottsburg, Caldwell County, Kentucky",supported,S3004,
+E6951,P7342,Birth,17 December 1873,1873,,supported,S3004,OCR digits partly rough.
+E6952,P7342,Death,25 November 1876,1876,,supported,S3004,
+E6953,P7343,Birth,17 September 1875,1875,,supported,S3004,OCR digits partly rough.
+E6954,P7344,Birth,29 September 1877,1877,,supported,S3004,OCR digits partly rough.
+E6955,P7345,Birth,31 October 1879,1879,,supported,S3004,OCR digits partly rough.
+E6956,P7346,Birth,8 January 1882,1882,,supported,S3004,OCR digits partly rough.
+E6957,P7347,Birth,16 January 1883,1883,,supported,S3004,OCR digits partly rough.
