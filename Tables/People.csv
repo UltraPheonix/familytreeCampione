@@ -18,7 +18,7 @@ P016,Rosa Campione,,unknown,supported,S017,
 P017,Francesco Spitalieri,,unknown,supported,S015,Born about 1878; son of Salvatore and Giovanna Miraglia.
 P018,Gentile Bonetto,,unknown,supported,S014,Born about 1894; daughter of Cristoforo and Carmela Cali. Spelling as indexed.
 P019,Angelo Lauria,Angelus Lauria,deceased,supported,S007,Father of Caterina.
-P020,Josepha Libona,Giuseppa Libona,deceased,supported,S007,Mother of Caterina. Surname as indexed; the page image needs checking.
+P020,Giuseppa Scibona,Josepha Scibona|Josepha Libona|Giuseppa Libona|Josepha Laibona,deceased,supported,S007|S088|S089|S091|S092,"Mother of Caterina. Caterina's 1906 marriage index reads Libona, but the marriages and baptisms of five of her children read Scibona (S088, S089, S091, S092; Laibona in S090), so Scibona is very probably right."
 P021,Angelo Campione (born 1912),Angelus Campione,unknown,supported,S016,"Elder child of the same couple. The name was used again in 1922, which suggests he died young, but no death record has been found."
 P022,Tom Campione,,deceased,supported,S002,Predeceased his brother Angelo.
 P023,Jenny Campione,,deceased,supported,S002,"Predeceased her brother Angelo. Possibly the Vincenza who married in 1927, since Jenny was a common American form of that name."
@@ -34,13 +34,13 @@ P032,Vittorio Ferrera,,deceased,supported,S026,
 P033,Appolonia Facchino,,deceased,supported,S026,
 P034,Luigi Sottile,,deceased,supported,S024|S028,
 P035,Sebastiana di Sano,,deceased,supported,S024|S028,
-P036,Ambrogio Mugavero,,deceased,supported,S021,The 1873 index gives his surname as Borgese. Mugavero is assumed from his daughter; the page image needs checking.
-P037,Caterina Gianforte,,deceased,supported,S021,
+P036,Ambrogio Mugavero,,deceased,supported,S021|S083|S084|S085|S086|S087,"Father of Vincenza, Filippo Giuseppe, Filippo and Giuseppa (S083-S087). The 1873 marriage index gives his surname as Borgese, but every baptism of his children names him Ambrogio Mugavero, so Borgese is an indexing error."
+P037,Caterina Gianforte,,deceased,supported,S021|S083|S084|S086|S087,
 P038,Vincenza Campione,,deceased,supported,S031,Seventeen when she married in 1927.
 P039,Andrew Seibona,,unknown,supported,S031,Spelling as indexed.
 P040,Francesca Lamartina,,unknown,supported,S030,Nineteen when she married in 1919.
 P041,James Urey Smith III,,unknown,supported,S001|S035,"A Louisville lawyer. Identified by his uncommon full name, city and profession."
-P042,Catherine Elizabeth Smith,,unknown,family,S001,Her birth family has not been traced yet.
+P042,Catherine Elizabeth Smith,Catherine Elizabeth Gunther,unknown,family,S001|S081,"Born Catherine Elizabeth Gunther, daughter of Carl Gunther and Eileen Caldwell (S081)."
 P043,James Urey Smith Jr.,,deceased,supported,S036|S037|S038|S039,"Born in Princeton, Kentucky; grew up in Louisville after his father died."
 P044,Mary Margaret Fitzpatrick,,deceased,lead,S046,Named only in a shared tree so far.
 P045,James Urey Smith,Did,deceased,supported,S038|S040|S043|S045,Known as Did. His childhood home in Princeton is now the Adsmore museum.
@@ -186,11 +186,11 @@ P184,Sylvester Russell Smith,,deceased,supported,S040,1921-1973. James Urey Smit
 P185,Edwin Russell,,deceased,supported,S047,"Listed with Elizabeth in Sylvester Russell's household in the 1900 census. The wife there is Alice, so he may be a half-brother."
 P186,Gabriel S. Russell,,deceased,supported,S047,"Listed with Elizabeth in Sylvester Russell's household in the 1900 census. The wife there is Alice, so he may be a half-brother."
 P187,Sylvester A. Russell the younger,,deceased,supported,S047,"Listed with Elizabeth in Sylvester Russell's household in the 1900 census. The wife there is Alice, so he may be a half-brother."
-P188,Pipino Lauria,,deceased,supported,S004,Named by Angelo Campione in 2001 as one of his mother's brothers and sisters.
-P189,Francesco Lauria,,deceased,supported,S004,Named by Angelo Campione in 2001 as one of his mother's brothers and sisters.
-P190,Agata Lauria,,deceased,supported,S004,Named by Angelo Campione in 2001 as one of his mother's brothers and sisters.
-P191,Grazia Lauria,,deceased,supported,S004,Named by Angelo Campione in 2001 as one of his mother's brothers and sisters.
-P192,Rosaria Lauria,,deceased,supported,S004,Named by Angelo Campione in 2001 as one of his mother's brothers and sisters.
+P188,"Giuseppe ""Pipino"" Lauria",Pipino Lauria|Joseph Lauria,deceased,supported,S004|S088,"Named ""Pipino"" by his nephew Angelo (S004). Born about 1873; married Carmela Alberti at Valguarnera on 19 Feb 1909 (S088)."
+P189,Francesco Lauria,,deceased,supported,S004|S090,Named by his nephew Angelo (S004). Married Rosaria Cocilovo at Valguarnera on 27 Oct 1893 (S090).
+P190,Agata Lauria,,deceased,supported,S004|S089,Named by her nephew Angelo (S004). Born about 1870; married Antonino Scibona at Valguarnera on 23 Feb 1890 (S089).
+P191,Grazia Lauria,,deceased,supported,S004|S091|S093,"Named by her nephew Angelo (S004). Very probably the Grazia born 20 Nov 1890 who married Filippo Pecora in 1910 (S091, S093). A Grazia with the same parents also married Filippo Oliveri in 1891 (S094); see Q017."
+P192,Rosaria Lauria,,deceased,supported,S004|S092,Named by her nephew Angelo (S004). Married Pietro Costanzo at Valguarnera on 29 Oct 1921 (S092).
 P193,Rosalie Interlicchio,,deceased,supported,S003|S033,"Married name Onorato. A brother or sister of Michaelina, from the 1940 census and her obituary."
 P194,Carmela Interlicchio,,deceased,supported,S003|S033," A brother or sister of Michaelina, from the 1940 census and her obituary."
 P195,Palma Interlicchio,,deceased,supported,S003|S033," A brother or sister of Michaelina, from the 1940 census and her obituary."
@@ -232,3 +232,18 @@ P533,"Sarah Dudley, daughter of Francis",,deceased,supported,S317,Daughter of Fr
 P534,Benjamin Dudley,,deceased,supported,S317,Son of Francis Dudley; his death is in the county register copy for Concord (S317). Date not captured.
 P535,March Chase,,deceased,supported,S318,"Born at Sutton 21 June 1738, son of Samuel and Mary Chase (S318). Named for his grandmother Sarah March. Missing from the 1869 memoir's list."
 P536,Daniel Mussiloway,Daniel Missilloway,deceased,supported,S310|S313,"Married Anne Chase senior, widow of Aquila, at Newbury 14 June 1672 (S310, S313)."
+P200,Carl Gunther,,unknown,family,S081,"Father of Catherine Elizabeth Gunther Smith, per the family (S081)."
+P201,Eileen Caldwell,Eileen Gunther,unknown,family,S081,"Mother of Catherine Elizabeth Gunther Smith, per the family (S081)."
+P202,Rosalie Interlicchio,Rosalie Interlichio,deceased,supported,S082,"Alfred Interlicchio's mother, a widow aged 75 in 1950, born in Italy about 1875, living with his family in Brooklyn (S082). Her maiden name is not yet known; Italian women keep their own surname, so 'Interlicchio' here is her married name."
+P203,Filippo Giuseppe Mugavero,,deceased,supported,S086,"Brother or sister of Vincenza; child of Ambrogio Mugavero and Caterina Gianforte. Born 31 January 1860, baptised 1 February."
+P204,Filippo Mugavero,,deceased,supported,S087,Brother or sister of Vincenza; child of Ambrogio Mugavero and Caterina Gianforte. Born and baptised 18 December 1864.
+P205,Giuseppa Mugavero,,deceased,supported,S084|S085,Brother or sister of Vincenza; child of Ambrogio Mugavero and Caterina Gianforte. Born 15 November 1870; married Filippo Di Pane; died 18 June 1889 aged about 18.
+P206,Filippo Di Pane,,deceased,supported,S085,Husband of Giuseppa Mugavero (S085).
+P207,Carmela Alberti,,deceased,supported,S088,"Married Giuseppe ""Pipino"" Lauria at Valguarnera (S088)."
+P208,Rosaria Cocilovo,,deceased,supported,S090,Married Francesco Lauria at Valguarnera (S090).
+P209,Antonino Scibona,,deceased,supported,S089,Married Agata Lauria at Valguarnera (S089).
+P210,Filippo Pecora,,deceased,supported,S093,Married Grazia Lauria at Valguarnera (S093).
+P211,Pietro Costanzo,,deceased,supported,S092,Married Rosaria Lauria at Valguarnera (S092).
+P212,Raffaele Campione,Phys Naphael Campione,deceased,supported,S096,Brother or sister of Giuseppe (P026); child of Gaetano Campione and Gaetana Ferrera (S096).
+P213,Vincenzo Campione,,deceased,supported,S097,Brother or sister of Giuseppe (P026); child of Gaetano Campione and Gaetana Ferrera (S097).
+P214,Giovanna Campione,,deceased,supported,S098,Brother or sister of Giuseppe (P026); child of Gaetano Campione and Gaetana Ferrera (S098).
