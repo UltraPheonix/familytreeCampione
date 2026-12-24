@@ -520,3 +520,54 @@ E1835,P256,Residence,12 April 1950,1950,"Scottsville, Monroe County, New York",s
 E1836,P255,Birth,24 January 1928,1928,"Ecorse, Michigan",supported,S1123,
 E1837,P255,Death,11 March 2006,2006,,supported,S1123,
 E1838,P257,Military enlistment,3 September 1942,1942,"Rochester, New York",supported,S1125,"US Army, WWII."
+E2100,P267,Birth,17 September 1923,1923,"Bridgeport, Connecticut",supported,S1200,
+E2101,P267,Death,28 May 2012,2012,,supported,S1200,"Obituary in the Fairfield Daily Voice, 30 May 2012; place of death not in the index."
+E2102,P268,Birth,29 April 1925,1925,"Bridgeport, Connecticut",supported,S1201,
+E2103,P268,Death,15 September 1989,1989,,supported,S1201,
+E2104,P225|P269|P270,Census,1950,1950,"Weston, Connecticut",supported,S1202,"Edith with Robert, Edith and Gail; William J. Sr. not in the indexed household."
+E2105,P224,Occupation,,,"Fairfield, Connecticut",supported,S1203,"Founder of the Fitzpatrick Insurance Agency, per his daughter Edith's 2020 obituary."
+E2106,P270,Birth,about 1933,1933,"Colony Street, Fairfield, Connecticut",supported,S1203|S125,Born at home on Colony Street; aged 87 in November 2020.
+E2107,P270,Death,3 November 2020,2020,,supported,S1203,Of Fairfield.
+E2108,P270,Burial,November 2020,2020,"St. Thomas Cemetery, Fairfield, Connecticut",supported,S1203,"Private interment after a Mass at St. Pius X, 9 November 2020."
+E2109,P270,Occupation,,,"Fairfield, Connecticut",supported,S1203,Home economics teacher at Fairfield High and Andrew Warde High; later a REALTOR for over 30 years with Richter Real Estate.
+E2110,P2316,Occupation,,,"Fairfield, Connecticut",supported,S1203,Biology teacher at Fairfield High School.
+E2111,P2309,Birth,13 April 1988,1988,,supported,S1204,
+E2112,P2309,Death,7 December 2022,2022,,supported,S1204,Of Fairfield.
+E2113,P2309,Occupation,,,"Fairfield, Connecticut",supported,S1204,Lawyer (Quinnipiac law degree) in practice with his father; later internet marketing and blog writing.
+E2114,P1805|P2321|P2324,Census,1930,1930,"Bridgeport, Connecticut",supported,S1205,Household 739.
+E2115,P1805|P2323,Census,1950,1950,"Trumbull, Connecticut",lead,S1205,
+E2116,P2321|P2322|P2324,Census,1950,1950,"Bridgeport, Connecticut",lead,S1207,Anne F. and Robert E. Snyder with Donald G. Gunther.
+E2117,P1804|P2351,Census,1940,1940,"Bridgeport, Connecticut (voting district 9A)",lead,S1208,
+E2118,P1804|P2351,Census,1950,1950,"Trumbull, Connecticut",lead,S1208,
+E2119,P2324,Birth,16 January 1929,1929,"Bridgeport, Connecticut",supported,S1206|S1207,
+E2120,P2324,Military,,,,supported,S1206,U.S. Navy veteran.
+E2121,P2324,Occupation,to 1988,1988,,supported,S1206,"Entomologist with the U.S. Department of Agriculture for 38 years, with field posts in Florida, Connecticut, Pennsylvania, New York and Maryland; retired 1988."
+E2122,P2324,Residence,,,"Troy, New York",supported,S1206,"Long-time resident before moving to Lewes, Delaware."
+E2123,P2324,Death,2 December 2015,2015,"Lewes, Delaware",supported,S1206|S1207,At his home.
+E2124,P2324,Burial,18 December 2015,2015,"Delaware Veterans Memorial Cemetery, Millsboro, Delaware",supported,S1206|S1207,With military honours.
+E2125,P1810,Birth,8 August 1886,1886,Connecticut,supported,S1209|S1005,SSDI date; August 1886 in the 1900 census.
+E2126,P1810|P2341|P2342|P2348|P2350,Census,1920,1920,"Fairfield County, Connecticut",supported,S1209,
+E2127,P1810|P2341|P2342|P2348|P2350,Census,1930,1930,"Bridgeport, Connecticut",supported,S1209,
+E2128,P1810|P2341|P2342|P2350,Census,1940,1940,"Bridgeport, Connecticut (voting district 11)",supported,S1209,
+E2129,P1810,Death,8 March 1976,1976,"Bridgeport, Connecticut",supported,S1209,SSDI last residence Stratford.
+E2130,P1810,Burial,1976,1976,"Lakeview Cemetery, Bridgeport, Connecticut",supported,S1209,Find a Grave index.
+E2131,P2342,Birth,12 March 1914,1914,"Bridgeport, Connecticut",supported,S1212,
+E2132,P2342,Death,4 October 2000,2000,"Milford, Connecticut",supported,S1212,Residence Stratford.
+E2133,P2348,Birth,23 March 1912,1912,"Bridgeport, Connecticut",supported,S1213,
+E2134,P2348,Death,4 May 2001,2001,,supported,S1213,
+E2135,P2350,Birth,22 November 1919,1919,"Bridgeport, Connecticut",supported,S1211|S1210,
+E2136,P2350,Occupation,1967-2007,1967,Connecticut,supported,S1211,"Connecticut State Senator, 21st district (Stratford and Shelton), 1967-2007; earlier Stratford Board of Education and Town Council."
+E2137,P2350,Death,26 August 2012,2012,"Connecticut Hospice, Branford, Connecticut",supported,S1210|S1211,
+E2138,P2350,Burial,2012,2012,"Union Cemetery, Stratford, Connecticut",supported,S1211,
+E2139,P232,Birth,8 June 1926,1926,"Bridgeport, Connecticut",supported,S1214,The 1940 census age (13) suggested about 1927.
+E2140,P232,Death,12 September 1990,1990,"Milford, Connecticut",supported,S1214,
+E2141,P232,Burial,1990,1990,"Milford, Connecticut",supported,S1214,Find a Grave and BillionGraves indexes.
+E2142,P231,Birth,24 November 1922,1922,"Waterbury, Connecticut",supported,S1215,The death index gives 1923.
+E2143,P231,Military,30 June 1942,1942,"Bridgeport, Connecticut",supported,S1215,WWII draft registration.
+E2144,P231,Death,20 March 1984,1984,"Bridgeport, Connecticut",supported,S1215,NUMIDENT says 22 March.
+E2145,P231,Burial,1984,1984,"Stratford, Connecticut",supported,S1215,Find a Grave index.
+E2146,P230,Birth,4 March 1917,1917,"Waterbury, Connecticut",supported,S1216,
+E2147,P230,Military,16 October 1940,1940,"Bridgeport, Connecticut",supported,S1216,WWII draft registration.
+E2148,P184,Birth,11 March 1921,1921,"Grenada, Mississippi",supported,S1217,
+E2149,P184,Death,8 April 1973,1973,,supported,S1217,NUMIDENT says April 1973.
+E2150,P184,Burial,1973,1973,"Louisville, Kentucky",supported,S1217,Find a Grave index.

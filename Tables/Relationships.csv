@@ -979,3 +979,72 @@ R3114,P256,P2095,parent,supported,S1122,1950 household.
 R3115,P2090,P2095,parent,supported,S1122,"1950 household; children of the head, mother not stated separately."
 R3116,P248,P2096,parent,supported,S1121|S1124,
 R3117,P249,P2096,parent,supported,S1121|S1124,
+R3500,P267,P2300,spouse,supported,S1200,Wife in his 2012 obituary index.
+R3501,P267,P2301,parent,supported,S1200,Child in his 2012 obituary index.
+R3502,P2300,P2301,parent,lead,S1200,Listed as his child; the obituary index names Eileen as his wife but does not state that she is the mother.
+R3503,P267,P2302,parent,supported,S1200,Child in his 2012 obituary index.
+R3504,P2300,P2302,parent,lead,S1200,Listed as his child; the obituary index names Eileen as his wife but does not state that she is the mother.
+R3505,P267,P2303,parent,supported,S1200,Child in his 2012 obituary index.
+R3506,P2300,P2303,parent,lead,S1200,Listed as his child; the obituary index names Eileen as his wife but does not state that she is the mother.
+R3507,P267,P2304,parent,supported,S1200,Child in his 2012 obituary index.
+R3508,P2300,P2304,parent,lead,S1200,Listed as his child; the obituary index names Eileen as his wife but does not state that she is the mother.
+R3509,P2302,P2305,spouse,supported,S1204|S1200,Parents of Kevin McKee Fitzpatrick (S1204); Miriam is a daughter-in-law in 2012 (S1200).
+R3510,P2301,P2306,spouse,lead,S1200,"Michelle is the other daughter-in-law in the 2012 index; since Miriam is William III's wife (S1204), Michelle is taken to be Paul's wife by elimination."
+R3511,P2303,P2307,spouse,supported,S1200,Daughter Alice Ann Bologna and son-in-law Michael Bologna in the 2012 index.
+R3512,P2304,P2308,spouse,supported,S1200,Daughter Eileen Fickes and son-in-law Dr Joseph Fickes in the 2012 index.
+R3513,P2302,P2309,parent,supported,S1204,
+R3514,P2305,P2309,parent,supported,S1204,
+R3515,P2302,P2310,parent,supported,S1204,
+R3516,P2305,P2310,parent,supported,S1204,
+R3517,P2310,P2311,spouse,supported,S1204,Malu is Kevin's sister-in-law and Will his only brother named.
+R3518,P270,P2316,spouse,supported,S1203,First marriage.
+R3519,P270,P2317,spouse,supported,S1203|S1200,"Second marriage, as a widow."
+R3520,P270,P2318,parent,supported,S1203,Her son.
+R3521,P2316,P2318,parent,lead,S1203,Father inferred from the surname O'Dwyer and her first marriage; not stated.
+R3522,P2317,P2319,parent,supported,S1203,"Her stepson, so the son of her husband Edwin J. Webb."
+R3523,P2319,P2320,parent,supported,S1203,"""his son Daniel""."
+R3524,P1805,P2321,spouse,supported,S1205|S1206,Wife Anne L. in 1930; Donald's mother Anne (Fox) Gunther in 2015.
+R3525,P1805,P2324,parent,supported,S1205|S1206,"1930 household (parents' birthplaces Connecticut and New York match Fred H. and Catherine), and the 2015 obituary naming George Frances Gunther."
+R3526,P2321,P2324,parent,supported,S1205|S1206|S1207,
+R3527,P2321,P2322,spouse,lead,S1207,Anne F. Snyder with Robert E. Snyder and Donald G. Gunther in 1950; marriage inferred from the household.
+R3528,P1805,P2323,spouse,lead,S1205,"1950 census; identity of this George F. with P1805 rests on name, age and town."
+R3529,P2324,P2325,spouse,supported,S1206,Married nearly 60 years in 2015.
+R3530,P2324,P2326,parent,supported,S1206,One of his five children.
+R3531,P2325,P2326,parent,lead,S1206,The obituary names his wife of nearly 60 years and his five children but does not state their mother.
+R3532,P2324,P2328,parent,supported,S1206,One of his five children.
+R3533,P2325,P2328,parent,lead,S1206,The obituary names his wife of nearly 60 years and his five children but does not state their mother.
+R3534,P2324,P2329,parent,supported,S1206,One of his five children.
+R3535,P2325,P2329,parent,lead,S1206,The obituary names his wife of nearly 60 years and his five children but does not state their mother.
+R3536,P2324,P2331,parent,supported,S1206,One of his five children.
+R3537,P2325,P2331,parent,lead,S1206,The obituary names his wife of nearly 60 years and his five children but does not state their mother.
+R3538,P2324,P2333,parent,supported,S1206,One of his five children.
+R3539,P2325,P2333,parent,lead,S1206,The obituary names his wife of nearly 60 years and his five children but does not state their mother.
+R3540,P2326,P2327,spouse,supported,S1206,Listed as a child and spouse.
+R3541,P2329,P2330,spouse,supported,S1206,Listed as a child and spouse.
+R3542,P2331,P2332,spouse,supported,S1206,Listed as a child and spouse.
+R3543,P2333,P2334,spouse,supported,S1206,Listed as a child and spouse.
+R3544,P1810,P2341,spouse,supported,S1209,Spouse Gwen in the 1976 death index; Gwendolyn H. in 1920. George is P1810 by his birth in August 1886 (SSDI 8 Aug 1886) and Bridgeport residence.
+R3545,P1810,P2342,parent,supported,S1209|S1210|S1212|S1213,Child in the 1920-1940 households and named with parents George Gunther and Gwendolyn Clift in the NUMIDENT and obituary indexes.
+R3546,P2341,P2342,parent,supported,S1209|S1210|S1212|S1213,
+R3547,P1810,P2348,parent,supported,S1209|S1210|S1212|S1213,Child in the 1920-1940 households and named with parents George Gunther and Gwendolyn Clift in the NUMIDENT and obituary indexes.
+R3548,P2341,P2348,parent,supported,S1209|S1210|S1212|S1213,
+R3549,P1810,P2350,parent,supported,S1209|S1210|S1212|S1213,Child in the 1920-1940 households and named with parents George Gunther and Gwendolyn Clift in the NUMIDENT and obituary indexes.
+R3550,P2341,P2350,parent,supported,S1209|S1210|S1212|S1213,
+R3551,P2350,P2335,spouse,supported,S1210|S1211,
+R3552,P2350,P2336,parent,supported,S1210,Child in his 2012 obituary index.
+R3553,P2335,P2336,parent,lead,S1210,The index names her as his wife but does not state that she is the mother.
+R3554,P2350,P2337,parent,supported,S1210,Child in his 2012 obituary index.
+R3555,P2335,P2337,parent,lead,S1210,The index names her as his wife but does not state that she is the mother.
+R3556,P2350,P2339,parent,supported,S1210,Child in his 2012 obituary index.
+R3557,P2335,P2339,parent,lead,S1210,The index names her as his wife but does not state that she is the mother.
+R3558,P2337,P2338,spouse,supported,S1210,"Daughter and son-in-law, same surname."
+R3559,P2339,P2340,spouse,supported,S1210,"Daughter and son-in-law, same surname."
+R3560,P2342,P2343,spouse,supported,S1212,
+R3561,P2342,P2344,parent,supported,S1212,Daughter in his 2000 obituary index.
+R3562,P2343,P2344,parent,lead,S1212,Mother not stated.
+R3563,P2342,P2346,parent,supported,S1212,Daughter in his 2000 obituary index.
+R3564,P2343,P2346,parent,lead,S1212,Mother not stated.
+R3565,P2344,P2345,spouse,supported,S1212,"Daughter and son-in-law, same surname."
+R3566,P2346,P2347,spouse,supported,S1212,"Daughter and son-in-law, same surname."
+R3567,P232,P2349,spouse,supported,S1214,Spouse Emma in the 1990 Connecticut death index of James B. Caldwell.
+R3568,P1804,P2351,spouse,lead,S1208,"Fred Gunther, born about 1904, with wife Josephine in 1940 and 1950; identification with Fred J. Jr. not proved."

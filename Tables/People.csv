@@ -181,7 +181,7 @@ P180,Philadelphia Parker,,deceased,supported,S041,"John Parker Smith's first wif
 P181,John Eugene Osborne,,deceased,supported,S071,"Governor of Wyoming, then a congressman and assistant secretary of state. Married Selina Smith in 1907."
 P182,Jean Curtis Osborne,,unknown,supported,S071,Born 1908. Wikipedia confuses her name with her mother's.
 P183,Katharine Garrett,,deceased,supported,S072|S074,"Mayme's only child. She lived in the Princeton house for 83 years and on her death in 1984 left it, with money to run it, to the county library. It opened as the Adsmore museum in 1986."
-P184,Sylvester Russell Smith,,deceased,supported,S040,1921-1973. James Urey Smith Jr.'s brother.
+P184,Sylvester Russell Smith,,deceased,supported,S040|S1217,"1921-1973. James Urey Smith Jr.'s brother. Born 11 March 1921 at Grenada, Mississippi; died 8 April 1973; buried at Louisville (S1217)."
 P185,Edwin Russell,,deceased,supported,S047,"Listed with Elizabeth in Sylvester Russell's household in the 1900 census. The wife there is Alice, so he may be a half-brother. A full brother of Elizabeth: Lucinda Caldwell died in 1895, and the Alice in the 1900 household was Sylvester's second wife (S206, S207)."
 P186,Gabriel S. Russell,,deceased,supported,S047,"Listed with Elizabeth in Sylvester Russell's household in the 1900 census. The wife there is Alice, so he may be a half-brother."
 P187,Sylvester A. Russell the younger,,deceased,supported,S047,"Listed with Elizabeth in Sylvester Russell's household in the 1900 census. The wife there is Alice, so he may be a half-brother. A full brother of Elizabeth: Lucinda Caldwell died in 1895, and the Alice in the 1900 household was Sylvester's second wife (S206, S207)."
@@ -273,9 +273,9 @@ P226,Margaret E. Smith,,unknown,supported,S106,Daughter of James U. Smith Jr. an
 P227,Edith K. Smith,,unknown,supported,S106,Daughter of James U. Smith Jr. and Margaret; sister of James III (S106). May be living: name only.
 P228,William Caldwell,,deceased,supported,S110|S111,Eileen's father. Born in Connecticut about 1890; living in Bridgeport in 1935 and 1940 (S111).
 P229,Ella Burke,Ella Burke Caldwell|Ellen Caldwell,deceased,supported,S110|S111,Eileen's mother. Born in New York State about 1892 (S111).
-P230,William Caldwell (born about 1917),,deceased,supported,S110|S111,"Eileen's brother, aged 23 in 1940 (S111); named in her obituary (S110)."
-P231,Edward Caldwell,,deceased,supported,S110|S111,"Eileen's brother, aged 17 in 1940 (S111); named in her obituary (S110)."
-P232,James Caldwell,,deceased,supported,S110|S111,"Eileen's brother, aged 13 in 1940 (S111); named in her obituary (S110). Possibly J. Edward (James Edward) Caldwell, born 13 June 1927 at Bridgeport, Connecticut State Comptroller 1974-1991, who died in 2013 (Q031)."
+P230,William Gerard Caldwell,William Caldwell,deceased,supported,S110|S111|S1216,Eileen's brother. Born 4 March 1917 at Waterbury; registered for the draft at Bridgeport in 1940. Death not found.
+P231,Edward Joseph Caldwell,Edward Caldwell,deceased,supported,S110|S111|S1215,Eileen's brother. Born 24 November 1922 at Waterbury; died March 1984 at Bridgeport (20 or 22 March); buried at Stratford.
+P232,James Burke Caldwell Sr.,James B. Caldwell|James Caldwell,deceased,supported,S110|S111|S1214,"Eileen's brother. Born 8 June 1926 at Bridgeport; died 12 September 1990 at Milford, Connecticut; wife Emma (S1214). Not the comptroller J. Edward Caldwell (Q604)."
 P233,Frederick Gunther,,unknown,supported,S110,"Catherine's brother or sister, named in their mother Eileen's obituary (S110). Name only."
 P234,Carleen Kunkel,,unknown,supported,S110,"Catherine's brother or sister, named in their mother Eileen's obituary (S110). Name only."
 P235,Gwen Summ,,unknown,supported,S110,"Catherine's brother or sister, named in their mother Eileen's obituary (S110). Name only."
@@ -314,10 +314,10 @@ P900,Armando Interlicchio,Armando Interlicchia; Armond,deceased,supported,S502|S
 P901,Antonio Pecoraro,,deceased,supported,S502,"Of Strongoli. Named in the 1915 manifest as the brother of Rosalia Pecoraro (P202) and her nearest relative left in Italy (S502, image read). Nothing else known; listed as deceased because he was an adult by 1915."
 P902,Salvatore Interlicchia,Salvatore Interlicchio,deceased,lead,S507,"Possible father of Alfred, and husband of Rosalia Pecoraro (P202). Known only from an unsourced FamilySearch Family Tree profile (S507): born 26 May 1872 at Valguarnera Caropepe, Sicily; married 21 August 1897 at Strongoli; died about 1905. That fits Rosalia's being a widow by 1915 (S502). If the Valguarnera birth is right, it would tie this family to the Sicilian Interlicchia of Valguarnera, which the project has so far kept separate. Not proved: the 1897 Strongoli marriage and banns registers and the 1904-1908 deaths are missing from the film (S504)."
 P267,William J. Fitzpatrick Jr.,,deceased,supported,S125,"Brother or sister of Mary Margaret Fitzpatrick, born about 1923 in Connecticut (S125). Born 17 September 1923 at Bridgeport; died 28 May 2012."
-P268,John S. Fitzpatrick,,unknown,supported,S125,"Brother or sister of Mary Margaret Fitzpatrick, born about 1926 in Connecticut (S125)."
+P268,John Thomas Fitzpatrick,John S. Fitzpatrick|The Hon. John T. Fitzpatrick,deceased,supported,S125|S1201,"Brother of Mary Margaret. Born 29 April 1925 at Bridgeport; died 15 September 1989 (S1201). Styled ""The Hon."""
 P269,Robert E. Fitzpatrick,,unknown,supported,S125,"Brother or sister of Mary Margaret Fitzpatrick, born about 1930 in Connecticut (S125)."
-P270,Edith Fitzpatrick,,unknown,supported,S125,"Brother or sister of Mary Margaret Fitzpatrick, born about 1933 in Connecticut (S125)."
-P271,Abigail Fitzpatrick,,unknown,supported,S125,"Brother or sister of Mary Margaret Fitzpatrick, born about 1938 in Connecticut (S125)."
+P270,"Edith F. ""Bunny"" Fitzpatrick",Edith O'Dwyer|Edith Louise Webb,deceased,supported,S125|S1203,"Sister of Mary Margaret; 1933-2020; teacher, later a realtor in Fairfield. Married first J. Carter O'Dwyer, then Edwin J. Webb (S1203)."
+P271,"Abigail ""Gail"" Fitzpatrick",Sister Gail Marie Fitzpatrick,living,supported,S125|S1200,Living: name only.
 P300,Nancy Bell,Nancy Bell Kevil,deceased,supported,S200|S074|S203,"Mother of Nancy Bond (Kevil) Smith. Born in Ireland about 1826; came to America with her mother at sixteen; living in 1904 aged 78 (S200). Pettit names her as Nannie Smith's mother (S074). Bassett gives 1826 Northern Ireland - 1905 and a father Joseph Bell (S203, lead)."
 P301,Joseph Bell Kevil,J. Bell Kevil; J. B. Kevil; Judge Kevil,deceased,supported,S201|S202|S204|S203,"Brother of Nancy (Kevil) Smith (S202, S204). Born in Caldwell County 23 Jan 1844; county attorney, mayor and police judge at Marion; moved to Sikeston, Mo., in 1916 and died there 10 Mar 1917 (S201). His obituary names R. Urey Kevil of Princeton as a surviving brother, which joins him to the family in S200. Married Sarah Frances Montgomery 27 Apr 1870 (S203)."
 P302,Robert Urey Kevil,R. U. Kevil; Urey Kevil,deceased,supported,S200|S201|S203,"Brother of Nancy (Kevil) Smith. Born 28 Aug 1845 in Caldwell County, second child and son of James E. Kevil and Nancy Bell (S200). Miller at Princeton (R. U. Kevil and Sons); the town of Kevil in Ballard County is named for him (S200). Married Laura Holloway in 1865. The name Urey, given to James Urey Smith (P045), probably comes from this uncle. Full name Robert Urey from S203. Born 1845, so deceased."
@@ -581,3 +581,51 @@ P2093,Robert J. Gillespie,,living,supported,S1122,Living: name only.
 P2094,Thomas J. Gillespie,,living,supported,S1122,Living: name only.
 P2095,Donna M. Gillespie,,living,supported,S1122,Living: name only.
 P2096,Corrine S. Gillespie,Corrine Gillispie,living,supported,S1121|S1124,Living: name only.
+P2300,Eileen Foley Fitzpatrick,,living,supported,S1200,Living: name only.
+P2301,Paul Fitzpatrick,,living,supported,S1200,Living: name only.
+P2302,William J. Fitzpatrick III,William Fitzpatrick 3rd,living,supported,S1200|S1204,Living: name only.
+P2303,Alice Ann Bologna,,living,supported,S1200,Living: name only.
+P2304,Eileen Fickes,,living,supported,S1200,Living: name only.
+P2305,Miriam McKee Fitzpatrick,,living,supported,S1200|S1204,Living: name only.
+P2306,Michelle Fitzpatrick,,living,supported,S1200,Living: name only.
+P2307,Michael Bologna,,living,supported,S1200,Living: name only.
+P2308,Joseph Fickes,Dr Joseph Fickes,living,supported,S1200,Living: name only.
+P2309,Kevin McKee Fitzpatrick,,deceased,supported,S1204,"Son of William J. Fitzpatrick III and Miriam McKee Fitzpatrick; grandson of William J. Fitzpatrick Jr. (P267). Lawyer, later internet marketing and blog writer; of Fairfield; 1988-2022 (S1204)."
+P2310,Will Fitzpatrick,,living,supported,S1204,Living: name only.
+P2311,Malu Fitzpatrick,Malu,living,supported,S1204,Living: name only.
+P2316,J. Carter O'Dwyer,Carter O'Dwyer,deceased,supported,S1203|S1022,First husband of Edith Fitzpatrick (P270); a biology teacher at Fairfield High School; died before her second marriage (S1203). His wife is the Mrs J. Carter O'Dwyer of William J. Fitzpatrick's 1968 notice (S1022).
+P2317,Edwin J. Webb,Ed Webb,deceased,supported,S1203|S1200,"Of Greenwich; second husband of Edith Fitzpatrick (P270); living in 2012 (S1200), died before 2020 (S1203)."
+P2318,Michael O'Dwyer,,living,supported,S1203,Living: name only.
+P2319,Ed Webb of Norwalk,Ed Webb,living,supported,S1203,Living: name only.
+P2320,Daniel Webb,,living,supported,S1203,Living: name only.
+P2321,Anne L. Fox,Anne Fox Gunther|Anne L. Gunther|Anne F. Snyder,deceased,supported,S1205|S1206|S1207,First wife of George F. Gunther (P1805) and mother of Donald G. Gunther. Born about 1909 in Connecticut (21 in 1930). Married Robert E. Snyder by 1950 (S1207). Deceased by 2015 (S1206).
+P2322,Robert E. Snyder,,unknown,lead,S1207,Husband of Anne (Fox) Gunther and stepfather of Donald G. Gunther in 1950 (S1207). Name only.
+P2323,Irene V. Gunther,,unknown,lead,S1205,"Wife of a George F. Gunther, born about 1906 in Connecticut, at Trumbull in 1950 (S1205); probably George F. Gunther's second wife. Name only."
+P2324,Donald George Gunther,Donald G. Gunther|Dolphin Don,deceased,supported,S1205|S1206|S1207,"Son of George F. Gunther and Anne Fox; first cousin of Catherine Elizabeth (Gunther) Smith. Navy veteran; entomologist with the U.S. Department of Agriculture for 38 years; long of Troy, New York, later of Lewes, Delaware; 1929-2015 (S1206)."
+P2325,Joan Bennett Gunther,Joan (Bennett) Gunther,living,supported,S1206,Living: name only.
+P2326,Catherine Gunther Kodat,,living,supported,S1206,Living: name only.
+P2327,Alex Kodat,,living,supported,S1206,Living: name only.
+P2328,Timothy Anthony Gunther,,living,supported,S1206,Living: name only.
+P2329,Marianne Gunther,,living,supported,S1206,Living: name only.
+P2330,Gary Chin,,living,supported,S1206,Living: name only.
+P2331,Joseph Michael Gunther,,living,supported,S1206,Living: name only.
+P2332,Suzanne Anslow Gunther,,living,supported,S1206,Living: name only.
+P2333,Daniel George Gunther,,living,supported,S1206,Living: name only.
+P2334,Michele Yanak Gunther,,living,supported,S1206,Living: name only.
+P2335,Priscilla A. Staples Gunther,Priscilla A. Gunther,living,supported,S1210|S1211,Living: name only.
+P2336,Lance I. Gunther,,living,supported,S1210,Living: name only.
+P2337,Pattie K. Haselman,,living,supported,S1210,Living: name only.
+P2338,Eugene Haselman,,living,supported,S1210,Living: name only.
+P2339,Karla G. Mazzey,,living,supported,S1210,Living: name only.
+P2340,Ronald Mazzey,,living,supported,S1210,Living: name only.
+P2341,Gwendolyn H. Clift,Gwendolyn Clift Gunther|Gwendolyn Cliff Gunther|Gwen Gunther,deceased,supported,S1209|S1210|S1212|S1213,"Wife of George Gunther (P1810) and mother of John C., Gwendolyn M. and George L. Gunther (S1209, S1212, S1213). Her children were born from 1912, so she was born before about 1895; deceased."
+P2342,John Clift Gunther,John Cliff Gunther|John C. Gunther,deceased,supported,S1209|S1212,Son of George Gunther and Gwendolyn Clift; first cousin of Carl H. Gunther. Of Stratford; 1914-2000 (S1212).
+P2343,Catherine D. Thomson Gunther,,living,supported,S1212,Living: name only.
+P2344,Cathie Pishal,,living,supported,S1212,Living: name only.
+P2345,Victor Pishal,,living,supported,S1212,Living: name only.
+P2346,Joan Hamilton,,living,supported,S1212,Living: name only.
+P2347,Bill Hamilton,,living,supported,S1212,Living: name only.
+P2348,Gwendolyn M. Gunther,Gwendolyn Hall,deceased,supported,S1209|S1213|S1212|S1210,Daughter of George Gunther and Gwendolyn Clift; Gwendolyn Hall by 2000 (S1212). 1912-2001 (S1213).
+P2349,Emma Caldwell,,living,supported,S1214,Living: name only.
+P2350,George L. Gunther,Doc Gunther|George Gunther (Connecticut senator),deceased,supported,S1209|S1210|S1211,"Son of George Gunther and Gwendolyn Clift; first cousin of Carl H. Gunther. Connecticut State Senator for the 21st district (Stratford and Shelton) 1967-2007; 1919-2012 (S1210, S1211)."
+P2351,Josephine Gunther (born about 1905),,deceased,lead,S1208,"Wife of Fred Gunther, born about 1904, at Bridgeport in 1940 and Trumbull in 1950 (S1208); taken to be Fred J. Gunther Jr. (P1804). Born about 1905 in Connecticut, so presumed deceased. Maiden name unknown."

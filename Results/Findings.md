@@ -96,3 +96,9 @@ Grandmother Catherine was born Gunther, daughter of Carl H. Gunther and Eileen C
 - **Armando Interlicchio's branch** in Brooklyn: his wife Maria Barretta, eight children, and their families from the 1940 census and later obituaries (S1101-S1103).
 - **The Rochester Campiones** are now proven children of Philip (Filippo) Campione and Frances Lamartina (S1109-S1111), with three generations of descendants of Thomas J. Campione Sr. and Frances Russolesi.
 - **Scibona and Gillespie families:** Jenny Campione Scibona's sons; a new Gillespie sister, Corrine; and Donald Gillespie's five children (S1118-S1124).
+
+## Update, 24 December 2026: cousins on the Smith and Gunther side
+
+- **Fitzpatrick:** the families of William J. Fitzpatrick Jr. (1923-2012), the Hon. John Thomas Fitzpatrick (1925-1989) and Edith "Bunny" Fitzpatrick Webb (1933-2020), from their obituaries (S1200-S1204).
+- **Gunther:** Donald George Gunther (1929-2015), son of Carl's brother George, with his five children (S1205-S1206); and the second-cousin branch of George Gunther (1886-1976) and Gwendolyn Clift, including George L. "Doc" Gunther, Connecticut State Senator 1967-2007 (S1211).
+- **Caldwell:** Eileen's brothers are William Gerard (born 1917), Edward Joseph (1922-1984) and James Burke Caldwell Sr. (1926-1990), which settles Q031.
