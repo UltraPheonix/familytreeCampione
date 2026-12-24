@@ -245,3 +245,17 @@ E726,P709,Death,4 February 2015,2015,"Rochester, New York",supported,S411,Cared 
 E727,P709,Burial,February 2015,2015,"Holy Sepulchre Cemetery, Rochester, New York",supported,S411,"Funeral Mass 11 February 2015, St. Ann's Home chapel, 1500 Portland Avenue."
 E728,P710,Death,before February 2015,2014,,supported,S411,
 E729,P711,Death,before 27 July 2020,2020,,supported,S412,
+E155,P043,Census,7 April 1950,1950,"Richlawn, Jefferson County, Kentucky",supported,S106,Attorney.
+E156,P043,Death,17 May 1977,1977,"Pulaski County, Kentucky",supported,S108,
+E157,P044,Birth,1 October 1921,1921,"Bridgeport, Connecticut",supported,S107,
+E158,P044,Death,7 December 2002,2002,,supported,S107,
+E159,P041|P042,Marriage,19 August 1972,1972,"Trumbull, Connecticut",supported,S109,
+E160,P201,Birth,about 1920,1920,"Waterbury, Connecticut",supported,S110|S111,Born in Waterbury (S110); aged 20 in April 1940 (S111).
+E161,P201|P228|P229|P230|P231|P232,Census,1940,1940,"Bridgeport, Connecticut",supported,S111,
+E162,P201,Death,24 October 2009,2009,"Trumbull, Connecticut",supported,S110,
+E163,P201,Burial,October 2009,2009,"St. Michael's Cemetery, Stratford, Connecticut",supported,S110,
+E164,P228,Birth,about 1890,1890,Connecticut,supported,S111,
+E165,P229,Birth,about 1892,1892,New York,supported,S111,
+E166,P230,Birth,about 1917,1917,Connecticut,supported,S111,
+E167,P231,Birth,about 1923,1923,Connecticut,supported,S111,
+E168,P232,Birth,about 1927,1927,Connecticut,supported,S111,

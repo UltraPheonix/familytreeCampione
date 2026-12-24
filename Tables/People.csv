@@ -3,7 +3,7 @@ P001,Joseph Campione,,living,family,S001,The tree starts here.
 P002,Christopher Campione,,living,supported,S001|S002,
 P003,Meghan Smith Campione,,living,supported,S001|S002,
 P004,Joseph Angelo Campione,,living,supported,S001|S002|S003,Living: name only.
-P005,Margret Caldwell Campione,Margret Papa,living,family,S001|S080,Born Papa; the Papa family came from Francavilla (S080). Living: names only.
+P005,Margret Caldwell Campione,Margret Papa,living,family,S001|S080,"Born Papa, of Rochester, New York; the Papa family came from Francavilla (S080). Living."
 P006,Angelo Campione,Angelo F. Campione,deceased,supported,S001|S002|S004|S008,Identified by the family; the obituary's household matches.
 P007,Michaelina Interlicchio,Mickey; Michaelina P. Campione,deceased,supported,S002|S003,
 P008,Giuseppe Angelo Campione,Joseph Campione; Josephum Campione,deceased,supported,S001|S002|S005|S007|S008|S009|S010|S011,The one who came to America. Married in Valguarnera in 1906 and living in Rochester by 1917-18. The middle name Angelo is from family memory.
@@ -40,8 +40,8 @@ P039,Andrew Scibona,Andrew Seibona,unknown,supported,S031|S403|S404,"Tailor, of 
 P040,Francesca Lamartina,,unknown,supported,S030,Nineteen when she married in 1919.
 P041,James Urey Smith III,,living,supported,S001|S035,"A Louisville lawyer, per his public professional profile (S035)."
 P042,Catherine Elizabeth Smith,Catherine Elizabeth Gunther,living,family,S001|S081,"Born Gunther, daughter of Carl Gunther and Eileen Caldwell (S081). Living: names only."
-P043,James Urey Smith Jr.,,deceased,supported,S036|S037|S038|S039,"Born in Princeton, Kentucky; grew up in Louisville after his father died."
-P044,Mary Margaret Fitzpatrick,,deceased,lead,S046,Named only in a shared tree so far.
+P043,James Urey Smith Jr.,,deceased,supported,S036|S037|S038|S039|S106|S108,"Born 15 December 1914 in Princeton, Kentucky; grew up in Louisville after his father died. An attorney in Richlawn, Jefferson County, in 1950 (S106). Died 17 May 1977 in Pulaski County, Kentucky (S108)."
+P044,Mary Margaret Fitzpatrick,Margaret M. Smith,deceased,supported,S046|S106|S107,"Born 1 October 1921 in Bridgeport, Connecticut, daughter of William J. Fitzpatrick and Edith O'Hara; died 7 December 2002 (S107). Wife of James U. Smith Jr. and mother of James U. Smith III (S106)."
 P045,James Urey Smith,Did,deceased,supported,S038|S040|S043|S045,Known as Did. His childhood home in Princeton is now the Adsmore museum.
 P046,Elizabeth Caldwell Russell,,deceased,supported,S037|S038|S043|S047|S048,"Widowed by 1930, she raised two sons in Louisville."
 P047,John Parker Smith,,deceased,supported,S041|S043|S044|S045,"Came to Princeton about 1871, sold groceries, then ran the Commercial Hotel."
@@ -231,8 +231,8 @@ P533,"Sarah Dudley, daughter of Francis",,deceased,supported,S317,Daughter of Fr
 P534,Benjamin Dudley,,deceased,supported,S317,Son of Francis Dudley; his death is in the county register copy for Concord (S317). Date not captured.
 P535,March Chase,,deceased,supported,S318,"Born at Sutton 21 June 1738, son of Samuel and Mary Chase (S318). Named for his grandmother Sarah March. Missing from the 1869 memoir's list."
 P536,Daniel Mussiloway,Daniel Missilloway,deceased,supported,S310|S313,"Married Anne Chase senior, widow of Aquila, at Newbury 14 June 1672 (S310, S313)."
-P200,Carl Gunther,,unknown,family,S081,"Father of Catherine Elizabeth Gunther Smith, per the family (S081)."
-P201,Eileen Caldwell,Eileen Gunther,unknown,family,S081,"Mother of Catherine Elizabeth Gunther Smith, per the family (S081)."
+P200,Carl H. Gunther,,deceased,supported,S081|S110,"Husband of Eileen Caldwell; died before her, in or before 2009 (S110). Of Trumbull, Connecticut."
+P201,Eileen Caldwell,Eileen Gunther,deceased,supported,S081|S110|S111,"Born in Waterbury, Connecticut, about 1920, daughter of William Caldwell and Ella (Burke) Caldwell. Living in Bridgeport in 1940 (S111). Died at home in Trumbull on 24 October 2009; buried at St. Michael's Cemetery, Stratford (S110)."
 P202,Rosalie Interlicchio,Rosalie Interlichio,deceased,supported,S082,"Alfred Interlicchio's mother, a widow aged 75 in 1950, born in Italy about 1875, living with his family in Brooklyn (S082). Her maiden name is not yet known; Italian women keep their own surname, so 'Interlicchio' here is her married name."
 P203,Filippo Giuseppe Mugavero,,deceased,supported,S086,"Brother or sister of Vincenza; child of Ambrogio Mugavero and Caterina Gianforte. Born 31 January 1860, baptised 1 February."
 P204,Filippo Mugavero,,deceased,supported,S087,Brother or sister of Vincenza; child of Ambrogio Mugavero and Caterina Gianforte. Born and baptised 18 December 1864.
@@ -267,3 +267,15 @@ P708,Katherine Isabel Mallo,Katherine Campione,deceased,supported,S410|S414,"Wif
 P709,Frances T. Campione,Frances Russolesi,deceased,supported,S411|S410,Born Campione; wife of Charles Russolesi; sister of Thomas J. Sr. and Joseph P. Probably a daughter of Filippo and Francesca (lead): her name matches her presumed mother's.
 P710,Charles Russolesi,,deceased,supported,S411,Husband of Frances T. Campione; died before her (before 2015). Their son Jack Charles Russolesi (1947-2018) is not entered.
 P711,Joseph P. Campione,,deceased,supported,S412|S410|S411,"Rochester. Husband of Joan Madelyn Laemlein (1932-2020, not entered: born after 1925); died before July 2020. Brother of Thomas J. Sr. and Frances: his widow was sister-in-law to both, and aunt to Thomas's daughters."
+P224,William J. Fitzpatrick,,deceased,supported,S107,Father of Mary Margaret Fitzpatrick (S107).
+P225,Edith O'Hara,,deceased,supported,S107,Mother of Mary Margaret Fitzpatrick (S107).
+P226,Margaret E. Smith,,unknown,supported,S106,Daughter of James U. Smith Jr. and Margaret; sister of James III (S106). May be living: name only.
+P227,Edith K. Smith,,unknown,supported,S106,Daughter of James U. Smith Jr. and Margaret; sister of James III (S106). May be living: name only.
+P228,William Caldwell,,deceased,supported,S110|S111,Eileen's father. Born in Connecticut about 1890; living in Bridgeport in 1935 and 1940 (S111).
+P229,Ella Burke,Ella Burke Caldwell|Ellen Caldwell,deceased,supported,S110|S111,Eileen's mother. Born in New York State about 1892 (S111).
+P230,William Caldwell (born about 1917),,deceased,supported,S110|S111,"Eileen's brother, aged 23 in 1940 (S111); named in her obituary (S110)."
+P231,Edward Caldwell,,deceased,supported,S110|S111,"Eileen's brother, aged 17 in 1940 (S111); named in her obituary (S110)."
+P232,James Caldwell,,deceased,supported,S110|S111,"Eileen's brother, aged 13 in 1940 (S111); named in her obituary (S110). Possibly J. Edward (James Edward) Caldwell, born 13 June 1927 at Bridgeport, Connecticut State Comptroller 1974-1991, who died in 2013 (Q031)."
+P233,Frederick Gunther,,unknown,supported,S110,"Catherine's brother or sister, named in their mother Eileen's obituary (S110). Name only."
+P234,Carleen Kunkel,,unknown,supported,S110,"Catherine's brother or sister, named in their mother Eileen's obituary (S110). Name only."
+P235,Gwen Summ,,unknown,supported,S110,"Catherine's brother or sister, named in their mother Eileen's obituary (S110). Name only."
