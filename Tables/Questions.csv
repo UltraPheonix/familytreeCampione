@@ -1,7 +1,7 @@
 id,person_ids,question,status,next_search,source_ids,notes
 Q001,P030,"Who were the parents of Giuseppe Campione, born about 1729?",open,"Browse the Valguarnera baptism books for 1727-1731 page by page. No indexed baptism matches. His marriage to Maria Brunitto, about 1750-1772, would also name them.",S029|S052,
 Q002,P041|P043,Can the Smith link in Louisville be proved with one record?,open,"Read the Courier-Journal for 19 May 1977, page 47, for James U. Smith Jr.'s obituary, or ask a relative.",S035|S039,
-Q003,P005,Who were Margret Caldwell's parents?,open,Ask the family for her birth year and place.,S001,
+Q003,P005,Who were Margret Caldwell's parents?,open,"Open the Santo Cristoforo baptism register (S065) for 1727-1731 and read it page by page. No indexed baptism matches, so the images are the only way. His marriage to Maria Brunitto, about 1750-1772, would also name his parents, and the marriage register is shorter.",S013|S029|S065,
 Q004,P042,What was Catherine Elizabeth Smith's birth family?,open,Ask the family for her maiden name.,S001,
 Q005,P008|P009,When did Giuseppe and Caterina sail to America?,open,"Their children were born in Valguarnera about 1910 and in December 1912, so search New York arrivals for 1913-1917.",S009|S016|S031,
 Q006,P029,How old was Gaetana Ferrera?,open,Check the page images of her 1847 death act and her son's 1850 marriage act.,S024|S026,
