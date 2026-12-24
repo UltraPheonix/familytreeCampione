@@ -272,3 +272,7 @@ This is Kevin Norris's mother's side (Rosemary Sims's ancestry), from FamilySear
   - Sylvester Andrew Russell (died 1961, Montgomery, Alabama).
   - Sylvester A. Russell's second wife, Alyce W.
   - The infant Gabriel (1886), added as a lead.
+
+## Update: Chase siblings from the 1869 memoir (24 Dec 2026)
+- **The nine other children of Daniel Chase and Sarah March of Newbury** (married 1706), brothers and sisters of Samuel Chase of Cornish: Daniel (born 1709), Anne, Joshua, Judith, Nehemiah, Sarah, Caleb, Moody and Moses.
+- **The nine other children of Richard Chase and Joan Bishop of Chesham**, baptised 1565-1591, brothers and sisters of Aquila Chase of Chesham: Robert, Henry, Lydia, Ezekiel, Dorcas, Jason, Thomas, Abigail and Mordecai. They are leads, like the Chesham line itself.
