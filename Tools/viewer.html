@@ -88,6 +88,17 @@ nav.main a:hover{color:var(--ink)}
 .pill .val{min-width:16px;text-align:center;font-weight:700}
 .pill label{display:flex;align-items:center;gap:7px;padding:0 10px;height:32px;font-size:14px;cursor:pointer}
 .pill input{accent-color:var(--ink)}
+.seg{display:flex;background:var(--sheet);border:1px solid var(--rule);border-radius:10px;padding:3px;box-shadow:0 2px 8px rgba(28,43,74,.08);flex:none}
+.seg button{border:0;background:transparent;height:32px;padding:0 13px;border-radius:7px;cursor:pointer;font-weight:500;color:var(--muted);white-space:nowrap}
+.seg button:hover{color:var(--ink)}
+.seg button.on{background:var(--ink);color:#fff}
+.hint{flex-basis:100%;max-width:560px;font-size:14px;background:#FBF8EF;border:1px solid #E8DFC5;border-radius:9px;padding:8px 12px;color:#5E5130}
+.hint.pick{background:#EEF3FA;border-color:#BFD0E6;color:#24436B}
+body.picking .card:not(.focus){outline:2px dashed #9DB3D3;outline-offset:2px}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+.act{border:1px solid var(--rule);background:#fff;border-radius:8px;padding:6px 12px;font-size:14px;font-weight:500;cursor:pointer;text-decoration:none;color:var(--ink)}
+.act:hover{border-color:var(--ink)}
+.hint button{border:0;background:none;color:var(--rubric);font-weight:700;cursor:pointer;padding:0 0 0 4px}
 .trail{display:flex;gap:4px;flex-wrap:wrap;align-items:center}
 .trail a{font-size:13px;text-decoration:none;background:rgba(251,252,253,.92);border:1px solid var(--hair);border-radius:20px;padding:3px 10px;color:var(--muted);max-width:180px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .trail a:hover{color:var(--ink);border-color:var(--rule)}
@@ -173,6 +184,98 @@ nav.main a:hover{color:var(--ink)}
 .slist .who a{color:var(--rubric);text-decoration:none;margin-right:10px}
 .empty{color:var(--muted);padding:30px 0}
 
+.page.wide{max-width:1240px}
+.pickers{display:flex;gap:12px;align-items:flex-end;flex-wrap:wrap;margin-bottom:20px}
+.pk{flex:1;min-width:240px;max-width:420px}
+.pk label{display:block;font-size:13.5px;color:var(--muted);margin-bottom:4px}
+.pk .search{max-width:none}.pk .search input{padding-left:12px;background:#fff;height:40px}
+.pathhead{font:500 19px/1.4 var(--serif);margin:6px 0 16px;max-width:760px}
+.pathbox{position:relative;background:var(--sheet);border:1px solid var(--rule);border-radius:12px;padding:20px 20px 4px;overflow:hidden;
+  background-image:radial-gradient(circle,#DCE2EA 1px,transparent 1.2px);background-size:22px 22px}
+.pathworld{position:relative;transform-origin:0 0}
+.pathworld .card{transition:none;text-decoration:none;color:inherit}
+.pathworld .card.focus{color:#fff}
+.plinks path{fill:none;stroke:#8E99AD;stroke-width:1.8}.plinks path.lead{stroke-dasharray:5 5}
+.pst{font:700 19px var(--serif);margin:26px 0 8px}
+.steps{margin:0;padding-left:22px;font-size:15.5px;line-height:1.8}
+.steps a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--rule)}
+.steps .kd a{color:var(--rubric);border:0;font-size:13px}
+.vseg button.on{background:var(--rubric)}
+#alt{position:absolute;inset:0;overflow:auto;display:none;cursor:default;touch-action:auto;background:var(--paper)}
+body[data-view="fan"] #alt,body[data-view="life"] #alt{display:block}
+body[data-view="fan"] #world,body[data-view="life"] #world,body[data-view="fan"] .mseg,body[data-view="life"] .mseg,body[data-view="fan"] .dnpill,body[data-view="life"] .dnpill,body[data-view="fan"] .zpill,body[data-view="life"] .zpill{display:none}
+.fanwrap{width:100%;height:100%;display:flex;align-items:center;justify-content:center;padding:70px 16px 70px}
+.fanwrap svg{width:100%;height:100%;max-width:1100px}
+.fan path{stroke:#fff;stroke-width:1.5;cursor:pointer;transition:filter .15s}
+.fan path:hover{filter:brightness(1.08) saturate(1.1)}
+.fan path.empty{fill:#E1E6ED;cursor:default}
+.fan path.lead{stroke-dasharray:4 3;stroke:#fff}
+.fan text{font-family:var(--serif);fill:#fff;pointer-events:none;font-weight:700}
+.fan text.sm{font-family:var(--sans);font-weight:500;fill:rgba(255,255,255,.86)}
+.fan .ctr{fill:var(--ink)}
+.life{padding:66px 18px 80px;min-width:760px}
+.life .row{display:grid;grid-template-columns:220px 1fr;align-items:center;height:30px;cursor:pointer}
+.life .row:hover .lb{color:var(--rubric)}
+.life .lb{font:500 14.5px var(--serif);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:10px;text-align:right}
+.life .lb small{font:400 12px var(--sans);color:var(--faint);margin-left:4px}
+.life .track{position:relative;height:30px}
+.life .bar{position:absolute;top:7px;height:16px;border-radius:8px;background:var(--line);opacity:.9}
+.life .bar.est{opacity:.4;background:repeating-linear-gradient(90deg,var(--line) 0 6px,transparent 6px 10px)}
+.life .bar.lead{outline:1.5px dashed var(--line);outline-offset:1px;opacity:.55}
+.life .bar span{position:absolute;left:8px;top:0;font-size:11.5px;line-height:16px;color:#fff;white-space:nowrap}
+.life .row.me .lb{color:var(--ink);font-weight:700}
+.life .axis{position:sticky;top:0;display:grid;grid-template-columns:220px 1fr;height:26px;z-index:2;background:var(--paper)}
+.life .axis .tk{position:absolute;top:6px;font-size:12px;color:var(--faint);transform:translateX(-50%)}
+.life .grid{position:absolute;top:0;bottom:0;border-left:1px solid #D9DFE7}
+.life .ev{position:absolute;top:0;bottom:0;background:rgba(168,65,47,.06);border-left:1px solid rgba(168,65,47,.25)}
+.life .ev b{position:absolute;top:2px;left:4px;font:500 11.5px var(--sans);color:#9B5446;white-space:nowrap}
+.life .body{position:relative}
+.life .gen{font:700 15px var(--serif);color:var(--muted);margin:14px 0 2px 0;padding-left:0;height:24px}
+.life .body>div:last-child{padding-top:30px}
+.sec-h{font:700 13px var(--sans);color:var(--faint);margin:0}
+/* places + research + sheet */
+.journeys{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin:0 0 28px}
+.jr{background:var(--sheet);border:1px solid var(--rule);border-radius:12px;padding:14px 16px;border-top:4px solid var(--line)}
+.jr h3{font:700 17px var(--serif);margin:0 0 8px}
+.jr ol{list-style:none;margin:0;padding:0;position:relative}
+.jr li{position:relative;padding:0 0 10px 20px;font-size:14.5px}
+.jr li::before{content:"";position:absolute;left:4px;top:7px;width:8px;height:8px;border-radius:50%;background:var(--line)}
+.jr li::after{content:"";position:absolute;left:7.5px;top:16px;bottom:-2px;width:1px;background:var(--rule)}
+.jr li:last-child::after{display:none}
+.jr .yr{color:var(--muted);font-size:13px}
+.region{margin:0 0 22px}
+.region h2{font:700 21px var(--serif);margin:0 0 6px}
+.region h2 small{font:400 13px var(--sans);color:var(--faint);margin-left:6px}
+.tlist{list-style:none;margin:0;padding:0;background:var(--sheet);border:1px solid var(--rule);border-radius:10px}
+.tlist li{display:grid;grid-template-columns:minmax(150px,240px) 90px 1fr;gap:12px;padding:9px 14px;border-top:1px solid var(--hair);align-items:baseline}
+.tlist li:first-child{border-top:0}
+.tlist .tn{font:500 16px var(--serif)}
+.tlist .ty{font-size:13.5px;color:var(--muted)}
+.tlist .tp{font-size:14px;line-height:1.7}
+.tlist .tp a{text-decoration:none;color:var(--ink);border-bottom:1px solid var(--rule);margin-right:8px;white-space:nowrap}
+.gens{background:var(--sheet);border:1px solid var(--rule);border-radius:12px;padding:8px 16px;margin:0 0 28px}
+.gn{display:grid;grid-template-columns:150px 1fr 120px;gap:12px;align-items:center;padding:7px 0;border-top:1px solid var(--hair);font-size:14.5px}
+.gn:first-child{border-top:0}
+.gn .meter{position:relative;height:12px;background:#E5E9EF;border-radius:6px;overflow:hidden}
+.gn .meter i{position:absolute;left:0;top:0;bottom:0;background:var(--ink);border-radius:6px}
+.gn .meter u{position:absolute;left:0;top:0;bottom:0;background:#B7C2D3;border-radius:6px}
+.gn .c{text-align:right;color:var(--muted);font-size:13.5px}
+.walls{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px;margin:0 0 28px}
+.wall{background:var(--sheet);border:1px solid var(--rule);border-left:4px solid var(--line);border-radius:10px;padding:10px 14px;text-decoration:none;color:inherit;display:block}
+.wall:hover{border-color:#9AA5B8;border-left-color:var(--line)}
+.wall .nm{font:700 16px var(--serif)}
+.wall .mt{font-size:13.5px;color:var(--muted)}
+.wall .q{font-size:13.5px;color:#7A6A3C;margin-top:4px}
+.sheet{background:#fff;border:1px solid var(--rule);border-radius:12px;padding:30px 34px;max-width:880px;margin:0 auto}
+.sheet h1{font-size:30px}
+.sheet table{width:100%;border-collapse:collapse;font-size:14.5px;margin:6px 0 18px}
+.sheet th{text-align:left;font:700 13px var(--sans);color:var(--muted);border-bottom:1.5px solid var(--ink);padding:6px 8px}
+.sheet td{border-bottom:1px solid var(--hair);padding:7px 8px;vertical-align:top}
+.sheet h2{font:700 19px var(--serif);margin:22px 0 4px}
+.sheet .src{font-size:13px;color:var(--muted)}
+.sheet .src li{margin:0 0 3px}
+.noprint{margin:0 auto 16px;max-width:880px;display:flex;gap:8px}
+@media print{.top,.noprint,#treeView,#panel{display:none!important}#pageView{position:static;overflow:visible}body,#pageView{background:#fff}.page{padding:0}.sheet{border:0;padding:0}}
 body.pages #treeView,body.pages #panel{display:none}
 body.pages #pageView{display:block}
 
@@ -201,7 +304,12 @@ body.pages #pageView{display:block}
   .plist .kn{display:none}
   .tools input[type=search]{min-width:0}
   .trail{display:none}
+  .hud.tl{top:8px;left:8px;right:8px}
+  .seg button{height:30px;padding:0 9px;font-size:13.5px}
+  .hint{font-size:13px}
 }
+@media (max-width:1100px){ nav.main a[data-r="sources"],nav.main a[data-r="research"]{display:none} }
+@media (max-width:640px){ nav.main a[data-r="places"],nav.main a[data-r="path"]{display:none} }
 @media (max-width:520px){ nav.main a[data-r="sources"]{display:none} .brand b{font-size:15.5px;max-width:92px;white-space:normal} }
 @media (prefers-reduced-motion:reduce){ *{transition:none!important;animation:none!important} }
 </style>
@@ -217,18 +325,28 @@ body.pages #pageView{display:block}
   <nav class="main">
     <a href="#/p/" data-r="p">Tree</a>
     <a href="#/people" data-r="people">People</a>
+    <a href="#/path/" data-r="path">Path</a>
+    <a href="#/places" data-r="places">Places</a>
+    <a href="#/research" data-r="research">Research</a>
     <a href="#/sources" data-r="sources">Sources</a>
   </nav>
 </header>
 
 <section id="treeView" aria-label="Family tree">
   <div id="world"><svg id="links"></svg><div id="nodes"></div></div>
-  <div class="hud tl"><div class="trail" id="trail"></div></div>
+  <div id="alt"></div>
+  <div class="hud tl"><div class="seg vseg" role="radiogroup" aria-label="View">
+      <button data-v="tree" role="radio">Tree</button><button data-v="fan" role="radio">Fan</button><button data-v="life" role="radio">Lifespans</button>
+    </div><div class="seg mseg" role="radiogroup" aria-label="Who to show">
+      <button data-m="auto" role="radio" title="Only Joseph's blood relatives: no in-laws, no cousins' other grandparents">Your family</button>
+      <button data-m="blood" role="radio" title="Blood relatives of the person in the centre: ancestors, children and siblings, no spouses">Their bloodline</button>
+      <button data-m="all" role="radio" title="Blood relatives plus husbands and wives">With spouses</button>
+    </div><div class="trail" id="trail"></div><div class="hint" id="hint" hidden></div><div class="hint pick" id="pickbar" hidden></div></div>
   <div class="hud bl">
     <div class="pill"><span class="lab" title="Ancestor generations">Up</span><button id="upm" aria-label="Fewer ancestor generations">−</button><span class="val" id="upv"></span><button id="upp" aria-label="More ancestor generations">+</button></div>
-    <div class="pill"><span class="lab" title="Descendant generations">Down</span><button id="dnm" aria-label="Fewer descendant generations">−</button><span class="val" id="dnv"></span><button id="dnp" aria-label="More descendant generations">+</button></div>
+    <div class="pill dnpill"><span class="lab" title="Descendant generations">Down</span><button id="dnm" aria-label="Fewer descendant generations">−</button><span class="val" id="dnv"></span><button id="dnp" aria-label="More descendant generations">+</button></div>
     <div class="pill"><label><input type="checkbox" id="leads"> Unproven</label></div>
-    <div class="pill"><button id="zo" aria-label="Zoom out">−</button><button id="fit">Fit</button><button id="zi" aria-label="Zoom in">+</button><button id="me">Joseph</button></div>
+    <div class="pill zpill"><button id="zo" aria-label="Zoom out">−</button><button id="fit">Fit</button><button id="zi" aria-label="Zoom in">+</button><button id="me">Joseph</button></div>
   </div>
 </section>
 <aside id="panel" aria-live="polite"><button class="grab" id="grab" aria-label="Show or hide details"></button><div class="pin" id="pin"></div></aside>
@@ -358,8 +476,12 @@ function line(id){
 const lineVar=id=>`var(--l-${line(id)})`;
 const LINENAME={campione:'Campione line',papa:'Papa line',smith:'Smith line',gunther:'Gunther line',none:''};
 
+/* Joseph's blood relatives: his ancestors and everyone descended from them */
+const JBC={};
+function jbSet(L){const k=L?1:0;if(JBC[k])return JBC[k];const out=new Set(MEUP[k].keys());const q=[...out];
+  while(q.length){const x=q.shift();for(const c of children(x,L)) if(!out.has(c)){out.add(c);q.push(c)}}JBC[k]=out;return out}
 /* ---------- state ---------- */
-const st={focus:ME,up:store.get('up',3),dn:store.get('dn',2),leads:store.get('leads',false),trail:[],k:store.get('k',0.9),tx:0,ty:0,first:true};
+const st={view:store.get('view','tree'),mode:store.get('mode','auto'),focus:ME,up:store.get('up',3),dn:store.get('dn',2),leads:store.get('leads',false),trail:[],k:store.get('k',0.9),tx:0,ty:0,first:true};
 
 /* ---------- tree layout ---------- */
 const isMobile=()=>matchMedia('(max-width:900px)').matches;
@@ -368,16 +490,19 @@ function dims(){const m=isMobile();return {CW:m?150:178,CH:m?86:88,HG:m?14:20,VG
 function layout(fid){
   const {CW,CH,HG,VG}=dims();const U=CW+HG,RH=CH+VG;
   const L=st.leads||isLeadP(fid);
+  const JB=st.mode==='auto'?jbSet(L):null;
+  const ok=id=>id===fid||!JB||JB.has(id);
+  const pf=id=>parents(id,L).filter(ok),cf=id=>children(id,L).filter(ok),sf=id=>st.mode==='all'?spouses(id,L).filter(ok):[],sibf=id=>siblings(id,L).filter(ok);
   const N=new Map(),E=[];let dupn=0;const firstKey=new Map();
   const add=(id,x,y,role)=>{let key=id;if(N.has(key)){key=id+'~'+(++dupn)}N.set(key,{key,id,x,y,role,dup:key!==id});return key};
   const lead=(a,b)=>{const r=relBetween(a,b);return (r&&r.status==='lead')||isLeadP(a)||isLeadP(b)};
   // ancestors
   const awc=new Map();
-  const aw=(id,g)=>{const k=id+'@'+g;if(awc.has(k))return awc.get(k);let w=1;if(g<st.up){const ps=parents(id,L).slice(0,2);if(ps.length){w=ps.reduce((s,p)=>s+aw(p,g+1),0)}}awc.set(k,w);return w};
+  const aw=(id,g)=>{const k=id+'@'+g;if(awc.has(k))return awc.get(k);let w=1;if(g<st.up){const ps=pf(id).slice(0,2);if(ps.length){w=ps.reduce((s,p)=>s+aw(p,g+1),0)}}awc.set(k,w);return w};
   const orderPar=ps=>ps.slice(0,2).sort((a,b)=>(sex(a)==='F')-(sex(b)==='F'));
   const ancKeys=new Map();
   function placeAnc(id,g,left){
-    const ps=g<st.up?orderPar(parents(id,L)):[];let cx;const pk=[];
+    const ps=g<st.up?orderPar(pf(id)):[];let cx;const pk=[];
     if(ps.length){let cur=left;const cs=[];for(const p of ps){const w=aw(p,g+1);const r=placeAnc(p,g+1,cur);cs.push(r.x);pk.push(r.key);cur+=w*U}cx=(cs[0]+cs[cs.length-1])/2}
     else cx=left+aw(id,g)*U/2;
     const key=g===0?null:add(id,cx,-g*RH,'anc');
@@ -388,7 +513,7 @@ function layout(fid){
   for(const n of N.values()) n.x+=shift;
   // focus row
   const fk=add(fid,0,0,'focus');
-  const sps=spouses(fid,L);const sibs=siblings(fid,L);const fb=by(fid);
+  const sps=sf(fid);const sibs=sibf(fid);const fb=by(fid);
   const older=[],younger=[];for(const s of sibs){const b=by(s);(fb&&b&&b>fb?younger:older).push(s)}
   older.reverse();older.forEach((s,i)=>add(s,-(i+1)*U,0,'sib'));
   const spk=sps.map((s,i)=>{const k=add(s,(i+1)*U,0,'spouse');E.push({t:'mar',a:i===0?fk:spk_prev(i),b:k,lead:lead(fid,s)});return k});
@@ -397,18 +522,18 @@ function layout(fid){
   if(root.pk.length){const kids=[fk];for(const n of N.values()) if(n.role==='sib') kids.push(n.key);E.push({t:'fam',par:root.pk,kids,lead:root.pk.some(k=>lead(N.get(k).id,fid))})}
   // descendants
   const dwc=new Map();
-  const sp1=id=>spouses(id,L)[0];
-  const dw=(id,g)=>{const k=id+'@'+g;if(dwc.has(k))return dwc.get(k);const self=sp1(id)?2:1;let s=0;if(g<st.dn)for(const c of children(id,L))s+=dw(c,g+1);const w=Math.max(self,s);dwc.set(k,w);return w};
+  const sp1=id=>sf(id)[0];
+  const dw=(id,g)=>{const k=id+'@'+g;if(dwc.has(k))return dwc.get(k);const self=sp1(id)?2:1;let s=0;if(g<st.dn)for(const c of cf(id))s+=dw(c,g+1);const w=Math.max(self,s);dwc.set(k,w);return w};
   function placeDesc(id,g,left){
     const w=dw(id,g);const mid=left+w*U/2;const sp=sp1(id);
     const sx=sp?mid-U/2:mid;const key=add(id,sx,g*RH,'desc');let sk=null;
     if(sp){sk=add(sp,mid+U/2,g*RH,'inlaw');E.push({t:'mar',a:key,b:sk,lead:lead(id,sp)})}
-    if(g<st.dn){const ch=children(id,L);if(ch.length){const tot=ch.reduce((s,c)=>s+dw(c,g+1),0);let cur=mid-tot*U/2;const kids=[];for(const c of ch){kids.push(placeDesc(c,g+1,cur));cur+=dw(c,g+1)*U}
+    if(g<st.dn){const ch=cf(id);if(ch.length){const tot=ch.reduce((s,c)=>s+dw(c,g+1),0);let cur=mid-tot*U/2;const kids=[];for(const c of ch){kids.push(placeDesc(c,g+1,cur));cur+=dw(c,g+1)*U}
       const par=sk&&ch.every(c=>parents(c,L).includes(sp))?[key,sk]:[key];E.push({t:'fam',par,kids,lead:ch.some(c=>lead(id,c))})}}
     return key;
   }
   if(st.dn>0){
-    const ch=children(fid,L);
+    const ch=cf(fid);
     if(ch.length){
       const groups=new Map();for(const c of ch){const other=parents(c,L).find(p=>p!==fid&&sps.includes(p))||'';if(!groups.has(other))groups.set(other,[]);groups.get(other).push(c)}
       const order=['',...sps].filter(k=>groups.has(k));
@@ -417,12 +542,12 @@ function layout(fid){
         const par=o?[fk,[...N.values()].find(n=>n.id===o&&n.role==='spouse').key]:[fk];E.push({t:'fam',par,kids,lead:groups.get(o).some(c=>lead(fid,c))})}
     }
   }
-  return {N,E,U,RH,CW,CH,VG};
+  return {N,E,U,RH,CW,CH,VG,pf,cf,sf,sibf,inBlood:!JB||JB.has(fid)};
 }
 
 /* hidden-relative counts */
-function hiddenCount(id,shown,L){
-  let n=0;const all=new Set([...parents(id,L),...children(id,L),...spouses(id,L)]);for(const x of all) if(!shown.has(x)) n++;return n;
+function hiddenCount(id,shown,Lx){
+  let n=0;const all=new Set([...Lx.pf(id),...Lx.cf(id),...Lx.sf(id)]);for(const x of all) if(!shown.has(x)) n++;return n;
 }
 
 /* ---------- tree render ---------- */
@@ -441,7 +566,7 @@ function renderTree(prevFocus){
       const from=lastPos.get(n.id)||origin;const fx=(lastPos.get(n.id)?from.x:origin.x)-CW/2,fy=(lastPos.get(n.id)?from.y:origin.y)-CH/2;
       el.style.transition='none';el.style.transform=`translate(${fx}px,${fy}px)`;}
     el.dataset.id=n.id;el.dataset.key=n.key;
-    const p=P.get(n.id)||{name:n.id};const hc=n.role==='focus'?0:hiddenCount(n.id,shown,L);
+    const p=P.get(n.id)||{name:n.id};const hc=n.role==='focus'?0:hiddenCount(n.id,shown,Lx);
     const k=n.role==='focus'?'':shortKin(n.id);
     el.className='card'+(fresh?' new':'')+(n.role==='focus'?' focus':'')+(n.role==='inlaw'||n.role==='spouse'?' inlaw':'')+(isLeadP(n.id)?' lead':'')+(n.dup?' dup':'');
     el.style.setProperty('--line',lineVar(n.id));
@@ -469,6 +594,9 @@ function renderTree(prevFocus){
   const labs={};for(const n of N.values()) labs[n.y]=true;
   lastPos=new Map();for(const n of N.values()) if(!n.dup) lastPos.set(n.id,{x:n.x,y:n.y});
   st.bbox=bbox(N,CW,CH);
+  const hint=$('#hint');
+  if(!Lx.inBlood){hint.innerHTML=`${esc(P.get(st.focus).name)} is related to Joseph by marriage, so their own parents and family are hidden in this view. <button id="toBlood">Show their family</button>`;hint.hidden=false;$('#toBlood').onclick=()=>setMode('blood')}
+  else hint.hidden=true;
   camera(prevFocus);
 }
 function bbox(N,CW,CH){let x0=Infinity,y0=Infinity,x1=-Infinity,y1=-Infinity;for(const n of N.values()){x0=Math.min(x0,n.x-CW/2);x1=Math.max(x1,n.x+CW/2);y0=Math.min(y0,n.y-CH/2);y1=Math.max(y1,n.y+CH/2)}return {x0,y0,x1,y1}}
@@ -513,24 +641,116 @@ function zoomAt(f,cx,cy,anim){const k2=Math.min(2.2,Math.max(0.2,st.k*f));const 
     else{st.tx-=e.deltaX;st.ty-=e.deltaY;applyCam(false)}},{passive:false});
   nodesEl.addEventListener('keydown',e=>{const c=e.target.closest('.card');if(c&&(e.key==='Enter'||e.key===' ')){e.preventDefault();go(c.dataset.id)}});
 })();
-function go(id){if(id)location.hash='#/p/'+id}
+function go(id){if(!id)return;if(st.pickFrom){const a=st.pickFrom;setPick(null);if(id!==a){location.hash='#/path/'+a+'/'+id;return}}location.hash='#/p/'+id}
+function setPick(id){st.pickFrom=id;const b=$('#pickbar');if(id){b.innerHTML=`Click anyone on the tree, or search, to trace the path from <b>${esc(P.get(id).name)}</b>. <button id="pickx">Cancel</button>`;b.hidden=false;$('#pickx').onclick=()=>setPick(null)}else b.hidden=true;document.body.classList.toggle('picking',!!id)}
 
 /* controls */
-function syncControls(){$('#upv').textContent=st.up;$('#dnv').textContent=st.dn;$('#upm').disabled=st.up<=1;$('#upp').disabled=st.up>=8;$('#dnm').disabled=st.dn<=0;$('#dnp').disabled=st.dn>=5;$('#leads').checked=st.leads}
-$('#upm').onclick=()=>{st.up=Math.max(1,st.up-1);store.set('up',st.up);syncControls();renderTree()};
-$('#upp').onclick=()=>{st.up=Math.min(8,st.up+1);store.set('up',st.up);syncControls();renderTree()};
-$('#dnm').onclick=()=>{st.dn=Math.max(0,st.dn-1);store.set('dn',st.dn);syncControls();renderTree()};
-$('#dnp').onclick=()=>{st.dn=Math.min(5,st.dn+1);store.set('dn',st.dn);syncControls();renderTree()};
-$('#leads').onchange=e=>{st.leads=e.target.checked;store.set('leads',st.leads);renderTree();renderPanel()};
+function syncControls(){$('#upv').textContent=st.up;$('#dnv').textContent=st.dn;$('#upm').disabled=st.up<=1;$('#upp').disabled=st.up>=8;$('#dnm').disabled=st.dn<=0;$('#dnp').disabled=st.dn>=5;$('#leads').checked=st.leads;document.querySelectorAll('.mseg button').forEach(b=>{const on=b.dataset.m===st.mode;b.classList.toggle('on',on);b.setAttribute('aria-checked',on)});document.querySelectorAll('.vseg button').forEach(b=>{const on=b.dataset.v===st.view;b.classList.toggle('on',on);b.setAttribute('aria-checked',on)});document.body.dataset.view=st.view}
+$('#upm').onclick=()=>{st.up=Math.max(1,st.up-1);store.set('up',st.up);syncControls();renderView()};
+$('#upp').onclick=()=>{st.up=Math.min(8,st.up+1);store.set('up',st.up);syncControls();renderView()};
+$('#dnm').onclick=()=>{st.dn=Math.max(0,st.dn-1);store.set('dn',st.dn);syncControls();renderView()};
+$('#dnp').onclick=()=>{st.dn=Math.min(5,st.dn+1);store.set('dn',st.dn);syncControls();renderView()};
+$('#leads').onchange=e=>{st.leads=e.target.checked;store.set('leads',st.leads);renderView();renderPanel()};
 $('#fit').onclick=()=>fit(true);$('#zi').onclick=()=>zoomAt(1.2,null,null,true);$('#zo').onclick=()=>zoomAt(1/1.2,null,null,true);
 $('#me').onclick=()=>go(ME);
+function setMode(m){st.mode=m;store.set('mode',m);syncControls();renderView()}
+document.querySelectorAll('.mseg button').forEach(b=>b.onclick=()=>setMode(b.dataset.m));
+document.querySelectorAll('.vseg button').forEach(b=>b.onclick=()=>{st.view=b.dataset.v;store.set('view',st.view);syncControls();renderView()});
 $('#grab').onclick=()=>document.body.classList.toggle('open');
+
+/* ---------- alternative views ---------- */
+function ahnen(id,gens,L){const A=new Map([[1,id]]);for(let n=1;n<2**gens;n++){const x=A.get(n);if(!x)continue;const ps=parents(x,L).slice(0,2).sort((a,b)=>(sex(a)==='F')-(sex(b)==='F'));
+  if(ps.length===2){A.set(2*n,ps[0]);A.set(2*n+1,ps[1])}else if(ps.length===1){A.set(sex(ps[0])==='F'?2*n+1:2*n,ps[0])}}return A}
+function renderView(prev){
+  syncControls();
+  if(st.view==='tree'){renderTree(prev);return}
+  $('#hint').hidden=true;
+  if(st.view==='fan')renderFan();else renderLife();
+}
+const LINEHEX={campione:['#A8412F','#C25B47','#D1786A','#DC958A','#E5AEA6','#ECC4BE','#F1D5D1','#F5E2DF'],papa:['#A9761A','#BE8C2F','#CC9F4D','#D8B26B','#E2C48C','#EAD4AA','#F0E1C3','#F5EBD7'],smith:['#2F6690','#447BA4','#5F92B6','#7DA8C6','#9BBDD4','#B6CFE0','#CCDEEA','#DEE9F2'],gunther:['#4C7A47','#5F8F59','#77A26F','#91B48A','#AAC6A3','#C1D6BB','#D4E3CF','#E4EDE1'],none:['#5B6780','#6E7A92','#8590A6','#9DA6B9','#B4BCCB','#C9CFDA','#D9DEE6','#E6E9EE']};
+function renderFan(){
+  const L=st.leads||isLeadP(st.focus);const G=Math.max(2,Math.min(7,st.up+1));const A=ahnen(st.focus,G,L);
+  const r0=74,rw=g=>g<=3?78:g<=5?68:58;const R=[r0];for(let g=1;g<=G;g++)R.push(R[g-1]+rw(g));
+  const a0=-Math.PI*1.12,a1=Math.PI*0.12; // fan spans about 225 degrees, opening upward
+  const pt=(r,a)=>[r*Math.cos(a),r*Math.sin(a)];
+  const arc=(ri,ro,s,e)=>{const [x1,y1]=pt(ro,s),[x2,y2]=pt(ro,e),[x3,y3]=pt(ri,e),[x4,y4]=pt(ri,s);const lg=(e-s)>Math.PI?1:0;
+    return `M${x1},${y1}A${ro},${ro} 0 ${lg} 1 ${x2},${y2}L${x3},${y3}A${ri},${ri} 0 ${lg} 0 ${x4},${y4}Z`};
+  let out='';let defs='';
+  for(let g=1;g<=G;g++){const n0=2**g;const span=(a1-a0)/n0;
+    for(let i=0;i<n0;i++){const num=n0+i;const id=A.get(num);const s=a0+i*span,e=s+span;const ri=R[g-1],ro=R[g];
+      if(!id){out+=`<path class="empty" d="${arc(ri,ro,s,e)}"/>`;continue}
+      const ln=line(id);const col=(LINEHEX[ln]||LINEHEX.none)[Math.min(g-1,7)];
+      const nm=P.get(id).name;const yr=years(id);
+      out+=`<path data-id="${id}" class="${isLeadP(id)?'lead':''}" d="${arc(ri,ro,s,e)}" fill="${col}"><title>${esc(nm+(yr?', '+yr:'')+', '+shortKin(id))}</title></path>`;
+      const mid=(s+e)/2,rm=(ri+ro)/2;const arcLen=rm*span;const dark=g>=5;
+      const fill=g>=6?'#33415C':'#fff';
+      if(g<=3){ // text along the arc
+        const pid='fa'+num;const flip=Math.sin(mid)>0.2;const rr=rm+(g===1?6:4);
+        const [sx,sy]=pt(rr,flip?e:s),[ex,ey]=pt(rr,flip?s:e);
+        defs+=`<path id="${pid}" d="M${sx},${sy}A${rr},${rr} 0 0 ${flip?0:1} ${ex},${ey}"/>`;
+        const fs=g===1?15:g===2?13.5:12;const maxc=Math.floor(arcLen/(fs*0.52));const t=nm.length>maxc?surname(nm):nm;
+        out+=`<text font-size="${fs}" style="fill:${fill}" dy="${flip?fs*0.35:0}"><textPath href="#${pid}" startOffset="50%" text-anchor="middle">${esc(t.length>maxc?t.slice(0,maxc-1)+'…':t)}</textPath></text>`;
+        if(yr&&arcLen>60){const [sx2,sy2]=pt(rr-fs*1.25,flip?e:s),[ex2,ey2]=pt(rr-fs*1.25,flip?s:e);defs+=`<path id="${pid}y" d="M${sx2},${sy2}A${rr-fs*1.25},${rr-fs*1.25} 0 0 ${flip?0:1} ${ex2},${ey2}"/>`;
+          out+=`<text class="sm" font-size="11" style="fill:${g>=6?'#5A6680':'rgba(255,255,255,.85)'}" dy="${flip?14:-2}"><textPath href="#${pid}y" startOffset="50%" text-anchor="middle">${esc(yr)}</textPath></text>`}
+      }else{ // radial text
+        const deg=mid*180/Math.PI;const left=Math.cos(mid)<0;const rot=left?deg+180:deg;const fs=g<=5?11.5:10;
+        const maxc=Math.floor((ro-ri-10)/(fs*0.5));let t=arcLen<fs*1.2?'':(nm.length>maxc?surname(nm):nm);if(t.length>maxc)t=t.slice(0,maxc-1)+'…';
+        const [tx,ty]=pt(rm,mid);if(t)out+=`<text font-size="${fs}" style="fill:${fill}" transform="translate(${tx},${ty}) rotate(${rot})" text-anchor="middle" dy="${fs*0.35}">${esc(t)}</text>`;
+      }
+    }}
+  const f=P.get(st.focus);
+  out+=`<circle class="ctr" r="${r0-4}"/><text font-size="15" text-anchor="middle" dy="-4">${esc(f.name.length>18?surname(f.name):f.name.split(' ')[0])}</text><text class="sm" font-size="11.5" text-anchor="middle" dy="13">${esc(years(st.focus)||'')}</text>`;
+  const Rm=R[G];const vb=`${-Rm-6} ${-Rm-6} ${2*Rm+12} ${Rm*(1+Math.sin(0.12*Math.PI))+Rm*0.05+r0+20}`;
+  $('#alt').innerHTML=`<div class="fanwrap"><svg class="fan" viewBox="${vb}" role="img" aria-label="Fan chart of ${esc(f.name)}'s ancestors"><defs>${defs}</defs>${out}</svg></div>`;
+  $('#alt').querySelectorAll('path[data-id]').forEach(p=>p.addEventListener('click',()=>go(p.dataset.id)));
+}
+const HISTORY=[[1775,1783,'American Revolution'],[1846,1852,'Irish famine'],[1861,1865,'U.S. Civil War, Italy unified'],[1880,1924,'Great Italian emigration'],[1914,1918,'First World War'],[1939,1945,'Second World War']];
+function renderLife(){
+  const L=st.leads||isLeadP(st.focus);const G=Math.max(1,Math.min(8,st.up));const A=ahnen(st.focus,G+1,L);
+  const now=new Date().getFullYear();
+  const rows=[];for(const [num,id] of A){const g=Math.floor(Math.log2(num));if(g>G)continue;const lf=life(id);const p=P.get(id);
+    let b=lf.b,d=lf.d,est=false;if(p.privacy==='living'){if(!b)continue;d=now}
+    if(!b&&!d)continue;if(!b){b=d-65;est=true}if(!d){d=Math.min(now,b+70);est=true}
+    rows.push({id,num,g,b,d,est})}
+  if(!rows.length){$('#alt').innerHTML='<p class="empty" style="padding:90px 30px">No dates recorded for these people yet.</p>';return}
+  const y0=Math.floor(Math.min(...rows.map(r=>r.b))/25)*25-5,y1=Math.min(now+5,Math.ceil(Math.max(...rows.map(r=>r.d))/25)*25+5);
+  const X=y=>((y-y0)/(y1-y0)*100).toFixed(3)+'%';
+  const step=(y1-y0)>300?50:25;let ticks='',grid='';for(let y=Math.ceil(y0/step)*step;y<=y1;y+=step){ticks+=`<span class="tk" style="left:${X(y)}">${y}</span>`;grid+=`<div class="grid" style="left:${X(y)}"></div>`}
+  const hist=HISTORY.filter(h=>h[1]>=y0&&h[0]<=y1).map((h,i)=>`<div class="ev" style="left:${X(h[0])};width:calc(${X(h[1]+0.6)} - ${X(h[0])})" title="${h[2]}, ${h[0]}${h[1]!==h[0]?'–'+h[1]:''}"><b style="top:${2+(i%2)*15}px">${h[2]}</b></div>`).join('');
+  rows.sort((a,b)=>a.g-b.g||a.num-b.num);
+  let body='';let lastG=-1;const gname=g=>g===0?'':g===1?'Parents':g===2?'Grandparents':g===3?'Great-grandparents':(g===4?'Great-great-grandparents':(g-2)+'× great-grandparents');
+  for(const r of rows){if(r.g!==lastG&&r.g>0){body+=`<div class="gen" style="padding-left:0">${gname(r.g)}</div>`}lastG=r.g;
+    body+=`<div class="row${r.g===0?' me':''}" data-id="${r.id}" style="--line:${lineVar(r.id)}"><div class="lb">${esc(P.get(r.id).name)}</div><div class="track"><div class="bar${r.est?' est':''}${isLeadP(r.id)?' lead':''}" style="left:${X(r.b)};width:calc(${X(r.d)} - ${X(r.b)})" title="${esc(P.get(r.id).name)}, ${esc(years(r.id))}${r.est?' (one end estimated)':''}"><span>${r.d-r.b>18&&!r.est?esc(years(r.id)):''}</span></div></div></div>`}
+  $('#alt').innerHTML=`<div class="life"><div class="axis"><div></div><div style="position:relative">${ticks}</div></div><div class="body"><div style="position:absolute;left:220px;right:0;top:0;bottom:0">${grid}${hist}</div><div style="position:relative">${body}</div></div></div>`;
+  $('#alt').querySelectorAll('.row').forEach(r=>r.addEventListener('click',()=>go(r.dataset.id)));
+}
 
 /* ---------- panel ---------- */
 const linkify=t=>esc(t).replace(/\b([PS]\d{3,4})\b/g,(m,id)=>{if(id[0]==='P'&&P.has(id))return`<a href="#/p/${id}">${esc(P.get(id).name)}</a>`;if(id[0]==='S'&&S.has(id))return`<a href="#/s/${id}" title="${esc(S.get(id).title)}">${id}</a>`;return id});
 const srcLinks=ids=>split(ids).filter(s=>S.has(s)).map(s=>`<a href="#/s/${s}" title="${esc(S.get(s).title)}">${s}</a>`).join(', ');
 function relRow(id,label,role){const p=P.get(id);if(!p)return'';return`<li class="${isLeadP(id)?'lead':''}"><a href="#/p/${id}"><span class="dot" style="background:${lineVar(id)}"></span><span class="nm">${esc(p.name)}</span><span class="mt">${esc(years(id))}</span></a></li>`}
 function relGroup(title,ids,note){if(!ids.length)return'';return`<h2>${title}<small>${ids.length}</small></h2><ul class="rel">${ids.map(i=>relRow(i)).join('')}</ul>${note||''}`}
+function upChainG(from,to,L){const prev=new Map([[from,null]]),q=[from];while(q.length){const x=q.shift();if(x===to)break;for(const p of parents(x,L)) if(!prev.has(p)){prev.set(p,x);q.push(p)}}
+  if(!prev.has(to))return null;const c=[];let x=to;while(x!=null){c.push(x);x=prev.get(x)}return c.reverse()}
+function bloodPair(A,B,L){const UA=upDist(A,L),UB=upDist(B,L);let best=null;for(const [x,b] of UB){const a=UA.get(x);if(a!=null&&(!best||a+b<best.a+best.b))best={a,b,ca:x}}return best}
+function findPath(A,B){
+  for(const L of [false,true]){
+    const k=bloodPair(A,B,L);
+    if(k){const a=upChainG(A,k.ca,L),b=upChainG(B,k.ca,L);if(a&&b)return {nodes:[...a,...b.slice(0,-1).reverse()],blood:k,leads:L}}
+  }
+  for(const L of [false,true]){ // through marriages
+    const prev=new Map([[A,null]]),q=[A];
+    while(q.length){const x=q.shift();if(x===B)break;
+      for(const y of [...parents(x,L),...children(x,L),...spouses(x,L)]) if(!prev.has(y)){prev.set(y,x);q.push(y)}}
+    if(prev.has(B)){const c=[];let x=B;while(x!=null){c.push(x);x=prev.get(x)}return {nodes:c.reverse(),blood:null,leads:L}}
+  }
+  return null;
+}
+function relTo(A,X,L){ // how X is related to A, in words
+  if(A===X)return'';const k=bloodPair(A,X,L);if(k)return words(k.a,k.b,X);
+  for(const sp of spouses(X,L)){const k2=bloodPair(A,sp,L);if(k2){if(k2.a===0&&k2.b===0)return W(X,'husband','wife','spouse');return W(X,'husband','wife','spouse')+' of '+words(k2.a,k2.b,sp)}}
+  return 'related by marriage';
+}
 function pathTo(id){
   const k=kin(id);if(!k.ca||id===ME)return'';const L=k.probable;
   const target=k.via||id;
@@ -562,6 +782,7 @@ function renderPanel(){
     ${p.aliases?`<p class="aka">Also recorded as ${esc(split(p.aliases.replace(/;/g,'|')).join(', '))}</p>`:''}
     <p class="kin">${esc(kinLabel(id,true))||'&nbsp;'}</p>
     <div class="badges">${st_}${ln}</div>
+    <div class="acts"><button class="act" id="tracebtn">Trace a path from here</button>${id!==ME?`<a class="act" href="#/path/${ME}/${id}">Path from Joseph</a>`:''}<a class="act" href="#/sheet/${id}">Family sheet</a></div>
     ${living?'<p class="living">Living. Only the name is kept here, for privacy.</p>':''}
     ${(born||died||bur)?`<dl class="facts">${fact(born&&/bapt|christ/i.test(born.event)?'Baptised':'Born',born)}${fact('Died',died)}${fact('Buried',bur)}</dl>`:''}
     ${!living&&p.notes?`<p class="note">${linkify(p.notes)}</p>`:''}
@@ -575,6 +796,7 @@ function renderPanel(){
     ${srcs.length?`<h2>Sources<small>${srcs.length}</small></h2><ul class="srcs">${srcs.map(s=>{const o=S.get(s);return`<li><a href="#/s/${s}" style="text-decoration:none"><span class="sid">${s}</span>${esc(o.title)}</a> <span class="kd">${esc(o.kind)}</span>${o.url?` <a class="ext" href="${esc(o.url)}" target="_blank" rel="noopener">open record</a>`:''}</li>`}).join('')}</ul>`:''}
   `;
   $('#panel').scrollTop=0;
+  $('#tracebtn').onclick=()=>{setPick(id);if(isMobile())document.body.classList.remove('open')};
 }
 
 /* trail */
@@ -637,21 +859,146 @@ function sourcesPage(hl){
   if(hl)requestAnimationFrame(()=>{const el=document.getElementById('src-'+hl);if(el)el.scrollIntoView({block:'center'})});
 }
 
+/* ---------- places ---------- */
+const COUNTRY=/^(united states|usa|u\.s\.a?\.?|us|america|italy|italia|england|ireland|scotland|canada|germany|prussia|france|wales)$/i;
+function placeParts(pl){const parts=(pl||'').split(',').map(x=>x.replace(/\(.*?\)/g,'').trim()).filter(Boolean);if(!parts.length)return null;
+  let i=parts.length-1;while(i>0&&COUNTRY.test(parts[i]))i--;const region=parts[i]==parts[0]&&parts.length>1?parts[parts.length-1]:parts[i];
+  return {town:parts[0].replace(/^(town|city|village) of /i,''),region:region.replace(/ County$/,'')}}
+function placesPage(){
+  const v=$('#pageView');const towns=new Map();
+  for(const e of D.Events){const pp=placeParts(e.place);if(!pp||/^(united states|unknown)$/i.test(pp.town))continue;const y=+e.sort_year||null;
+    const key=pp.region+'|'+pp.town;if(!towns.has(key))towns.set(key,{...pp,ppl:new Set(),y0:9999,y1:0});const t=towns.get(key);
+    for(const id of split(e.person_ids)) if(P.has(id))t.ppl.add(id);if(y){t.y0=Math.min(t.y0,y);t.y1=Math.max(t.y1,y)}}
+  const regions=new Map();for(const t of towns.values()){if(!regions.has(t.region))regions.set(t.region,[]);regions.get(t.region).push(t)}
+  const rk=[...regions.keys()].sort((a,b)=>regions.get(b).reduce((s,t)=>s+t.ppl.size,0)-regions.get(a).reduce((s,t)=>s+t.ppl.size,0));
+  // journeys: the places of Joseph's direct ancestors on each grandparent line, in time order
+  const A=MEUP[0];const jour=Object.entries(GP).map(([g,ln])=>{const ids=[...A.keys()].filter(x=>LINESET[g].has(x)&&A.get(x)>=2);
+    const pts=[];for(const id of ids){const lf=life(id);const pp=placeParts(lf.bp);if(pp&&lf.b)pts.push({y:lf.b,town:pp.town,region:pp.region,id})}
+    pts.sort((a,b)=>a.y-b.y);const seq=[];for(const p of pts){if(!seq.length||seq[seq.length-1].town!==p.town)seq.push(p)}
+    const trimmed=seq.length>7?[...seq.slice(0,3),{gap:true},...seq.slice(-3)]:seq;
+    return {ln,g,seq:trimmed}});
+  v.innerHTML=`<div class="page"><h1>Where the family lived</h1><p class="sub">Every place named in a birth, marriage, census, death or burial record, grouped by region. ${towns.size} places across ${regions.size} regions.</p>
+   <h2 class="sec-h" style="font:700 22px var(--serif);color:var(--ink);margin:0 0 10px">Where each grandparent's family came from</h2>
+   <div class="journeys">${jour.map(j=>`<div class="jr" style="--line:var(--l-${j.ln})"><h3>${esc(LINENAME[j.ln])}</h3><p style="font-size:13px;color:var(--muted);margin:-4px 0 8px">Birthplaces of ${esc(P.get(j.g).name)}'s ancestors, oldest first</p><ol>${j.seq.length?j.seq.map(p=>p.gap?'<li style="color:var(--faint)">…</li>':`<li><a href="#/p/${p.id}" style="text-decoration:none">${esc(p.town)}</a>${p.region&&p.region!==p.town?', '+esc(p.region):''} <span class="yr">${p.y}</span></li>`).join(''):'<li>No birthplaces recorded yet</li>'}</ol></div>`).join('')}</div>
+   <div class="tools"><input type="search" id="plq" placeholder="Filter places"></div><div id="plb"></div></div>`;
+  const draw=()=>{const ws=norm($('#plq').value).split(/\s+/).filter(Boolean);
+    $('#plb').innerHTML=rk.map(r=>{const ts=regions.get(r).filter(t=>!ws.length||ws.every(w=>norm(t.town+' '+t.region).includes(w))).sort((a,b)=>b.ppl.size-a.ppl.size);if(!ts.length)return'';
+      return `<section class="region"><h2>${esc(r)}<small>${ts.length} place${ts.length>1?'s':''}</small></h2><ul class="tlist">${ts.map(t=>{const ppl=[...t.ppl].sort((a,b)=>(by(a)||9999)-(by(b)||9999));
+        return `<li><span class="tn">${esc(t.town)}</span><span class="ty">${t.y1?(t.y0===t.y1?t.y0:t.y0+'–'+t.y1):''}</span><span class="tp">${ppl.slice(0,12).map(id=>`<a href="#/p/${id}">${esc(P.get(id).name)}</a>`).join('')}${ppl.length>12?`<span style="color:var(--faint)">and ${ppl.length-12} more</span>`:''}</span></li>`}).join('')}</ul></section>`}).join('')||'<p class="empty">No places match.</p>'};
+  $('#plq').oninput=draw;draw();
+}
+
+/* ---------- research ---------- */
+function researchPage(){
+  const v=$('#pageView');const Ap=upDist(ME,false),Al=upDist(ME,true);
+  const maxG=Math.max(...Al.values());const gens=[];for(let g=1;g<=Math.min(maxG,14);g++){const n=2**g;const pr=[...Ap.values()].filter(x=>x===g).length,al=[...Al.values()].filter(x=>x===g).length;gens.push({g,n,pr,al})}
+  const gl=g=>g===1?'Parents':g===2?'Grandparents':g===3?'Great-grandparents':g===4?'2× great-grandparents':(g-2)+'× great-grandparents';
+  const walls=[...Ap.keys()].filter(id=>id!==ME&&parents(id,false).length<2).map(id=>({id,g:Ap.get(id),missing:2-parents(id,false).length,q:(QS.get(id)||[]).filter(q=>q.status==='open'&&!/helper|proposed update/i.test(q.question+' '+q.next_search))}))
+    .filter(w=>P.get(w.id).privacy!=='living').sort((a,b)=>a.g-b.g);
+  const pub=q=>!/helper|proposed update/i.test(q.question+' '+q.next_search);const open=D.Questions.filter(q=>q.status==='open'&&pub(q));
+  v.innerHTML=`<div class="page"><h1>Research progress</h1><p class="sub">How much of Joseph's ancestry is known, where each line stops, and what to search next.</p>
+   <h2 style="font:700 22px var(--serif);margin:0 0 10px">Ancestors found, by generation</h2>
+   <div class="gens">${gens.map(x=>`<div class="gn"><span>${gl(x.g)}</span><span class="meter" title="${x.pr} proven, ${x.al-x.pr} unproven, of ${x.n}"><u style="width:${Math.min(100,x.al/x.n*100)}%"></u><i style="width:${Math.min(100,x.pr/x.n*100)}%"></i></span><span class="c">${x.pr} of ${x.n}${x.al>x.pr?` <span style="color:var(--faint)">+${x.al-x.pr} unproven</span>`:''}</span></div>`).join('')}</div>
+   <p class="sub" style="margin-top:-18px;font-size:14px">Dark bars are ancestors supported by records or family accounts; light bars add unproven leads.</p>
+   <h2 style="font:700 22px var(--serif);margin:0 0 4px">Where each line stops</h2><p class="sub" style="margin-bottom:12px">Proven ancestors with a missing parent, nearest first. These are the best places to search next.</p>
+   <div class="walls">${walls.slice(0,60).map(w=>`<a class="wall" href="#/p/${w.id}" style="--line:${lineVar(w.id)}"><div class="nm">${esc(P.get(w.id).name)}</div><div class="mt">${esc(shortKin(w.id))}${years(w.id)?', '+esc(years(w.id)):''}. ${w.missing===2?'Both parents unknown':'One parent unknown'}</div>${w.q.length?`<div class="q">${esc(w.q[0].question.slice(0,140))}</div>`:''}</a>`).join('')}</div>
+   <h2 style="font:700 22px var(--serif);margin:0 0 10px">Open questions <small style="font:400 14px var(--sans);color:var(--faint)">${open.length}</small></h2>
+   <div>${open.map(q=>`<div class="qs"><div>${linkify(q.question)}</div>${split(q.person_ids).filter(i=>P.has(i)).length?`<div class="st" style="margin-top:3px">${split(q.person_ids).filter(i=>P.has(i)).slice(0,4).map(i=>`<a href="#/p/${i}">${esc(P.get(i).name)}</a>`).join(', ')}</div>`:''}${q.next_search?`<div class="st">Next: ${linkify(q.next_search)}</div>`:''}</div>`).join('')}</div></div>`;
+}
+
+/* ---------- family group sheet ---------- */
+function sheetPage(id){
+  if(!P.has(id))id=ME;const p=P.get(id);const L=false;const v=$('#pageView');const used=[];const cite=ids=>{const o=[];for(const s of split(ids)){if(!S.has(s))continue;let i=used.indexOf(s);if(i<0){used.push(s);i=used.length-1}o.push(i+1)}return o.length?`<sup>${o.join(',')}</sup>`:''};
+  const ev=x=>EV.get(x)||[];const one=(x,re)=>{const c=ev(x).filter(e=>re.test(e.event||''));return c.find(e=>e.status!=='lead'&&/\d{1,2}\s+[A-Za-z]+\s+\d{4}/.test(e.date_text))||c.find(e=>e.status!=='lead')||c[0]};
+  const dp=(x,re)=>{const e=one(x,re);return e?esc(e.date_text||'')+(e.place?`, ${esc(e.place)}`:'')+cite(e.source_ids):''};
+  const living=x=>P.get(x).privacy==='living';
+  const row=(label,x)=>x?`<tr><td style="width:120px;color:var(--muted)">${label}</td><td><a href="#/p/${x}" style="color:inherit"><b>${esc(P.get(x).name)}</b></a>${living(x)?' <span style="color:var(--muted)">(living)</span>':''}</td><td>${living(x)?'':dp(x,/^(birth|baptism|christening)/i)}</td><td>${living(x)?'':dp(x,/^death/i)}</td></tr>`:'';
+  const pars=parents(id,L),sps=spouses(id,true),kids=children(id,true);
+  const fams=sps.map(s=>({s,kids:kids.filter(c=>parents(c,true).includes(s))}));const other=kids.filter(c=>!fams.some(f=>f.kids.includes(c)));
+  v.innerHTML=`<div class="page"><div class="noprint"><button class="act" onclick="window.print()">Print this sheet</button><a class="act" href="#/p/${id}">Back to the tree</a></div>
+   <div class="sheet"><p style="color:var(--muted);margin:0 0 4px">Family group sheet</p><h1>${esc(p.name)}</h1><p class="kin" style="--line:var(--ink)">${esc(kinLabel(id,true))}</p>
+   <table><thead><tr><th></th><th>Name</th><th>Born</th><th>Died</th></tr></thead><tbody>${row('Person',id)}${pars.map(x=>row(sex(x)==='F'?'Mother':'Father',x)).join('')}${siblings(id,false).map(x=>row(W(x,'Brother','Sister','Sibling'),x)).join('')}</tbody></table>
+   ${fams.map(f=>`<h2>With ${esc(P.get(f.s).name)}</h2><table><thead><tr><th></th><th>Name</th><th>Born</th><th>Died</th></tr></thead><tbody>${row(W(f.s,'Husband','Wife','Spouse'),f.s)}${f.kids.map(c=>row(W(c,'Son','Daughter','Child'),c)).join('')}</tbody></table>`).join('')}
+   ${other.length?`<h2>Children, other parent not recorded</h2><table><tbody>${other.map(c=>row(W(c,'Son','Daughter','Child'),c)).join('')}</tbody></table>`:''}
+   ${!living(id)&&ev(id).length?`<h2>Life events</h2><table><thead><tr><th>Event</th><th>Date</th><th>Place</th></tr></thead><tbody>${ev(id).map(e=>`<tr><td>${esc(e.event)}${e.status==='lead'?' (unproven)':''}</td><td>${esc(e.date_text)}${cite(e.source_ids)}</td><td>${esc(e.place)}</td></tr>`).join('')}</tbody></table>`:''}
+   ${!living(id)&&p.notes?`<h2>Notes</h2><p class="note">${esc(p.notes)}</p>`:''}
+   <h2>Sources</h2><ol class="src">${used.map(s=>{const o=S.get(s);return `<li>${esc(o.title)}${o.citation?'. '+esc(o.citation):''}${o.url?` <a href="${esc(o.url)}">${esc(o.url)}</a>`:''}</li>`}).join('')||'<li>None cited</li>'}</ol>
+   <p class="src" style="margin-top:16px">From the Campione and Smith family tree. Living people are shown by name only.</p></div></div>`;
+}
+
+/* ---------- path tracer ---------- */
+function picker(inp,list,onPick){let sel=0,res=[];
+  const draw=()=>{if(!inp.value.trim()){list.classList.remove('on');return}res=find(inp.value,10);
+    list.innerHTML=res.length?res.map((id,i)=>`<li data-id="${id}" class="${i===sel?'on':''}"><span class="dot" style="background:${lineVar(id)}"></span><div><div class="nm">${esc(P.get(id).name)}</div><div class="mt">${esc([years(id),shortKin(id)].filter(Boolean).join(', '))}</div></div></li>`).join(''):'<li class="none">No one by that name yet</li>';list.classList.add('on')};
+  inp.addEventListener('input',()=>{sel=0;draw()});
+  inp.addEventListener('keydown',e=>{if(e.key==='ArrowDown'){sel=Math.min(sel+1,res.length-1);draw();e.preventDefault()}else if(e.key==='ArrowUp'){sel=Math.max(sel-1,0);draw();e.preventDefault()}else if(e.key==='Enter'&&res[sel])onPick(res[sel])});
+  list.addEventListener('mousedown',e=>{const li=e.target.closest('li[data-id]');if(li){e.preventDefault();onPick(li.dataset.id)}});
+  inp.addEventListener('blur',()=>setTimeout(()=>list.classList.remove('on'),120));
+}
+function pathPage(A,B){
+  A=P.has(A)?A:ME;B=P.has(B)?B:'';
+  const v=$('#pageView');
+  v.innerHTML=`<div class="page wide"><h1>Trace a path</h1><p class="sub">Pick any two people to see how they are connected, step by step.</p>
+   <div class="pickers">
+     <div class="pk"><label for="pa">From</label><div class="search"><input id="pa" type="search" autocomplete="off" value="${esc(P.get(A).name)}"><ul class="hits" id="pah"></ul></div></div>
+     <button class="act" id="swap" aria-label="Swap the two people">⇄ Swap</button>
+     <div class="pk"><label for="pb">To</label><div class="search"><input id="pb" type="search" autocomplete="off" placeholder="Find someone" value="${B?esc(P.get(B).name):''}"><ul class="hits" id="pbh"></ul></div></div>
+   </div><div id="pres"></div></div>`;
+  picker($('#pa'),$('#pah'),id=>location.hash='#/path/'+id+'/'+B);
+  picker($('#pb'),$('#pbh'),id=>location.hash='#/path/'+A+'/'+id);
+  $('#swap').onclick=()=>{if(B)location.hash='#/path/'+B+'/'+A};
+  const out=$('#pres');
+  if(!B){out.innerHTML='<p class="empty">Choose the second person. You can also click "Trace a path from here" on anyone in the tree.</p>';setTimeout(()=>$('#pb').focus(),50);return}
+  if(A===B){out.innerHTML='<p class="empty">Those are the same person.</p>';return}
+  const r=findPath(A,B);
+  if(!r){out.innerHTML=`<p class="empty">No recorded connection between ${esc(P.get(A).name)} and ${esc(P.get(B).name)} yet.</p>`;return}
+  const L=r.leads,na=P.get(A).name,nb=P.get(B).name;
+  let head;
+  if(r.blood){const w=words(r.blood.a,r.blood.b,B);head=`<b>${esc(nb)}</b> is ${esc(na)}’s <b>${esc(w)}</b>.`;
+    if(r.blood.a&&r.blood.b)head+=` Their closest shared ancestor is ${esc(P.get(r.blood.ca).name)}, ${r.blood.a} generation${r.blood.a>1?'s':''} above ${esc(na.split(' ')[0])} and ${r.blood.b} above ${esc(nb.split(' ')[0])}.`}
+  else {const rt=relTo(A,B,L);const m=rt.match(/^(\w+) of (.+)$/);head=`${esc(nb)} and ${esc(na)} are connected through marriage, ${r.nodes.length-1} steps apart. ${esc(nb)} is ${m?`the ${esc(m[1])} of ${esc(na)}’s ${esc(m[2])}`:`${esc(na)}’s ${esc(rt)}`}.`}
+  if(L)head+=' <span class="badge lead">This path uses unproven links</span>';
+  // layout: x moves right each step; up = row above, down = row below, marriage = same row
+  const {CW,CH}=dims();const XS=Math.round(CW*0.66),XF=CW+26,RH=CH+40;
+  const pos=[];let x=0,y=0;const kind=[];
+  r.nodes.forEach((id,i)=>{if(i){const pr=r.nodes[i-1];const k=parents(pr,true).includes(id)?'up':children(pr,true).includes(id)?'down':'spouse';kind.push(k);
+      if(k==='up'){x+=XS;y-=RH}else if(k==='down'){x+=XS;y+=RH}else{x+=XF}}pos.push({x,y})});
+  // keep cards on the same row apart
+  const minY=Math.min(...pos.map(p=>p.y)),maxY=Math.max(...pos.map(p=>p.y)),maxX=Math.max(...pos.map(p=>p.x));
+  const BW=maxX+CW,H=maxY-minY+CH;
+  let svg='';for(let i=1;i<pos.length;i++){const a=pos[i-1],b=pos[i];const ax=a.x+CW/2,bx=b.x+CW/2,ay=a.y-minY,by=b.y-minY;const k=kind[i-1];
+    const lead=(()=>{const rr=relBetween(r.nodes[i-1],r.nodes[i]);return (rr&&rr.status==='lead')||isLeadP(r.nodes[i])||isLeadP(r.nodes[i-1])})();
+    let d;if(k==='spouse')d=`M${a.x+CW},${ay+CH/2}H${b.x}`;else if(k==='up')d=`M${ax},${ay}V${ay-20}H${bx}V${by+CH}`;else d=`M${ax},${ay+CH}V${ay+CH+20}H${bx}V${by}`;
+    svg+=`<path class="${lead?'lead':''}" d="${d}"/>`}
+  const cards=r.nodes.map((id,i)=>{const p=pos[i];const rl=i===0?'start':relTo(A,id,L);const ca=r.blood&&id===r.blood.ca;
+    return `<a class="card pc${i===0||i===r.nodes.length-1?' focus':''}${isLeadP(id)?' lead':''}" href="#/p/${id}" style="--line:${lineVar(id)};width:${CW}px;height:${CH}px;transform:translate(${p.x}px,${p.y-minY}px)"><div class="n">${esc(P.get(id).name)}</div><div class="y">${esc(cardMeta(id))||'&nbsp;'}</div><div class="k">${ca?'shared ancestor':esc(i===0?'start':(rl?(/^(\w+) of (.+)$/.test(rl)?rl.replace(/^(\w+) of (.+)$/,(m,a,b)=>a+' of '+na.split(' ')[0]+'’s '+b):na.split(' ')[0]+'’s '+rl):''))}</div></a>`}).join('');
+  const steps=r.nodes.slice(1).map((id,i)=>{const pr=r.nodes[i];const k=kind[i];const rel=k==='up'?W(id,'father','mother','parent'):k==='down'?W(id,'son','daughter','child'):W(id,'husband','wife','spouse');
+    return `<li><a href="#/p/${id}">${esc(P.get(id).name)}</a>, ${rel} of <a href="#/p/${pr}">${esc(P.get(pr).name)}</a>${(()=>{const rr=relBetween(pr,id);return rr&&split(rr.source_ids).length?` <span class="kd">(${srcLinks(rr.source_ids)})</span>`:''})()}</li>`}).join('');
+  out.innerHTML=`<p class="pathhead">${head}</p><div class="pathbox" id="pbox"><div class="pathworld" id="pw" style="width:${BW}px;height:${H+30}px"><svg class="plinks" style="overflow:visible;position:absolute;left:0;top:0;width:1px;height:1px">${svg}</svg>${cards}</div></div>
+    <h2 class="pst">Step by step</h2><ol class="steps"><li><a href="#/p/${A}">${esc(na)}</a></li>${steps}</ol>`;
+  const fitBox=()=>{const box=$('#pbox');if(!box)return;const avail=box.clientWidth-42;const k=Math.min(1,avail/BW);const pw=$('#pw');pw.style.transform=`scale(${k})`;box.style.height=((H+30)*k+12)+'px'};
+  fitBox();window.onresize=fitBox;
+}
+
 /* ---------- router ---------- */
 function route(){
   const h=location.hash.replace(/^#\/?/,'');const [sec,arg]=h.split('/');
   document.querySelectorAll('nav.main a').forEach(a=>a.classList.toggle('on',a.dataset.r===(sec||'p')||(sec==='s'&&a.dataset.r==='sources')));
+  if(sec==='path'){const parts=h.split('/');document.body.classList.add('pages');pathPage(parts[1]||ME,parts[2]||'');return}
+  if(sec==='places'){document.body.classList.add('pages');placesPage();$('#pageView').scrollTop=0;return}
+  if(sec==='research'){document.body.classList.add('pages');researchPage();$('#pageView').scrollTop=0;return}
+  if(sec==='sheet'){document.body.classList.add('pages');sheetPage(arg);$('#pageView').scrollTop=0;return}
   if(sec==='people'){document.body.classList.add('pages');peoplePage();$('#pageView').scrollTop=0;return}
   if(sec==='sources'||sec==='s'){document.body.classList.add('pages');sourcesPage(arg);return}
   document.body.classList.remove('pages');
   const id=(sec==='p'&&arg&&P.has(arg))?arg:ME;const prev=st.focus;st.focus=id;
   document.title=(id===ME?'':P.get(id).name+', ')+'Campione and Smith family tree';
-  pushTrail(id);renderTree(prev);renderPanel();
+  pushTrail(id);renderView(prev);renderPanel();
   if(isMobile())document.body.classList.remove('open');
 }
 document.querySelectorAll('a[href="#/p/"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const l=st.focus||ME;location.hash='#/p/'+(a.id==='home'?ME:l)}));
 window.addEventListener('hashchange',route);
-let rz;window.addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>{if(!document.body.classList.contains('pages')){renderTree();}},150)});
+let rz;window.addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>{if(!document.body.classList.contains('pages')){renderView();}},150)});
 syncControls();
 if(!location.hash)history.replaceState(null,'','#/p/'+ME);
 route();
