@@ -829,13 +829,13 @@ R2795,P252,P253,spouse,supported,S1030|S1029,Married 11 Feb 1883 at Hutton; supe
 R2796,P252,P264,parent,supported,S1031,Harry Bidle's NUMIDENT names Henry Bidle and Sarah E. Ingram.
 R2797,P252,P265,parent,supported,S1031,Carolyn Bidle's marriage names Henry Bidle and Sarah E. Ingram.
 R2798,P1853,P253,parent,supported,S1029|S1032,
-R2799,P1854,P253,parent,lead,S1032|S1029,"Armilda in the 1880 household; the certificate's mother entry is only 'Couley'. Downgraded to lead by the 24 Dec 2026 audit: The 1880 census shows only that Armilda was Arthur Ingram's wife. Arthur had an earlier wife (son Thomas b. ~1841), and Sarah E.'s 1934 death certificate (read) names her mother only as ""Couley"", b. Charleston, Ill., not"
-R2800,P1853,P1854,spouse,lead,S1032,
+R2799,P1854,P253,parent,supported,S1032|S1029|S3654,"Armilda in the 1880 household; the certificate's mother entry is only 'Couley'. Downgraded to lead by the 24 Dec 2026 audit: The 1880 census shows only that Armilda was Arthur Ingram's wife. Arthur had an earlier wife (son Thomas b. ~1841), and Sarah E.'s 1934 death certificate (read) names her mother only as ""Couley"", b. Charleston, Ill., not Confirmed by Stephen P. Ingram's 1900 marriage naming Arthur Ingram and Armelda Connelly (S3654)."
+R2800,P1853,P1854,spouse,supported,S1032|S3654,Confirmed by Stephen P. Ingram's 1900 marriage naming Arthur Ingram and Armelda Connelly (S3654).
 R2801,P1853,P1855,parent,supported,S1032,
 R2802,P1853,P1856,parent,supported,S1032,
-R2803,P1854,P1856,parent,lead,S1032,
+R2803,P1854,P1856,parent,supported,S1032|S3654,Confirmed by Stephen P. Ingram's 1900 marriage naming Arthur Ingram and Armelda Connelly (S3654).
 R2804,P1853,P1857,parent,supported,S1032,
-R2805,P1854,P1857,parent,lead,S1032,
+R2805,P1854,P1857,parent,supported,S1032|S3654,Confirmed by Stephen P. Ingram's 1900 marriage naming Arthur Ingram and Armelda Connelly (S3654).
 R2806,P1858,P1859,parent,lead,S1033|S1034,Death notice index names parents Andrew and Elizabeth.
 R2807,P322,P1859,parent,lead,S1033|S1034,Andrew Russell of Columbia: same name and town as P322 (S209); not proved to be the same man.
 R2808,P322,P1858,spouse,supported,S1034|S1033|S2303,"1850 household of Andrew J. Russell, Adair County; identification with P322 probable, not proved."
@@ -2056,3 +2056,17 @@ R12338,P7665,P7805,parent,supported,S3108,
 R12339,P7776,P7805,parent,supported,S3108,
 R12340,P7665,P7806,parent,supported,S3108,
 R12341,P7776,P7806,parent,supported,S3108,
+R15000,P184,P9600,spouse,supported,S3650,"Married 26 July 1947 at Fern Creek, Jefferson County, Kentucky (S3650)."
+R15001,P1850,P9601,parent,supported,S3651|S3652,
+R15002,P1851,P9601,parent,supported,S3651|S3652,
+R15003,P9601,P9602,spouse,supported,S3651,
+R15004,P9601,P9603,spouse,supported,S3652,
+R15005,P1852,P9604,spouse,supported,S3653,
+R15006,P1853,P9606,parent,lead,S3657,
+R15007,P9605,P9606,parent,lead,S3657,
+R15008,P9605,P1855,parent,lead,S3656|S3658,
+R15009,P1853,P9605,spouse,lead,S3656|S3657,
+R15010,P9606,P9607,spouse,supported,S3657,
+R15011,P1855,P9608,spouse,supported,S3658,
+R15012,P1856,P9609,spouse,supported,S3655,
+R15013,P1857,P9610,spouse,supported,S3654,

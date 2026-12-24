@@ -208,3 +208,11 @@ An independent check of the tables found no cycles and no duplicates. All living
 - **Chase and New England.** Child's *History of Cornish* (1911) and Lovejoy's *History of Royalton* (1911) supply the families of Dudley Chase's children. These include Mercy Chase and Stephen Child, Abigail Chase and John Morse, Ithamar Chase's children (Salmon P. Chase's brothers and sisters), and Rachel Chase and Dr. Jo Adam Denison with their grandchildren. Cox's *Souvenir of Bethel* (1895) and Blanchard's 1884 Monroe County, Indiana history give the families of Benjamin Smith and Lois Chase's children, including Dudley Chase Smith of Indiana.
 - **Kentucky.** The Early, Kevil (Rice, Crews, Bond, Spratt), Howard and Sims/Spalding collateral families come from the 1885 county histories, the Kevil records, Groves Howard's will and the 1940 census.
 - **Pennsylvania.** The Mineo, Barrett/Barletta and DeFazio families come from shared-tree profiles and are marked as leads until the censuses are read.
+
+## Update: siblings and in-laws on the Bidle, Ingram and Smith lines (24 Dec 2026)
+- **Armilda Ingram's maiden name was Connelly.** Her son Stephen P. Ingram's 1900 marriage at Paris, Illinois names his parents as Arthur Ingram and Armelda Connelly; another son's 1885 marriage gives "Conley". The "Couley" on Sarah's 1934 certificate is the same name. Her links to Arthur and her children are now proved (Q507 resolved).
+- **Arthur Ingram had an earlier wife, Elizabeth Rennels.** Two Coles County death records (1925) name her as the mother of Thomas R. Ingram (1839-1925) and John Ingram (1836-1925), Arthur's sons, so they were Sarah's half-brothers. Kept as a lead until the two Arthurs are shown to be one man.
+- **Henry Bidle's brothers:** Richard A. Bidle (born 1858 at Westfield, married Allice M. Kiser 1878 and Ardell Ashby 1884) and Charles Bidle (1860-1936, died at Robinson, wife Clara).
+- Wives added for Thomas, Charles and Stephen Ingram.
+- **Sylvester Russell Smith** (Joseph's great-great-uncle's line) married Jean Gray Olive at Fern Creek, Kentucky, 26 July 1947.
+- The 1930 Louisville census confirms James Urey Smith Jr. had only one brother, Sylvester ("Russel").
