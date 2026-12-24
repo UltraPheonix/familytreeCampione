@@ -35,3 +35,4 @@ No result does not prove that an event never happened.
 | 2026-12-24 | Interlicchio | FamilySearch | Strongoli and San Nicola dell'Alto records | Not searched beyond the Brooklyn records | Look for the Strongoli and San Nicola registers on Antenati |
 | 2026-12-24 | P030 | ItalianParishRecords.org | Which Valguarnera registers survive | S065. Santo Cristoforo: baptisms from 1630, marriages from 1666, deaths from 1665, all filmed | Read the images, signed in |
 | 2026-12-24 | P030 | FamilySearch images | Tried to open the 1784 burial image | Could not: no browser reachable | Retry at a computer |
+| 2026-12-24 | Interlicchio, Mineo | FamilySearch wiki, ItalyHeritage, Wikipedia | Which Calabrian registers exist | S075-S079. Strongoli 1809-1910 filmed; San Nicola sits under Catanzaro province | Read the 1899 and 1902 birth acts |

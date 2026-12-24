@@ -10,7 +10,7 @@ DAD=[
 C("Your parents",("Christopher Campione",""),("Meghan Smith",""),"","Your dad's side is on this tab. Your mom's side is on the other one."),
 C("Your grandparents",("Joseph Angelo Campione",""),("Margret Caldwell",""),"","Margret's family hasn't been traced yet."),
 C("Your great-grandparents",("Angelo Campione","1922 – 2020"),("Michaelina Interlicchio","1922 – 2013"),"Rochester and Brooklyn, New York","Angelo was the first of this line born in America. He went back to see his parents' town in Sicily in 1984.",
-  pp="Alfred Interlicchio (born 1899) and Rose Mineo (born 1902), both from Calabria in southern Italy",sib="Vincenza, Tom, Jenny, and an older Angelo born in 1912",ssib="Rosalie, Carmela, Palma and Salvatore",
+  pp="Alfred Interlicchio, born 1899 at Strongoli, and Rose Mineo, born 1902 at San Nicola dell'Alto, an Albanian-speaking village. Both in Calabria, not Sicily",sib="Vincenza, Tom, Jenny, and an older Angelo born in 1912",ssib="Rosalie, Carmela, Palma and Salvatore",
   rec=[("Angelo's obituary","https://www.dignitymemorial.com/obituaries/pompano-beach-fl/angelo-campione-9857366"),("1940 census",FS+"KQPP-FTB")]),
 C("Your great-great-grandparents",("Giuseppe Angelo Campione","1875 – 1945"),("Caterina Lauria","about 1884 – 1962"),"Valguarnera, Sicily, then Rochester, New York","They brought the family to America. They married in Sicily in 1906 and were living in Rochester by 1918.",
   move="Sicily to America",pp="Angelo Lauria and Josepha Libona",sib="Ambrogio, Concetta, Josepha, Rosa and Filippo",ssib="Pipino, Francesco, Agata, Grazia and Rosaria",
@@ -69,67 +69,84 @@ def card(c):
         o.append('</dl></details>')
     return ''.join(o)+'</li>'
 CSS='''
-/* Layout: one column. Pick a side, then follow the filled boxes down a single line, back in time. */
-:root{--bg:#F3F7F6;--card:#FFFFFF;--fg:#10231F;--soft:#4C605B;--line:#CAD8D4;--dad:#0A6B52;--mom:#2F4FA3;--on:#FFFFFF;--you:#F6CE46;--onyou:#2A2100;--lk:#7A5600;--lkbg:#FFF0C2;--np:#9C2F2F;--npbg:#FBE1DF;
---f:"Atkinson Hyperlegible","Segoe UI",system-ui,sans-serif}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0D1715;--card:#16231F;--fg:#EAF3F0;--soft:#A5B9B3;--line:#2E423C;--dad:#5CCBA6;--mom:#9DB4FF;--on:#0B1513;--lk:#FFD978;--lkbg:#3B3010;--np:#FFB1AB;--npbg:#45201F;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0D1715;--card:#16231F;--fg:#EAF3F0;--soft:#A5B9B3;--line:#2E423C;--dad:#5CCBA6;--mom:#9DB4FF;--on:#0B1513;--lk:#FFD978;--lkbg:#3B3010;--np:#FFB1AB;--npbg:#45201F;color-scheme:dark}
+/* Layout: one column, two tabs. Styled after Tools/viewer.html: limestone paper, Georgia headings,
+   uppercase brown eyebrows, soft cards, and the viewer's connector line down the generations. */
+:root{--paper:#faf8f1;--card:#fffefa;--fg:#243f39;--soft:#516a63;--line:#dadfd6;--rule:#c4d3c9;
+--eyebrow:#825130;--dad:#155349;--mom:#2b4a86;--on:#ffffff;--you:#a96338;--onyou:#ffffff;
+--lk:#7a4f12;--lkbg:#f6e7cf;--np:#8d2f2a;--npbg:#f6dedc;--branch:#82a39a;
+--serif:Georgia,"Times New Roman",serif;--sans:system-ui,-apple-system,"Segoe UI",sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#121a18;--card:#18211f;--fg:#e8efea;--soft:#a9bdb6;--line:#2c3a36;--rule:#2c3a36;
+--eyebrow:#d79b6a;--dad:#4fb89a;--mom:#8fa9ee;--on:#0d1413;--you:#d9814f;--onyou:#1a0f08;
+--lk:#f0c789;--lkbg:#3a2c16;--np:#f3aaa4;--npbg:#3e1f1d;--branch:#3f5a53;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#121a18;--card:#18211f;--fg:#e8efea;--soft:#a9bdb6;--line:#2c3a36;--rule:#2c3a36;
+--eyebrow:#d79b6a;--dad:#4fb89a;--mom:#8fa9ee;--on:#0d1413;--you:#d9814f;--onyou:#1a0f08;
+--lk:#f0c789;--lkbg:#3a2c16;--np:#f3aaa4;--npbg:#3e1f1d;--branch:#3f5a53;color-scheme:dark}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.5 var(--f)}
-main{max-width:620px;margin:0 auto;padding-block:24px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-h1,h2,h3,p,ol,dl,dd{margin:0}h1{font-size:2rem;line-height:1.15;text-wrap:balance}h2{font-size:1.4rem;line-height:1.25}
-.intro{margin-top:8px;color:var(--soft)}
-.tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:20px}
-.tabs button{font:inherit;text-align:left;color:var(--fg);background:var(--card);border:2px solid var(--line);border-radius:12px;padding:12px;cursor:pointer;min-width:0}
-.tabs b{display:block;font-size:1.1rem}.tabs span{display:block;font-size:.88rem;line-height:1.35;color:var(--soft)}
+body{margin:0;background:var(--paper);color:var(--fg);font:16px/1.55 var(--sans);overflow-wrap:break-word}
+main{max-width:720px;margin:0 auto;padding-block:36px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--serif);font-weight:normal;margin:0;line-height:1.1}
+h1{font-size:clamp(34px,8vw,48px);letter-spacing:-.025em}h2{font-size:26px;letter-spacing:-.01em}h3{font-size:20px}
+p,ol,dl,dd{margin:0}
+.eyebrow{display:block;font:600 12px/1.6 var(--sans);letter-spacing:.13em;text-transform:uppercase;color:var(--eyebrow)}
+.intro{margin-top:10px;color:var(--soft)}
+.tabs{display:flex;gap:7px;flex-wrap:wrap;padding:16px 0;border-block:1px solid var(--rule);margin:22px 0}
+.tabs button{flex:1 1 220px;min-width:0;text-align:left;font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:9px;padding:11px 13px;cursor:pointer}
+.tabs b{display:block;font-size:17px}.tabs span{display:block;font-size:13.5px;line-height:1.35;color:var(--soft)}
 .tabs [aria-selected=true]{background:var(--side);border-color:var(--side);color:var(--on)}.tabs [aria-selected=true] span{color:var(--on)}
 #t-dad,#dad{--side:var(--dad)}#t-mom,#mom{--side:var(--mom)}
-:focus-visible{outline:3px solid var(--you);outline-offset:2px}
-.key{margin-top:16px;color:var(--soft);font-size:.95rem}
-.key i{display:inline-block;width:.95em;height:.95em;border-radius:4px;background:var(--side);vertical-align:-.12em;margin-right:4px}
-.you{display:inline-block;margin:20px 0 0 14px;background:var(--you);color:var(--onyou);font-weight:700;border-radius:10px;padding:8px 16px}
+:focus-visible{outline:2px solid var(--side,var(--dad));outline-offset:2px}
+.key{color:var(--soft);font-size:14.5px}
+.you{display:inline-block;margin:14px 0 0 13px;background:var(--you);color:var(--onyou);font:600 15px var(--sans);border-radius:9px;padding:9px 15px}
 ol{list-style:none;padding:0}
-.gen{position:relative;margin-top:30px;background:var(--card);border-radius:14px;padding:14px}
-.gen::before{content:"";position:absolute;left:36px;top:-30px;height:30px;border-left:4px solid var(--side)}
-.gen.np::before{border-left-style:dotted}
-.top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px}h3{font-size:1.02rem;line-height:1.3}
-.tag{flex:none;font-size:.82rem;font-weight:700;border-radius:6px;padding:2px 8px}.tag.lk{background:var(--lkbg);color:var(--lk)}.tag.np{background:var(--npbg);color:var(--np)}
-.pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.who{border-radius:10px;padding:10px 12px;border:2px solid var(--side);min-width:0;overflow-wrap:break-word}.who b{display:block;line-height:1.25}.who span{display:block;font-size:.9rem;margin-top:3px}
-.me{background:var(--side);color:var(--on)}.sp{border-color:var(--line)}.np .me{background:transparent;color:var(--fg);border-style:dashed}
-.place{margin-top:10px;font-weight:700}.move{margin-top:2px;color:var(--side);font-weight:700}.say{margin-top:4px}
-details{margin-top:8px}summary{cursor:pointer;color:var(--side);font-weight:700;padding:8px 0}
-dt{font-size:.9rem;color:var(--soft);margin-top:8px}dt:first-child{margin-top:0}
-.recs{display:flex;flex-wrap:wrap;gap:4px 16px}a{color:var(--side,var(--dad));text-underline-offset:3px}.recs a{padding:4px 0}
-.end{margin-top:30px;padding:0 14px;color:var(--soft)}
-section.more{margin-top:44px}.more ul{list-style:none;margin:12px 0 0;padding:0}.more li{padding:12px 0;border-top:1px solid var(--line)}.more li b{display:block}
-@media (max-width:350px){.pair{grid-template-columns:1fr}}
+.gen{position:relative;margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:15px;padding:18px}
+.gen::before{content:"";position:absolute;left:34px;top:-27px;height:27px;border-left:1px solid var(--branch)}
+.gen.np::before{border-left-style:dashed}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:12px}
+.tag{flex:none;font:600 11.5px/1.5 var(--sans);letter-spacing:.06em;text-transform:uppercase;border-radius:6px;padding:3px 8px}
+.tag.lk{background:var(--lkbg);color:var(--lk)}.tag.np{background:var(--npbg);color:var(--np)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.who{border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-width:0}
+.who b{display:block;font:normal 18px/1.25 var(--serif)}.who span{display:block;font-size:13.5px;margin-top:3px;color:var(--soft)}
+.me{background:var(--side);border-color:var(--side);color:var(--on)}.me span{color:var(--on);opacity:.85}
+.np .me{background:transparent;color:var(--fg);border-style:dashed}.np .me span{color:var(--soft)}
+.place{margin-top:12px;font-weight:600}.move{margin-top:3px;color:var(--eyebrow);font:600 13px var(--sans);letter-spacing:.04em;text-transform:uppercase}
+.say{margin-top:5px}
+details{margin-top:10px;border-top:1px solid var(--line);padding-top:4px}
+summary{cursor:pointer;color:var(--side);font-weight:600;padding:7px 0;font-size:15px}
+dt{font:600 12px/1.6 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--eyebrow);margin-top:10px}dt:first-child{margin-top:2px}
+.recs{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:2px}a{color:var(--side,var(--dad));text-underline-offset:3px}.recs a{padding:4px 0}
+.end{margin-top:26px;padding:0 13px;color:var(--soft)}
+section.more{margin-top:46px;border-top:1px solid var(--rule);padding-top:12px}
+.more h2{margin-top:8px}.more ul{list-style:none;margin:14px 0 0;padding:0}
+.more li{padding:13px 0;border-top:1px solid var(--line)}.more li b{display:block;font:normal 18px var(--serif)}
+@media (max-width:360px){.pair{grid-template-columns:1fr}}
 '''
 BODY=f'''<main>
+<span class="eyebrow">Family history &nbsp;/&nbsp; Private archive</span>
 <h1>Campione family tree</h1>
-<p class="intro">Start with you and scroll down to go back in time.</p>
+<p class="intro">Start with you and scroll down to go back in time. Each couple below is the parents of the one above.</p>
 <div class="tabs" role="tablist" aria-label="Side of the family">
 <button id="t-dad" role="tab" aria-controls="dad" aria-selected="true"><b>Dad's side</b><span>Sicily, back to about 1729</span></button>
 <button id="t-mom" role="tab" aria-controls="mom" aria-selected="false"><b>Mom's side</b><span>Kentucky and New England, back to the 1600s</span></button>
 </div>
 <div id="dad" role="tabpanel" aria-labelledby="t-dad">
-<p class="key"><i></i>Follow the colored boxes. Each one is the child of the couple below it.</p>
+<p class="key">The filled box in each pair is your direct ancestor.</p>
 <div class="you">You, Joseph</div><ol>{''.join(map(card,DAD))}</ol>
 <p class="end">Next step: the town's handwritten baptism books, which could name Giuseppe's parents.</p></div>
 <div id="mom" role="tabpanel" aria-labelledby="t-mom" hidden>
-<p class="key"><i></i>Follow the colored boxes. Each one is the child of the couple below it.</p>
+<p class="key">The filled box in each pair is your direct ancestor.</p>
 <div class="you">You, Joseph</div><ol>{''.join(map(card,MOM))}</ol></div>
-<section class="more"><h2>How sure are we?</h2><ul>
+<section class="more"><span class="eyebrow">Reading this page</span><h2>How sure are we?</h2><ul>
 <li><b>No label</b>Backed by records, or you told us.</li>
 <li><span class="tag lk">Likely</span> Good evidence, but a key record still needs checking. On your mom's side this is mostly published family histories.</li>
 <li><span class="tag np">Not proven</span> Someone's guess. Don't count on it.</li></ul></section>
-<section class="more"><h2>Well-known relatives</h2>
+<section class="more"><span class="eyebrow">Collateral lines</span><h2>Well-known relatives</h2>
 <p class="intro">All on your mom's side. The three Chases depend on the "Likely" steps above.</p><ul>
 <li><b>Salmon P. Chase, 1808–1873</b>Lincoln's Treasury Secretary, then Chief Justice of the United States. Nephew of Lois Chase.</li>
 <li><b>Philander Chase, 1775–1852</b>Bishop who founded Kenyon College in Ohio. Brother of Lois Chase.</li>
 <li><b>Dudley Chase, 1771–1846</b>US senator for Vermont. Brother of Lois Chase.</li>
 <li><b>John E. Osborne, 1858–1943</b>Governor of Wyoming. Married Selina Smith, sister of your great-great-grandfather James Urey Smith.</li></ul></section>
-<section class="more"><h2>Want everyone?</h2><p class="intro">The <a href="Family%20tree.html">full tree</a> has all 196 people, with a search box and every source.</p></section>
+<section class="more"><span class="eyebrow">The full archive</span><h2>Want everyone?</h2><p class="intro">The <a href="Family%20tree.html">full tree</a> has all 196 people, with a search box and every source.</p></section>
 </main>
 <script>
 (()=>{{const ids=["dad","mom"];const show=(id,f)=>{{ids.forEach(i=>{{const on=i===id;document.getElementById(i).hidden=!on;const t=document.getElementById("t-"+i);t.setAttribute("aria-selected",on);t.tabIndex=on?0:-1;if(on&&f)t.focus()}})}};

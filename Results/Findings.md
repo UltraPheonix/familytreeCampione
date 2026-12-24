@@ -17,7 +17,7 @@ Angelo's own guestbook post (S004) names his father's siblings Ambrosio, Filippo
 
 ## The Interlicchio line
 
-Michaelina's parents were Calabrian: Alfred from Strongoli and Rose Mineo from San Nicola dell'Alto (S032, S034). The 1940 census lists the same children as Michaelina's obituary (S003, S033). High.
+Michaelina's parents were Calabrian, not Sicilian: Alfred from Strongoli, a hill town above the Ionian coast, and Rose Mineo from San Nicola dell'Alto, an Arbereshe village founded by Albanian settlers in the 1500s where that language is still spoken (S032, S034, S077). The 1940 census lists the same children as Michaelina's obituary (S003, S033). High.
 
 ## The Smith line
 
@@ -46,7 +46,7 @@ Only the New England side reaches the sixteenth century.
 | Dudley | Stops at Francis Dudley of Concord, born about 1640 | His parents are unknown. No descent from Governor Thomas Dudley is shown |
 | Corbett | Robert Corbett, King Philip's War, married 1682 | Medium: S062 |
 | Campione, Valguarnera | Giuseppe, born about 1729 | Campiones appear in the town from 1600, but no link to this family is established |
-| Interlicchio and Mineo, Calabria | 1899 and 1902 | Earlier registers have not been looked for yet |
+| Interlicchio and Mineo, Calabria | 1899 and 1902 | The registers exist and are filmed. The two birth acts would name the next generation: S075, S076 |
 
 ## Conflicts
 
