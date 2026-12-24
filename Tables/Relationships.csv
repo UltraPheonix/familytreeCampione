@@ -421,15 +421,15 @@ R1001,P006,P701,parent,supported,S002|S003,
 R1002,P007,P701,parent,supported,S002|S003,
 R1003,P701,P702,spouse,supported,S002|S003,
 R1004,P195,P703,spouse,supported,S405,Index entry only.
-R1005,P196,P704,spouse,supported,S406,Index entry only.
+R1005,P196,P704,spouse,lead,S406,Index entry only. Two Brooklyn Salvatore Interlicchios took out marriage licences in 1955; which one married Josephine Bartolillo is not settled (Q550).
 R1006,P194,P705,spouse,lead,S407,Paywalled index snippet; date and place not seen.
-R1007,P194,P706,spouse,lead,S003|S408|S407,"Michaelina's sister was 'Connie (D'Alimonte)' in 2013, when Michaelina lived in Florida. Frank D'Alimonte of Port Charlotte, Florida, died 2013, married 32 years to Connie, and his children include James and Alfred Rivoli; Carmela S. Interlicchio married an Alfonse A. Rivoli, and her father was Alfred. Strong but circumstantial: no record names her as Frank's wife."
-R1008,P014,P707,parent,lead,S402|S410,"1940: 'Thos, student' living at Phillip and Frances Campione's house, 62 Aurora. Thomas named sons Philip and Angelo. Nothing names his parents."
-R1009,P040,P707,parent,lead,S402|S410,As R1008.
-R1010,P014,P709,parent,lead,S411|S410,Sister of Thomas (R1016); named Frances like Filippo's wife Francesca. No record names her parents.
-R1011,P040,P709,parent,lead,S411|S410,As R1010.
-R1012,P014,P711,parent,lead,S412,Brother of Thomas and Frances (R1017). No record names his parents.
-R1013,P040,P711,parent,lead,S412,As R1012.
+R1007,P194,P706,spouse,supported,S003|S408|S407|S1100,"Michaelina's sister was 'Connie (D'Alimonte)' in 2013, when Michaelina lived in Florida. Frank D'Alimonte of Port Charlotte, Florida, died 2013, married 32 years to Connie, and his children include James and Alfred Rivoli; Carmela S. Interlicchio married an Alfonse A. Rivoli, and her father was Alfred. Strong but circumstantial: no record names her as Frank's wife."
+R1008,P014,P707,parent,supported,S402|S410|S1109,"1940: 'Thos, student' living at Phillip and Frances Campione's house, 62 Aurora. Thomas named sons Philip and Angelo. Nothing names his parents."
+R1009,P040,P707,parent,supported,S402|S410|S1109,As R1008.
+R1010,P014,P709,parent,supported,S411|S410|S1109,Sister of Thomas (R1016); named Frances like Filippo's wife Francesca. No record names her parents.
+R1011,P040,P709,parent,supported,S411|S410|S1109,As R1010.
+R1012,P014,P711,parent,supported,S412|S1109|S1110,Brother of Thomas and Frances (R1017). No record names his parents.
+R1013,P040,P711,parent,supported,S412|S1109|S1110,As R1012.
 R1014,P707,P708,spouse,supported,S410|S414,Married by 1945.
 R1015,P709,P710,spouse,supported,S411,
 R1016,P707,P709,sibling,supported,S410|S411,"Frances Russolesi, born Campione, was sister-in-law of Thomas's widow."
@@ -861,3 +861,121 @@ R2825,P300,P303,parent,supported,S1047,Upgrades R1315.
 R2826,P1556,P1521,spouse,family,S807,
 R2827,P1556,P1550,parent,family,S807,
 R2828,P1556,P1551,parent,family,S807,
+R3000,P194,P2000,parent,supported,S1100,Her obituary names her daughters Kathryn and Rosemary and sons James and Alfred Rivoli. Frank D'Alimonte's obituary (S408) calls all four his children too.
+R3001,P194,P2002,parent,supported,S1100,Her obituary names her daughters Kathryn and Rosemary and sons James and Alfred Rivoli. Frank D'Alimonte's obituary (S408) calls all four his children too.
+R3002,P194,P2004,parent,supported,S1100,Her obituary names her daughters Kathryn and Rosemary and sons James and Alfred Rivoli. Frank D'Alimonte's obituary (S408) calls all four his children too.
+R3003,P194,P2006,parent,supported,S1100,Her obituary names her daughters Kathryn and Rosemary and sons James and Alfred Rivoli. Frank D'Alimonte's obituary (S408) calls all four his children too.
+R3004,P706,P2000,parent,lead,S408|S1100,"Called his child in his obituary; her maiden surname is not given, so she may be Carmela's daughter by the Rivoli marriage (Q551)."
+R3005,P706,P2002,parent,lead,S408|S1100,As for Kathryn (Q551).
+R3006,P706,P2004,step_parent,lead,S408|S1100,"Called his son in his obituary, but the Rivoli surname points to Carmela's earlier marriage; Frank married her about 1981 (32 years in 2013)."
+R3007,P706,P2006,step_parent,lead,S408|S1100,As for James Rivoli.
+R3008,P705,P2004,parent,lead,S407|S1100,Inferred only from the Rivoli surname and the Carmela S. Interlicchio-Alfonse A. Rivoli marriage snippet (S407).
+R3009,P705,P2006,parent,lead,S407|S1100,As for James.
+R3010,P2000,P2001,spouse,supported,S1100,'Kathryn (Stuart) Arsan'.
+R3011,P2002,P2003,spouse,supported,S1100,'Rosemary (James) Smith' of Waterbury.
+R3012,P2004,P2005,spouse,supported,S1100,
+R3013,P2006,P2007,spouse,supported,S1100,
+R3014,P900,P2010,spouse,supported,S1101|S1102,"Armando's identity as P900: same name, Brooklyn, born about 1902 in Italy (S1102); P900 born 1901 Strongoli, registered for the draft in Brooklyn 1942."
+R3015,P900,P2011,parent,supported,S1101|S1102,1940 census household and/or the 2012 obituary index of James Sr.
+R3016,P2010,P2011,parent,supported,S1101|S1102,
+R3017,P900,P2017,parent,supported,S1101|S1102,1940 census household and/or the 2012 obituary index of James Sr.
+R3018,P2010,P2017,parent,supported,S1101|S1102,
+R3019,P900,P2018,parent,supported,S1101|S1102,1940 census household and/or the 2012 obituary index of James Sr.
+R3020,P2010,P2018,parent,supported,S1101|S1102,
+R3021,P900,P2024,parent,supported,S1101|S1102,1940 census household and/or the 2012 obituary index of James Sr.
+R3022,P2010,P2024,parent,supported,S1101|S1102,
+R3023,P900,P2025,parent,supported,S1101|S1102,1940 census household and/or the 2012 obituary index of James Sr.
+R3024,P2010,P2025,parent,supported,S1101|S1102,
+R3025,P900,P2026,parent,supported,S1101|S1102,1940 census household and/or the 2012 obituary index of James Sr.
+R3026,P2010,P2026,parent,supported,S1101|S1102,
+R3027,P900,P2027,parent,supported,S1101|S1102,1940 census household and/or the 2012 obituary index of James Sr.
+R3028,P2010,P2027,parent,supported,S1101|S1102,
+R3029,P900,P2028,parent,supported,S1101,Named as a sibling in James Sr.'s 2012 obituary index; born after the 1940 census.
+R3030,P2010,P2028,parent,supported,S1101,
+R3031,P2011,P2012,spouse,supported,S1103|S1104,Married Brooklyn 1957.
+R3032,P2012,P2013,parent,supported,S1103,Daughters named in his 2009 obituary index.
+R3033,P2011,P2013,parent,supported,S1103,Wife named in the same obituary; whether she is the mother of all three is not stated.
+R3034,P2012,P2015,parent,supported,S1103,Daughters named in his 2009 obituary index.
+R3035,P2011,P2015,parent,supported,S1103,Wife named in the same obituary; whether she is the mother of all three is not stated.
+R3036,P2012,P2016,parent,supported,S1103,Daughters named in his 2009 obituary index.
+R3037,P2011,P2016,parent,supported,S1103,Wife named in the same obituary; whether she is the mother of all three is not stated.
+R3038,P2013,P2014,spouse,supported,S1103,Son-in-law Joe Munifo.
+R3039,P2018,P2019,spouse,supported,S1101,
+R3040,P2018,P2020,parent,supported,S1101,
+R3041,P2019,P2020,parent,supported,S1101,
+R3042,P2018,P2021,parent,supported,S1101,
+R3043,P2019,P2021,parent,supported,S1101,
+R3044,P2018,P2022,parent,supported,S1101,
+R3045,P2019,P2022,parent,supported,S1101,
+R3046,P2018,P2023,parent,supported,S1101,
+R3047,P2019,P2023,parent,supported,S1101,
+R3048,P2026,P2029,spouse,lead,S1108|S1102,The 1958 Brooklyn groom Joseph Interlicchio fits Armando's son Joseph by age and place only (Q554).
+R3049,P2026,P2030,parent,lead,S1107|S1108,Child of 'Joseph Interlicchio and Barbara Ferrantino'; whether that Joseph is Armando's son is a lead (Q554).
+R3050,P2029,P2030,parent,supported,S1107,
+R3051,P2026,P2032,parent,lead,S1107|S1108,Child of 'Joseph Interlicchio and Barbara Ferrantino'; whether that Joseph is Armando's son is a lead (Q554).
+R3052,P2029,P2032,parent,supported,S1107,
+R3053,P2026,P2034,parent,lead,S1107|S1108,Child of 'Joseph Interlicchio and Barbara Ferrantino'; whether that Joseph is Armando's son is a lead (Q554).
+R3054,P2029,P2034,parent,supported,S1107,
+R3055,P2026,P2035,parent,lead,S1107|S1108,Child of 'Joseph Interlicchio and Barbara Ferrantino'; whether that Joseph is Armando's son is a lead (Q554).
+R3056,P2029,P2035,parent,supported,S1107,
+R3057,P2030,P2031,spouse,supported,S1107,
+R3058,P2032,P2033,spouse,supported,S1107|S1108,"Patricia A. Interlicchio married Victor Passarelli, Queens, 1981 (NYC marriage licence index QLS1-1QSD)."
+R3059,P014,P2040,parent,supported,S1111|S1109,NUMIDENT names Philip Campione and Frances Lamartina.
+R3060,P040,P2040,parent,supported,S1111|S1109,
+R3061,P707,P2041,parent,supported,S410|S414|S1114,
+R3062,P708,P2041,parent,supported,S410|S414|S1114,
+R3063,P707,P2052,parent,supported,S410|S414|S1114,
+R3064,P708,P2052,parent,supported,S410|S414|S1114,
+R3065,P707,P2054,parent,supported,S410|S414|S1114,
+R3066,P708,P2054,parent,supported,S410|S414|S1114,
+R3067,P707,P2056,parent,supported,S410|S414,
+R3068,P708,P2056,parent,supported,S410|S414,
+R3069,P707,P2057,parent,supported,S410|S414,
+R3070,P708,P2057,parent,supported,S410|S414,
+R3071,P2041,P2042,spouse,supported,S414,'Predeceased by his wife Elaine'.
+R3072,P2041,P2043,spouse,supported,S414|S410,Engaged in 2011 (S410); his wife in 2024 (S414). Recorded after Elaine.
+R3073,P2041,P2044,parent,supported,S414,"Named as his children in his obituary. Billie Jane and Mark carry the surname Gibaud, so they may be stepchildren (Q555). Their mother is not named."
+R3074,P2041,P2046,parent,supported,S414,"Named as his children in his obituary. Billie Jane and Mark carry the surname Gibaud, so they may be stepchildren (Q555). Their mother is not named."
+R3075,P2041,P2048,parent,supported,S414,"Named as his children in his obituary. Billie Jane and Mark carry the surname Gibaud, so they may be stepchildren (Q555). Their mother is not named."
+R3076,P2041,P2050,parent,supported,S414,"Named as his children in his obituary. Billie Jane and Mark carry the surname Gibaud, so they may be stepchildren (Q555). Their mother is not named."
+R3077,P2044,P2045,spouse,supported,S414,
+R3078,P2046,P2047,spouse,supported,S414,
+R3079,P2048,P2049,partner,supported,S414,'Billie Jane (Kevin Mattice) Gibaud'.
+R3080,P2050,P2051,spouse,supported,S414,
+R3081,P2052,P2053,spouse,supported,S410|S414,
+R3082,P2054,P2055,spouse,supported,S410|S414,
+R3083,P709,P2060,parent,supported,S411,
+R3084,P710,P2060,parent,supported,S411,
+R3085,P709,P2066,parent,supported,S411,
+R3086,P710,P2066,parent,supported,S411,
+R3087,P709,P2068,parent,supported,S411,
+R3088,P710,P2068,parent,supported,S411,
+R3089,P2060,P2061,spouse,supported,S411|S1117,'Jack (Beth)' in 2015; Beth is Philip's step-mother in 2018.
+R3090,P2060,P2063,parent,supported,S1117,
+R3091,P2062,P2063,parent,supported,S1117,
+R3092,P2063,P2064,sibling,supported,S1117,Sister Julianna named in his obituary; she is the Julie Allen among Frances's grandchildren (S411).
+R3093,P2060,P2064,parent,lead,S1117|S411,Sister of Jack's son Philip and a grandchild of Frances; not directly called Jack's daughter.
+R3094,P2064,P2065,spouse,supported,S1117|S411,
+R3095,P2066,P2067,spouse,supported,S411,
+R3096,P2068,P2069,spouse,supported,S411,
+R3097,P2068,P2070,parent,lead,S411,Grandchild of Frances with the Prince surname; the obituary does not say which child is the parent.
+R3098,P2069,P2070,parent,lead,S411,As above.
+R3099,P2068,P2071,parent,lead,S411,Grandchild of Frances with the Prince surname; the obituary does not say which child is the parent.
+R3100,P2069,P2071,parent,lead,S411,As above.
+R3101,P039,P2080,parent,supported,S1118|S1119,Sons of Andrew and Vincenza in 1940 and 1950.
+R3102,P038,P2080,parent,supported,S1118|S1119,"The wife is Vincenza ('Vincluziora', 'Vincezina' in the indexes), matching Jenny's baptismal name."
+R3103,P039,P2081,parent,supported,S1118|S1119,Sons of Andrew and Vincenza in 1940 and 1950.
+R3104,P038,P2081,parent,supported,S1118|S1119,"The wife is Vincenza ('Vincluziora', 'Vincezina' in the indexes), matching Jenny's baptismal name."
+R3105,P256,P2090,spouse,supported,S1122,
+R3106,P256,P2091,parent,supported,S1122,1950 household.
+R3107,P2090,P2091,parent,supported,S1122,"1950 household; children of the head, mother not stated separately."
+R3108,P256,P2092,parent,supported,S1122,1950 household.
+R3109,P2090,P2092,parent,supported,S1122,"1950 household; children of the head, mother not stated separately."
+R3110,P256,P2093,parent,supported,S1122,1950 household.
+R3111,P2090,P2093,parent,supported,S1122,"1950 household; children of the head, mother not stated separately."
+R3112,P256,P2094,parent,supported,S1122,1950 household.
+R3113,P2090,P2094,parent,supported,S1122,"1950 household; children of the head, mother not stated separately."
+R3114,P256,P2095,parent,supported,S1122,1950 household.
+R3115,P2090,P2095,parent,supported,S1122,"1950 household; children of the head, mother not stated separately."
+R3116,P248,P2096,parent,supported,S1121|S1124,
+R3117,P249,P2096,parent,supported,S1121|S1124,

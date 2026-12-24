@@ -89,3 +89,10 @@ Grandmother Catherine was born Gunther, daughter of Carl H. Gunther and Eileen C
 - **Gillespie and VanOsdol of Indiana and Illinois:** George Robertson Gillespie (Rising Sun, Indiana, 1860 to Casey, 1938) was a son of George Gillespie and Mary Ann Boyle, per his death certificate; Margaret VanOsdol was a daughter of Boston W. VanOsdol and Rachel Jenkins.
 - **Bidle and Ingram:** Henry Bidle (1857 to 1893) and Sarah E. Ingram married at Hutton in 1883; Sarah's father was Arthur Ingram, born in Kentucky about 1814.
 - **Kevil:** Kentucky birth registers confirm several of Bassett's Kevil children.
+
+## Update, 24 December 2026: cousins on the Italian-American side
+
+- **Connie Interlicchio D'Alimonte** (Carmela, Brooklyn 1925 to Port Charlotte 2021) and her four children (S1100).
+- **Armando Interlicchio's branch** in Brooklyn: his wife Maria Barretta, eight children, and their families from the 1940 census and later obituaries (S1101-S1103).
+- **The Rochester Campiones** are now proven children of Philip (Filippo) Campione and Frances Lamartina (S1109-S1111), with three generations of descendants of Thomas J. Campione Sr. and Frances Russolesi.
+- **Scibona and Gillespie families:** Jenny Campione Scibona's sons; a new Gillespie sister, Corrine; and Donald Gillespie's five children (S1118-S1124).

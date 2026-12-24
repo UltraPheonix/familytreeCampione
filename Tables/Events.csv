@@ -184,7 +184,7 @@ E561,P113,Birth,14 July 1761,1761,"Sutton, Massachusetts",supported,S318,
 E562,P104,Baptism,27 September 1762,1762,"Sutton, Massachusetts",supported,S318,"'Ithamer, s. Dudley'."
 E563,P105,Baptism,April 1764,1764,"Sutton, Massachusetts",supported,S318,"'Barak, s. Dudley'."
 E121,P202,Birth,about 1875,1875,Italy,supported,S082,Age 75 in the 1950 census.
-E122,P024|P025|P195|P196|P202,Census,6 April 1950,1950,"Brooklyn, Kings County, New York",supported,S082,"Alfred was working as an elevator operator in an office building, 45 hours a week."
+E122,P024|P025|P196|P202,Census,6 April 1950,1950,"Brooklyn, Kings County, New York",supported,S082,"Alfred was working as an elevator operator in an office building, 45 hours a week."
 E123,P011,Birth,23 February 1855,1855,"Valguarnera Caropepe area (indexed as Enna), Sicily",supported,S083,Baptised the same day. Fits her age of 18 at marriage in January 1873 (S021).
 E124,P203,Birth,31 January 1860,1860,"Valguarnera Caropepe area (indexed as Enna), Sicily",supported,S086,
 E125,P204,Birth,18 December 1864,1864,"Valguarnera Caropepe area (indexed as Enna), Sicily",supported,S087,
@@ -481,3 +481,42 @@ E1692,P310,Birth,22 August 1857,1857,"Caldwell County, Kentucky",supported,S1041
 E1693,P310,Marriage,28 February 1878,1878,"Massac County, Illinois",supported,S1042,Salena E. Kivil to Charles E. McLin.
 E1694,P305,Birth,1 July 1859,1859,"Caldwell County, Kentucky",supported,S1041,"Registered as Dodolphus C. Kevil, parents James E. Kevil and Nancy Bell (Bassett: Adolphus B.)."
 E1695,P055|P300|P305|P303,Census,1880,1880,"Princeton, Caldwell County, Kentucky",supported,S1047,"James E., born about 1823, and Nancy B. Kevil with Adolphus, Manson and James E. (index line)."
+E1800,P194,Birth,16 July 1925,1925,"Brooklyn, New York",supported,S1100,
+E1801,P194,Move,1988,1988,"From New Milford, Connecticut, to North Port, Florida",supported,S1100,"Frank's obituary says Port Charlotte, 1988 (S408)."
+E1802,P194,Death,9 January 2021,2021,"Tidewell Hospice, Port Charlotte, Florida",supported,S1100,
+E1803,P194,Burial,after 19 January 2021,2021,"Restlawn Memorial Gardens, Port Charlotte, Florida",supported,S1100,"Memorial Mass at San Antonio Catholic Church, 19 Jan 2021; interment followed."
+E1804,P900|P2010,Residence,1940,1940,"Brooklyn, Kings County, New York",supported,S1102,
+E1805,P2018,Birth,17 May 1929,1929,"Brooklyn, New York",supported,S1101,
+E1806,P2018,Death,24 January 2012,2012,,supported,S1101,"Obituary published at Schenectady, N.Y., 29 Jan 2012."
+E1807,P2012,Death,17 August 2009,2009,"Forest City, Pennsylvania (residence)",supported,S1103,Inspector by occupation.
+E1808,P2030,Birth,1 September 1959,1959,"Brooklyn, New York",supported,S1107,
+E1809,P2030,Death,2 July 1985,1985,"New Barbadoes Township (Hackensack), Bergen County, New Jersey",supported,S1107,NUMIDENT gives June 1985.
+E1810,P014|P040,Residence,1930,1930,"Rochester, New York",supported,S1109,"With children Jennie, Tommy, Frances and Joe."
+E1811,P014|P040,Residence,13 April 1950,1950,"Rochester, New York",supported,S1112,With son Joseph.
+E1812,P2040,Birth,18 November 1920,1920,"Rochester, New York",supported,S1111,
+E1813,P2040,Occupation,1940,1940,"62 Aurora Street, Rochester, New York",supported,S402,Tailoress.
+E1814,P2040,Death,10 August 1994,1994,,supported,S1111,
+E1815,P711,Birth,12 June 1927,1927,"Rochester, New York",supported,S1110|S1113,
+E1816,P711,Death,11 July 1994,1994,,supported,S1110|S1113,"Earlier note said only ""before July 2020""."
+E1817,P711,Burial,1994,1994,"Holy Sepulchre Cemetery, Rochester, New York",supported,S1113,
+E1818,P707,Birth,13 February 1922,1922,New York,supported,S1115|S1114,
+E1819,P707,Military enlistment,31 October 1942,1942,"Rochester, New York",supported,S1116,"US Army, WWII."
+E1820,P707|P708,Residence,13 April 1950,1950,"Rochester, New York",supported,S1114,"With sons Thomas Jr., Philip and Angelo R."
+E1821,P707,Death,1 April 2003,2003,"Rochester, New York",supported,S1115,
+E1822,P707,Burial,2003,2003,"Holy Sepulchre Cemetery, Rochester, New York",supported,S1115,
+E1823,P2041,Birth,22 January 1945,1945,,supported,S414,
+E1824,P2041,Death,1 January 2024,2024,,supported,S414,"Aged 78; celebration of life 13 Jan 2024, New Comer, 6 Empire Blvd, Rochester."
+E1825,P2060,Death,between February 2015 and 28 December 2018,2018,,supported,S411|S1117,
+E1826,P2063,Birth,about 1974,1974,,supported,S1117,Aged 44 at death.
+E1827,P2063,Death,28 December 2018,2018,"Rochester, New York",supported,S1117,
+E1828,P039,Birth,13 June 1893,1893,Italy,supported,S1120,
+E1829,P039|P038,Residence,1940,1940,"Ward 18, Rochester, New York",supported,S1118,With sons Mario and Joseph.
+E1830,P039|P038,Residence,7 April 1950,1950,"Rochester, New York",supported,S1119,
+E1831,P039,Death,8 March 1976,1976,"Rochester, New York",supported,S1120,
+E1832,P039,Burial,1976,1976,"Holy Sepulchre Cemetery, Rochester, New York",supported,S1120,
+E1833,P248|P249|P257|P258|P255,Residence,1940,1940,"Scottsville, Wheatland Town, Monroe County, New York",supported,S1121,With Corrine (P2096).
+E1834,P248|P249,Residence,17 April 1950,1950,"Scottsville, Monroe County, New York",supported,S1124,With Corrine.
+E1835,P256,Residence,12 April 1950,1950,"Scottsville, Monroe County, New York",supported,S1122,With his wife Mary and five children.
+E1836,P255,Birth,24 January 1928,1928,"Ecorse, Michigan",supported,S1123,
+E1837,P255,Death,11 March 2006,2006,,supported,S1123,
+E1838,P257,Military enlistment,3 September 1942,1942,"Rochester, New York",supported,S1125,"US Army, WWII."
