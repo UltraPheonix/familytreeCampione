@@ -58,7 +58,7 @@ R056,P024,P025,spouse,supported,S033,
 R057,P041,P003,parent,family,S001,
 R058,P042,P003,parent,family,S001,
 R059,P041,P042,spouse,family,S001,
-R060,P043,P041,parent,supported,S001|S035|S036,"Medium confidence. Joseph thinks his grandfather's father had the same name. The name, the III after a Jr., the city and the profession fit. No record naming the father has been opened."
+R060,P043,P041,parent,family,S001|S035|S036,"Family account: Joseph thinks his grandfather's father had the same name. The name, the III after a Jr., the city and the profession fit (S035, S036). No record naming the father has been opened, so this rests on the family account (restart 24 Dec 2026: changed from supported)."
 R061,P044,P041,parent,lead,S046,
 R062,P043,P044,spouse,lead,S046,
 R063,P045,P043,parent,supported,S038|S040,
