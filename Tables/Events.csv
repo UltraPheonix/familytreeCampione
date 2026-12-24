@@ -615,3 +615,8 @@ E3308,P256,Burial,1966,1966,"Scottsville, Monroe, New York, United States",suppo
 E3309,P3504,Birth,23 June 1926,1926,,lead,S1607,
 E3310,P3504,Death,8 March 2009,2009,"Manatee County, Florida, United States",lead,S1607,"SSDI; buried Mansion Memorial Park, Ellenton."
 E3311,P3500|P3501|P3502,Residence,1880,1880,"Great Neck, North Hempstead, Queens (now Nassau), New York, United States",lead,S1600,1880 census.
+E3900,P1819,Birth,29 January 1865,1865,"Seymour, New Haven County, Connecticut",supported,S1801|S1803,Date from the grave index; place from the shared tree.
+E3901,P1819,Death,19 August 1950,1950,"Bridgeport, Connecticut",supported,S1801|S1803,Date from the grave index; place from the shared tree.
+E3902,P1819,Burial,22 August 1950,1950,"Saint Joseph Cemetery (New), Waterbury, Connecticut",supported,S1801,
+E3903,P1818,Death,29 March 1911,1911,"Waterbury, Connecticut",lead,S1802|S1803,"Identification with Michael N. Burke of the 1900 census is probable, not proven."
+E3904,P4100|P4101,Census,1880,1880,"Seymour, New Haven County, Connecticut",lead,S1800,"John, 45, laborer; Ellen, 60; daughters Julia, Bridget, Anna, Mary."
