@@ -771,11 +771,11 @@ R2737,P1818,P1821,parent,supported,S1016,
 R2738,P1819,P1821,parent,supported,S1016,
 R2739,P1822,P224,parent,supported,S1021|S1018|S1022|S1901|S1903,"The 1900 Bridgeport household of Thomas and Abbie Fitzpatrick has a son William born Mar 1892 (S1901), matching William Joseph Fitzpatrick, born 21 Mar 1892 at Bridgeport (S1903); brother John at his 1919 wedding and sister Abbie M. in his 1968 notice. His death certificate would make it certain."
 R2740,P1823,P224,parent,supported,S1021|S1901|S1903,"The 1900 Bridgeport household of Thomas and Abbie Fitzpatrick has a son William born Mar 1892 (S1901), matching William Joseph Fitzpatrick, born 21 Mar 1892 at Bridgeport (S1903); brother John at his 1919 wedding and sister Abbie M. in his 1968 notice. His death certificate would make it certain."
-R2741,P1822,P1823,spouse,lead,S1021,Husband and wife in 1910 (index).
-R2742,P1822,P1824,parent,lead,S1021,Child in the 1910 household (index).
-R2743,P1823,P1824,parent,lead,S1021,Child in the 1910 household (index).
-R2744,P1822,P1825,parent,lead,S1021,Child in the 1910 household (index).
-R2745,P1823,P1825,parent,lead,S1021,Child in the 1910 household (index).
+R2741,P1822,P1823,spouse,supported,S1021,Husband and wife in 1910 (index).
+R2742,P1822,P1824,parent,supported,S1021,Child in the 1910 household (index).
+R2743,P1823,P1824,parent,supported,S1021,Child in the 1910 household (index).
+R2744,P1822,P1825,parent,supported,S1021,Child in the 1910 household (index).
+R2745,P1823,P1825,parent,supported,S1021,Child in the 1910 household (index).
 R2746,P1822,P1826,parent,lead,S1021,Child in the 1910 household (index).
 R2747,P1823,P1826,parent,lead,S1021,Child in the 1910 household (index).
 R2748,P224,P1827,spouse,lead,S1022,"Second marriage, after 1952; read the 1968 notice image."
@@ -1173,12 +1173,12 @@ R6500,P4100,P4101,spouse,lead,S1800|S1803,
 R6501,P4100,P1819,parent,lead,S1800|S1803,
 R6502,P4100,P4102,parent,lead,S1803,
 R6503,P4100,P4103,parent,lead,S1800|S1803,
-R6504,P4100,P4104,parent,lead,S1800|S1803,
+R6504,P4100,P4104,parent,supported,S1800|S1803|S3463,
 R6505,P4100,P4105,parent,lead,S1800|S1803,
 R6506,P4101,P1819,parent,lead,S1800|S1803,
 R6507,P4101,P4102,parent,lead,S1803,
 R6508,P4101,P4103,parent,lead,S1800|S1803,
-R6509,P4101,P4104,parent,lead,S1800|S1803,
+R6509,P4101,P4104,parent,supported,S1800|S1803|S3463,
 R6510,P4101,P4105,parent,lead,S1800|S1803,
 R6513,P1818,P4108,parent,lead,S1803,
 R6516,P1819,P4108,parent,lead,S1803,
@@ -1188,7 +1188,7 @@ R5002,P3200,P3201,spouse,supported,S1513|S1501,Michelina Carlucci is 'his wife' 
 R5004,P3200,P202,spouse,supported,S1500|S502|S1502|S2700|S2701,"Frank's wife 'Rosaline', 45, immigrated 1915, in 1920 (S1500) fits Rosalia Pecoraro (39, widowed, landed February 1915, going to a cousin Francesco Mi[...] in Pennsylvania, S502); the tree also makes Rosalia his second wife (S1502). No marriage record seen. If right, Alfred and Rose were step-brother and step-sister before they married. Frank Mineo's 1924 will names ""my wife Rosalia Mineo""; Alfred's Dec 1919 licence calls his mother Rosie Interlicchia (born Pecoraro), so the Mineo marriage came after 30 Dec 1919."
 R5005,P3200,P3203,parent,supported,S1501|S2105|S2701,"Carl's 1916 marriage names his father Frank Mineo (S1501); same county as Rose's father, but not proved the same man."
 R5006,P3201,P3203,parent,supported,S1501|S2105,"'Magalina Kalucki Mineo, deceased' (S1501)."
-R5007,P3203,P3204,spouse,lead,S1501,"Married 12 Feb 1916, Cambria County (S1501)."
+R5007,P3203,P3204,spouse,supported,S1501,"Married 12 Feb 1916, Cambria County (S1501)."
 R5008,P3200,P3205,parent,supported,S1502|S2105|S2701,Tree only.
 R5009,P3201,P3205,parent,supported,S1502|S2105,Tree only.
 R5010,P3200,P3206,parent,supported,S1502|S2105|S2400|S2701,Tree only.
@@ -1244,8 +1244,8 @@ R7121,P4510,P4516,parent,supported,S2006,Named as her daughter in her 1992 obitu
 R7122,P3207,P4514,parent,supported,S2007|S2100,Find a Grave links Frank Charles Mineo to Charles Mineo; Charles's identity with P3207 is unproved.
 R7123,P3207,P4515,parent,supported,S2007|S2100|S2103,As R7122.
 R7124,P3207,P4516,parent,supported,S2007|S2100,As R7122.
-R6600,P1822,P4200,parent,lead,S1901,Child in the 1900 household (index); parents are leads.
-R6601,P1823,P4200,parent,lead,S1901,As above.
+R6600,P1822,P4200,parent,supported,S1901,Child in the 1900 household (index); parents are leads.
+R6601,P1823,P4200,parent,supported,S1901,As above.
 R6602,P268,P4201,spouse,lead,S1905|S1906,Death index spouse 'Shirl'; same burial town. Not proved.
 R6603,P1816,P4202,spouse,lead,S1912|S1913,Mary A. was Thomas J. Caldwell's wife in 1920; her 1984 death index names spouse Thomas. P1816 = Thomas Joseph is itself a lead (Q917).
 R6604,P1821,P4203,spouse,lead,S1915,"Groom J. Francis Burke, son of Michael Burke and Julia Nagle; identity with P1821 not proved (Q920)."
@@ -1405,39 +1405,39 @@ R12602,P3200,P8001,parent,lead,S3200,
 R12603,P3201,P8001,parent,lead,S3200,
 R12604,P3200,P8002,parent,lead,S3200,
 R12605,P3201,P8002,parent,lead,S3200,
-R12606,P3205,P8003,spouse,lead,S3201,Married 1912 at Barnesboro per the tree (S3201).
-R12607,P3205,P8004,parent,lead,S3201,
-R12608,P8003,P8004,parent,lead,S3201,
-R12609,P3205,P8005,parent,lead,S3201,
-R12610,P8003,P8005,parent,lead,S3201,
-R12611,P3205,P8006,parent,lead,S3201,
-R12612,P8003,P8006,parent,lead,S3201,
-R12613,P3205,P8007,parent,lead,S3201,
-R12614,P8003,P8007,parent,lead,S3201,
-R12615,P3205,P8008,parent,lead,S3201,
-R12616,P8003,P8008,parent,lead,S3201,
-R12617,P3205,P8009,parent,lead,S3201,
-R12618,P8003,P8009,parent,lead,S3201,
-R12619,P3205,P8010,parent,lead,S3201,
-R12620,P8003,P8010,parent,lead,S3201,
-R12621,P3205,P8011,parent,lead,S3201,
-R12622,P8003,P8011,parent,lead,S3201,
-R12623,P3205,P8012,parent,lead,S3201,
-R12624,P8003,P8012,parent,lead,S3201,
-R12625,P3205,P8013,parent,lead,S3201,
-R12626,P8003,P8013,parent,lead,S3201,
-R12627,P3205,P8014,parent,lead,S3201,
-R12628,P8003,P8014,parent,lead,S3201,
-R12629,P3205,P8015,parent,lead,S3201,
+R12606,P3205,P8003,spouse,supported,S3201,Married 1912 at Barnesboro per the tree (S3201).
+R12607,P3205,P8004,parent,supported,S3201,
+R12608,P8003,P8004,parent,supported,S3201,
+R12609,P3205,P8005,parent,supported,S3201,
+R12610,P8003,P8005,parent,supported,S3201,
+R12611,P3205,P8006,parent,supported,S3201,
+R12612,P8003,P8006,parent,supported,S3201,
+R12613,P3205,P8007,parent,supported,S3201,
+R12614,P8003,P8007,parent,supported,S3201,
+R12615,P3205,P8008,parent,supported,S3201,
+R12616,P8003,P8008,parent,supported,S3201,
+R12617,P3205,P8009,parent,supported,S3201,
+R12618,P8003,P8009,parent,supported,S3201,
+R12619,P3205,P8010,parent,supported,S3201,
+R12620,P8003,P8010,parent,supported,S3201,
+R12621,P3205,P8011,parent,supported,S3201,
+R12622,P8003,P8011,parent,supported,S3201,
+R12623,P3205,P8012,parent,supported,S3201,
+R12624,P8003,P8012,parent,supported,S3201,
+R12625,P3205,P8013,parent,supported,S3201,
+R12626,P8003,P8013,parent,supported,S3201,
+R12627,P3205,P8014,parent,supported,S3201,
+R12628,P8003,P8014,parent,supported,S3201,
+R12629,P3205,P8015,parent,supported,S3201,
 R12630,P8003,P8015,parent,lead,S3201,
-R12631,P3203,P8016,parent,lead,S3202,
-R12632,P3204,P8016,parent,lead,S3202,
-R12633,P3203,P8017,parent,lead,S3202,
-R12634,P3204,P8017,parent,lead,S3202,
-R12635,P3203,P8018,parent,lead,S3202,
-R12636,P3204,P8018,parent,lead,S3202,
-R12637,P3203,P8019,parent,lead,S3202,
-R12638,P3204,P8019,parent,lead,S3202,
+R12631,P3203,P8016,parent,supported,S3202,
+R12632,P3204,P8016,parent,supported,S3202,
+R12633,P3203,P8017,parent,supported,S3202,
+R12634,P3204,P8017,parent,supported,S3202,
+R12635,P3203,P8018,parent,supported,S3202,
+R12636,P3204,P8018,parent,supported,S3202,
+R12637,P3203,P8019,parent,supported,S3202,
+R12638,P3204,P8019,parent,supported,S3202,
 R12639,P3206,P8020,parent,lead,S3203,
 R12640,P4511,P8020,parent,lead,S3203,
 R12641,P3206,P8021,parent,lead,S3203,
@@ -1448,24 +1448,24 @@ R12645,P3206,P8023,parent,lead,S3203,
 R12646,P4511,P8023,parent,lead,S3203,
 R12647,P3206,P8024,parent,lead,S3203,
 R12648,P4511,P8024,parent,lead,S3203,
-R12649,P3206,P8025,parent,lead,S3203,
-R12650,P4511,P8025,parent,lead,S3203,
-R12651,P3206,P8026,parent,lead,S3203,
-R12652,P4511,P8026,parent,lead,S3203,
-R12653,P3206,P8027,parent,lead,S3203,
-R12654,P4511,P8027,parent,lead,S3203,
-R12655,P3206,P8028,parent,lead,S3203,
-R12656,P4511,P8028,parent,lead,S3203,
-R12657,P3206,P8029,parent,lead,S3203,
-R12658,P4511,P8029,parent,lead,S3203,
+R12649,P3206,P8025,parent,supported,S3203,
+R12650,P4511,P8025,parent,supported,S3203,
+R12651,P3206,P8026,parent,supported,S3203,
+R12652,P4511,P8026,parent,supported,S3203,
+R12653,P3206,P8027,parent,supported,S3203,
+R12654,P4511,P8027,parent,supported,S3203,
+R12655,P3206,P8028,parent,supported,S3203,
+R12656,P4511,P8028,parent,supported,S3203,
+R12657,P3206,P8029,parent,supported,S3203,
+R12658,P4511,P8029,parent,supported,S3203,
 R12659,P8030,P3225,parent,lead,S3208,
 R12660,P8031,P3225,parent,lead,S3208,
 R12661,P8030,P8031,spouse,lead,S3208,Implied by the tree's parent pair.
 R12662,P8032,P3226,parent,lead,S3209,
 R12663,P8033,P3226,parent,lead,S3209,
 R12664,P8032,P8033,spouse,lead,S3209,Implied by the tree's parent pair.
-R12665,P3225,P8034,parent,lead,S3204|S2004,
-R12666,P3226,P8034,parent,lead,S3204|S2004,
+R12665,P3225,P8034,parent,supported,S3204|S2004,
+R12666,P3226,P8034,parent,supported,S3204|S2004,
 R12667,P3225,P8035,parent,lead,S3204|S2004,
 R12668,P3226,P8035,parent,lead,S3204|S2004,
 R12669,P3225,P8036,parent,lead,S3204|S2004,
@@ -1486,29 +1486,29 @@ R12683,P3225,P8043,parent,lead,S3204|S2004,
 R12684,P3226,P8043,parent,lead,S3204|S2004,
 R12685,P3225,P8044,parent,lead,S3204|S2004,
 R12686,P3226,P8044,parent,lead,S3204|S2004,
-R12687,P8045,P8034,spouse,lead,S3205,Married 28 Jul 1908 at Barnesboro per the tree.
-R12688,P8045,P8046,parent,lead,S3205,
-R12689,P8034,P8046,parent,lead,S3205,
-R12690,P8045,P8047,parent,lead,S3205,
-R12691,P8034,P8047,parent,lead,S3205,
-R12692,P8045,P8048,parent,lead,S3205,
-R12693,P8034,P8048,parent,lead,S3205,
+R12687,P8045,P8034,spouse,supported,S3205,Married 28 Jul 1908 at Barnesboro per the tree.
+R12688,P8045,P8046,parent,supported,S3205,
+R12689,P8034,P8046,parent,supported,S3205,
+R12690,P8045,P8047,parent,supported,S3205,
+R12691,P8034,P8047,parent,supported,S3205,
+R12692,P8045,P8048,parent,supported,S3205,
+R12693,P8034,P8048,parent,supported,S3205,
 R12694,P8045,P8049,parent,lead,S3205,
 R12695,P8034,P8049,parent,lead,S3205,
-R12696,P8045,P8050,parent,lead,S3205,
-R12697,P8034,P8050,parent,lead,S3205,
-R12698,P8045,P8051,parent,lead,S3205,
-R12699,P8034,P8051,parent,lead,S3205,
-R12700,P8045,P8052,parent,lead,S3205,
-R12701,P8034,P8052,parent,lead,S3205,
-R12702,P8045,P8053,parent,lead,S3205,
-R12703,P8034,P8053,parent,lead,S3205,
-R12704,P8045,P8054,parent,lead,S3205,
-R12705,P8034,P8054,parent,lead,S3205,
-R12706,P8045,P8055,parent,lead,S3205,
-R12707,P8034,P8055,parent,lead,S3205,
-R12708,P8045,P8056,parent,lead,S3205,
-R12709,P8034,P8056,parent,lead,S3205,
+R12696,P8045,P8050,parent,supported,S3205,
+R12697,P8034,P8050,parent,supported,S3205,
+R12698,P8045,P8051,parent,supported,S3205,
+R12699,P8034,P8051,parent,supported,S3205,
+R12700,P8045,P8052,parent,supported,S3205,
+R12701,P8034,P8052,parent,supported,S3205,
+R12702,P8045,P8053,parent,supported,S3205,
+R12703,P8034,P8053,parent,supported,S3205,
+R12704,P8045,P8054,parent,supported,S3205,
+R12705,P8034,P8054,parent,supported,S3205,
+R12706,P8045,P8055,parent,supported,S3205,
+R12707,P8034,P8055,parent,supported,S3205,
+R12708,P8045,P8056,parent,supported,S3205,
+R12709,P8034,P8056,parent,supported,S3205,
 R12710,P8057,P265,spouse,lead,S3206,"Married 15 Jan 1913 at Decatur, Ill., per the tree."
 R12711,P8058,P266,spouse,lead,S3207,"Married 16 Apr 1924 at Kingman, Ariz., per the tree."
 R12712,P8058,P8059,parent,lead,S3207,
@@ -2205,3 +2205,16 @@ R15022,P9601,P9615,parent,supported,S3659,
 R15023,P9603,P9615,parent,lead,S3659,"Mother indexed 'Amy A.' in 1900, married about 1881; probably the Ardell Ashby whom Richard married in 1884 (S3652)."
 R15024,P9601,P9616,parent,supported,S3659,
 R15025,P9603,P9616,parent,lead,S3659,"Mother indexed 'Amy A.' in 1900, married about 1881; probably the Ardell Ashby whom Richard married in 1884 (S3652)."
+R14000,P9001,P8003,parent,supported,S3453,Clara's 1933 death record names her father Peter Marook (S3453).
+R14001,P9002,P8003,parent,supported,S3453,Clara's 1933 death record names her mother Josephine Brawetta (S3453).
+R14002,P3205,P9000,spouse,supported,S3452,Rose is Joseph's wife in the 1950 census (S3452). P3205 is identified with this Joseph by the household (children of Clara Maruca).
+R14003,P3206,P9003,parent,supported,S3456,Death record names father Paul (S3456).
+R14004,P4511,P9003,parent,supported,S3456,Death record names mother Minnie Berett (S3456).
+R14005,P9004,P1829,parent,lead,S3461,"Kate, 17, born Canada, is Catharine's daughter in 1880 (S3461); identity of that Kate with P1829 unproved."
+R14006,P9004,P9005,parent,lead,S3461,Son in the 1880 household (S3461). Lead because P9004's link to this tree is a lead.
+R14007,P9004,P9006,parent,lead,S3461,As R14006.
+R14008,P9004,P9007,parent,lead,S3461,As R14006.
+R14009,P1822,P9008,parent,supported,S3462,Birth record names father Thos. Fitzpatrick (S3462).
+R14010,P1823,P9008,parent,supported,S3462,Birth record names mother Abbie Sergerson (S3462).
+R14011,P9009,P8045,parent,supported,S3466,Named as father in the 1908 marriage (S3466).
+R14012,P9010,P8045,parent,supported,S3466,Named as mother in the 1908 marriage (S3466).

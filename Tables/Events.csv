@@ -1388,3 +1388,30 @@ E9316,P9613,Birth,about 1889,1889,Illinois,supported,S3659,
 E9317,P9614,Birth,about 1891,1891,Illinois,supported,S3659,
 E9318,P9615,Birth,about 1893,1893,Illinois,supported,S3659,
 E9319,P9616,Birth,about 1896,1896,Illinois,supported,S3659,
+E8700,P8003,death,21 Sep 1933,1933,"Brooklyn, Kings, New York",supported,S3453,Born about 1897 in the U.S.; buried 25 Sep 1933 (S3453).
+E8701,P9003,death,7 Jul 1933,1933,"Brooklyn, Kings, New York",supported,S3456,Buried 10 Jul 1933 (S3456).
+E8702,P8014,birth,20 Mar 1931,1931,"Brooklyn, Kings, New York",supported,S3454,NUMIDENT (S3454).
+E8703,P8014,death,4 Oct 2001,2001,"Palm Beach County, Florida",supported,S3454,SSDI and NUMIDENT (S3454).
+E8704,P3205|P8003|P8004|P8005|P8006|P8007,residence,1920,1920,"Spangler, Cambria, Pennsylvania",supported,S3450,1920 census (S3450).
+E8705,P3205|P8003|P8004|P8005|P8006|P8007|P8008|P8009|P8010|P8011|P8012|P8013,residence,1930,1930,"Steubenville, Jefferson, Ohio",supported,S3451,1930 census (S3451).
+E8706,P3205|P9000|P8005|P8009|P8012|P8014|P8015,residence,6 Apr 1950,1950,"913 [street not read], Brooklyn, Kings, New York",supported,S3452,1950 census (S3452).
+E8707,P3206|P4511|P8027|P8028|P8029,residence,10 Apr 1950,1950,"872 [street not read], Brooklyn, Kings, New York",supported,S3455,1950 census (S3455).
+E8708,P8028,death,27 Jul 1988,1988,"Durham, Durham, North Carolina",supported,S3457,Born 1931 (S3457).
+E8709,P8026,birth,18 Oct 1927,1927,"Brooklyn, Kings, New York",supported,S3458,NUMIDENT (S3458).
+E8710,P8026,death,1 Jun 2003,2003,,supported,S3458,NUMIDENT (S3458); the tree's 2006 conflicts.
+E8711,P8025,birth,26 Dec 1926,1926,"Barnesboro, Cambria, Pennsylvania",supported,S3459,NUMIDENT (S3459).
+E8712,P8025,death,Aug 1982,1982,,supported,S3459,NUMIDENT (S3459).
+E8713,P3203,death,Aug 1975,1975,"Suffolk County, New York",supported,S3460,"SSDI: born 6 Mar 1892 (S3460), matching his WWI draft card's birth date and Villarosa birthplace."
+E8714,P3203|P3204|P8016|P8017,residence,1920,1920,"Kings County, New York",supported,S3460,1920 census (S3460).
+E8715,P9008,birth,13 May 1883,1883,"Bridgeport, Fairfield, Connecticut",supported,S3462,Connecticut birth index (S3462).
+E8716,P1802,death,1903 or 17 Mar 1905,1903,"Bridgeport, Fairfield, Connecticut",lead,S3464,"Find a Grave index gives 1903, the Connecticut deaths index 17 Mar 1905, both for Carl L. Gunther born 1834; buried Park Cemetery, Bridgeport (S3464). Lead: identity by name, birth year and town only, and the dates conflict."
+E8717,P1802,naturalization,16 Oct 1876,1876,"Bridgeport, Fairfield, Connecticut",lead,S3464,"Carl Gunther, naturalized at Bridgeport (index summary, S3464); not opened, so not checked against his 1866 arrival."
+E8718,P1803,death,1940,1940,"Bridgeport, Fairfield, Connecticut",lead,S3465,"Find a Grave index: Mary M. Gunther, 1855-1940, Park Cemetery, Bridgeport (S3465); alive in the 1940 census. Lead until a death record is read."
+E8719,P1803|P1809,residence,1910,1910,"Bridgeport, Fairfield, Connecticut",supported,S3465,"Mary Gunther, widowed (no husband listed), with her daughter Louise Peate (S3465)."
+E8720,P1803,residence,1940,1940,"Bridgeport, Fairfield, Connecticut",supported,S3465,"1940 census, born about 1855 New Jersey (S3465)."
+E8721,P4104,death,11 Apr 1885,1885,"Seymour, New Haven, Connecticut",supported,S3463,Aged 17; parents John and Ellen Nagle (S3463).
+E8722,P9004|P9005|P9006|P9007,residence,1880,1880,"Bridgeport, Fairfield, Connecticut",lead,S3461,1880 census (S3461). Lead because the household's link to P1829 is unproved.
+E8723,P8045|P8034,marriage,28 Jul 1908,1908,"Cambria County, Pennsylvania",supported,S3466,"Groom 29, bride 16 (S3466)."
+E8724,P8045|P8034|P8046|P8047|P8048|P8050|P8051,residence,1920,1920,"Cambria County, Pennsylvania",supported,S3467,1920 census (S3467).
+E8725,P8045|P8034|P8046|P8047|P8048|P8050|P8051|P8052|P8053|P8054|P8055,residence,1930,1930,"Susquehanna Township, Cambria, Pennsylvania",supported,S3467,1930 census (S3467).
+E8726,P8045|P8034|P8052|P8055|P8056,residence,25 Apr 1950,1950,"Susquehanna Township, Cambria, Pennsylvania",supported,S3467,1950 census (S3467).

@@ -225,3 +225,20 @@ This is Kevin Norris's mother's side (Rosemary Sims's ancestry), from FamilySear
 - **Bryan and Burch:** Joseph Aloysius Bryan's parents were John Milton Bryan and Mary Ellen Wimsett. Christina Burch's parents were John Raymond Burch and Catherine Greenwell. Mary Catherine Bryan had 10 siblings. One of them, Joseph Raymond Bryan, married Hugh Spalding's sister in 1924, so the families are joined twice.
 - **Open:** whether Anna M. Sims and Mary Euthalia Simms are one person (Q1404); Joseph A. vs Arthur Spalding (Q1405).
 - Richard A. Bidle's 1900 household at Hutton Township adds six first cousins of Hazel Bidle, born 1885-1896. The same census says George Bidle was born in Germany and Christiana in Ohio.
+
+## Update: records confirm the Mineo, DeFazio and Connecticut leads (helper AG, 24 Dec 2026)
+- **About 47 people** moved from lead to proved, using censuses (1920-1950), death records and NUMIDENTs that name parents:
+  - Joseph Mineo and Clara Maruca, with their twelve children.
+  - Paul and Minnie Mineo's children.
+  - Carl Mineo and Sandy (Susie) Cintini, with their children.
+  - Peter DeFazio and Rose Barretta, with ten children.
+  - John J., Mary A. and Thomas Fitzpatrick.
+  - John and Ellen Nagle of Seymour. Hannah Nagle's 1885 death record names them; Julia Burke's own link to them is still a lead.
+- **New people:**
+  - Clara Maruca's parents, Peter Maruca and Josephine Brawetta.
+  - Peter DeFazio's parents, Luigi and Francesca DiFazio. His 1908 marriage also names Rose's father as Gennaro Barretta, which supports Gennaro Barletta = James Barrett.
+  - Eddie Fitzpatrick (born 1883, Bridgeport).
+  - A probable Doherty family of Bridgeport, born in Canada (leads).
+- **Gunther:** Carl Gunther was naturalized at Bridgeport in 1876 and died in 1903 or 1905; he and Mary are buried in Park Cemetery.
+- **Corrections:** Paul Frank Mineo was born in 1926 and Madeline died in 2003.
+- **Still not found:** the parents of Thomas Fitzpatrick, Abigail Segerson, the Caldwells, the Quigleys and Catherine Gunther. The next step is the Connecticut death certificates and the Bridgeport Catholic marriage registers.
