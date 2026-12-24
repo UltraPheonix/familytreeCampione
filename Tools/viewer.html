@@ -183,7 +183,7 @@ function header(){
   document.title=$('#title').textContent
   const gens=depth(main[0].id)+1,yrs=evs.filter(e=>e.status!=='lead'&&e.sort_year).map(e=>+e.sort_year),places=new Set(evs.filter(e=>e.status!=='lead'&&e.place).map(e=>e.place))
   $('#lede').textContent=`${main.length} people across ${gens} generations, from records in ${places.size} places. The earliest documented event is from ${Math.min(...yrs)}. Connections that aren’t proven yet are kept apart under Leads.`
-  $('#foot').textContent=`${D.Sources.length} sources. Living people are shown by name only. Built from the project tables with Tools/build.py.`
+  $('#foot').textContent=`${D.Sources.length} sources. Living people are shown only with public information. Built from the project tables with Tools/build.py.`
 }
 
 // ---- search ----

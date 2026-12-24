@@ -12,7 +12,7 @@ Everything comes from five tables in [Tables](Tables/Guide.md): people, relation
 
 ## Privacy
 
-Living people appear by name only, with no dates, places or other details. People who have died are recorded as fully as the sources allow.
+Living people appear by name and, at most, information that is already public. People who have died are recorded as fully as the sources allow.
 
 ## Contributing
 

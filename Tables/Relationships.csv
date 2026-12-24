@@ -56,7 +56,7 @@ R056,P024,P025,spouse,supported,S033,
 R057,P041,P003,parent,family,S001,
 R058,P042,P003,parent,family,S001,
 R059,P041,P042,spouse,family,S001,
-R060,P043,P041,parent,family,S001|S036,"Family account: Joseph thinks his grandfather's father had the same name. No record naming father and son has been opened, so this rests on the family's account."
+R060,P043,P041,parent,family,S001|S035|S036,"Family account: Joseph thinks his grandfather's father had the same name. The name, the III after a Jr., the city and the profession fit (S035, S036), but no record naming father and son has been opened."
 R061,P044,P041,parent,lead,S046,
 R062,P043,P044,spouse,lead,S046,
 R063,P045,P043,parent,supported,S038|S040,
