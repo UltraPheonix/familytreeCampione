@@ -1606,3 +1606,35 @@ E10265,P10520|P10521|P10522|P10523|P10524|P10525,Census,1850,1850,"Hutton, Coles
 E10266,P10554,Census,1850,1850,"Ohio County, Indiana",lead,S3918,"First-listed Margaret Boyle (indexed 12, born Scotland) in Boyle household 556 (E10245)."
 E10267,P10568|P10569|P10570|P10571|P10572|P10573|P10574,Census,1850,1850,"Ohio County, Indiana",lead,S3923,"John Jenkins household 823 (E10257): Sarah, Alexander, Mary J., Nancy, Margaret, Louisa, Julian."
 E10268,P2912,Census,1880,1880,"Cass Township, Ohio County, Indiana",lead,S3924,"Malisa Richmond, 43, wife of Peter Richmond (E10258)."
+E10600,P10900,Baptism,1 February 1806 (born the same day),1806,"Valguarnera Caropepe, Sicily",supported,S4000,Index place given as Enna.
+E10601,P10901,Baptism,3 November 1809,1809,"Valguarnera Caropepe, Sicily",lead,S4002,Index place given as Enna.
+E10602,P10902,Baptism,"28 July 1812 (born 1 July, as indexed)",1812,"Valguarnera Caropepe, Sicily",supported,S4003,Index place given as Enna.
+E10603,P10903,Baptism,2 April 1830 (born the same day),1830,"Valguarnera Caropepe, Sicily",supported,S4004,
+E10604,P10904,Death,"28 April 1855, aged 0",1855,"Valguarnera Caropepe, Sicily",supported,S4006,
+E10605,P10905,Baptism,25 July 1883 (born 24 July),1883,"Valguarnera Caropepe, Sicily",lead,S4007,
+E10606,P10906,Death,"10 April 1894, aged about 60",1894,"Valguarnera Caropepe, Sicily",supported,S4009,
+E10607,P10906|P10907,Marriage,before 1894,,,supported,S4009,Known only from her burial entry.
+E10608,P10908,Baptism,27 October 1849,1849,"Valguarnera Caropepe, Sicily",supported,S4010,Index place given as Enna.
+E10609,P10909,Baptism,13 October 1842 (born 6 October),1842,"Valguarnera Caropepe, Sicily",lead,S4011,
+E10610,P10910,Baptism,10 January 1843,1843,"Valguarnera Caropepe, Sicily",lead,S4011,
+E10611,P10912|P10913,Marriage,21 March 1920 (another index entry: 15 March),1920,"Valguarnera Caropepe, Sicily",supported,S4012,Parish marriage.
+E10612,P10914,Baptism,9 July 1862 (born 8 July),1862,"Valguarnera Caropepe, Sicily",supported,S4013,
+E10613,P10914,Death,"31 January 1912, aged about 50",1912,"Valguarnera Caropepe, Sicily",supported,S4013,
+E10614,P10915,Baptism,4 October 1867 (born the same day),1867,"Valguarnera Caropepe, Sicily",lead,S4014,
+E10615,P10920,Baptism,22 August 1903 (born 9 August 1903),1903,"Valguarnera Caropepe, Sicily",supported,S4020,
+E10616,P10921,Baptism,1 December 1907 (born 24 November 1907),1907,"Valguarnera Caropepe, Sicily",supported,S4020,
+E10617,P10922,Baptism,4 December 1910 (born 16 November 1910),1910,"Valguarnera Caropepe, Sicily",supported,S4020,
+E10618,P10923,Baptism,25 May 1913 (born 14 May 1913),1913,"Valguarnera Caropepe, Sicily",supported,S4020,
+E10619,P10924,Baptism,1 January 1911 (born 27 December 1910),1910,"Valguarnera Caropepe, Sicily",supported,S4021,
+E10620,P10925,Baptism,16 March 1916 (born 2 March 1916),1916,"Valguarnera Caropepe, Sicily",supported,S4021,
+E10621,P10926,Baptism,20 August 1910 (born 2 August 1910),1910,"Valguarnera Caropepe, Sicily",supported,S4022,
+E10622,P10927,Baptism,26 November 1912 (born 16 November 1912),1912,"Valguarnera Caropepe, Sicily",supported,S4022,
+E10623,P10928,Baptism,31 October 1915 (born 22 October 1915),1915,"Valguarnera Caropepe, Sicily",supported,S4022,
+E10624,P10929,Baptism,23 August 1917 (born 23 June 1917),1917,"Valguarnera Caropepe, Sicily",supported,S4022,
+E10625,P10930,Baptism,22 January 1920 (born 14 November 1919),1919,"Valguarnera Caropepe, Sicily",supported,S4022,
+E10626,P10916,Baptism,1 January 1790,1790,"Valguarnera Caropepe, Sicily",supported,S4016,
+E10627,P10916,Death,"5 February 1790, infant",1790,"Valguarnera Caropepe, Sicily",supported,S4016,
+E10628,P10917,Baptism,20 March 1791,1791,"Valguarnera Caropepe, Sicily",supported,S4017,
+E10629,P10918,Baptism,14 January 1796 (born the same day),1796,"Valguarnera Caropepe, Sicily",supported,S4018,A second index entry gives 15 January.
+E10630,P10919,Baptism,19 December 1852,1852,"Valguarnera Caropepe, Sicily",lead,S4019,Index place given as Enna.
+E10631,P10931,Baptism,October 1917 (born 5 September 1917),1917,"Valguarnera Caropepe, Sicily",lead,S4023,

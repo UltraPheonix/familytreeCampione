@@ -288,3 +288,12 @@ This is Kevin Norris's mother's side (Rosemary Sims's ancestry), from FamilySear
   - Gottlieb's family of ten children and the sisters Louisa and Fredrica were added.
 - **Gillespie and Boyle:** George Gillespie and Dr. William Gillespie married Mary Ann and Margaret Boyle on licences of the same day in 1850. That strengthens, but does not prove, George as Dr. Robert Gillespie's son. Mary Ann's probable parents are a James and a Margaret Boyle of Scotland (leads).
 - **VanOsdol:** Nathan Vanosdol's wife was Elizabeth Crowley. Boston's link to Nathan is still unproved. Rachel Jenkins was probably the daughter of John and Malinda Jenkins (lead).
+
+## Update: Valguarnera siblings (helper AL, 24 Dec 2026)
+- **31 people added from the Valguarnera parish indexes:**
+  - Three siblings of Giuseppe Campione (born about 1803): Giuseppa Francesca (1806), Filippa Carmela (1812) and Filippo (1830).
+  - Three siblings of Gaetana Ferrera (1790s).
+  - Siblings of Concetta Sottile, including Francesca and Luigi (born 1849, after his father's death).
+  - Siblings of Vincenza Mugavero.
+  - Eleven children of Angelo Lauria's children's families, born 1903-1919.
+- **Still missing:** Gaetano Campione's own brothers and sisters, and his Costanzo half-siblings. The 1851-1875 Valguarnera baptisms are not indexed and need the pages read one by one.

@@ -2525,3 +2525,59 @@ R16434,P10567,P10573,parent,lead,S3923,1850 household; no relationship stated.
 R16435,P10566,P10574,parent,lead,S3923,1850 household; no relationship stated.
 R16436,P10567,P10574,parent,lead,S3923,1850 household; no relationship stated.
 R16437,P2905,P10575,spouse,lead,S3925,"Licence 11 Sept 1857 names Robert B. Gillespie, who fits Robert B., 19 in 1850 (P2905, a lead person)."
+R17000,P028,P10900,parent,supported,S4000,Baptism 1806 names Gaetano Campione and Gaetana Ferrera (Farreri).
+R17001,P029,P10900,parent,supported,S4000,Baptism 1806.
+R17002,P028,P10901,parent,lead,S4002,Mother indexed 'Barbara Ferrera'.
+R17003,P029,P10901,parent,lead,S4002,Mother indexed 'Barbara Ferrera'.
+R17004,P028,P10902,parent,supported,S4003,Mother indexed 'Frixera'.
+R17005,P029,P10902,parent,supported,S4003,Mother indexed 'Frixera'.
+R17006,P028,P10903,parent,supported,S4004,Mother indexed 'Sirrera'.
+R17007,P029,P10903,parent,supported,S4004,Mother indexed 'Sirrera'.
+R17008,P212,P10904,parent,lead,S4006,Father named only as Raffaele Campione.
+R17009,P010,P10905,parent,lead,S4007,Mother indexed 'Vincentia Megna'.
+R17010,P011,P10905,parent,lead,S4007,Mother indexed 'Vincentia Megna'.
+R17011,P034,P10906,parent,supported,S4009,Burial names her parents Aloysius Sottile and Sebastiana.
+R17012,P035,P10906,parent,supported,S4009,Mother's surname mis-indexed as Navatteri.
+R17013,P10906,P10907,spouse,supported,S4009,Burial 1894 names her husband.
+R17014,P034,P10908,parent,supported,S4010,Baptism 1849.
+R17015,P035,P10908,parent,supported,S4010,Baptism 1849.
+R17016,P035,P10909,parent,lead,S4011,"Mother only, indexed 'Sebastiana Sottile'."
+R17017,P035,P10910,parent,lead,S4011,"Mother only, indexed 'Sebastiana Sottile'."
+R17018,P036,P10912,parent,supported,S4012,Marriage 1920 names Ambrosius and Catharina Gianforte.
+R17019,P037,P10912,parent,supported,S4012,Marriage 1920.
+R17020,P10912,P10913,spouse,supported,S4012,Married March 1920.
+R17021,P036,P10914,parent,supported,S4013,Burial 1912 names Ambrosio and Catharina.
+R17022,P037,P10914,parent,supported,S4013,Christening 1862 and burial 1912.
+R17023,P037,P10915,parent,lead,S4014,"Mother only, indexed 'Pianforte'."
+R17024,P032,P10916,parent,supported,S4016,Parish entry names Vittorio Ferrera and Apollonia Franchino.
+R17025,P033,P10916,parent,supported,S4016,Parish entry names Vittorio Ferrera and Apollonia Franchino.
+R17026,P032,P10917,parent,supported,S4017,Parish entry names Vittorio Ferrera and Apollonia Franchino.
+R17027,P033,P10917,parent,supported,S4017,Parish entry names Vittorio Ferrera and Apollonia Franchino.
+R17028,P032,P10918,parent,supported,S4018,Parish entry names Vittorio Ferrera and Apollonia Franchino.
+R17029,P033,P10918,parent,supported,S4018,Parish entry names Vittorio Ferrera and Apollonia Franchino.
+R17030,P2628,P10919,parent,lead,S4019,Mother indexed only as 'Agatha'.
+R17031,P2629,P10919,parent,lead,S4019,Mother indexed only as 'Agatha'.
+R17032,P209,P10920,parent,supported,S4020,Baptism names Antonino Scibona and Agata Lauria.
+R17033,P190,P10920,parent,supported,S4020,Baptism names Antonino Scibona and Agata Lauria.
+R17034,P209,P10921,parent,supported,S4020,Baptism names Antonino Scibona and Agata Lauria.
+R17035,P190,P10921,parent,supported,S4020,Baptism names Antonino Scibona and Agata Lauria.
+R17036,P209,P10922,parent,supported,S4020,Baptism names Antonino Scibona and Agata Lauria.
+R17037,P190,P10922,parent,supported,S4020,Baptism names Antonino Scibona and Agata Lauria.
+R17038,P209,P10923,parent,supported,S4020,Baptism names Antonino Scibona and Agata Lauria.
+R17039,P190,P10923,parent,supported,S4020,Baptism names Antonino Scibona and Agata Lauria.
+R17040,P210,P10924,parent,supported,S4021,Baptism names Filippo Pecora and Grazia Lauria.
+R17041,P191,P10924,parent,supported,S4021,Baptism names Filippo Pecora and Grazia Lauria.
+R17042,P210,P10925,parent,supported,S4021,Baptism names Filippo Pecora and Grazia Lauria.
+R17043,P191,P10925,parent,supported,S4021,Baptism names Filippo Pecora and Grazia Lauria.
+R17044,P188,P10926,parent,supported,S4022,Baptism names Giuseppe Lauria and Carmela Alberti.
+R17045,P207,P10926,parent,supported,S4022,Baptism names Giuseppe Lauria and Carmela Alberti.
+R17046,P188,P10927,parent,supported,S4022,Baptism names Giuseppe Lauria and Carmela Alberti.
+R17047,P207,P10927,parent,supported,S4022,Baptism names Giuseppe Lauria and Carmela Alberti.
+R17048,P188,P10928,parent,supported,S4022,Baptism names Giuseppe Lauria and Carmela Alberti.
+R17049,P207,P10928,parent,supported,S4022,Baptism names Giuseppe Lauria and Carmela Alberti.
+R17050,P188,P10929,parent,supported,S4022,Baptism names Giuseppe Lauria and Carmela Alberti.
+R17051,P207,P10929,parent,supported,S4022,Baptism names Giuseppe Lauria and Carmela Alberti.
+R17052,P188,P10930,parent,supported,S4022,Baptism names Giuseppe Lauria and Carmela Alberti.
+R17053,P207,P10930,parent,supported,S4022,Baptism names Giuseppe Lauria and Carmela Alberti.
+R17054,P013,P10931,parent,lead,S4023,Mother indexed 'Concepta Campisi'.
+R17055,P017,P10931,parent,lead,S4023,Father indexed Francisco Spitaleri; the Francesco who married Concetta Campione (P013) only if Campisi is a misreading.
