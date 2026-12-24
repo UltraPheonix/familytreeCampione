@@ -1354,3 +1354,6 @@ R9614,P246,P6010,parent,lead,S2507,Index: father Antonino.
 R9615,P247,P6010,parent,lead,S2507,Index: mother Giuseppa Cati.
 R10100,P6300,P1554,parent,family,S807,
 R10101,P6300,P1555,parent,family,S807,
+R10102,P6301,P6302,spouse,family,S807,
+R10103,P6301,P1557,parent,family,S807,
+R10104,P6302,P1557,parent,family,S807,
