@@ -137,3 +137,10 @@ Grandmother Catherine was born Gunther, daughter of Carl H. Gunther and Eileen C
 - **Interlicchio.** Armando's sons Alfred F. (1931–2018) and Frank J. (1932–2016) were probably both Korean War-era soldiers buried in national cemeteries. His daughter Catherine probably died in 2012. All three identifications are leads.
 - **Barrett and Mineo.** Julia Barrett Mineo's 1992 obituary names her sister Mary Interlicchio. Two Barrett sisters seem to have married sons of Frank Mineo (Q954), which would make their children Mineo-side cousins.
 - **Campione.** Phillip (1895–1957) and Frances L. (1899–1981) are in the Campione lot at Holy Sepulchre (leads). Thomas J. Campione Sr., born in 1922, cannot be Angelo's brother Tom (Q958).
+
+## Update: mother's side, Fitzpatrick, O'Hara and Caldwell (helper P)
+
+- **Fitzpatrick, proved one generation back.** William J. Fitzpatrick was born 21 Mar 1892 at Bridgeport. The 1900 census puts him in the household of Thomas Fitzpatrick (born about 1845, Ireland) and Abigail Segerson, who married at Bridgeport on 22 June 1882. Both are buried at Stratford (Thomas 1844–1915, Abigail 1854–1913).
+- **O'Hara.** Edith O'Hara's mother was Katie E. Doherty, who married Henry O'Hara at Bridgeport on 29 Apr 1883. Henry's probable parents were Michael O'Hara and Mary Gilligan, both born in Ireland about 1818–1819 (leads).
+- **Caldwell.** James Stephen Caldwell died 1 Jan 1936 and Ellen (Quigley) on 26 Dec 1935; both are buried at Bloomfield. The deaths of their children Mary, Catherine Loretta (Clinch), James John and probably Thomas are added. William Gerard Caldwell died at Dallas in 1978.
+- **Still needed.** The 1970s–2000s obituaries for Mary Margaret Smith, the Caldwell uncles, John T. Fitzpatrick and Sylvester Smith are not indexed online. They need the newspapers themselves.

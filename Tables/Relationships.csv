@@ -770,8 +770,8 @@ R2735,P1818,P1820,parent,supported,S1016,
 R2736,P1819,P1820,parent,supported,S1016,
 R2737,P1818,P1821,parent,supported,S1016,
 R2738,P1819,P1821,parent,supported,S1016,
-R2739,P1822,P224,parent,lead,S1021|S1018|S1022,"Same town, age and given names (brother John at the 1919 wedding; sister Abbe M. in the 1968 notice); not proved by a record naming his parents."
-R2740,P1823,P224,parent,lead,S1021,As above.
+R2739,P1822,P224,parent,supported,S1021|S1018|S1022|S1901|S1903,"The 1900 Bridgeport household of Thomas and Abbie Fitzpatrick has a son William born Mar 1892 (S1901), matching William Joseph Fitzpatrick, born 21 Mar 1892 at Bridgeport (S1903); brother John at his 1919 wedding and sister Abbie M. in his 1968 notice. His death certificate would make it certain."
+R2740,P1823,P224,parent,supported,S1021|S1901|S1903,"The 1900 Bridgeport household of Thomas and Abbie Fitzpatrick has a son William born Mar 1892 (S1901), matching William Joseph Fitzpatrick, born 21 Mar 1892 at Bridgeport (S1903); brother John at his 1919 wedding and sister Abbie M. in his 1968 notice. His death certificate would make it certain."
 R2741,P1822,P1823,spouse,lead,S1021,Husband and wife in 1910 (index).
 R2742,P1822,P1824,parent,lead,S1021,Child in the 1910 household (index).
 R2743,P1823,P1824,parent,lead,S1021,Child in the 1910 household (index).
@@ -782,7 +782,7 @@ R2747,P1823,P1826,parent,lead,S1021,Child in the 1910 household (index).
 R2748,P224,P1827,spouse,lead,S1022,"Second marriage, after 1952; read the 1968 notice image."
 R2749,P1828,P225,parent,supported,S1020|S1018,
 R2750,P1829,P225,parent,supported,S1020,
-R2751,P1828,P1829,spouse,supported,S1020,Married about 1883.
+R2751,P1828,P1829,spouse,supported,S1020|S1917|S1918,Married about 1883.
 R2752,P1828,P1830,parent,supported,S1020,
 R2753,P1829,P1830,parent,supported,S1020,
 R2754,P1828,P1831,parent,supported,S1020,
@@ -1246,3 +1246,25 @@ R7121,P4510,P4516,parent,supported,S2006,Named as her daughter in her 1992 obitu
 R7122,P3207,P4514,parent,lead,S2007,Find a Grave links Frank Charles Mineo to Charles Mineo; Charles's identity with P3207 is unproved.
 R7123,P3207,P4515,parent,lead,S2007,As R7122.
 R7124,P3207,P4516,parent,lead,S2007,As R7122.
+R6600,P1822,P4200,parent,lead,S1901,Child in the 1900 household (index); parents are leads.
+R6601,P1823,P4200,parent,lead,S1901,As above.
+R6602,P268,P4201,spouse,lead,S1905|S1906,Death index spouse 'Shirl'; same burial town. Not proved.
+R6603,P1816,P4202,spouse,lead,S1912|S1913,Mary A. was Thomas J. Caldwell's wife in 1920; her 1984 death index names spouse Thomas. P1816 = Thomas Joseph is itself a lead (Q917).
+R6604,P1821,P4203,spouse,lead,S1915,"Groom J. Francis Burke, son of Michael Burke and Julia Nagle; identity with P1821 not proved (Q920)."
+R6605,P4204,P1828,parent,lead,S1920,"Henry, son, in the 1880 household; 1860 and 1870 consistent (born 1859). Name, town and age only."
+R6606,P4205,P1828,parent,lead,S1920,As above.
+R6607,P4204,P4205,spouse,lead,S1920|S1921,Husband and wife in 1880; same burial town.
+R6608,P4204,P4206,parent,lead,S1920,Child in Michael O'Hara's Bridgeport household (1860/1870 index; relationships not stated in those years).
+R6609,P4205,P4206,parent,lead,S1920,Child in Michael O'Hara's Bridgeport household (1860/1870 index; relationships not stated in those years).
+R6610,P4204,P4207,parent,lead,S1920,Child in Michael O'Hara's Bridgeport household (1860/1870 index; relationships not stated in those years).
+R6611,P4205,P4207,parent,lead,S1920,Child in Michael O'Hara's Bridgeport household (1860/1870 index; relationships not stated in those years).
+R6612,P4204,P4208,parent,lead,S1920,Child in Michael O'Hara's Bridgeport household (1860/1870 index; relationships not stated in those years).
+R6613,P4205,P4208,parent,lead,S1920,Child in Michael O'Hara's Bridgeport household (1860/1870 index; relationships not stated in those years).
+R6614,P4204,P4209,parent,lead,S1920,Child in Michael O'Hara's Bridgeport household (1860/1870 index; relationships not stated in those years).
+R6615,P4205,P4209,parent,lead,S1920,Child in Michael O'Hara's Bridgeport household (1860/1870 index; relationships not stated in those years).
+R6616,P4204,P4210,parent,lead,S1920,Child in Michael O'Hara's Bridgeport household (1860/1870 index; relationships not stated in those years).
+R6617,P4205,P4210,parent,lead,S1920,Child in Michael O'Hara's Bridgeport household (1860/1870 index; relationships not stated in those years).
+R6618,P4204,P4211,parent,lead,S1920,Child in Michael O'Hara's Bridgeport household (1860/1870 index; relationships not stated in those years).
+R6619,P4205,P4211,parent,lead,S1920,Child in Michael O'Hara's Bridgeport household (1860/1870 index; relationships not stated in those years).
+R6620,P4204,P4212,parent,lead,S1920,Child in Michael O'Hara's Bridgeport household (1860/1870 index; relationships not stated in those years).
+R6621,P4205,P4212,parent,lead,S1920,Child in Michael O'Hara's Bridgeport household (1860/1870 index; relationships not stated in those years).

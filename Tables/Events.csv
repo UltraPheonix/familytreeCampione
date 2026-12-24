@@ -433,11 +433,11 @@ E1644,P225,Birth,September 1894,1894,"Bridgeport, Connecticut",supported,S1020|S
 E1645,P225|P1828|P1829|P1830|P1831|P1832|P1833|P1834,Census,1900,1900,"Bridgeport, Connecticut",supported,S1020,
 E1646,P225,Death,April 1952 (19 April per grave index),1952,"Bridgeport Hospital, Bridgeport, Connecticut",supported,S1019,"Indexes disagree on the day (8, 19 or 21 April)."
 E1647,P225,Burial,April 1952,1952,"Stratford, Connecticut (per Find a Grave index)",lead,S1019,Another indexing mentions a tower crypt at a Bridgeport cemetery.
-E1648,P224,Birth,about 1892,1892,Connecticut,supported,S125|S1021|S1022,1930 and 1940 censuses say about 1892; the 1968 death index says 1893.
+E1648,P224,Birth,21 March 1892,1892,"Bridgeport, Fairfield County, Connecticut",supported,S125|S1021|S1022|S1903,Draft cards and grave (S1903); 1930 and 1940 censuses say about 1892; the 1968 death index says 1893.
 E1649,P224,Death,17 January 1968,1968,"Bridgeport, Connecticut",supported,S1022,"Death index: born 1893, spouse Regina."
 E1650,P224|P1822|P1823|P1824|P1825|P1826,Census,1910,1910,"Bridgeport, Connecticut",lead,S1021,Lead for William J. only (identification); supported for the household itself.
 E1651,P1828,Birth,December 1858,1858,Connecticut,supported,S1020,
-E1652,P1828|P1829,Marriage,about 1883,1883,,supported,S1020,
+E1652,P1828|P1829,Marriage,29 April 1883,1883,"Bridgeport, Fairfield County, Connecticut",supported,S1020|S1917,
 E1653,P1829,Birth,about 1862,1862,Canada,supported,S1020,
 E1654,P1822,Birth,about 1850,1850,England,lead,S1021,
 E1655,P1822,Immigration,1867,1867,United States,lead,S1021,
@@ -523,7 +523,7 @@ E1838,P257,Military enlistment,3 September 1942,1942,"Rochester, New York",suppo
 E2100,P267,Birth,17 September 1923,1923,"Bridgeport, Connecticut",supported,S1200,
 E2101,P267,Death,28 May 2012,2012,,supported,S1200,"Obituary in the Fairfield Daily Voice, 30 May 2012; place of death not in the index."
 E2102,P268,Birth,29 April 1925,1925,"Bridgeport, Connecticut",supported,S1201,
-E2103,P268,Death,15 September 1989,1989,,supported,S1201,
+E2103,P268,Death,15 September 1989,1989,"Milford, New Haven County, Connecticut",supported,S1201|S1905,Death index; residence Fairfield; the Find a Grave index gives 16 Sep (S1905).
 E2104,P225|P269|P270,Census,1950,1950,"Weston, Connecticut",supported,S1202,"Edith with Robert, Edith and Gail; William J. Sr. not in the indexed household."
 E2105,P224,Occupation,,,"Fairfield, Connecticut",supported,S1203,"Founder of the Fitzpatrick Insurance Agency, per his daughter Edith's 2020 obituary."
 E2106,P270,Birth,about 1933,1933,"Colony Street, Fairfield, Connecticut",supported,S1203|S125,Born at home on Colony Street; aged 87 in November 2020.
@@ -675,3 +675,32 @@ E4334,P3503,Burial,1997,1997,"Maplewood Cemetery, Henrietta, Monroe County, New 
 E4335,P4500,Death,25 May 2005,2005,"San Diego, California",supported,S2000,
 E4336,P4500,Birth,about 1947,1947,"Rochester, New York",supported,S2000,Age 58 at death; estimated year.
 E4337,P4500,Occupation,2005,2005,,supported,S2000,Heavy-equipment operator.
+E4000,P1822|P1823,Marriage,22 June 1882,1882,"Bridgeport, Fairfield, Connecticut",lead,S1900,"Thos Fitzpatrick (about 39) and Abigail Segerson (29). Same couple as the 1900/1910 household only by name, age and town."
+E4001,P1822|P1823|P224|P1824|P1825|P1826|P4200,Census,1900,1900,"Bridgeport, Fairfield, Connecticut",lead,S1901,"Thomas (Feb 1845 Ireland), Abbie (Feb 1854 Ireland, immigrated 1872), Thomas, John J., Mary, William (Mar 1892), Abbie (Jan 1896)."
+E4002,P1822,Death,1915,1915,,lead,S1902,"Find a Grave index: Thomas Fitzpatrick 1844-1915, buried Stratford."
+E4003,P1823,Death,12 July 1913,1913,,lead,S1902,"Find a Grave index: Abigail Segerson Fitzpatrick, 1854 - 12 Jul 1913, buried Stratford."
+E4004,P224,Burial,1968,1968,"Stratford, Fairfield, Connecticut",supported,S1903,"Find a Grave index: William Joseph Fitzpatrick Sr., 21 Mar 1892 - 17 Jan 1968."
+E4005,P1826,Birth,13 January 1896,1896,"Bridgeport, Fairfield, Connecticut",lead,S1904,Abigail Fitzpatrick; lead only because her parents' link (Q504) is a lead.
+E4006,P1826,Death,19 November 1980,1980,"Trumbull, Fairfield, Connecticut",lead,S1904,Death index; residence Bridgeport; born 13 Jan 1896.
+E4007,P268,Burial,1989,1989,"Fairfield, Fairfield, Connecticut",supported,S1905,Find a Grave index John Thomas Fitzpatrick Sr. (death date there 16 Sep 1989; NUMIDENT 15 Sep). Died at Milford per the death index (see Q914).
+E4008,P4201,Death,13 March 2015,2015,,lead,S1906,Find a Grave index; born 1 Mar 1930; buried Fairfield.
+E4009,P230,Death,8 April 1978,1978,"Dallas, Texas",supported,S1907,Texas death index and Find a Grave index; buried Dallas.
+E4010,P1812,Death,1 January 1936,1936,,supported,S1908,"Find a Grave index James Stephen Caldwell; buried Bloomfield, Hartford Co.; indexed birth 19 Dec 1853 conflicts with 1862 (Q916)."
+E4011,P1813,Death,26 December 1935,1935,,supported,S1908,"Find a Grave index Ellen E. Quigley Caldwell, born Oct 1865; buried Bloomfield."
+E4012,P1812|P1813|P1814|P1817,Census,1930,1930,"Hartford, Hartford, Connecticut",supported,S1909,"James S. (about 1856 Mass.), Ellen E. (about 1861 Ireland, immigrated 1873), Mary C., James J."
+E4013,P1812|P1813|P1815|P1817,Census,1920,1920,"New Haven, Connecticut",lead,S1914,"James (about 1860 Mass.), Ellen (about 1862 Ireland, immigrated 1874), Loretta, James. Probably this family (Loretta = Catherine Loretta)."
+E4014,P1817,Death,4 May 1954,1954,,supported,S1910,Find a Grave index; buried Bloomfield; born 21 Oct 1895.
+E4015,P1814,Birth,21 January 1890,1890,,supported,S1911,Find a Grave index and SSDI.
+E4016,P1814,Death,13 September 1978,1978,"Hartford, Hartford, Connecticut",supported,S1911,CT death index (residence Wethersfield); buried Bloomfield.
+E4017,P1816,Death,4 October 1942,1942,,lead,S1912,"Thomas Joseph Caldwell Sr. (born 2 Feb 1893/1894), residence Hartford, buried Bloomfield; identity with Thomas E. (P1816) is a lead."
+E4018,P1815,Birth,17 February 1892,1892,,supported,S1914,"Find a Grave index, Catherine Loretta Caldwell Clinch."
+E4019,P1815,Death,17 October 1985,1985,,supported,S1914,Find a Grave index; buried Waterbury.
+E4020,P4202,Death,1984,1984,"Hartford, Hartford, Connecticut",lead,S1913,CT death index; born 12 Feb 1893 Massachusetts; residence Wethersfield.
+E4021,P1821|P4203,Marriage,before 1937,1937,New York,lead,S1915,New York county marriage index (1908-1937 series); date and county not read.
+E4022,P1831,Birth,23 July 1885,1885,"Bridgeport, Fairfield, Connecticut",supported,S1918,Birth index names father Henry O'Hara and mother Kate Doherty.
+E4023,P1828,Death,26 June 1920,1920,"Bridgeport, Fairfield, Connecticut",supported,S1919,"Find a Grave index (born Dec 1859, buried Stratford) and Bridgeport death notices of 26-30 June 1920."
+E4024,P1829,Death,15 July 1935,1935,,supported,S1919,"Find a Grave index Catherine Doherty O'Hara, born 14 Dec 1862; buried Stratford."
+E4025,P4204|P4205|P1828|P4206|P4207|P4208|P4209|P4210|P4211|P4212,Census,1860,1860,"Bridgeport, Fairfield, Connecticut",lead,S1920,Michael O'Hara household (see S1920 for ages).
+E4026,P4204|P4205|P1828|P4211,Census,1880,1880,"Bridgeport, Fairfield, Connecticut",lead,S1920,"Henry stated as son; also 1870 (Mary, Rosa, Emily, Michael, Henry)."
+E4027,P4204,Death,29 October 1883,1883,,lead,S1921,"Find a Grave index (born 1820, buried Stratford); burial record 29 Oct 1883 Bridgeport."
+E4028,P4205,Death,28 January 1899,1899,,lead,S1921,"Find a Grave index Mary Gilligan O'Hara, born 1819; buried Stratford."
