@@ -255,3 +255,20 @@ This is Kevin Norris's mother's side (Rosemary Sims's ancestry), from FamilySear
   - Samuel was not registered at Castiglione in 1916 (the whole register was read). Francavilla is the open lead.
   - Filippo Papa's brother Vincenzo married Maria Catena Bonaventura at Castiglione in 1902.
 - **Mineo and Carluccio:** siblings of Frank Mineo (Anna, Concetta) and of Michelina Carluccio (Salvatore, Giacomo, probably Angelina). A re-read of the 1884 marriage confirms that Frank's mother was Rosa Sciandra; the index's "Hyacintha Sirena" is a misreading.
+
+## Update: siblings and cousins across the Kentucky Smith, Kevil and Russell lines (helper AJ, 24 Dec 2026)
+- **56 people added**, all born by 1920. Nobody who may be living was added.
+- **Ransford Smith's children and their families:**
+  - Tryon Yancy Smith had 12 children at Harmony, Caldwell County.
+  - James Early Smith died at Brownwood, Texas, in 1933. His death certificate names his mother, Catherine Graves, which proves that link.
+  - Firman Ransford Smith moved to Brown County, Texas.
+  - Nancy H. Smith married F. I. Howard in 1850.
+- **John Parker Smith's children:**
+  - Shell Ransford Smith (1877-1943) married Lillian May Hollingsworth and had four daughters.
+  - Mayme married Robert B. Garrett, who died in California in 1930.
+- **Kevil:** Noah Calvin Kevil is now proved. He married Clara F. Richards in 1875 and lived at Covington, Kentucky, with three children.
+- **Russell:**
+  - Gabriel Caldwell Russell (1890-1962).
+  - Sylvester Andrew Russell (died 1961, Montgomery, Alabama).
+  - Sylvester A. Russell's second wife, Alyce W.
+  - The infant Gabriel (1886), added as a lead.

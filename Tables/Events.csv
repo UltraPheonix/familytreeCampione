@@ -1431,3 +1431,97 @@ E9012,P242,Immigration,27 April 1910,1910,"Ellis Island, New York",lead,S3559,"F
 E9013,P236|P242,Land assessment,1971,1971,"Monroe County, New York",lead,S3560,Samuel J. Papa listed with Philip F. Papa (index); relationship not stated.
 E9014,P9313|P9314,Marriage,26 July 1902,1902,Castiglione di Sicilia (Catania),supported,S3561,Parish marriage (index).
 E9015,P9315,Birth,1 March 1906,1906,Castiglione di Sicilia (Catania),supported,S3562,Civil birth (index).
+E9700,P169|P10000,Census,1880,1880,"Magisterial District 4 (Harmony), Caldwell County, Kentucky",supported,S3800,"Tryon, Francis A. and nine children."
+E9701,P169|P10000|P10007|P10014|P10010|P10011,Census,1900,1900,"Magisterial District 4 (Harmony), Caldwell County, Kentucky",supported,S3802,"T. Y. Smith, born Dec 1837; married 1860 as indexed."
+E9702,P10000,Birth,March 1850,1850,Kentucky,supported,S3802,From the 1900 census; the 1880 census also gives about 1850.
+E9703,P10001,Birth,about 1862,1862,Kentucky,supported,S3800,Census estimate (1880).
+E9704,P10002,Birth,about 1864,1864,Kentucky,supported,S3800,Census estimate (1880).
+E9705,P10003,Birth,about 1865,1865,Kentucky,supported,S3800,Census estimate (1880).
+E9706,P10004,Birth,about 1867,1867,Kentucky,supported,S3800,Census estimate (1880).
+E9707,P10005,Birth,about 1869,1869,Kentucky,supported,S3800,Census estimate (1880).
+E9708,P10006,Birth,about 1873,1873,Kentucky,supported,S3800,Census estimate (1880).
+E9709,P10007,Birth,September 1874,1874,Kentucky,supported,S3802,1900 census (5 in 1880).
+E9710,P10007,Death,1940,1940,"Princeton, Caldwell County, Kentucky",supported,S3804,Day and month not read.
+E9711,P10008,Birth,1877,1877,Kentucky,supported,S3803|S3800,
+E9712,P10008,Death,17 May 1924,1924,"Covington, Kenton County, Kentucky",supported,S3803,
+E9713,P10009,Birth,about 1879,1879,Kentucky,supported,S3800,Census estimate.
+E9714,P10010,Birth,March 1882,1882,Kentucky,supported,S3802,
+E9715,P10011,Birth,September 1884,1884,Kentucky,supported,S3802,
+E9716,P10012,Birth,about 1895,1895,Kentucky,supported,S3805,From the marriage index.
+E9717,P10012|P10013,Marriage,17 June 1914,1914,"Princeton, Caldwell County, Kentucky",supported,S3805,
+E9718,P10014,Birth,July 1875,1875,Kentucky,supported,S3802,
+E9719,P10007|P10014|P10015|P10016|P10017|P10018|P10019|P10020,Census,1920,1920,"Magisterial District 4 (Harmony), Caldwell County, Kentucky",supported,S3806,
+E9720,P10007|P10014|P10018|P10019|P10021,Census,1940,1940,"Butler County, Kentucky",supported,S3807,
+E9721,P10015,Birth,about 1906,1906,Kentucky,supported,S3806,Census estimate (1920).
+E9722,P10016,Birth,about 1909,1909,Kentucky,supported,S3806,Census estimate (1920).
+E9723,P10017,Birth,about 1911,1911,Kentucky,supported,S3806,Census estimate (1920).
+E9724,P10018,Birth,about 1913,1913,Kentucky,supported,S3806,Census estimate (1920).
+E9725,P10020,Birth,about 1919,1919,Kentucky,supported,S3806,Census estimate (1920).
+E9726,P10019,Birth,about 1917-1918,1918,Kentucky,supported,S3806|S3808,1917 in the 1920 census; 1918 in 1940 and on the death index.
+E9727,P10019,Death,1961,1961,"Princeton, Caldwell County, Kentucky",supported,S3808,Buried at Wallonia.
+E9728,P10021,Birth,24 July 1920,1920,"Princeton, Caldwell County, Kentucky",supported,S3809,
+E9729,P10021,Death,10 August 1996,1996,,supported,S3809,Place not shown in the index line.
+E9730,P171,Death,12 July 1933,1933,"Brownwood, Brown County, Texas",supported,S3810,Death certificate index; born 27 Feb 1843 in Kentucky.
+E9731,P171,Birth,27 February 1843,1843,Kentucky,supported,S3810,From his Texas death certificate index.
+E9732,P171|P10022,Marriage,9 November 1865,1865,"Caldwell County, Kentucky",supported,S3811,Year from the marriage index; day from a 1930 Brownwood newspaper item.
+E9733,P171|P10022|P10023|P10024|P10025|P10026|P10027,Census,1880,1880,"Magisterial District 4 (Harmony), Caldwell County, Kentucky",supported,S3801,
+E9734,P10022,Birth,about 1848,1848,Kentucky,supported,S3801,Census estimate.
+E9735,P10023,Birth,about 1867,1867,Kentucky,supported,S3801,Census estimate (1880).
+E9736,P10024,Birth,about 1870,1870,Kentucky,supported,S3801,Census estimate (1880).
+E9737,P10025,Birth,about 1873,1873,Kentucky,supported,S3801,Census estimate (1880).
+E9738,P10027,Birth,about 1879,1879,Kentucky,supported,S3801,Census estimate (1880).
+E9739,P10026,Birth,30 November 1875,1875,Kentucky,supported,S3812,
+E9740,P10026,Death,22 November 1940,1940,"Dallas, Dallas County, Texas",supported,S3812,"Buried Greenleaf Cemetery, Brownwood."
+E9741,P10028,Birth,24 August 1881,1881,"Princeton, Caldwell County, Kentucky",supported,S3813,
+E9742,P10028,Death,22 February 1947,1947,"Brownwood, Brown County, Texas",supported,S3813,Buried 23 Feb 1947.
+E9743,P173|P10030,Marriage,about 1872,1872,,supported,S3816,Year from the 1900 census.
+E9744,P173|P10030|P10031|P10032,Census,1880,1880,"Justice Precinct 1, Brown County, Texas",supported,S3815,
+E9745,P173|P10030|P10032|P10033|P10034|P10035,Census,1900,1900,"Justice Precinct 1, Brown County, Texas",supported,S3816,"Children Rubie, Ella, Katie, Mollie."
+E9746,P173|P10030|P10035,Census,1910,1910,"Brownwood Ward 2, Brown County, Texas",supported,S3817,
+E9747,P10031,Birth,30 January 1875,1875,Kentucky,supported,S3818,
+E9748,P10031,Death,6 February 1949,1949,"Brownwood, Brown County, Texas",supported,S3818,
+E9749,P10032,Birth,December 1877,1877,Kentucky,supported,S3816,
+E9750,P10033,Birth,12 April 1881,1881,"Brownwood, Brown County, Texas",supported,S3820,
+E9751,P10035,Birth,7 April 1887,1887,"Brownwood, Brown County, Texas",supported,S3819,
+E9752,P10035,Death,1933,1933,"Brownwood, Brown County, Texas",supported,S3819,Buried 27 April 1933.
+E9753,P10038,Birth,3 April 1903,1903,"Brownwood, Brown County, Texas",supported,S3821,
+E9754,P179,Death,25 May 1943,1943,"Louisville, Jefferson County, Kentucky",supported,S3822|S3826,"Buried Cedar Hill Cemetery, Princeton (Find a Grave index)."
+E9755,P179,Birth,11 August 1877,1877,Kentucky,supported,S3822,Find a Grave index.
+E9756,P179|P7355,Marriage,27 November 1900,1900,"Hopkinsville, Christian County, Kentucky",supported,S3823,One index entry gives 26 Nov.
+E9757,P179|P10041|P10042|P10043,Census,1910,1910,"Jackson Ward 1, Madison County, Tennessee",supported,S3824,With wife Lillian M.
+E9758,P179|P10041|P10042|P10043|P10044,Census,1920,1920,"Rockford Township, Winnebago County, Illinois",supported,S3825,With wife Lillian M.
+E9759,P10041,Birth,about 1902,1902,Kentucky,supported,S3824|S3825,Census estimate.
+E9760,P10042,Birth,about 1904,1904,Mississippi,supported,S3824|S3825,Census estimate.
+E9761,P10043,Birth,about 1910,1910,Kentucky,supported,S3824|S3825,Census estimate.
+E9762,P10044,Birth,about 1911,1911,Oklahoma or Kentucky,supported,S3825,Census estimate.
+E9763,P176|P7353,Marriage,15 November 1892,1892,"Princeton, Caldwell County, Kentucky",supported,S3827,
+E9764,P7353,Death,21 August 1930,1930,"Sonoma County, California (obituary place)",supported,S3828,"Born 1868 at Princeton, Ky., per the obituary."
+E9765,P178|P7354,Marriage,25 July 1894,1894,"Caldwell County, Kentucky",lead,S3829,Index gives J. H. Williams and Kathline Smith.
+E9766,P308|P10048,Marriage,21 December 1875,1875,"Lyon County, Kentucky",supported,S3831,
+E9767,P308|P10049|P10051|P10052,Census,1900,1900,"Covington, Kenton County, Kentucky",supported,S3830,Noah C. Kevil born March 1850.
+E9768,P10049,Birth,July 1883,1883,Kentucky,supported,S3830,
+E9769,P10049,Death,27 April 1932,1932,"San Pedro, Los Angeles County, California",supported,S3832,
+E9770,P10051,Birth,June 1885,1885,Kentucky,supported,S3830,
+E9771,P10052,Birth,February 1888,1888,Kentucky,supported,S3830,
+E9772,P305|P10053|P10054,Census,1910,1910,"Russellville, Logan County, Kentucky",supported,S3834,
+E9773,P7268|P10055|P10056,Census,1900,1900,"Princeton, Caldwell County, Kentucky",supported,S3835,Laban born Dec 1872.
+E9774,P7268,Birth,December 1872,1872,Kentucky,supported,S3835,1900 census.
+E9775,P7268|P10055,Marriage,about 1897,1897,,supported,S3835,Year from the 1900 census.
+E9776,P10056,Birth,October 1898,1898,Kentucky,supported,S3835,
+E9777,P7271,Birth,April 1882,1882,Kentucky,lead,S3835,Urey Kevil Jr. in his parents' 1900 household (if he is J. U. Kevil).
+E9778,P7283,Birth,January 1876,1876,Kentucky,supported,S3835,"1900 census, Joseph B. Kevil household, Marion (birth month as indexed)."
+E9779,P7281,Birth,March 1877,1877,Kentucky,supported,S3835,"1900 census, Joseph B. Kevil household, Marion (birth month as indexed)."
+E9780,P7284,Birth,October 1879,1879,Kentucky,supported,S3835,"1900 census, Joseph B. Kevil household, Marion (birth month as indexed)."
+E9781,P7285,Birth,July 1882,1882,Kentucky,supported,S3835,"1900 census, Joseph B. Kevil household, Marion (birth month as indexed)."
+E9782,P7286,Birth,July 1885,1885,Kentucky,supported,S3835,"1900 census, Joseph B. Kevil household, Marion (birth month as indexed)."
+E9783,P7287,Birth,November 1887,1887,Kentucky,supported,S3835,"1900 census, Joseph B. Kevil household, Marion (birth month as indexed)."
+E9784,P310|P10057,Marriage,28 February 1878,1878,"Massac County, Illinois",supported,S1042|S3836,
+E9785,P053|P10058|P185|P186,Census,1900,1900,"Magisterial District 3 (North Lebanon), Marion County, Kentucky",supported,S3837,"Wife Alice; Edwin born Jan 1882, Gabriel born Jan 1890."
+E9786,P053|P10058|P046|P186|P187,Census,1910,1910,"Magisterial District 4, Marion County, Kentucky",supported,S3837,Wife Alyce W.
+E9787,P187,Death,1961,1961,"Montgomery, Montgomery County, Alabama",supported,S3838,Born 1884 per the index.
+E9788,P186,Birth,23 January 1890,1890,"Marion County, Kentucky",supported,S3839|S1039,Find a Grave index; the draft card gives 21 Jan 1890.
+E9789,P186,Death,3 July 1962,1962,"Lebanon, Marion County, Kentucky",supported,S1039|S3839,"Buried St. Augustine Church Cemetery, Lebanon."
+E9790,P10060,Birth,9 September 1886,1886,,lead,S3840,
+E9791,P10060,Death,10 September 1886,1886,"Lebanon, Marion County, Kentucky (burial)",lead,S3840,
+E9792,P320|P321,Census,1900,1900,"Magisterial District 3 (North Lebanon), Marion County, Kentucky",supported,S3842,Married 1853 as indexed (E4908 gives 14 Nov 1854).
+E9399,P168|P7351,Marriage,13 May 1850,1850,"Caldwell County, Kentucky",supported,S3814,"The marriage record names the bride's father, Ransford Smith."

@@ -267,7 +267,7 @@ R268,P050,P169,parent,lead,S042,Downgraded to lead by the 24 Dec 2026 audit: Ran
 R269,P049,P170,parent,lead,S042,Downgraded to lead by the 24 Dec 2026 audit: Ransford Smith's children by both wives cited only to Find a Grave (S042).
 R270,P050,P170,parent,lead,S042,Downgraded to lead by the 24 Dec 2026 audit: Ransford Smith's children by both wives cited only to Find a Grave (S042).
 R271,P049,P171,parent,supported,S042,
-R272,P050,P171,parent,lead,S042,Downgraded to lead by the 24 Dec 2026 audit: Ransford Smith's children by both wives cited only to Find a Grave (S042).
+R272,P050,P171,parent,supported,S042|S3810,Downgraded to lead by the 24 Dec 2026 audit: Ransford Smith's children by both wives cited only to Find a Grave (S042).
 R273,P049,P172,parent,lead,S042,Downgraded to lead by the 24 Dec 2026 audit: Ransford Smith's children by both wives cited only to Find a Grave (S042).
 R274,P050,P172,parent,lead,S042,Downgraded to lead by the 24 Dec 2026 audit: Ransford Smith's children by both wives cited only to Find a Grave (S042).
 R275,P049,P173,parent,lead,S042,Downgraded to lead by the 24 Dec 2026 audit: Ransford Smith's children by both wives cited only to Find a Grave (S042).
@@ -531,8 +531,8 @@ R1318,P055,P306,parent,lead,S203,Child named by Bassett (S203); OCR or compiled 
 R1319,P300,P306,parent,lead,S203,Child named by Bassett (S203); OCR or compiled only.
 R1320,P055,P307,parent,lead,S203,Child named by Bassett (S203); OCR or compiled only.
 R1321,P300,P307,parent,lead,S203,Child named by Bassett (S203); OCR or compiled only.
-R1322,P055,P308,parent,lead,S203,Child named by Bassett (S203); OCR or compiled only.
-R1323,P300,P308,parent,lead,S203,Child named by Bassett (S203); OCR or compiled only.
+R1322,P055,P308,parent,supported,S203|S2218,Child named by Bassett (S203); OCR or compiled only.
+R1323,P300,P308,parent,supported,S203|S2218,Child named by Bassett (S203); OCR or compiled only.
 R1324,P055,P309,parent,lead,S203,Child named by Bassett (S203); OCR or compiled only.
 R1325,P300,P309,parent,lead,S203,Child named by Bassett (S203); OCR or compiled only.
 R1328,P056,P311,spouse,lead,S203|S205,Married 7 Dec 1821 in Hopkins County (S203). The 1885 history names a couple 'Thomas and Sarah Kevil of Caldwell County' (S205); that this Thomas is P056 rests on Bassett.
@@ -1708,11 +1708,11 @@ R11587,P7340,P7346,parent,supported,S3004,
 R11588,P7341,P7347,parent,supported,S3004,
 R11589,P7340,P7347,parent,supported,S3004,
 R11590,P7350,P165,spouse,lead,S042,Contributed Find a Grave biography only.
-R11591,P7351,P168,spouse,lead,S042,Contributed Find a Grave biography only.
+R11591,P7351,P168,spouse,supported,S042|S3814,Contributed Find a Grave biography only.
 R11592,P7352,P172,spouse,lead,S042,Contributed Find a Grave biography only.
-R11593,P7353,P176,spouse,lead,S041,Contributed Find a Grave biography only.
+R11593,P7353,P176,spouse,supported,S041|S3827,Contributed Find a Grave biography only.
 R11594,P7354,P178,spouse,lead,S041,Contributed Find a Grave biography only.
-R11595,P7355,P179,spouse,lead,S041,Contributed Find a Grave biography only.
+R11595,P7355,P179,spouse,supported,S041|S3823,Contributed Find a Grave biography only.
 R11596,P7353,P183,parent,lead,S041|S074,Mayme's only child (S074); her husband's name from the contributed biography (S041).
 R12000,P7600,P102,spouse,supported,S3101|S3100,"Married 8 Sept 1778 per the Child genealogy, 7 Sept 1778 per the Chase genealogy of the same book."
 R12001,P7600,P7601,parent,supported,S3101,
@@ -2247,3 +2247,99 @@ R14522,P244,P9313,parent,supported,S3561,As R14521.
 R14523,P9313,P9314,spouse,supported,S3561,Married at Castiglione di Sicilia 26 Jul 1902.
 R14524,P9313,P9315,parent,supported,S3562,Birth index 1906.
 R14525,P9314,P9315,parent,supported,S3562,Birth index 1906.
+R15500,P169,P10000,spouse,supported,S3800|S3802|S3803,"Tryon Smith and Francis/Frances A. in 1880 and 1900 (S3800, S3802); Tryon Y. Smith and Francis Conway named as parents in 1924 (S3803). Tryon of Harmony, born 1837/38, with a son Ransford S., is taken to be Tryon Yancy Smith (P169, 1837-1905); see Q note."
+R15501,P169,P10001,parent,supported,S3800,Child of the head in the 1880 Harmony household (S3800).
+R15502,P169,P10002,parent,supported,S3800,Child of the head in the 1880 Harmony household (S3800).
+R15503,P169,P10003,parent,supported,S3800,Child of the head in the 1880 Harmony household (S3800).
+R15504,P169,P10004,parent,supported,S3800,Child of the head in the 1880 Harmony household (S3800).
+R15505,P169,P10005,parent,supported,S3800,Child of the head in the 1880 Harmony household (S3800).
+R15506,P169,P10006,parent,supported,S3800,Child of the head in the 1880 Harmony household (S3800).
+R15507,P10000,P10001,parent,lead,S3800,"In the 1880 household of Tryon and Francis A. Smith, but Francis's indexed birth year (1850) makes her about 12-17 at these births; she may be a stepmother."
+R15508,P10000,P10002,parent,lead,S3800,"In the 1880 household of Tryon and Francis A. Smith, but Francis's indexed birth year (1850) makes her about 12-17 at these births; she may be a stepmother."
+R15509,P10000,P10003,parent,lead,S3800,"In the 1880 household of Tryon and Francis A. Smith, but Francis's indexed birth year (1850) makes her about 12-17 at these births; she may be a stepmother."
+R15510,P10000,P10004,parent,lead,S3800,"In the 1880 household of Tryon and Francis A. Smith, but Francis's indexed birth year (1850) makes her about 12-17 at these births; she may be a stepmother."
+R15511,P10000,P10005,parent,supported,S3800,"Child of the head, wife Francis A. presumed mother (S3800)."
+R15512,P10000,P10006,parent,supported,S3800,"Child of the head, wife Francis A. presumed mother (S3800)."
+R15513,P169,P10007,parent,supported,S3800|S3802|S3804,Death certificate names Tryon (Y.) Smith as father.
+R15514,P10000,P10007,parent,supported,S3800|S3802|S3804,Death certificate names Francis Conway as mother.
+R15515,P169,P10008,parent,supported,S3800|S3803,Death certificate names Tryon (Y.) Smith as father.
+R15516,P10000,P10008,parent,supported,S3800|S3803,Death certificate names Francis Conway as mother.
+R15517,P10000,P10009,parent,supported,S3800,Child of the head; wife presumed mother (S3800).
+R15518,P169,P10009,parent,supported,S3800,Child of the head (S3800).
+R15519,P169,P10010,parent,supported,S3802,Son of T. Y. Smith in 1900 (S3802).
+R15520,P10000,P10010,parent,supported,S3802,Son of Frances A. Smith in 1900 (S3802).
+R15521,P169,P10011,parent,supported,S3802,Son of T. Y. Smith in 1900 (S3802).
+R15522,P10000,P10011,parent,supported,S3802,Son of Frances A. Smith in 1900 (S3802).
+R15523,P169,P10012,parent,supported,S3805,Marriage index names father Tryon Y Smith.
+R15524,P10000,P10012,parent,supported,S3805,Marriage index names mother Fannie Smith.
+R15525,P10012,P10013,spouse,supported,S3805,"Married 17 June 1914, Princeton."
+R15526,P10007,P10014,spouse,supported,S3802|S3806,Sydney and wife Nellie in 1900; Ransford S. and Nellie H. in 1920.
+R15527,P10007,P10015,parent,supported,S3806,Child of Ransford S. Smith (S3806).
+R15528,P10014,P10015,parent,supported,S3806,Child of Nellie (Hayden) Smith (S3806).
+R15529,P10007,P10016,parent,supported,S3806,Child of Ransford S. Smith (S3806).
+R15530,P10014,P10016,parent,supported,S3806,Child of Nellie (Hayden) Smith (S3806).
+R15531,P10007,P10017,parent,supported,S3806,Child of Ransford S. Smith (S3806).
+R15532,P10014,P10017,parent,supported,S3806,Child of Nellie (Hayden) Smith (S3806).
+R15533,P10007,P10018,parent,supported,S3806|S3807,"Child of Ransford S. Smith (S3806, S3807)."
+R15534,P10014,P10018,parent,supported,S3806|S3807,"Child of Nellie (Hayden) Smith (S3806, S3807)."
+R15535,P10007,P10019,parent,supported,S3806|S3807|S3808,"Child of Ransford S. Smith (S3806, S3807, S3808)."
+R15536,P10014,P10019,parent,supported,S3806|S3807|S3808,"Child of Nellie (Hayden) Smith (S3806, S3807, S3808)."
+R15537,P10007,P10020,parent,supported,S3806,Child of Ransford S. Smith (S3806).
+R15538,P10014,P10020,parent,supported,S3806,Child of Nellie (Hayden) Smith (S3806).
+R15539,P10007,P10021,parent,supported,S3807|S3809,"Child of Ransford S. Smith (S3807, S3809)."
+R15540,P10014,P10021,parent,supported,S3807|S3809,"Child of Nellie (Hayden) Smith (S3807, S3809)."
+R15541,P171,P10022,spouse,supported,S3811|S3801,"Married 1865, Caldwell County (S3811); husband and wife in 1880 (S3801). James E. Smith of Harmony, born 1843, with sons Tryon H. and Firman H., is James Early Smith (P171): his sons' Texas certificates name James Early Smith and Mary E. McConnell, and his own names Ransford Smith (S3810, S3812, S3813)."
+R15542,P171,P10023,parent,supported,S3801,Child of the head in 1880 (S3801).
+R15543,P10022,P10023,parent,supported,S3801,Child of the head; wife Mary E. presumed mother (S3801).
+R15544,P171,P10024,parent,supported,S3801,Child of the head in 1880 (S3801).
+R15545,P10022,P10024,parent,supported,S3801,Child of the head; wife Mary E. presumed mother (S3801).
+R15546,P171,P10025,parent,supported,S3801,Child of the head in 1880 (S3801).
+R15547,P10022,P10025,parent,supported,S3801,Child of the head; wife Mary E. presumed mother (S3801).
+R15548,P171,P10027,parent,supported,S3801,Child of the head in 1880 (S3801).
+R15549,P10022,P10027,parent,supported,S3801,Child of the head; wife Mary E. presumed mother (S3801).
+R15550,P171,P10026,parent,supported,S3801|S3812,Death certificate names James Early (Earle) Smith as father.
+R15551,P10022,P10026,parent,supported,S3801|S3812,Death certificate names Mary E. (Elspa) McConnell as mother.
+R15552,P171,P10028,parent,supported,S3813,Death certificate names James Early (Earle) Smith as father.
+R15553,P10022,P10028,parent,supported,S3813,Death certificate names Mary E. (Elspa) McConnell as mother.
+R15554,P10026,P10029,spouse,supported,S3812,"Tryon H. Smith and wife May, Dallas, 1920 (cited in S3812)."
+R15555,P173,P10030,spouse,supported,S3815|S3816|S3817,"F. R. Smith and Alva E. in 1880; married 1872 per 1900; Alva Jackson Smith in 1910. Firman Smith of Brown County, Texas, born June 1845 in Kentucky, is Firman Ransford Smith (P173, born 21 June 1845): his son's certificate calls him Firman R. Smith (S3818)."
+R15556,P173,P10031,parent,supported,S3815|S3818,Death certificate names Firman R. Smith and Alva E. Jackson.
+R15557,P10030,P10031,parent,supported,S3815|S3818,Death certificate names Firman R. Smith and Alva E. Jackson.
+R15558,P173,P10032,parent,supported,S3815|S3816,Child of the head in 1880 and 1900.
+R15559,P10030,P10032,parent,supported,S3815|S3816,Child of the head in 1880 and 1900.
+R15560,P173,P10033,parent,supported,S3820,NUMIDENT names Firman R. Smith and Alva E. Jackson.
+R15561,P10030,P10033,parent,supported,S3820,NUMIDENT names Firman R. Smith and Alva E. Jackson.
+R15562,P173,P10034,parent,supported,S3816,Child of the head in 1900.
+R15563,P10030,P10034,parent,supported,S3816,Child of the head in 1900.
+R15564,P173,P10035,parent,supported,S3819|S3817,Death record names F. R. Smith and Alva Ella Jackson.
+R15565,P10030,P10035,parent,supported,S3819|S3817,Death record names F. R. Smith and Alva Ella Jackson.
+R15566,P10035,P10036,spouse,supported,S3819,Spouse S. R. Love on her death record.
+R15567,P10031,P10037,spouse,supported,S3821,"Parents of Firman Harrison Smith, 1903."
+R15568,P10031,P10038,parent,supported,S3821,Birth record names Urban Yancy Smith.
+R15569,P10037,P10038,parent,supported,S3821,Birth record names Maud Harrison Smith.
+R15570,P179,P10041,parent,supported,S3824|S3825,Child of Shell R. Smith in the census household.
+R15571,P7355,P10041,parent,supported,S3824|S3825,Child of Lillian M. Smith in the census household.
+R15572,P179,P10042,parent,supported,S3824|S3825,Child of Shell R. Smith in the census household.
+R15573,P7355,P10042,parent,supported,S3824|S3825,Child of Lillian M. Smith in the census household.
+R15574,P179,P10043,parent,supported,S3824|S3825,Child of Shell R. Smith in the census household.
+R15575,P7355,P10043,parent,supported,S3824|S3825,Child of Lillian M. Smith in the census household.
+R15576,P179,P10044,parent,supported,S3825,Child of Shell R. Smith in the census household.
+R15577,P7355,P10044,parent,supported,S3825,Child of Lillian M. Smith in the census household.
+R15578,P308,P10048,spouse,supported,S3831,"Married 21 Dec 1875, Lyon County."
+R15579,P308,P10049,parent,supported,S3830|S3832,Child of Noah C. Kevil.
+R15580,P308,P10051,parent,supported,S3830|S3833,Child of Noah C. Kevil.
+R15581,P308,P10052,parent,supported,S3830,Child of Noah C. Kevil.
+R15582,P10048,P10049,parent,supported,S3832,Record names Clara Richards as mother.
+R15583,P10048,P10051,parent,supported,S3833,Record names Clara Richards as mother.
+R15584,P10049,P10050,spouse,supported,S3832,Spouse on her 1932 death record.
+R15585,P305,P10053,spouse,supported,S3834,"Husband and wife in 1910. Adolph B. Kevil, born about 1860, taken to be Adolphus B. Kevil (P305, born 1 Jul 1859)."
+R15586,P305,P10054,parent,supported,S3834,Child of the head in 1910.
+R15587,P10053,P10054,parent,supported,S3834,Child of the head; wife presumed mother.
+R15588,P7268,P10055,spouse,supported,S3835,"Laban and Lucy H. Kevil, married 1897 (1900 census)."
+R15589,P7268,P10056,parent,supported,S3835,Daughter in 1900.
+R15590,P10055,P10056,parent,supported,S3835,Daughter in 1900.
+R15591,P310,P10057,spouse,supported,S1042|S3836,"Married 28 Feb 1878, Massac County, Illinois; the bride's entry names James E. Kivel and Nancy Bell."
+R15592,P053,P10058,spouse,supported,S3837,"Sylvester A. and Alice/Alyce W. Russell, 1900 and 1910."
+R15593,P187,P10059,spouse,supported,S3838,Spouse on his 1961 death index.
+R15594,P053,P10060,parent,lead,S3840,"Infant Gabriel C. Russell, 1886, Lebanon; parents not stated."
+R15595,P054,P10060,parent,lead,S3840,As above.
