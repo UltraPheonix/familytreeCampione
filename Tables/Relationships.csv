@@ -2218,3 +2218,6 @@ R14009,P1822,P9008,parent,supported,S3462,Birth record names father Thos. Fitzpa
 R14010,P1823,P9008,parent,supported,S3462,Birth record names mother Abbie Sergerson (S3462).
 R14011,P9009,P8045,parent,supported,S3466,Named as father in the 1908 marriage (S3466).
 R14012,P9010,P8045,parent,supported,S3466,Named as mother in the 1908 marriage (S3466).
+R15050,P043,P9620,parent,family,S3660,From the family account.
+R15051,P044,P9620,parent,family,S3660,From the family account.
+R15052,P9620,P9621,spouse,family,S3660,From the family account.

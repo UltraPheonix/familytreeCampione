@@ -242,3 +242,4 @@ This is Kevin Norris's mother's side (Rosemary Sims's ancestry), from FamilySear
 - **Gunther:** Carl Gunther was naturalized at Bridgeport in 1876 and died in 1903 or 1905; he and Mary are buried in Park Cemetery.
 - **Corrections:** Paul Frank Mineo was born in 1926 and Madeline died in 2003.
 - **Still not found:** the parents of Thomas Fitzpatrick, Abigail Segerson, the Caldwells, the Quigleys and Catherine Gunther. The next step is the Connecticut death certificates and the Bridgeport Catholic marriage registers.
+- **Kevin Smith** (brother of Joseph's grandfather James Urey Smith III) and his wife **Sue Smith** added from Joseph's account; living, names only.
