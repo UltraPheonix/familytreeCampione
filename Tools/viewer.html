@@ -276,6 +276,43 @@ body[data-view="fan"] #world,body[data-view="life"] #world,body[data-view="fan"]
 .sheet .src li{margin:0 0 3px}
 .noprint{margin:0 auto 16px;max-width:880px;display:flex;gap:8px}
 @media print{.top,.noprint,#treeView,#panel{display:none!important}#pageView{position:static;overflow:visible}body,#pageView{background:#fff}.page{padding:0}.sheet{border:0;padding:0}}
+
+/* tree chrome */
+.tbar{position:absolute;left:0;right:0;top:0;height:54px;display:flex;align-items:center;gap:12px;padding:0 14px;background:rgba(251,252,253,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--rule);z-index:6}
+.tb-back{border:1px solid var(--rule);background:#fff;width:36px;height:36px;border-radius:9px;cursor:pointer;font-size:18px;flex:none}
+.tb-back:hover{border-color:var(--ink)}
+.tb-title{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.15}
+.tb-title b{font:700 18px var(--serif);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tb-title span{font-size:13.5px;color:var(--line,var(--muted));white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.notes{position:absolute;top:64px;left:14px;right:14px;display:flex;flex-direction:column;gap:6px;align-items:flex-start;z-index:5;pointer-events:none}
+.notes>*{pointer-events:auto}
+.tip{font-size:14px;background:var(--ink);color:#fff;border-radius:9px;padding:8px 12px;max-width:560px}
+.tip button{border:0;background:rgba(255,255,255,.16);color:#fff;border-radius:6px;padding:2px 9px;margin-left:6px;cursor:pointer;font-weight:500}
+.hud.br{right:14px;bottom:14px;flex-direction:column;gap:0;background:var(--sheet);border:1px solid var(--rule);border-radius:10px;padding:3px;box-shadow:0 2px 8px rgba(28,43,74,.08)}
+.hud.br button{border:0;background:transparent;width:38px;height:36px;border-radius:7px;cursor:pointer;font-size:18px;font-weight:500}
+.hud.br button:hover{background:var(--paper)}
+.pill select{border:0;background:transparent;font:500 14.5px var(--sans);color:var(--ink);height:32px;padding:0 6px;cursor:pointer;max-width:260px}
+#wlabs .wl{position:absolute;transform:translate(-100%,-50%);font:500 13px var(--sans);color:var(--muted);white-space:nowrap;pointer-events:none;transition:left .5s cubic-bezier(.3,.7,.2,1),top .5s cubic-bezier(.3,.7,.2,1)}
+#rowlabs{display:none;position:absolute;left:0;top:0;bottom:0;width:0;z-index:4;pointer-events:none}
+#rowlabs div{position:absolute;left:10px;transform:translateY(-50%);font:500 12.5px var(--sans);color:var(--muted);background:rgba(233,237,241,.92);padding:2px 8px;border-radius:12px;white-space:nowrap}
+#rowlabs.anim div{transition:top .5s cubic-bezier(.3,.7,.2,1)}
+body[data-view="fan"] #rowlabs,body[data-view="life"] #rowlabs,body[data-view="fan"] .whopill,body[data-view="life"] .whopill{display:none}
+#treeView #world{top:0}
+#alt{top:54px}
+.life{padding-top:16px}
+.fanwrap{padding:20px 16px 70px}
+@media (max-width:900px){
+  .tbar{height:50px;padding:0 8px;gap:8px}
+  .tb-back{width:32px;height:32px}
+  .tb-title b{font-size:16px}.tb-title span{font-size:12.5px}
+  .vseg button{padding:0 8px;font-size:13px;height:30px}
+  .notes{top:58px;left:8px;right:8px}
+  .hud.br{right:8px;bottom:56px}
+  .hud.bl .lab{display:none}
+  .pill select{max-width:170px;font-size:13.5px}
+  #alt{top:50px}
+  #rowlabs div{font-size:11px;left:6px}
+}
 body.pages #treeView,body.pages #panel{display:none}
 body.pages #pageView{display:block}
 
@@ -333,20 +370,28 @@ body.pages #pageView{display:block}
 </header>
 
 <section id="treeView" aria-label="Family tree">
-  <div id="world"><svg id="links"></svg><div id="nodes"></div></div>
+  <div id="world"><svg id="links"></svg><div id="wlabs"></div><div id="nodes"></div></div>
   <div id="alt"></div>
-  <div class="hud tl"><div class="seg vseg" role="radiogroup" aria-label="View">
-      <button data-v="tree" role="radio">Tree</button><button data-v="fan" role="radio">Fan</button><button data-v="life" role="radio">Lifespans</button>
-    </div><div class="seg mseg" role="radiogroup" aria-label="Who to show">
-      <button data-m="auto" role="radio" title="Only Joseph's blood relatives: no in-laws, no cousins' other grandparents">Your family</button>
-      <button data-m="blood" role="radio" title="Blood relatives of the person in the centre: ancestors, children and siblings, no spouses">Their bloodline</button>
-      <button data-m="all" role="radio" title="Blood relatives plus husbands and wives">With spouses</button>
-    </div><div class="trail" id="trail"></div><div class="hint" id="hint" hidden></div><div class="hint pick" id="pickbar" hidden></div></div>
+  <div id="rowlabs" aria-hidden="true"></div>
+  <div class="tbar">
+    <button class="tb-back" id="back" aria-label="Go back">&#8592;</button>
+    <div class="tb-title"><b id="tname"></b><span id="tkin"></span></div>
+    <div class="seg vseg" role="radiogroup" aria-label="Chart style">
+      <button data-v="tree" role="radio">Tree</button><button data-v="fan" role="radio">Fan</button><button data-v="life" role="radio">Timeline</button>
+    </div>
+  </div>
+  <div class="notes"><div class="tip" id="tip" hidden>Click anyone to put them in the centre. Drag to move around, and scroll or pinch to zoom. <button id="tipx" aria-label="Dismiss">Got it</button></div><div class="hint" id="hint" hidden></div><div class="hint pick" id="pickbar" hidden></div></div>
   <div class="hud bl">
-    <div class="pill"><span class="lab" title="Ancestor generations">Up</span><button id="upm" aria-label="Fewer ancestor generations">−</button><span class="val" id="upv"></span><button id="upp" aria-label="More ancestor generations">+</button></div>
-    <div class="pill dnpill"><span class="lab" title="Descendant generations">Down</span><button id="dnm" aria-label="Fewer descendant generations">−</button><span class="val" id="dnv"></span><button id="dnp" aria-label="More descendant generations">+</button></div>
-    <div class="pill"><label><input type="checkbox" id="leads"> Unproven</label></div>
-    <div class="pill zpill"><button id="zo" aria-label="Zoom out">−</button><button id="fit">Fit</button><button id="zi" aria-label="Zoom in">+</button><button id="me">Joseph</button></div>
+    <div class="pill whopill"><label class="lab" for="who">Show</label><select id="who">
+      <option value="auto">Joseph's blood relatives</option>
+      <option value="blood">This person's blood relatives</option>
+      <option value="all">Blood relatives and spouses</option></select></div>
+    <div class="pill"><span class="lab">Generations up</span><button id="upm" aria-label="Fewer ancestor generations">−</button><span class="val" id="upv"></span><button id="upp" aria-label="More ancestor generations">+</button></div>
+    <div class="pill dnpill"><span class="lab">down</span><button id="dnm" aria-label="Fewer descendant generations">−</button><span class="val" id="dnv"></span><button id="dnp" aria-label="More descendant generations">+</button></div>
+    <div class="pill"><label><input type="checkbox" id="leads"> Show unproven</label></div>
+  </div>
+  <div class="hud br zpill">
+    <button id="zi" aria-label="Zoom in" title="Zoom in">+</button><button id="zo" aria-label="Zoom out" title="Zoom out">−</button><button id="fit" aria-label="Fit everyone on screen" title="Fit everyone on screen">&#10530;</button><button id="me" aria-label="Back to Joseph" title="Back to Joseph">&#8962;</button>
   </div>
 </section>
 <aside id="panel" aria-live="polite"><button class="grab" id="grab" aria-label="Show or hide details"></button><div class="pin" id="pin"></div></aside>
@@ -457,7 +502,8 @@ function kin(id){
   }
   KC.set(id,out);return out;
 }
-function kinLabel(id,full){const k=kin(id);if(!k.text)return'';if(id===ME)return full?'Joseph Campione, where the tree starts':'You';
+function kinLabel(id,full){const r=kinLabel0(id,full);return r?r.charAt(0).toUpperCase()+r.slice(1):r}
+function kinLabel0(id,full){const k=kin(id);if(!k.text)return'';if(id===ME)return full?'Joseph Campione, where the tree starts':'You';
   const base=k.via?k.text:('Joseph’s '+k.text);return k.probable?'Possibly '+(base.startsWith('Joseph')?base:base.charAt(0).toLowerCase()+base.slice(1)):base}
 function shortKin(id){const k=kin(id);if(id===ME)return'You';if(!k.text)return'';return (k.probable?'possibly ':'')+(k.via?k.text.replace(' of Joseph’s ',' of '):k.text)}
 
@@ -555,7 +601,7 @@ const world=$('#world'),nodesEl=$('#nodes'),linksEl=$('#links'),tv=$('#treeView'
 const live=new Map(); // key -> element
 let lastPos=new Map();
 function renderTree(prevFocus){
-  const Lx=layout(st.focus);const {N,E,CW,CH,VG}=Lx;
+  const Lx=layout(st.focus);const {N,E,CW,CH,VG,RH}=Lx;
   const shown=new Set([...N.values()].map(n=>n.id));const L=st.leads||isLeadP(st.focus);
   const origin=lastPos.get(st.focus)||{x:0,y:0};
   const seen=new Set();
@@ -567,12 +613,20 @@ function renderTree(prevFocus){
       el.style.transition='none';el.style.transform=`translate(${fx}px,${fy}px)`;}
     el.dataset.id=n.id;el.dataset.key=n.key;
     const p=P.get(n.id)||{name:n.id};const hc=n.role==='focus'?0:hiddenCount(n.id,shown,Lx);
-    const k=n.role==='focus'?'':shortKin(n.id);
+    const g=Math.round(n.y/RH);let k;
+    if(n.role==='focus')k=st.focus===ME?'You':kinLabel(n.id);
+    else if(n.role==='anc')k=words(-g,0,n.id);
+    else if(n.role==='sib')k=words(1,1,n.id);
+    else if(n.role==='spouse')k=W(n.id,'husband','wife','spouse');
+    else if(n.role==='desc')k=words(0,g,n.id);
+    else if(n.role==='inlaw')k=g===1?W(n.id,'son-in-law','daughter-in-law','child’s spouse'):'grandchild’s spouse';
+    else k='';
+    k=k?k.charAt(0).toUpperCase()+k.slice(1):'';
     el.className='card'+(fresh?' new':'')+(n.role==='focus'?' focus':'')+(n.role==='inlaw'||n.role==='spouse'?' inlaw':'')+(isLeadP(n.id)?' lead':'')+(n.dup?' dup':'');
     el.style.setProperty('--line',lineVar(n.id));
     el.style.width=CW+'px';el.style.height=CH+'px';
-    el.setAttribute('aria-label',p.name+(years(n.id)?', '+years(n.id):'')+(k?', '+k:''));
-    el.innerHTML=`<div class="n">${esc(p.name)}</div><div class="y">${esc(cardMeta(n.id))||'&nbsp;'}</div><div class="k">${esc(n.role==='focus'?shortKin(n.id):k)||'&nbsp;'}</div>${hc?`<span class="more" title="${hc} more relatives">+${hc}</span>`:''}`;
+    el.setAttribute('aria-label',p.name+(years(n.id)?', '+years(n.id):'')+(k?', '+k:''));el.title=p.name+(years(n.id)?', '+years(n.id):'')+(n.role!=='focus'&&kinLabel(n.id)?'\n'+kinLabel(n.id):'');
+    el.innerHTML=`<div class="n">${esc(p.name)}</div><div class="y">${esc(cardMeta(n.id))||'&nbsp;'}</div><div class="k">${esc(k)||'&nbsp;'}</div>${hc?`<span class="more" title="${hc} more relatives">+${hc}</span>`:''}`;
     seen.add(n.key);
   }
   requestAnimationFrame(()=>{requestAnimationFrame(()=>{
@@ -591,30 +645,34 @@ function renderTree(prevFocus){
   }
   linksEl.classList.remove('fade');void linksEl.offsetWidth;linksEl.innerHTML=paths;if(!st.first)linksEl.classList.add('fade');
   // row labels
-  const labs={};for(const n of N.values()) labs[n.y]=true;
+  const ys=[...new Set([...N.values()].map(n=>n.y))].sort((a,b)=>a-b);
+  const glab=g=>g===-1?'Parents':g===-2?'Grandparents':g===-3?'Great-grandparents':g<-3?(-g-2)+'× great-grandparents':g===1?'Children':g===2?'Grandchildren':g===3?'Great-grandchildren':g>3?(g-2)+'× great-grandchildren':'';
+  st.rows=ys.map(y=>({y,t:y===0?'':glab(Math.round(y/RH))})).filter(r=>r.t);
+  const minX=y=>Math.min(...[...N.values()].filter(n=>n.y===y).map(n=>n.x));
+  $('#wlabs').innerHTML=st.rows.map(r=>`<div class="wl" style="left:${minX(r.y)-CW/2-14}px;top:${r.y}px">${r.t}</div>`).join('');
   lastPos=new Map();for(const n of N.values()) if(!n.dup) lastPos.set(n.id,{x:n.x,y:n.y});
   st.bbox=bbox(N,CW,CH);
   const hint=$('#hint');
-  if(!Lx.inBlood){hint.innerHTML=`${esc(P.get(st.focus).name)} is related to Joseph by marriage, so their own parents and family are hidden in this view. <button id="toBlood">Show their family</button>`;hint.hidden=false;$('#toBlood').onclick=()=>setMode('blood')}
+  if(!Lx.inBlood){hint.innerHTML=`${esc(P.get(st.focus).name)} is related to Joseph by marriage, so only their children and grandchildren who are your relatives appear here. <button id="toBlood">Show their own family</button>`;hint.hidden=false;$('#toBlood').onclick=()=>setMode('blood')}
   else hint.hidden=true;
   camera(prevFocus);
 }
 function bbox(N,CW,CH){let x0=Infinity,y0=Infinity,x1=-Infinity,y1=-Infinity;for(const n of N.values()){x0=Math.min(x0,n.x-CW/2);x1=Math.max(x1,n.x+CW/2);y0=Math.min(y0,n.y-CH/2);y1=Math.max(y1,n.y+CH/2)}return {x0,y0,x1,y1}}
-function applyCam(anim){world.classList.toggle('anim',!!anim);world.style.transform=`translate(${st.tx}px,${st.ty}px) scale(${st.k})`}
+function applyCam(anim){world.classList.toggle('anim',!!anim);world.style.transform=`translate(${st.tx}px,${st.ty}px) scale(${st.k})`;const rl=$('#rowlabs');if(rl){rl.classList.toggle('anim',!!anim);rl.querySelectorAll('div').forEach(d=>{const t=st.ty+(+d.dataset.y)*st.k;d.style.top=t+'px';d.style.display=(t<70||t>tv.clientHeight-60)?'none':''})}}
 function camera(prevFocus){
   const r=tv.getBoundingClientRect();
   if(st.first){fit(false);st.first=false;return}
   // keep zoom; centre the whole family when it fits, otherwise centre the focus card
   const b=st.bbox,k=st.k,bw=(b.x1-b.x0)*k,bh=(b.y1-b.y0)*k,pad=isMobile()?16:40;
   st.tx=bw<r.width-pad?r.width/2-(b.x0+b.x1)/2*k:r.width/2;
-  st.ty=bh<r.height-pad-60?(r.height-50)/2-(b.y0+b.y1)/2*k:r.height*0.5;
+  st.ty=bh<r.height-pad-120?54+(r.height-54-60)/2-(b.y0+b.y1)/2*k:54+(r.height-54)*0.5;
   applyCam(true);
 }
 function fit(anim){
   const r=tv.getBoundingClientRect();const b=st.bbox;if(!b)return;const pad=isMobile()?30:70;
-  const bw=b.x1-b.x0,bh=b.y1-b.y0;let k=Math.min((r.width-pad)/bw,(r.height-pad-60)/bh,1.05);k=Math.max(k,isMobile()?0.55:0.74);st.k=k;
+  const bw=b.x1-b.x0,bh=b.y1-b.y0;let k=Math.min((r.width-pad)/bw,(r.height-pad-120)/bh,1.05);k=Math.max(k,isMobile()?0.55:0.74);st.k=k;
   const cx=(b.x0+b.x1)/2,cy=(b.y0+b.y1)/2;
-  st.tx=r.width/2-cx*k;st.ty=(r.height-40)/2-cy*k;
+  st.tx=r.width/2-cx*k;st.ty=54+(r.height-54-60)/2-cy*k;
   // if fitting pushed the focus off screen, centre on focus instead
   const fx=st.tx,fy=st.ty;if(fx<0||fx>r.width||fy<0||fy>r.height){st.tx=r.width/2;st.ty=r.height/2}
   applyCam(anim);store.set('k',st.k);
@@ -645,7 +703,7 @@ function go(id){if(!id)return;if(st.pickFrom){const a=st.pickFrom;setPick(null);
 function setPick(id){st.pickFrom=id;const b=$('#pickbar');if(id){b.innerHTML=`Click anyone on the tree, or search, to trace the path from <b>${esc(P.get(id).name)}</b>. <button id="pickx">Cancel</button>`;b.hidden=false;$('#pickx').onclick=()=>setPick(null)}else b.hidden=true;document.body.classList.toggle('picking',!!id)}
 
 /* controls */
-function syncControls(){$('#upv').textContent=st.up;$('#dnv').textContent=st.dn;$('#upm').disabled=st.up<=1;$('#upp').disabled=st.up>=8;$('#dnm').disabled=st.dn<=0;$('#dnp').disabled=st.dn>=5;$('#leads').checked=st.leads;document.querySelectorAll('.mseg button').forEach(b=>{const on=b.dataset.m===st.mode;b.classList.toggle('on',on);b.setAttribute('aria-checked',on)});document.querySelectorAll('.vseg button').forEach(b=>{const on=b.dataset.v===st.view;b.classList.toggle('on',on);b.setAttribute('aria-checked',on)});document.body.dataset.view=st.view}
+function syncControls(){$('#upv').textContent=st.up;$('#dnv').textContent=st.dn;$('#upm').disabled=st.up<=1;$('#upp').disabled=st.up>=8;$('#dnm').disabled=st.dn<=0;$('#dnp').disabled=st.dn>=5;$('#leads').checked=st.leads;$('#who').value=st.mode;document.querySelectorAll('.vseg button').forEach(b=>{const on=b.dataset.v===st.view;b.classList.toggle('on',on);b.setAttribute('aria-checked',on)});document.body.dataset.view=st.view}
 $('#upm').onclick=()=>{st.up=Math.max(1,st.up-1);store.set('up',st.up);syncControls();renderView()};
 $('#upp').onclick=()=>{st.up=Math.min(8,st.up+1);store.set('up',st.up);syncControls();renderView()};
 $('#dnm').onclick=()=>{st.dn=Math.max(0,st.dn-1);store.set('dn',st.dn);syncControls();renderView()};
@@ -654,7 +712,9 @@ $('#leads').onchange=e=>{st.leads=e.target.checked;store.set('leads',st.leads);r
 $('#fit').onclick=()=>fit(true);$('#zi').onclick=()=>zoomAt(1.2,null,null,true);$('#zo').onclick=()=>zoomAt(1/1.2,null,null,true);
 $('#me').onclick=()=>go(ME);
 function setMode(m){st.mode=m;store.set('mode',m);syncControls();renderView()}
-document.querySelectorAll('.mseg button').forEach(b=>b.onclick=()=>setMode(b.dataset.m));
+$('#who').onchange=e=>setMode(e.target.value);
+$('#back').onclick=()=>{if(history.length>1)history.back();else go(ME)};
+$('#tipx').onclick=()=>{store.set('tip',1);$('#tip').hidden=true};if(!store.get('tip',0))$('#tip').hidden=false;
 document.querySelectorAll('.vseg button').forEach(b=>b.onclick=()=>{st.view=b.dataset.v;store.set('view',st.view);syncControls();renderView()});
 $('#grab').onclick=()=>document.body.classList.toggle('open');
 
@@ -662,7 +722,7 @@ $('#grab').onclick=()=>document.body.classList.toggle('open');
 function ahnen(id,gens,L){const A=new Map([[1,id]]);for(let n=1;n<2**gens;n++){const x=A.get(n);if(!x)continue;const ps=parents(x,L).slice(0,2).sort((a,b)=>(sex(a)==='F')-(sex(b)==='F'));
   if(ps.length===2){A.set(2*n,ps[0]);A.set(2*n+1,ps[1])}else if(ps.length===1){A.set(sex(ps[0])==='F'?2*n+1:2*n,ps[0])}}return A}
 function renderView(prev){
-  syncControls();
+  syncControls();const fp=P.get(st.focus);$('#tname').textContent=st.view==='tree'?'Family of '+fp.name:st.view==='fan'?'Ancestors of '+fp.name:'Lifetimes of '+fp.name+'’s ancestors';$('#tkin').textContent=st.focus===ME?'This is you':kinLabel(st.focus);$('.tbar').style.setProperty('--line',lineVar(st.focus));
   if(st.view==='tree'){renderTree(prev);return}
   $('#hint').hidden=true;
   if(st.view==='fan')renderFan();else renderLife();
@@ -801,7 +861,7 @@ function renderPanel(){
 
 /* trail */
 function pushTrail(id){st.trail=st.trail.filter(x=>x!==id);st.trail.push(id);if(st.trail.length>7)st.trail.shift();
-  const t=st.trail.slice(0,-1).reverse();$('#trail').innerHTML=t.length?`<span class="t">Recent</span>`+t.map(x=>`<a href="#/p/${x}">${esc(P.get(x)?.name||x)}</a>`).join(''):''}
+  const t=st.trail.slice(0,-1).reverse();if(!$('#trail'))return;$('#trail').innerHTML=t.length?`<span class="t">Recent</span>`+t.map(x=>`<a href="#/p/${x}">${esc(P.get(x)?.name||x)}</a>`).join(''):''}
 
 /* ---------- search ---------- */
 const norm=s=>(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
