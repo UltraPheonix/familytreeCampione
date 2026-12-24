@@ -637,7 +637,7 @@ R1910,P1307,P1300,parent,supported,S705,Her surname is uncertain.
 R1911,P1306,P1307,spouse,supported,S705,
 R1912,P1308,P1301,parent,supported,S705,
 R1913,P1309,P1301,parent,supported,S705,
-R1914,P1308,P1309,spouse,supported,S705,
+R1914,P1308,P1309,spouse,supported,S705|S2504,
 R2274,P1521,P1550,parent,family,S807,
 R2275,P1521,P1551,parent,family,S807,
 R2276,P1500,P1552,parent,family,S807,
@@ -1336,3 +1336,19 @@ R9101,P5702,P3201,parent,supported,S2402,Bride's mother in the 1884 Villarosa ma
 R9102,P5701,P5702,spouse,supported,S2402,Named together as the bride's parents in 1884 (S2402); no marriage record seen.
 R9103,P3200,P5700,parent,supported,S2403,Father 'Franciscus Mineo' in the 1896 baptism index (S2403).
 R9104,P3201,P5700,parent,supported,S2403,Mother 'Michaela Carluccio' in the 1896 baptism index (S2403).
+R9600,P2600,P6002,parent,lead,S2501|S2502,"Gasparo's father Pietro, living 1655; same couple identified by mother's full name and Assoro origin."
+R9601,P2601,P6002,parent,lead,S2501|S2502,'q[uonda]m Mariae de Vita' in 1675.
+R9602,P6002,P6003,spouse,lead,S2501,Married Assoro 22 Jul 1675.
+R9603,P2612,P6001,spouse,lead,S2500,"Married Assoro 9 Sep 1674 (Joannes, son of Pietro and the late Maria di Vita)."
+R9604,P2600,P6004,parent,lead,S2502,Baptism index only.
+R9605,P2601,P6004,parent,lead,S2502,Mother indexed only as Maria.
+R9606,P2600,P6005,parent,lead,S2503,Burial index only.
+R9607,P2601,P6005,parent,lead,S2503,Mother indexed only as Maria.
+R9608,P6006,P1308,parent,supported,S2504,Named as Carmelo's late father in 1691; first name uncertain.
+R9609,P6007,P1308,parent,supported,S2504,Named as Carmelo's mother in 1691.
+R9610,P6008,P1309,parent,supported,S2504,Named as Giovanna's father in 1691.
+R9611,P6009,P1309,parent,supported,S2504,Named as Giovanna's mother in 1691.
+R9612,P6006,P6007,spouse,supported,S2504,Parents of the same son ('jugalium').
+R9613,P6008,P6009,spouse,supported,S2504,Parents of the same daughter ('jugalium').
+R9614,P246,P6010,parent,lead,S2507,Index: father Antonino.
+R9615,P247,P6010,parent,lead,S2507,Index: mother Giuseppa Cati.

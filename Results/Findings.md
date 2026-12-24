@@ -184,3 +184,9 @@ An independent check of the tables found no cycles and no duplicates. All living
 - **Francesco Mineo married Michelina Carluccio at Villarosa, Sicily, on 20 July 1884.** The Latin entry names his parents, Giuseppe Mineo and Rosa Sciandr[a], and hers, Carmelo Carluccio and Carmela Favetta(?). Their son Paul was baptised at Villarosa in 1894 and Rosario in 1896. By 1899 the family lived at San Nicola dell'Alto in Calabria, where Francesco was a sulphur miner. That is where Giacinto (1899) and Rose (1901) were born.
 - **Paul Mineo and Minnie Barrett's 1919 Cambria County licence** names Paul's parents Frank Mineo and Micelina Carlucci, and Minnie's parents James Barrett and Catherine Perody. They married at Barnesboro on 28 Dec 1919.
 - **Still to find:** Alfred Interlicchia and Rose Mineo's 1919 application, which would name Alfred's father, and Frank Mineo's 1924 probate file.
+
+## Update: Campione at Assoro, Gravina (helper W)
+
+- **Maria di Vita.** The Assoro registers (Diocese of Nicosia) give Pietro Campione's wife as Maria di Vita. They record the marriages of two more of their sons: Giovanni, who married Decolina Malaguarnera on 9 Sep 1674, and Gasparo, who married Antonina Piazza on 22 Jul 1675. Indexes add a daughter Rosaria (baptised 1652) and Innocentia (died 1652). Pietro was living in 1674 and probably dead by 1675.
+- **Gravina.** Carmine Gravina married Giovanna Arena at Valguarnera on 29 Oct 1691. She was the daughter of Paolo and Santa Arena; he was the son of the late Giovanni(?) Gravina and Maria Silvestro(?). This adds a generation.
+- **Papa.** No Papa birth is registered at Castiglione di Sicilia for late Feb to early Mar 1916. A Vincenza Santoro of Francavilla married Salvatore Senderi in 1907, which conflicts with the tree's Vincenza (Q1163).
