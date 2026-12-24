@@ -330,7 +330,7 @@ E1405,P500,Death,26 June 1796,1796,"Pomfret, Connecticut",supported,S904|S302,Bu
 E1406,P159,Birth,14 December 1791,1791,"Bethel, Vermont",supported,S919,Parents Benj. Smith and Lois.
 E1407,P071,Will,28 March 1668; proved 11 October 1670,1668,"Newbury, Massachusetts",supported,S905,"Names daughter Anne Chase and sons Edward and Adam of the City of Salisbury, England."
 E1408,P071,Death,between 28 March 1668 and 11 October 1670,1670,"Newbury, Massachusetts",supported,S905,
-E1409,P071|P072,Marriage,1 December 1611,1611,"St Edmund's, Salisbury, Wiltshire, England",lead,S907,"Phillimore, Wiltshire Parish Registers 8:43: 'John Whelyer & Agnes Yeoman'."
+E1409,P071|P072,Marriage,1 December 1611,1611,"St Edmund's, Salisbury, Wiltshire, England",lead,S907|S1410,"Phillimore, Wiltshire Parish Registers 8:43: 'John Whelyer & Agnes Yeoman'."
 E1410,P072,Death,15 August 1662,1662,"Newbury, Massachusetts",lead,S907,"Recorded as Anne, per Newbury VR II:748 as cited."
 E1411,P069,Will,10 December 1670; proved 28 March 1671,1670,"Newbury, Massachusetts",supported,S905,Names wife Ann and eleven children.
 E1412,P069,Death,21 December 1670,1670,"Newbury, Massachusetts",supported,S905,Date from the inventory; Newbury VR give 27 Dec 1670.
@@ -571,3 +571,31 @@ E2147,P230,Military,16 October 1940,1940,"Bridgeport, Connecticut",supported,S12
 E2148,P184,Birth,11 March 1921,1921,"Grenada, Mississippi",supported,S1217,
 E2149,P184,Death,8 April 1973,1973,,supported,S1217,NUMIDENT says April 1973.
 E2150,P184,Burial,1973,1973,"Louisville, Kentucky",supported,S1217,Find a Grave index.
+E2700,P2900,Immigration and settlement,1819,1819,"Cass Township, Ohio County (then Dearborn County), Indiana",supported,S1400,
+E2701,P2900,Death,1846,1846,"Cass Township, Ohio County, Indiana",supported,S1400,"1846 per the county history; 1845 per the user page and shared tree (S1403, S1405)."
+E2702,P2900,Baptism,30 October 1793,1793,"North Leith, Midlothian, Scotland",lead,S1402,"Baptism of a Robert son of William Gilespie and Margaret Muir; identity with the doctor is probable, not proved (Q702)."
+E2703,P1835|P1836,Marriage licence,4 September 1850,1850,"Ohio County, Indiana",supported,S1404,
+E2704,P1835|P2901,Residence,1850,1850,"Ohio County, Indiana",supported,S1406,"George, 27, in Margaret Gilespy's household."
+E2705,P1835,Birth,6 March 1823,1823,"Aberdeen, Cass Township, Ohio County, Indiana",lead,S1405,"Shared tree; census ages give about 1823 (S1024, S1406)."
+E2706,P1835,Death,20 December 1901,1901,"Arcola, Douglas County, Illinois",lead,S1405,Shared tree only.
+E2707,P1837,Birth,25 March 1853,1853,"Rising Sun, Ohio County, Indiana",supported,S1401,
+E2708,P1837,Death,18 December 1930,1930,"Casey, Clark County, Illinois",supported,S1401,"Farmer; buried 21 Dec 1930 at Anola cemetery, Douglas County."
+E2709,P2901,Residence,1860,1860,"Cass Township, Ohio County, Indiana",supported,S1407,
+E2710,P1841|P2910|P2911,Residence,1850,1850,"Ohio County, Indiana",supported,S1412,"Boston, 11, in Nathan Vanosdol's household."
+E2711,P1622|P2916,Marriage,4 October 1636,1636,"Hingham, Norfolk, England",lead,S1408,'John Fowlsham alias Smith' and 'Marie Gyleman'.
+E2712,P2916,Baptism,6 August 1615,1615,"Hingham, Norfolk, England",supported,S1408,
+E2713,P1622|P518|P519,Marriage settlement deed,18 May 1672,1672,"Exeter, New Hampshire",lead,S1408,"John Foulsam alias Smith gives George March, son of Hugh March of Newbury, and his daughter Mary 100 acres in Exeter in view of their intended marriage (Rockingham deeds 2:292)."
+E2714,P1622,Death,27 December 1681,1681,"Exeter, New Hampshire",lead,S1408,Per the 1938 genealogy.
+E2715,P2919,Will and burial,will 20 April 1627; buried 23 April 1627,1627,"Hingham, Norfolk, England",supported,S1408,"Proved 7 June 1627, Consistory Court of Norwich."
+E2716,P2923,Burial,28 April 1620,1620,"probably Hingham, Norfolk, England",supported,S1408,Died intestate; place not stated in the abstract.
+E2717,P2924,Burial,20 October 1630,1630,"probably Hingham, Norfolk, England",supported,S1408,"'Grace Foulesham, wid.'"
+E2718,P2925,Will,"dated 2 April 1565, proved 2 May 1565",1565,"Besthorpe, Norfolk, England",supported,S1408,Archdeaconry of Norfolk; the original was bought by E. K. Folsom in 1930.
+E2719,P2927,Burial,24 October 1616,1616,"Scoulton, Norfolk, England",supported,S1408,Will dated 16 Oct 1616.
+E2720,P2931,Will,dated 30 September 1551,1551,"Besthorpe, Norfolk, England",supported,S1408,Proved 31 May 1557 (p. 16) or 1552 (p. 14) - the book gives both.
+E2721,P2932,Will,1534,1534,"Necton, Norfolk, England",lead,S1408,"Date only, from George Folsom's manuscripts."
+E2722,P1611|P2933,Marriage,3 June 1588,1588,"Salisbury, Wiltshire, England",supported,S1409,
+E2723,P1611,Burial,12 January 1615/16,1616,"Salisbury, Wiltshire, England",supported,S1409,"Indexed as 12 Jan 1615; Old Style year, a month after his will of 12 Dec 1615 (S907)."
+E2724,P071,Baptism,4 November 1591,1591,"Salisbury, Wiltshire, England",supported,S1409,"John son of Dominicke Wheeler. Fits the emigrant's age (about 1591) and Dominick's 1615 will naming John's wife and children; identity probable, not proved (Q704)."
+E2725,P2934,Baptism,3 August 1595,1595,"Salisbury, Wiltshire, England",supported,S1409,
+E2726,P2935,Baptism,6 November 1598,1598,"Salisbury, Wiltshire, England",supported,S1409,A John Wheeler was buried at Salisbury 7 Nov 1598.
+E2727,P2936,Baptism,12 October 1599,1599,"Salisbury, Wiltshire, England",supported,S1409,

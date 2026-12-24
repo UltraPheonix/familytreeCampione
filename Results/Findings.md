@@ -102,3 +102,9 @@ Grandmother Catherine was born Gunther, daughter of Carl H. Gunther and Eileen C
 - **Fitzpatrick:** the families of William J. Fitzpatrick Jr. (1923-2012), the Hon. John Thomas Fitzpatrick (1925-1989) and Edith "Bunny" Fitzpatrick Webb (1933-2020), from their obituaries (S1200-S1204).
 - **Gunther:** Donald George Gunther (1929-2015), son of Carl's brother George, with his five children (S1205-S1206); and the second-cousin branch of George Gunther (1886-1976) and Gwendolyn Clift, including George L. "Doc" Gunther, Connecticut State Senator 1967-2007 (S1211).
 - **Caldwell:** Eileen's brothers are William Gerard (born 1917), Edward Joseph (1922-1984) and James Burke Caldwell Sr. (1926-1990), which settles Q031.
+
+## Update, 24 December 2026: deeper English and Indiana lines
+
+- **Wheeler of Salisbury:** John Wheeler was baptised at Salisbury on 4 November 1591, son of Dominick Wheeler, who married Mercy Jelly there in 1588 and died in 1615/16 (S1409, S1410, S907). This is now the earliest proven generation on the Smith side.
+- **Gillespie:** George Gillespie Sr. married Mary Ann Boyle in Ohio County, Indiana, in 1850 (S1404). His father is probably Dr. Robert Gillespie of Leith, Scotland (1793-1846), but that is still a lead (Q701, Q702).
+- **Folsom, Gilman and Smith alias Foulsham of Norfolk** go back to the 1530s in wills (S1408), but only as leads: the 1938 Folsom genealogy says the Sarah March born 1685 married someone else, so the step from Daniel Chase's wife Sarah March to this family is in doubt (Q700, Q451).

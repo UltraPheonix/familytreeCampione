@@ -672,7 +672,7 @@ R2418,P071,P1609,parent,supported,S905|S906,
 R2419,P072,P1609,parent,lead,S906|S907,The will names no wife; Agnes is mother by date and the baptisms naming Ann/Anne.
 R2420,P071,P1610,parent,lead,S906|S907,
 R2421,P072,P1610,parent,lead,S906|S907,The will names no wife; Agnes is mother by date and the baptisms naming Ann/Anne.
-R2422,P1611,P071,parent,lead,S907|S906,Dominick's 1615 will names John's wife Annes and children Edward and John (as abstracted by Davis/Withington).
+R2422,P1611,P071,parent,supported,S907|S906|S1409,"Dominick's 1615 will names John's wife Annes and children Edward and John (S907), and John son of Dominicke was baptised at Salisbury 4 Nov 1591 (S1409), fitting the emigrant's age."
 R2423,P1612,P069,parent,supported,S910|S810,"Per the Woolverstone baptism of 7 Jan 1619/20 as quoted from the 2021 Register article (S910, S810), the current published identification of the emigrant."
 R2424,P1613,P069,parent,supported,S910|S810,"Per the Woolverstone baptism of 7 Jan 1619/20 as quoted from the 2021 Register article (S910, S810), the current published identification of the emigrant."
 R2425,P1612,P1613,spouse,supported,S910|S810,"Per the Woolverstone baptism of 7 Jan 1619/20 as quoted from the 2021 Register article (S910, S810), the current published identification of the emigrant."
@@ -687,7 +687,6 @@ R2433,P520,P1619,spouse,supported,S912,Intention 3 April 1713.
 R2434,P1620,P518,parent,lead,S913,"Savage: George, s. of Hugh."
 R2435,P1621,P518,parent,lead,S913,
 R2436,P1620,P1621,spouse,lead,S913,
-R2437,P1622,P519,parent,lead,S913,"Savage: Mary, d. of John Folsom of Exeter."
 R2438,P1624,P097,parent,supported,S916,"His will names his daughter Sarah, wife of Elder Daniel Corbett. Contradicts P101 (Daniel Jones) and R-rows from S062."
 R2439,P1625,P097,parent,supported,S916,
 R2440,P1624,P1625,spouse,supported,S916,
@@ -1048,3 +1047,64 @@ R3565,P2344,P2345,spouse,supported,S1212,"Daughter and son-in-law, same surname.
 R3566,P2346,P2347,spouse,supported,S1212,"Daughter and son-in-law, same surname."
 R3567,P232,P2349,spouse,supported,S1214,Spouse Emma in the 1990 Connecticut death index of James B. Caldwell.
 R3568,P1804,P2351,spouse,lead,S1208,"Fred Gunther, born about 1904, with wife Josephine in 1940 and 1950; identification with Fred J. Jr. not proved."
+R4500,P2900,P1835,parent,lead,S1406|S1400|S1405,"George, 27, lived in 1850 with the Scottish-born widow Margaret Gilespy (S1406), whose household matches Dr. Robert's family (S1400, died 1846); George named a son George Robertson Gillespie. The county history does not name George; the link rests on the census household and the shared tree (S1405). Q701."
+R4501,P2901,P1835,parent,lead,S1406|S1405,As above: George in Margaret's 1850 household. Q701.
+R4502,P2900,P2901,spouse,lead,S1406|S1407|S1403|S1405,"Margaret was a widow in 1850; her husband's name comes from the user page and the shared tree, fitting Dr. Robert's death in 1846 in the same township."
+R4503,P2900,P2902,parent,supported,S1400,"'Dr. William Gillespie, of Rising Sun, is his son' (S1400)."
+R4504,P2901,P2902,parent,lead,S1405,Shared tree only.
+R4505,P2900,P2903,parent,lead,S1406|S1405,In the widow Margaret's 1850 household; 1850 states no relationships.
+R4506,P2901,P2903,parent,lead,S1406|S1405,In Margaret's 1850 household; 1850 states no relationships.
+R4507,P2900,P2904,parent,lead,S1406|S1405,In the widow Margaret's 1850 household; 1850 states no relationships.
+R4508,P2901,P2904,parent,lead,S1406|S1405,In Margaret's 1850 household; 1850 states no relationships.
+R4509,P2900,P2905,parent,lead,S1406|S1405,In the widow Margaret's 1850 household; 1850 states no relationships.
+R4510,P2901,P2905,parent,lead,S1406|S1405,In Margaret's 1850 household; 1850 states no relationships.
+R4511,P2900,P2906,parent,lead,S1406|S1405,In the widow Margaret's 1850 household; 1850 states no relationships.
+R4512,P2901,P2906,parent,lead,S1406|S1405,In Margaret's 1850 household; 1850 states no relationships.
+R4513,P2900,P2907,parent,lead,S1406|S1405,In the widow Margaret's 1850 household; 1850 states no relationships.
+R4514,P2901,P2907,parent,lead,S1406|S1405,In Margaret's 1850 household; 1850 states no relationships.
+R4515,P2908,P2900,parent,lead,S1402|S1403,"The North Leith baptism of 1793 names William Gilespie and Margaret Muir as parents of a Robert; identity with the doctor rests on name, year and place (Q702)."
+R4516,P2909,P2900,parent,lead,S1402|S1403,As above (Q702).
+R4517,P2908,P2909,spouse,lead,S1402|S1403,Named together as parents in 1793 (S1402); marriage at Larbert 1781 per the user page only.
+R4518,P2910,P1841,parent,lead,S1412|S1027,"Boston, 11, in Nathan's 1850 household; Nathan born Pennsylvania and Elizabeth Virginia, as Boston's parents were in 1880 (S1027). 1850 gives no relationships. Q706."
+R4519,P2911,P1841,parent,lead,S1412|S1027,As above. Q706.
+R4520,P2910,P2911,spouse,lead,S1412,Head and woman of matching age in the 1850 household; relationship not stated.
+R4521,P2910,P2912,parent,lead,S1412,In Nathan Vanosdol's 1850 household; no relationships stated.
+R4522,P2911,P2912,parent,lead,S1412,In Nathan Vanosdol's 1850 household; no relationships stated.
+R4523,P2910,P2913,parent,lead,S1412,In Nathan Vanosdol's 1850 household; no relationships stated.
+R4524,P2911,P2913,parent,lead,S1412,In Nathan Vanosdol's 1850 household; no relationships stated.
+R4525,P2910,P2914,parent,lead,S1412,In Nathan Vanosdol's 1850 household; no relationships stated.
+R4526,P2911,P2914,parent,lead,S1412,In Nathan Vanosdol's 1850 household; no relationships stated.
+R4527,P2910,P2915,parent,lead,S1412,In Nathan Vanosdol's 1850 household; no relationships stated.
+R4528,P2911,P2915,parent,lead,S1412,In Nathan Vanosdol's 1850 household; no relationships stated.
+R4529,P2916,P519,parent,lead,S1408,"Mary Folsom, bapt. Hingham, Mass., 13 Apr 1651, daughter of John and Mary (Gilman) Folsom (per S1408)."
+R4530,P1622,P2916,spouse,lead,S1408,"Hingham, Norfolk, 4 Oct 1636 (per S1408)."
+R4531,P1622,P519,parent,lead,S1408,"1672 deed: 'mary ffoulsam the Daughter of John ffoulsam alias Smith of Exeter' (Rockingham deeds 2:292, printed in S1408). Supersedes the Savage-only basis of R2437."
+R4532,P2917,P2916,parent,supported,S1408,
+R4533,P2918,P2916,parent,supported,S1408,
+R4534,P2917,P2918,spouse,supported,S1408,
+R4535,P2919,P1622,parent,lead,S1408,Adam's 1627 will names a son John Smith alias Folsham; that he is the 1636 bridegroom 'Fowlsham alias Smith' and the emigrant is the 1938 genealogy's inference (no baptism found). Q707.
+R4536,P2920,P1622,parent,lead,S1408,As above. Q707.
+R4537,P2919,P2920,spouse,supported,S1408,Wife and executrix in his 1627 will.
+R4538,P2919,P2921,parent,supported,S1408,Named in the 1627 will.
+R4539,P2919,P2922,parent,supported,S1408,Named in the 1627 will.
+R4540,P2923,P2919,parent,supported,S1408,Per the 1938 genealogy: Adam's will names his mother Grace (John's widow) and disposes of the Hackford estate that Adam of Besthorpe left to John.
+R4541,P2924,P2919,parent,supported,S1408,'mother Grace Smith alias Folsham' in Adam's 1627 will.
+R4542,P2923,P2924,spouse,supported,S1408,
+R4543,P2925,P2923,parent,supported,S1408,1565 will leaves the Hingham and Hackford estate to son John.
+R4544,P2926,P2923,parent,lead,S1408,The 1565 will names wife Emme and son John but does not say she was his mother.
+R4545,P2925,P2926,spouse,supported,S1408,
+R4546,P2925,P2927,parent,supported,S1408,Named in the 1565 will.
+R4547,P2925,P2928,parent,supported,S1408,Named in the 1565 will.
+R4548,P2925,P2929,parent,supported,S1408,Named in the 1565 will.
+R4549,P2930,P2925,parent,supported,S1408,Agnes's 1551 will names her son Adam; Adam of Besthorpe's brother Robert matches her son Robert.
+R4550,P2931,P2925,parent,supported,S1408,Named in her 1551 will.
+R4551,P2930,P2931,spouse,supported,S1408,
+R4552,P2932,P2930,parent,lead,S1408,"On the authority of George Folsom's manuscripts only, as reported in S1408."
+R4553,P1611,P2933,spouse,supported,S1409,"Salisbury, 3 June 1588."
+R4554,P2933,P071,parent,lead,S1409,"John was baptised in 1591, three years after Dominick's marriage to Mercy; the index gives only the father."
+R4555,P1611,P2934,parent,supported,S1409,Baptism index names Dominicke Wheeler as father.
+R4556,P2933,P2934,parent,lead,S1409,Mother not named in the baptism index.
+R4557,P1611,P2935,parent,supported,S1409,Baptism index names Dominicke Wheeler as father.
+R4558,P2933,P2935,parent,lead,S1409,Mother not named in the baptism index.
+R4559,P1611,P2936,parent,supported,S1409,Baptism index names Dominicke Wheeler as father.
+R4560,P2933,P2936,parent,lead,S1409,Mother not named in the baptism index.
