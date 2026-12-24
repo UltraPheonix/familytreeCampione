@@ -297,3 +297,19 @@ This is Kevin Norris's mother's side (Rosemary Sims's ancestry), from FamilySear
   - Siblings of Vincenza Mugavero.
   - Eleven children of Angelo Lauria's children's families, born 1903-1919.
 - **Still missing:** Gaetano Campione's own brothers and sisters, and his Costanzo half-siblings. The 1851-1875 Valguarnera baptisms are not indexed and need the pages read one by one.
+
+## Update: colonial New England and English siblings (helper AM, 24 Dec 2026)
+- **179 people added** from printed genealogies and vital records: 44 proved, the rest leads where the parents are themselves leads.
+- **By family:**
+  - Folsom and Gilman of Hingham: Mary Folsom's seven siblings; Mary Gilman's brothers and sisters.
+  - March of Newbury: Hugh March's and George March's other children.
+  - Jones of Hull: six sons from Abraham Jones's 1717 will.
+  - Rockwood of Mendon.
+  - Rogers and Wade of Ipswich: nine siblings of Abigail. Sarah Wade's parents, Jonathan and Susanna Wade, were added as leads.
+  - Sprague and Bassett of Duxbury: four generations of children from the 1915 Sprague book.
+  - Smith of Tisbury (from Thomas Smith's 1765 will).
+  - Wheeler of Cranfield: twelve children of Thomas Wheeler.
+  - Chase.
+  - Dudley of Concord and Littleton: Mary Dudley's siblings Abigail, Mercy, Peter and Rogers.
+- **New evidence that Abigail, wife of Samuel Dudley, was born a Rogers:** a "Mrs Abigail Rogers" married at Concord in 1699, and she named a son Rogers Dudley.
+- **Dead ends:** ancestors whose own parents are unknown (Corbett, Follansbee, Pin, Clark, Crane and others) can't be given siblings.

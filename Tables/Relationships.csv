@@ -2581,3 +2581,271 @@ R17052,P188,P10930,parent,supported,S4022,Baptism names Giuseppe Lauria and Carm
 R17053,P207,P10930,parent,supported,S4022,Baptism names Giuseppe Lauria and Carmela Alberti.
 R17054,P013,P10931,parent,lead,S4023,Mother indexed 'Concepta Campisi'.
 R17055,P017,P10931,parent,lead,S4023,Father indexed Francisco Spitaleri; the Francesco who married Concetta Campione (P013) only if Campisi is a misreading.
+R18000,P2916,P11400,parent,supported,S1408,Child of John and Mary (Gilman) Folsom per S1408 (Hobart diary and Hingham records as printed).
+R18001,P1622,P11400,parent,lead,S1408,Per S1408. Lead only because P1622 is a lead (Q705 proposes upgrading him on the 1672 deed).
+R18002,P2916,P11401,parent,supported,S1408,Child of John and Mary (Gilman) Folsom per S1408 (Hobart diary and Hingham records as printed).
+R18003,P1622,P11401,parent,lead,S1408,Per S1408. Lead only because P1622 is a lead (Q705 proposes upgrading him on the 1672 deed).
+R18004,P2916,P11402,parent,supported,S1408,Child of John and Mary (Gilman) Folsom per S1408 (Hobart diary and Hingham records as printed).
+R18005,P1622,P11402,parent,lead,S1408,Per S1408. Lead only because P1622 is a lead (Q705 proposes upgrading him on the 1672 deed).
+R18006,P2916,P11403,parent,supported,S1408,Child of John and Mary (Gilman) Folsom per S1408 (Hobart diary and Hingham records as printed).
+R18007,P1622,P11403,parent,lead,S1408,Per S1408. Lead only because P1622 is a lead (Q705 proposes upgrading him on the 1672 deed).
+R18008,P2916,P11404,parent,supported,S1408,Child of John and Mary (Gilman) Folsom per S1408 (Hobart diary and Hingham records as printed).
+R18009,P1622,P11404,parent,lead,S1408,Per S1408. Lead only because P1622 is a lead (Q705 proposes upgrading him on the 1672 deed).
+R18010,P2916,P11405,parent,supported,S1408,Child of John and Mary (Gilman) Folsom per S1408 (Hobart diary and Hingham records as printed).
+R18011,P1622,P11405,parent,lead,S1408,Per S1408. Lead only because P1622 is a lead (Q705 proposes upgrading him on the 1672 deed).
+R18012,P2916,P11406,parent,supported,S1408,Child of John and Mary (Gilman) Folsom per S1408 (Hobart diary and Hingham records as printed).
+R18013,P1622,P11406,parent,lead,S1408,Per S1408. Lead only because P1622 is a lead (Q705 proposes upgrading him on the 1672 deed).
+R18014,P11400,P11407,spouse,supported,S1408,"Married 22 Dec 1664 at Hampton, New Hampshire."
+R18015,P11401,P11408,spouse,supported,S1408,Married 10 Nov 1675.
+R18016,P11402,P11409,spouse,supported,S1408,Married 9 June 1674.
+R18017,P11402,P11410,spouse,supported,S1408,Married before 1696.
+R18018,P11405,P11411,spouse,supported,S1408,Married 6 May 1678.
+R18019,P11406,P11412,spouse,supported,S1408,Marriage date not given in S1408.
+R18020,P2931,P11413,parent,supported,S1408,Named as her son in her will of 30 Sept 1551 (S1408).
+R18021,P2930,P11413,parent,supported,S1408,Son of William and Agnes per S1408; the will is the widow's.
+R18022,P2931,P11414,parent,supported,S1408,Named as her son in her will of 30 Sept 1551 (S1408).
+R18023,P2930,P11414,parent,supported,S1408,Son of William and Agnes per S1408; the will is the widow's.
+R18024,P11414,P11415,spouse,supported,S1408,Per S1408 p. 17.
+R18025,P2919,P11416,parent,lead,S1408,'Probably' per S1408 p. 18; the baptism as quoted names no parent.
+R18026,P2917,P11417,parent,supported,S4100|S4101,Child of Edward Gilman per S4100 (which says 'Edward Gilman and wife') and S1408; mother Mary Clark per S1408 and S4101.
+R18027,P2918,P11417,parent,supported,S4100|S4101,Child of Edward Gilman per S4100 (which says 'Edward Gilman and wife') and S1408; mother Mary Clark per S1408 and S4101.
+R18028,P2917,P11418,parent,supported,S4100|S4101,Child of Edward Gilman per S4100 (which says 'Edward Gilman and wife') and S1408; mother Mary Clark per S1408 and S4101.
+R18029,P2918,P11418,parent,supported,S4100|S4101,Child of Edward Gilman per S4100 (which says 'Edward Gilman and wife') and S1408; mother Mary Clark per S1408 and S4101.
+R18030,P2917,P11419,parent,supported,S4100|S4101|S1408,Child of Edward Gilman per S4100 (which says 'Edward Gilman and wife') and S1408; mother Mary Clark per S1408 and S4101.
+R18031,P2918,P11419,parent,supported,S4100|S4101|S1408,Child of Edward Gilman per S4100 (which says 'Edward Gilman and wife') and S1408; mother Mary Clark per S1408 and S4101.
+R18032,P2917,P11420,parent,supported,S4100|S4101,Child of Edward Gilman per S4100 (which says 'Edward Gilman and wife') and S1408; mother Mary Clark per S1408 and S4101.
+R18033,P2918,P11420,parent,supported,S4100|S4101,Child of Edward Gilman per S4100 (which says 'Edward Gilman and wife') and S1408; mother Mary Clark per S1408 and S4101.
+R18034,P2917,P11421,parent,supported,S4100|S4101,Child of Edward Gilman per S4100 (which says 'Edward Gilman and wife') and S1408; mother Mary Clark per S1408 and S4101.
+R18035,P2918,P11421,parent,supported,S4100|S4101,Child of Edward Gilman per S4100 (which says 'Edward Gilman and wife') and S1408; mother Mary Clark per S1408 and S4101.
+R18036,P2917,P11422,parent,lead,S4101,Compiled only (S4101).
+R18037,P2918,P11422,parent,lead,S4101,Compiled only (S4101).
+R18038,P2917,P11423,parent,lead,S4101,Compiled only (S4101).
+R18039,P2918,P11423,parent,lead,S4101,Compiled only (S4101).
+R18040,P2917,P11424,parent,lead,S4101,Compiled only (S4101).
+R18041,P2918,P11424,parent,lead,S4101,Compiled only (S4101).
+R18042,P2917,P11425,parent,lead,S4101,Compiled only (S4101).
+R18043,P2918,P11425,parent,lead,S4101,Compiled only (S4101).
+R18044,P2917,P11426,parent,lead,S4101,Compiled only (S4101).
+R18045,P2918,P11426,parent,lead,S4101,Compiled only (S4101).
+R18046,P11417,P11427,spouse,supported,S4100|S4101,Marriage date not given.
+R18047,P11419,P11428,spouse,supported,S4100,Married 19 Jan 1645.
+R18048,P11420,P11429,spouse,supported,S4100,Married 20 June 1657.
+R18049,P11421,P11430,spouse,supported,S4100,Marriage date not given.
+R18050,P1620,P11431,parent,lead,S311|S913,Per Savage (S913) and the Newbury births (S311).
+R18051,P1621,P11431,parent,lead,S311|S913,Savage lists him/her among Hugh and Judith's children (S913); the Newbury birth names only Hugh.
+R18052,P1620,P11432,parent,lead,S311|S913,Per Savage (S913) and the Newbury births (S311).
+R18053,P1621,P11432,parent,lead,S311|S913,Savage lists him/her among Hugh and Judith's children (S913); the Newbury birth names only Hugh.
+R18054,P1620,P11433,parent,lead,S913|S311,Per Savage (S913) and the Newbury births (S311).
+R18055,P1621,P11433,parent,lead,S913|S311,Savage lists him/her among Hugh and Judith's children (S913); the Newbury birth names only Hugh.
+R18056,P1620,P11434,parent,lead,S913|S311,Per Savage (S913) and the Newbury births (S311).
+R18057,P1621,P11434,parent,lead,S913|S311,Savage lists him/her among Hugh and Judith's children (S913); the Newbury birth names only Hugh.
+R18058,P11432,P11435,spouse,lead,S913|S311,Married 1683 (S913).
+R18059,P11433,P11436,spouse,lead,S913|S311,Married 1 Mar 1679 (S913).
+R18060,P11434,P11437,spouse,lead,S913|S311,Per S913.
+R18061,P518,P11438,parent,lead,S913|S311,Per Savage (S913) and the Newbury births (S311) where listed.
+R18062,P519,P11438,parent,lead,S913|S311,Savage lists George and Mary's children (S913); most Newbury entries name only George.
+R18063,P518,P11439,parent,lead,S913|S311,Per Savage (S913) and the Newbury births (S311) where listed.
+R18064,P519,P11439,parent,lead,S913|S311,Savage lists George and Mary's children (S913); most Newbury entries name only George.
+R18065,P518,P11440,parent,lead,S913|S311,Per Savage (S913) and the Newbury births (S311) where listed.
+R18066,P519,P11440,parent,lead,S913|S311,Savage lists George and Mary's children (S913); most Newbury entries name only George.
+R18067,P518,P11441,parent,lead,S913|S311,Per Savage (S913) and the Newbury births (S311) where listed.
+R18068,P519,P11441,parent,lead,S913|S311,Savage lists George and Mary's children (S913); most Newbury entries name only George.
+R18069,P518,P11442,parent,lead,S913|S311,Per Savage (S913) and the Newbury births (S311) where listed.
+R18070,P519,P11442,parent,lead,S913|S311,Savage lists George and Mary's children (S913); most Newbury entries name only George.
+R18071,P518,P11443,parent,lead,S913|S311,Per Savage (S913) and the Newbury births (S311) where listed.
+R18072,P519,P11443,parent,lead,S913|S311,Savage lists George and Mary's children (S913); most Newbury entries name only George.
+R18073,P518,P11444,parent,lead,S913|S311,Per Savage (S913) and the Newbury births (S311) where listed.
+R18074,P519,P11444,parent,lead,S913|S311,Savage lists George and Mary's children (S913); most Newbury entries name only George.
+R18075,P518,P11445,parent,lead,S913,Per Savage (S913) and the Newbury births (S311) where listed.
+R18076,P519,P11445,parent,lead,S913,Savage lists George and Mary's children (S913); most Newbury entries name only George.
+R18077,P518,P11446,parent,lead,S913|S311,Per Savage (S913) and the Newbury births (S311) where listed.
+R18078,P519,P11446,parent,lead,S913|S311,Savage lists George and Mary's children (S913); most Newbury entries name only George.
+R18079,P518,P11447,parent,lead,S913,Per Savage (S913) and the Newbury births (S311) where listed.
+R18080,P519,P11447,parent,lead,S913,Savage lists George and Mary's children (S913); most Newbury entries name only George.
+R18081,P518,P11448,parent,lead,S913|S1408,Per Savage (S913) and the Newbury births (S311) where listed.
+R18082,P519,P11448,parent,lead,S913|S1408,Savage lists George and Mary's children (S913); most Newbury entries name only George.
+R18083,P1626,P11449,parent,supported,S914|S916,"Named as a son in the will of 8 Jan 1717 (per Savage, S914)."
+R18084,P1626,P11450,parent,supported,S914|S916,"Named as a son in the will of 8 Jan 1717 (per Savage, S914)."
+R18085,P1626,P11451,parent,supported,S914|S916,"Named as a son in the will of 8 Jan 1717 (per Savage, S914)."
+R18086,P1626,P11452,parent,supported,S914|S916,"Named as a son in the will of 8 Jan 1717 (per Savage, S914)."
+R18087,P1626,P11453,parent,supported,S914|S916,"Named as a son in the will of 8 Jan 1717 (per Savage, S914)."
+R18088,P1626,P11454,parent,supported,S914|S916,"Named as a son in the will of 8 Jan 1717 (per Savage, S914)."
+R18089,P1628,P11455,parent,lead,S914|S916,"Probable only, per S914/S916."
+R18090,P1629,P11455,parent,lead,S914|S916,"Ballou calls them 'the chn. of Thomas and Ann Jones', probably (S916)."
+R18091,P1628,P11456,parent,lead,S914|S916,"Probable only, per S914/S916."
+R18092,P1629,P11456,parent,lead,S914|S916,"Ballou calls them 'the chn. of Thomas and Ann Jones', probably (S916)."
+R18093,P1628,P11457,parent,lead,S914,"Probable only, per S914/S916."
+R18094,P1629,P11457,parent,lead,S914,"Ballou calls them 'the chn. of Thomas and Ann Jones', probably (S916)."
+R18095,P1628,P11458,parent,lead,S916,"Probable only, per S914/S916."
+R18096,P1629,P11458,parent,lead,S916,"Ballou calls them 'the chn. of Thomas and Ann Jones', probably (S916)."
+R18097,P11457,P11459,spouse,lead,S914,"Dec 1673, per Savage."
+R18098,P100,P11460,parent,lead,S4103,Per S4103.
+R18099,P100,P11461,parent,lead,S4103|S916,"Per S4103, S916."
+R18100,P100,P11462,parent,lead,S4104,Per S4104.
+R18101,P100,P11463,spouse,lead,S4103,"Inferred from 'Joseph, s. of John and Joane' (1671)."
+R18102,P11463,P11461,parent,lead,S4103,Named as mother in the 1671 birth.
+R18103,P089,P11464,parent,lead,S4104,"Per Savage (S4104), children by Sarah Wade."
+R18104,P090,P11464,parent,lead,S4104,"Per Savage (S4104), children by Sarah Wade."
+R18105,P089,P11465,parent,lead,S4104,"Per Savage (S4104), children by Sarah Wade."
+R18106,P090,P11465,parent,lead,S4104,"Per Savage (S4104), children by Sarah Wade."
+R18107,P089,P11466,parent,lead,S4104,"Per Savage (S4104), children by Sarah Wade."
+R18108,P090,P11466,parent,lead,S4104,"Per Savage (S4104), children by Sarah Wade."
+R18109,P089,P11467,parent,lead,S4104,"Per Savage (S4104), children by Sarah Wade."
+R18110,P090,P11467,parent,lead,S4104,"Per Savage (S4104), children by Sarah Wade."
+R18111,P089,P11468,parent,lead,S4104,"Per Savage (S4104), children by Sarah Wade."
+R18112,P090,P11468,parent,lead,S4104,"Per Savage (S4104), children by Sarah Wade."
+R18113,P089,P11469,parent,lead,S4104,"Per Savage (S4104), children by Sarah Wade."
+R18114,P090,P11469,parent,lead,S4104,"Per Savage (S4104), children by Sarah Wade."
+R18115,P089,P11470,parent,lead,S4104,"Per Savage (S4104), children by Sarah Wade."
+R18116,P090,P11470,parent,lead,S4104,"Per Savage (S4104), children by Sarah Wade."
+R18117,P089,P11471,parent,lead,S4104,"Per Savage (S4104), children by Sarah Wade."
+R18118,P090,P11471,parent,lead,S4104,"Per Savage (S4104), children by Sarah Wade."
+R18119,P089,P11472,parent,lead,S4104,"Per Savage (S4104), children by Sarah Wade."
+R18120,P090,P11472,parent,lead,S4104,"Per Savage (S4104), children by Sarah Wade."
+R18121,P089,P11473,spouse,lead,S4104,Married 12 Dec 1657 (Savage).
+R18122,P1648,P11474,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18123,P11474,P11475,spouse,lead,S918,Per S918.
+R18124,P1648,P11476,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18125,P11476,P11477,spouse,lead,S918,Married 9 Nov 1637.
+R18126,P1648,P11478,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18127,P11478,P11479,spouse,lead,S918,Married 26 Oct 1659.
+R18128,P1646,P11480,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18129,P1647,P11480,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18130,P1646,P11481,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18131,P1647,P11481,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18132,P11481,P11482,spouse,lead,S918,Married 12 Aug 1680.
+R18133,P1646,P11483,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18134,P1647,P11483,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18135,P1646,P11484,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18136,P1647,P11484,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18137,P11484,P11485,spouse,lead,S918,Married 24 Nov 1696.
+R18138,P1646,P11486,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18139,P1647,P11486,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18140,P1646,P11487,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18141,P1647,P11487,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18142,P11487,P11488,spouse,lead,S918,Married 10 Jan 1710.
+R18143,P1644,P11489,parent,lead,S918|S917,Per the 1915 Supplemental to Sprague Families (S918).
+R18144,P1645,P11489,parent,lead,S918|S917,Per the 1915 Supplemental to Sprague Families (S918).
+R18145,P1644,P11490,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18146,P1645,P11490,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18147,P1644,P11491,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18148,P1645,P11491,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18149,P1644,P11492,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18150,P1645,P11492,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18151,P11492,P11493,spouse,lead,S918,Married 19 July 1713.
+R18152,P1644,P11494,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18153,P1645,P11494,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18154,P11494,P11495,spouse,lead,S918,Married 9 July 1723.
+R18155,P1644,P11496,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18156,P1645,P11496,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18157,P11496,P11497,spouse,lead,S918,Married 12 Nov 1724.
+R18158,P514,P11498,spouse,lead,S918,First wife per S918 pp. 14-15.
+R18159,P514,P11499,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18160,P11498,P11499,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18161,P514,P11500,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18162,P11498,P11500,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18163,P514,P11501,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18164,P11498,P11501,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18165,P11501,P11502,spouse,lead,S918,Per S918.
+R18166,P514,P11503,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18167,P11498,P11503,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18168,P514,P11504,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18169,P11498,P11504,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18170,P514,P11505,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18171,P11498,P11505,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18172,P514,P11506,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18173,P11498,P11506,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18174,P11506,P11507,spouse,lead,S918,Married 29 May 1748.
+R18175,P514,P11508,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18176,P11498,P11508,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18177,P514,P11509,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18178,P515,P11509,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18179,P514,P11510,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18180,P515,P11510,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18181,P514,P11511,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18182,P515,P11511,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18183,P11511,P11512,spouse,lead,S918,Married 16 Nov 1761.
+R18184,P514,P11513,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18185,P515,P11513,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18186,P11513,P11514,spouse,lead,S918,Married 2 June 1763.
+R18187,P514,P11515,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18188,P515,P11515,parent,lead,S918,Per the 1915 Supplemental to Sprague Families (S918).
+R18189,P11515,P11516,spouse,lead,S918,Married 19 June 1762.
+R18190,P516,P11517,parent,lead,S306,"Named as his child in the will of 1 Mar 1765 (Dukes Probate 2:102, as abstracted on WeRelate). Mother not stated in the will; not linked to Elizabeth Bassett."
+R18191,P516,P11518,parent,lead,S306,"Named as his child in the will of 1 Mar 1765 (Dukes Probate 2:102, as abstracted on WeRelate). Mother not stated in the will; not linked to Elizabeth Bassett."
+R18192,P516,P11519,parent,lead,S306,"Named as his child in the will of 1 Mar 1765 (Dukes Probate 2:102, as abstracted on WeRelate). Mother not stated in the will; not linked to Elizabeth Bassett."
+R18193,P516,P11520,parent,lead,S306,"Named as his child in the will of 1 Mar 1765 (Dukes Probate 2:102, as abstracted on WeRelate). Mother not stated in the will; not linked to Elizabeth Bassett."
+R18194,P516,P11521,parent,lead,S306,"Named as his child in the will of 1 Mar 1765 (Dukes Probate 2:102, as abstracted on WeRelate). Mother not stated in the will; not linked to Elizabeth Bassett."
+R18195,P516,P11522,parent,lead,S306,"Named as his child in the will of 1 Mar 1765 (Dukes Probate 2:102, as abstracted on WeRelate). Mother not stated in the will; not linked to Elizabeth Bassett."
+R18196,P516,P11523,parent,lead,S306,"Named as his child in the will of 1 Mar 1765 (Dukes Probate 2:102, as abstracted on WeRelate). Mother not stated in the will; not linked to Elizabeth Bassett."
+R18197,P516,P11524,parent,lead,S306,"Named as his child in the will of 1 Mar 1765 (Dukes Probate 2:102, as abstracted on WeRelate). Mother not stated in the will; not linked to Elizabeth Bassett."
+R18198,P516,P11525,parent,lead,S306,"Named as his child in the will of 1 Mar 1765 (Dukes Probate 2:102, as abstracted on WeRelate). Mother not stated in the will; not linked to Elizabeth Bassett."
+R18199,P1649,P11526,parent,lead,S4105,Per Savage (S4105).
+R18200,P11526,P11527,spouse,lead,S4105,Married 1648 (Savage).
+R18201,P1649,P11528,parent,lead,S4105,Per Savage (S4105).
+R18202,P1649,P11529,parent,lead,S4105,Per Savage (S4105).
+R18203,P11529,P11530,spouse,lead,S4105,Married 8 Nov 1648 (Savage).
+R18204,P1649,P11531,parent,lead,S4105,Per Savage (S4105).
+R18205,P1649,P11532,spouse,lead,S4105,"'came in the Fortune 1621, with w. Eliz.' (Savage)."
+R18206,P086,P11533,parent,lead,S4106,Per S4106 (TAG 14 and the 1627 will as reported).
+R18207,P11533,P11534,spouse,lead,S4106,Married 5 May 1613.
+R18208,P086,P11535,parent,lead,S4106,Per S4106 (TAG 14 and the 1627 will as reported).
+R18209,P11535,P11536,spouse,lead,S4106,Married 17 June 1612.
+R18210,P086,P11537,parent,lead,S4106,Per S4106 (TAG 14 and the 1627 will as reported).
+R18211,P086,P11538,parent,lead,S4106,Per S4106 (TAG 14 and the 1627 will as reported).
+R18212,P086,P11539,parent,lead,S4106,Per S4106 (TAG 14 and the 1627 will as reported).
+R18213,P11539,P11540,spouse,lead,S4106,Married 14 Nov 1622.
+R18214,P086,P11541,parent,lead,S4106,Per S4106 (TAG 14 and the 1627 will as reported).
+R18215,P086,P11542,parent,lead,S4106,Per S4106 (TAG 14 and the 1627 will as reported).
+R18216,P11542,P11543,spouse,lead,S4106,Married 20 Jan 1633.
+R18217,P086,P11544,parent,lead,S4106,Per S4106 (TAG 14 and the 1627 will as reported).
+R18218,P086,P11545,parent,lead,S4106,Per S4106 (TAG 14 and the 1627 will as reported).
+R18219,P086,P11546,parent,lead,S4106,Per S4106 (TAG 14 and the 1627 will as reported).
+R18220,P086,P11547,parent,lead,S4106,Per S4106 (TAG 14 and the 1627 will as reported).
+R18221,P11547,P11548,spouse,lead,S4106,Per S4106.
+R18222,P086,P11549,parent,lead,S4106,Per S4106 (TAG 14 and the 1627 will as reported).
+R18223,P11549,P11550,spouse,lead,S4106,Per S4106.
+R18224,P1612,P1614,parent,lead,S810|S910,"S810 lists Thomas, with Aquila, as a child of Thomas Chasse of Woolverstone, following the 2021 Register article (S910, not seen); no Woolverstone baptism of Thomas is quoted. Complements R2426 (sibling link). Lead."
+R18225,P077,P11551,parent,lead,S066|S054,Per the Chesham register extract in the 1869 memoir (S066). Mother not named there.
+R18226,P077,P11552,parent,lead,S066|S054,Per the Chesham register extract in the 1869 memoir (S066). Mother not named there.
+R18227,P077,P11553,parent,lead,S066|S054,Per the Chesham register extract in the 1869 memoir (S066). Mother not named there.
+R18228,P077,P11554,parent,lead,S066|S054,Per the Chesham register extract in the 1869 memoir (S066). Mother not named there.
+R18229,P087,P11555,parent,supported,S4107|S060,Named as child of Samuel and Abigail Dudley in the Littleton births (S4107).
+R18230,P088,P11555,parent,supported,S4107|S060,Named as child of Samuel and Abigail Dudley in the Littleton births (S4107).
+R18231,P087,P11556,parent,supported,S4107|S060,Named as child of Samuel and Abigail Dudley in the Littleton births (S4107).
+R18232,P088,P11556,parent,supported,S4107|S060,Named as child of Samuel and Abigail Dudley in the Littleton births (S4107).
+R18233,P087,P11557,parent,supported,S4107|S060,Named as child of Samuel and Abigail Dudley in the Littleton births (S4107).
+R18234,P088,P11557,parent,supported,S4107|S060,Named as child of Samuel and Abigail Dudley in the Littleton births (S4107).
+R18235,P087,P11558,parent,supported,S4107|S060,Named as child of Samuel and Abigail Dudley in the Littleton births (S4107).
+R18236,P088,P11558,parent,supported,S4107|S060,Named as child of Samuel and Abigail Dudley in the Littleton births (S4107).
+R18237,P087,P11559,parent,lead,S060,Compiled only (S060).
+R18238,P088,P11559,parent,lead,S060,Compiled only (S060).
+R18239,P087,P11560,spouse,lead,S4107,"Inferred: Samuel and Lydia have children at Littleton from Sept 1721, a year after Abigail's death. The record does not say it is the same Samuel."
+R18240,P11560,P11561,parent,supported,S4107,Named as mother in the Littleton birth.
+R18241,P087,P11561,parent,lead,S4107,"The father is 'Samuel'; identity with P087 inferred from the Littleton sequence, not stated."
+R18242,P11560,P11562,parent,supported,S4107,Named as mother in the Littleton birth.
+R18243,P087,P11562,parent,lead,S4107,"The father is 'Samuel'; identity with P087 inferred from the Littleton sequence, not stated."
+R18244,P11560,P11563,parent,supported,S4107,Named as mother in the Littleton birth.
+R18245,P087,P11563,parent,lead,S4107,"The father is 'Samuel'; identity with P087 inferred from the Littleton sequence, not stated."
+R18246,P064,P120,parent,supported,S318,"Sutton births list Samuel, born 28 Nov 1728, as a child of Samuel and Mary Chase (S318). Adds the missing mother link; the father link already exists."
+R18247,P064,P119,parent,supported,S318,"Sutton births list Jonathan, born 6 Dec 1732, as a child of Samuel and Mary Chase (S318). Adds the missing mother link; the father link already exists."
+R18248,P064,P122,parent,supported,S318,"Sutton births list Elizabeth, born 23 Nov 1735, as a child of Samuel and Mary Chase (S318). Adds the missing mother link; the father link already exists."
+R18249,P064,P121,parent,supported,S318,"Sutton births list Sarah, twin born 2 July 1740, as a child of Samuel and Mary Chase (S318). Adds the missing mother link; the father link already exists."
+R18250,P064,P125,parent,supported,S318,"Sutton births list Mary (twin 2 July 1740, or the Mary of 25 Feb 1743/4), as a child of Samuel and Mary Chase (S318). Adds the missing mother link; the father link already exists."
+R18251,P082,P11564,parent,supported,S061,Listed among the children of Francis and Sarah (Wheeler) Dudley in S061.
+R18252,P083,P11564,parent,supported,S061,Listed among the children of Francis and Sarah (Wheeler) Dudley in S061.
+R18253,P082,P11565,parent,supported,S061,Listed among the children of Francis and Sarah (Wheeler) Dudley in S061.
+R18254,P083,P11565,parent,supported,S061,Listed among the children of Francis and Sarah (Wheeler) Dudley in S061.
+R18255,P11564,P11566,spouse,supported,S061,Per S061; no date.
+R18256,P531,P11567,spouse,supported,S061,Per S061; no date.
+R18257,P532,P11568,spouse,supported,S061,Per S061; the existing note on P532 gives 19 May 1697 from S317.
+R18258,P11569,P11570,spouse,lead,S4108,Per Savage.
+R18259,P11569,P090,parent,lead,S4108|S4104,"Savage: 'Sarah, d. of Jonathan Wade', m. Samuel Rogers 13 Nov 1661 (S4104, S4108)."
+R18260,P11569,P11571,parent,lead,S4108,Per Savage.
+R18261,P11571,P11572,spouse,lead,S4108,Per Savage; no date.
+R18262,P11569,P11573,parent,lead,S4108,Per Savage.
+R18263,P11569,P11574,parent,lead,S4108,Per Savage.
+R18264,P11569,P11575,parent,lead,S4108,Per Savage.
+R18265,P11569,P11576,parent,lead,S4108,Per Savage.
+R18266,P11575,P11577,spouse,lead,S4108,29 Dec 1659 or 1666 per Savage.
+R18267,P11575,P11578,spouse,lead,S4108,9 July 1673 per Savage.
