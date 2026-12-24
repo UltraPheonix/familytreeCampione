@@ -98,8 +98,8 @@ R098,P069,P070,spouse,supported,S058,
 R099,P071,P070,parent,supported,S058|S905,"Named in his will as ""my daughter Anne Chase"" (S905)."
 R100,P072,P070,parent,lead,S058,
 R101,P071,P072,spouse,lead,S058,
-R102,P073,P069,parent,lead,S054|S055,"Disputed. Named by the 1869 Chesham memoir, but no record proves the emigrant was his son."
-R103,P074,P069,parent,lead,S054|S055,"Disputed. Named by the 1869 Chesham memoir, but no record proves the emigrant was his son."
+R102,P073,P069,parent,lead,S054|S055,"Contradicted: the 2021 Register article (S910) places the emigrant's baptism at Woolverstone, Suffolk, son of Thomas Chasse. Kept as a lead only so the older Chesham account can be compared."
+R103,P074,P069,parent,lead,S054|S055,"Contradicted: the 2021 Register article (S910) places the emigrant's baptism at Woolverstone, Suffolk, son of Thomas Chasse. Kept as a lead only so the older Chesham account can be compared."
 R104,P073,P074,spouse,lead,S054,
 R105,P075,P073,parent,lead,S054,
 R106,P076,P073,parent,lead,S054,
@@ -673,9 +673,9 @@ R2419,P072,P1609,parent,lead,S906|S907,The will names no wife; Agnes is mother b
 R2420,P071,P1610,parent,lead,S906|S907,
 R2421,P072,P1610,parent,lead,S906|S907,The will names no wife; Agnes is mother by date and the baptisms naming Ann/Anne.
 R2422,P1611,P071,parent,lead,S907|S906,Dominick's 1615 will names John's wife Annes and children Edward and John (as abstracted by Davis/Withington).
-R2423,P1612,P069,parent,lead,S910,"Per the 2021 Register article as reported. Replaces the disputed Chesham parentage (R102, R103)."
-R2424,P1613,P069,parent,lead,S910,
-R2425,P1612,P1613,spouse,lead,S910,
+R2423,P1612,P069,parent,supported,S910|S810,"Per the Woolverstone baptism of 7 Jan 1619/20 as quoted from the 2021 Register article (S910, S810), the current published identification of the emigrant."
+R2424,P1613,P069,parent,supported,S910|S810,"Per the Woolverstone baptism of 7 Jan 1619/20 as quoted from the 2021 Register article (S910, S810), the current published identification of the emigrant."
+R2425,P1612,P1613,spouse,supported,S910|S810,"Per the Woolverstone baptism of 7 Jan 1619/20 as quoted from the 2021 Register article (S910, S810), the current published identification of the emigrant."
 R2426,P069,P1614,sibling,lead,S054|S910,Brothers by the 1640 Hampton grant and a 1667 deed as cited; which parent they share is not proved.
 R2427,P520,P1615,parent,supported,S912|S915,
 R2428,P520,P1616,parent,supported,S912|S915,
