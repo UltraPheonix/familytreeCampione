@@ -25,13 +25,17 @@ The wives' families are now traced too:
 - Sottile: Luigi Sottile, died 1849, and Sebastiana di Sano (S103, S104).
 - Ferrera: Vittorio Ferrera and Apollonia Franchino (S105).
 
-The Interlicchio and Mineo lines come from Calabria. Alfred Interlicchio was born at Strongoli in 1899 (S032), and his widowed mother Rosalie, born about 1875, lived with the family in Brooklyn in 1950 (S082). Rose Mineo was born at San Nicola dell'Alto in 1902 (S034).
+The Interlicchio and Mineo lines come from Calabria. Alfred Interlicchio was born at Strongoli on 1 January 1898 or 1899 (S032, S503). His widowed mother, Rosalia Pecoraro, brought him and his brother Armando to New York on the Patria in February 1915 (S502), and she was still living with the family in Brooklyn in 1950 (S082). Rose Mineo was born at San Nicola dell'Alto in 1902 (S034).
 
-Grandmother Margret was born Papa, and her family came from Francavilla (S080, family account).
+### Grandmother Margret's side: Papa and Gillespie
+
+Margret was born Papa, daughter of Salvatore "Samuel" J. Papa (1916-2017) and Margaret Gillespie (1917-1989) (S112, S113, S118). Samuel was born in Sicily. The shared FamilySearch tree makes his father Filippo "Philip Francis" Papa, born 9 March 1887 at Castiglione di Sicilia, next door to Francavilla, son of Antonino Papa and Isabella Laviano (S114, S115). Filippo's identity is proven, but the link from Filippo to Samuel is still a lead (S116, Q033).
+
+Margaret Gillespie was born at St. Charles, Illinois. Her parents were Harrison Van Osdel Gillespie, born 1889 at Humboldt, Coles County, and Hazel Bidle. Her grandparents were George R. Gillespie and Margaret VanOsdal (S118-S124).
 
 ### Mom's side: Smith, from Kentucky and New England
 
-Meghan (P003), then James Urey Smith III (P041). The link from him to James Urey Smith Jr., 1914-1977 (P043), rests on the family's account (S001). From there the line is documented:
+Meghan (P003), then James Urey Smith III (P041), who married Catherine Gunther at Trumbull, Connecticut, in 1972 (S109). The 1950 census proves him the son of James Urey Smith Jr., 1914-1977, an attorney, and Mary Margaret Fitzpatrick, 1921-2002, of Bridgeport (S106, S107). From there the line is documented:
 
 | Generation | Couple | Evidence |
 | --- | --- | --- |
@@ -41,11 +45,14 @@ Meghan (P003), then James Urey Smith III (P041). The link from him to James Urey
 | 8 | Benjamin Smith (1753-1822) and Lois Chase | S042, S300, S301 |
 | 9-13 | Chase line: Dudley, Samuel, Daniel, Moses, then Aquila Chase of Newbury (land at Hampton, 1640) | S056, S309-S318 |
 
-Grandmother Catherine was born Gunther, daughter of Carl Gunther and Eileen Caldwell (S081, family account).
+Nancy Bond Kevil's parents are now proven: James Early Kevil and Nancy Bell (S074, S200-S202). The Russell line goes back through Judge William E. Russell to Andrew Russell (S206-S209).
+
+Grandmother Catherine was born Gunther, daughter of Carl H. Gunther and Eileen Caldwell (about 1920-2009), born at Waterbury (S110). Eileen's parents were William Caldwell and Ella Burke, of Bridgeport in 1940 (S111).
 
 ## Details that changed the picture
 
-- The "Libona" in Caterina Lauria's marriage index is really Scibona. Five of her siblings' records agree (S088-S094).
+- The "Libona" in Caterina Lauria's marriage index is really Scibona. Her own baptism, read on the register, says so, and gives her birth as 20 October 1886 (S126).
+- A 1774 baptism indexed as a Campione child is really a Prota child (S099). It was removed.
 - Vincenza's father was Mugavero. The "Borgese" in the 1873 index is an error (S083-S087).
 - "Andrew Seibona", who married Vincenza "Jenny" Campione in 1927, was Andrew Scibona, a tailor living in her parents' house (S403, S404).
 - Samuel Dudley's wife was probably Abigail Rogers, widow of Richard King (S317). That explains why the sources disagree on her name.

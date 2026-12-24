@@ -1,6 +1,6 @@
 # Where to resume
 
-Last updated: 24 December 2026, session started 13:07 (Lisbon). Restart on the family-history starter kit, then an expansion pass.
+Last updated: 24 December 2026, about 14:40 (Lisbon); session started 13:07. Restart on the family-history starter kit, then an expansion pass.
 
 ## Starting person and scope
 Joseph Campione (P001). Both parent lines: Campione (Sicily) with the Interlicchio and Mineo lines (Calabria), and Smith (Kentucky) with the New England lines above it. Living people: only the details Joseph gave (P001-P003).
@@ -29,9 +29,9 @@ Inbox is empty. No photos, documents or interviews have been supplied yet.
 - Open-web searches for Interlicchio, Mugavero, Lauria and Libona in Calabria and Sicily return nothing useful (24 Dec 2026).
 
 ## Next three actions
-1. P024 Alfred Interlicchio: Antenati, Archivio di Stato (Catanzaro or Crotone), Strongoli, Nati 1899, first acts of January. Variants Interlicchio, Interlichio, Interlicchia. The act names his parents and grandfather.
-2. P025 Rose Mineo: Antenati, Archivio di Stato di Catanzaro, San Nicola dell'Alto, Nati 1902, last acts of December (and early January 1903). Variants Mineo, Minei. The act names her parents.
-3. P009 Caterina Lauria: FamilySearch, Italy Enna civil registration, births at Valguarnera 1881-1884, parents Angelo Lauria and Giuseppa Libona. Then their marriage, about 1870-1882.
+1. P028, P030 Campione: the Valguarnera parish registers on FamilySearch, signed in (films 004096150, 004096343 and neighbours). Gaetano's baptism (1765-1780), Giuseppe and Maria Brunitto's marriage (1750-1774), and Giuseppe's baptism (1728-1730). Helper F is reading them.
+2. P024, P025: Alfred Interlicchio and Rosina Mineo's 1920 marriage at Barnesboro, Cambria County, Pennsylvania. A PA application names both sets of parents. Helper E is searching.
+3. P236 (Q033): Samuel Papa's arrival in New York (about 1919-1925) or naturalization, to prove Filippo Papa as his father. Helper E is searching.
 
 ## Last build and checks
 13:12: build passed (196 people, 316 relationships, 120 events, 79 sources, 16 questions). Every person, link and event has a source; no lead person has a non-lead link.
