@@ -25,15 +25,15 @@ P023,Jenny Campione,,deceased,supported,S002,"Predeceased her brother Angelo. Po
 P024,Alfred Interlicchio,Alfredo,deceased,supported,S003|S032|S033|S079,"Born at Strongoli, a hill town above the Ionian coast, and settled in Brooklyn. He registered for the draft there in 1942, aged 43."
 P025,Rose Mineo,Rosina; Rose Interlicchio,deceased,supported,S003|S033|S034|S077|S078,"Born at San Nicola dell'Alto, an Arbereshe village founded by Albanian settlers in the 1500s, where the Arbereshe language is still spoken. Mineo is one of the village's surnames."
 P026,Giuseppe Campione (about 1803-1855),,deceased,supported,S023|S024|S025,"Married at 45 to a bride of 19, and died five years later, when his son Gaetano was three."
-P027,Concetta Sottile,,deceased,supported,S021|S023|S024|S028,Widowed at 24 with a small son.
+P027,Concetta Sottile,,deceased,supported,S021|S023|S024|S028|S100|S101|S102,"Widowed at 24 with a small son. She very probably married again, to Francesco Costanzo, at Valguarnera on 3 November 1860 (S102)."
 P028,Gaetano Campione (died 1841),,deceased,supported,S024|S026|S027,
 P029,Gaetana Ferrera,,deceased,supported,S024|S026,"Her death act says 49, which would make her too young to be the mother of a son born about 1803. One of the ages must be wrong."
 P030,Giuseppe Campione (about 1729-1784),Joseph Campione,deceased,supported,S027|S029,"The earliest proven ancestor. His name comes from his son's death act. The 1784 burial, with a wife Maria 'Bruniro', is very probably his."
 P031,Maria Brunitto,Maria Bruniro,deceased,supported,S027|S029,
-P032,Vittorio Ferrera,,deceased,supported,S026,
-P033,Appolonia Facchino,,deceased,supported,S026,
-P034,Luigi Sottile,,deceased,supported,S024|S028,
-P035,Sebastiana di Sano,,deceased,supported,S024|S028,
+P032,Vittorio Ferrera,,deceased,supported,S026|S105,Father of Gaetana and of children baptised 1790-1796 (S105).
+P033,Apollonia Franchino,Appolonia Facchino|Apollonia Franchina,deceased,supported,S026|S105,Mother of Gaetana. Her children's baptisms of 1790-1796 index her surname as Franchino (S105); Gaetana's death act reads Facchino (S026).
+P034,Luigi Sottile,Aloysius Sottile,deceased,supported,S024|S028|S103|S104,"Died 23 September 1849, aged about 48 (S103). Father of at least six children born 1829-1840 (S104)."
+P035,Sebastiana di Sano,Sebastiana Di Sano,deceased,supported,S024|S028|S103|S104,
 P036,Ambrogio Mugavero,,deceased,supported,S021|S083|S084|S085|S086|S087,"Father of Vincenza, Filippo Giuseppe, Filippo and Giuseppa (S083-S087). The 1873 marriage index gives his surname as Borgese, but every baptism of his children names him Ambrogio Mugavero, so Borgese is an indexing error."
 P037,Caterina Gianforte,,deceased,supported,S021|S083|S084|S086|S087,
 P038,Vincenza Campione,,deceased,supported,S031,Seventeen when she married in 1927.
@@ -247,3 +247,12 @@ P211,Pietro Costanzo,,deceased,supported,S092,Married Rosaria Lauria at Valguarn
 P212,Raffaele Campione,Phys Naphael Campione,deceased,supported,S096,Brother or sister of Giuseppe (P026); child of Gaetano Campione and Gaetana Ferrera (S096).
 P213,Vincenzo Campione,,deceased,supported,S097,Brother or sister of Giuseppe (P026); child of Gaetano Campione and Gaetana Ferrera (S097).
 P214,Giovanna Campione,,deceased,supported,S098,Brother or sister of Giuseppe (P026); child of Gaetano Campione and Gaetana Ferrera (S098).
+P215,Francesco Costanzo,,deceased,supported,S102,"Concetta Sottile's second husband, married 1860 (S102)."
+P216,Giuseppe Sottile,,deceased,supported,S104,Brother or sister of Concetta; child of Luigi Sottile and Sebastiana di Sano. Born 17 March 1829.
+P217,Filippo Sottile,,deceased,supported,S104,Brother or sister of Concetta; child of Luigi Sottile and Sebastiana di Sano. Baptised 30 August 1833.
+P218,Giuseppe Sottile (born 1837),,deceased,supported,S104,"Brother or sister of Concetta; child of Luigi Sottile and Sebastiana di Sano. Born 14 January 1837. A second Giuseppe, which usually means the first had died."
+P219,Santa Sottile,,deceased,supported,S104,Brother or sister of Concetta; child of Luigi Sottile and Sebastiana di Sano. Born 1 November 1839.
+P220,Maria Anna Sottile,,deceased,supported,S104,Brother or sister of Concetta; child of Luigi Sottile and Sebastiana di Sano. Born 21 November 1840; very probably the infant Marianna who died 15 October 1841.
+P221,Francesco Ferrera,,deceased,supported,S105,Brother or sister of Gaetana; child of Vittorio Ferrera and Apollonia Franchino. Christened 1 January 1790; died 5 February 1790.
+P222,Paolo Ferrera,,deceased,supported,S105,Brother or sister of Gaetana; child of Vittorio Ferrera and Apollonia Franchino. Christened 20 March 1791.
+P223,Gaetano Rosario Ferrera,,deceased,supported,S105,"Brother or sister of Gaetana; child of Vittorio Ferrera and Apollonia Franchino. Born and baptised 14 January 1796. Indexed as a boy, Cajetanus Rosarius. Gaetana herself (born about 1798 by her death age) has not been found; if the sex were misread, this could be her."
