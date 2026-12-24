@@ -506,7 +506,7 @@ R426,P253,P266,parent,supported,S123,
 R1300,P202,P900,parent,supported,S502,"1915 manifest: Armando listed directly under 'son Interlicchia Alfredo' with ditto marks, travelling with his mother Rosalia Pecoraro, widow."
 R1301,P024,P900,sibling,supported,S502|S505,Both sons of Rosalia Pecoraro on the same 1915 manifest; both born at Strongoli; both registered for the draft in Brooklyn on 15 February 1942.
 R1302,P901,P202,sibling,supported,S502,"'Her brother Antonio Pecoraro, Strongoli' is Rosalia's nearest relative in the 1915 manifest. Which parents they shared is not stated."
-R1303,P902,P024,parent,supported,S507|S2700,"Family Tree claim only. Alfred's 1919 licence application names his late father Sam Interlicchia and his mother Rosie, born Pecoraro (S2700)."
+R1303,P902,P024,parent,supported,S507|S2700|S3550,"Alfred's 1897 birth act names his father Salvatore Interlicchia (S3550). Alfred's 1919 licence application names his late father Sam Interlicchia and his mother Rosie, born Pecoraro (S2700)."
 R1304,P902,P202,spouse,supported,S507|S2700,"Family Tree gives the marriage as 21 August 1897, Strongoli. Not seen in a record. Alfred's 1919 licence application names his late father Sam Interlicchia and his mother Rosie, born Pecoraro (S2700)."
 R1305,P902,P900,parent,lead,S507,Family Tree claim only.
 R427,P224,P267,parent,supported,S125,
@@ -1161,9 +1161,9 @@ R4050,P030,P2626,parent,lead,S1303,
 R4051,P031,P2626,parent,lead,S1303,
 R4052,P1302,P2627,parent,lead,S1303,
 R4053,P1303,P2627,parent,lead,S1303,
-R4054,P2628,P019,parent,lead,S1303,
-R4055,P2629,P019,parent,lead,S1303,
-R4056,P2628,P2629,spouse,lead,S1303,
+R4054,P2628,P019,parent,lead,S1303|S3551,"The 1847 baptism of an Angelo to Giuseppe Lauria and Agata Trovato is found (S3551); identity with P019 is a strong inference (the only rival Angelo, born 1852, is too young), so kept as lead."
+R4055,P2629,P019,parent,lead,S1303|S3551,"The 1847 baptism of an Angelo to Giuseppe Lauria and Agata Trovato is found (S3551); identity with P019 is a strong inference (the only rival Angelo, born 1852, is too young), so kept as lead."
+R4056,P2628,P2629,spouse,supported,S1303|S3551,
 R4561,P1557,P1556,parent,family,S807,
 R5500,P3500,P3502,parent,lead,S1600,Kate is John's daughter in the 1880 census; lead only because her identity with P1801 is unproved.
 R5501,P3500,P3501,parent,lead,S1600,1880 census.
@@ -2221,3 +2221,29 @@ R14012,P9010,P8045,parent,supported,S3466,Named as mother in the 1908 marriage (
 R15050,P043,P9620,parent,family,S3660,From the family account.
 R15051,P044,P9620,parent,family,S3660,From the family account.
 R15052,P9620,P9621,spouse,family,S3660,From the family account.
+R14500,P5701,P9304,parent,supported,S3554,"Death index of Salvatore, Villarosa 1876: son of Carmelus Carluccio and Carmela Favetta, the couple named as Michela's parents in the 1884 Villarosa marriage (S2402)."
+R14501,P5702,P9304,parent,supported,S3554,As R14500.
+R14502,P5701,P9305,parent,supported,S3554,"Marriage index of Giacomo (Jacobo), Villarosa: son of Carmelo and Carmela 'Faritta' (= Favetta)."
+R14503,P5702,P9305,parent,supported,S3554,As R14502; mother indexed 'Faritta'.
+R14504,P9305,P9306,spouse,supported,S3554,Married at Villarosa; date not indexed.
+R14505,P5701,P9307,parent,lead,S3555,"Pennsylvania marriage index names Angeline Rugiero's parents as Carmelo Carluccio and Carmela Favetta. Same names as P5701/P5702, but no place of origin is given: identity not proved."
+R14506,P5702,P9307,parent,lead,S3555,As R14505.
+R14507,P9307,P9308,spouse,supported,S3555,Pennsylvania county marriage index.
+R14508,P3208,P9309,parent,supported,S3556,"Death index of Anna Mineo, Villarosa 1910: daughter of Joseph Mineo and Rosa Sciandra, the couple named as Francesco's parents in 1884 (S2402)."
+R14509,P3209,P9309,parent,supported,S3556,As R14508.
+R14510,P9309,P9310,spouse,lead,S3556,"Marriage index of Giovanni Zappia and Anna Mineo; the bride's mother is indexed 'Venera Sciandra', so the identification with P9309 is probable, not proved."
+R14511,P3208,P9311,parent,supported,S3556,"Death index (Cornelia, mother 'Rosalia Sciandra') and marriage index (Concetta, mother Rosa Sciandra), Villarosa."
+R14512,P3209,P9311,parent,supported,S3556,As R14511.
+R14513,P9311,P9312,spouse,supported,S3556,Marriage index; her 1910 death index names him as husband.
+R14514,P2628,P9300,parent,lead,S3552,Baptism index 1844 names Joseph Lauria and Agatha Trovato; P2628 is still a lead person (Q1452).
+R14515,P2629,P9300,parent,lead,S3552,As R14514.
+R14516,P2628,P9301,parent,lead,S3552,Marriage index 1903 names Cornelio's parents Joseph and Agatha Trovato; P2628 is a lead person.
+R14517,P2629,P9301,parent,lead,S3552,As R14516.
+R14518,P9301,P9302,spouse,supported,S3552,Married at Valguarnera 23 Feb 1903.
+R14519,P2628,P9303,parent,lead,S3552,"Baptism index 1854: father Josephus Lauria, mother 'Agatha' (surname not indexed)."
+R14520,P2629,P9303,parent,lead,S3552,As R14519; mother's surname not indexed.
+R14521,P243,P9313,parent,supported,S3561,"1902 marriage index names the groom's parents Antonino Papa and Isabella Laviano (as in Filippo's 1887 birth act, S114)."
+R14522,P244,P9313,parent,supported,S3561,As R14521.
+R14523,P9313,P9314,spouse,supported,S3561,Married at Castiglione di Sicilia 26 Jul 1902.
+R14524,P9313,P9315,parent,supported,S3562,Birth index 1906.
+R14525,P9314,P9315,parent,supported,S3562,Birth index 1906.

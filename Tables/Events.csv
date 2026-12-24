@@ -92,7 +92,7 @@ E090,P015,Birth,16 February 1890,1890,"Valguarnera Caropepe, Sicily",supported,S
 E091,P016,Birth,20 March 1892,1892,"Valguarnera Caropepe, Sicily",supported,S017,
 E092,P014,Birth,about 1895,1895,"Valguarnera Caropepe, Sicily",supported,S030,
 E093,P055,Death,2 March 1898,1898,"Princeton, Kentucky",lead,S051,
-E094,P024,Birth,1 January 1899,1899,"Strongoli, Calabria",supported,S032,
+E094,P024,Birth,28 December 1897,1897,"Via San Giovanni, Strongoli, Calabria",supported,S032|S3550,"Birth act no. 150, Strongoli 1897 (S3550), read from the image; the earlier 1 January 1899 date was wrong. Fits his ages in 1915 (17) and 1919 (22)."
 E095,P025,Birth,25 December 1902,1902,"San Nicola dell'Alto, Calabria",lead,S034,"The 1902 naturalization date (S034) is contradicted by her birth act, which gives 27 Dec 1901 (E3000, S1513)."
 E096,P008|P009,Marriage,21 February 1906,1906,"Valguarnera Caropepe, Sicily",supported,S007,
 E097,P060|P181,Marriage,2 November 1907,1907,,supported,S071,
@@ -1415,3 +1415,19 @@ E8723,P8045|P8034,marriage,28 Jul 1908,1908,"Cambria County, Pennsylvania",suppo
 E8724,P8045|P8034|P8046|P8047|P8048|P8050|P8051,residence,1920,1920,"Cambria County, Pennsylvania",supported,S3467,1920 census (S3467).
 E8725,P8045|P8034|P8046|P8047|P8048|P8050|P8051|P8052|P8053|P8054|P8055,residence,1930,1930,"Susquehanna Township, Cambria, Pennsylvania",supported,S3467,1930 census (S3467).
 E8726,P8045|P8034|P8052|P8055|P8056,residence,25 Apr 1950,1950,"Susquehanna Township, Cambria, Pennsylvania",supported,S3467,1950 census (S3467).
+E9000,P902|P202,Residence,28-30 December 1897,1897,"Via San Giovanni, Strongoli (Catanzaro, now Crotone), Calabria",supported,S3550,"At their son Alfredo's birth: Salvatore Interlicchia, 25, zolfaro (sulphur miner), domiciled at Strongoli; his wife Rosalia Pecoraro, filatrice (spinner), living with him."
+E9001,P019,Baptism,18 September 1847 (born 17 September),1847,"Chiesa Madre San Cristoforo, Valguarnera Caropepe",lead,S3551,"Baptism of Angelus, son of Giuseppe Lauria and Agata Trovato, no. 172 (image read). Attached to P019 by inference (Q1452)."
+E9002,P9300,Baptism,21 November 1844 (born 20 November),1844,Valguarnera Caropepe,supported,S3552,Index.
+E9003,P9301|P9302,Marriage,23 February 1903,1903,Valguarnera Caropepe,supported,S3552,"Parish marriage, certificate 360 (index). Groom 56, bride 22."
+E9004,P9303,Baptism,5 November 1854 (born 4 November),1854,Valguarnera Caropepe (index place: Enna),lead,S3552,Index; mother's surname not indexed.
+E9005,P9304,Death,19 August 1876,1876,Villarosa,supported,S3554,Index; aged about 4.
+E9006,P9305|P9306,Marriage,date not indexed,1880,Villarosa,supported,S3554,Index; sort year is a guess.
+E9007,P9307|P9308,Marriage,date not captured,1910,Pennsylvania,supported,S3555,Index; county and date not captured; sort year a guess.
+E9008,P9309,Death,2 November 1910,1910,Villarosa,supported,S3556,Index; aged about 62.
+E9009,P9311,Death,3 February 1910,1910,Villarosa,supported,S3556,Index (as Cornelia); aged about 49; wife of Calogero Bellavia.
+E9010,P9311|P9312,Marriage,date not indexed,1880,Villarosa,supported,S3556,Index (as Concetta); sort year a guess.
+E9011,P9309|P9310,Marriage,date not indexed,1870,Villarosa,lead,S3556,Index; bride's mother 'Venera' Sciandra; sort year a guess.
+E9012,P242,Immigration,27 April 1910,1910,"Ellis Island, New York",lead,S3559,"Filippo Papa, about 23, last residence Castiglione di Sicilia (index). Probably P242; a namesake born 1887 at Castiglione exists."
+E9013,P236|P242,Land assessment,1971,1971,"Monroe County, New York",lead,S3560,Samuel J. Papa listed with Philip F. Papa (index); relationship not stated.
+E9014,P9313|P9314,Marriage,26 July 1902,1902,Castiglione di Sicilia (Catania),supported,S3561,Parish marriage (index).
+E9015,P9315,Birth,1 March 1906,1906,Castiglione di Sicilia (Catania),supported,S3562,Civil birth (index).

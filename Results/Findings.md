@@ -243,3 +243,15 @@ This is Kevin Norris's mother's side (Rosemary Sims's ancestry), from FamilySear
 - **Corrections:** Paul Frank Mineo was born in 1926 and Madeline died in 2003.
 - **Still not found:** the parents of Thomas Fitzpatrick, Abigail Segerson, the Caldwells, the Quigleys and Catherine Gunther. The next step is the Connecticut death certificates and the Bridgeport Catholic marriage registers.
 - **Kevin Smith** (brother of Joseph's grandfather James Urey Smith III) and his wife **Sue Smith** added from Joseph's account; living, names only.
+
+## Update: Italian chart gaps (helper AH, 24 Dec 2026)
+- **Alfred Interlicchio's birth act, read from the image:**
+  - Act no. 150 of 1897 at Strongoli: Alfredo was born on 28 December 1897 in Via San Giovanni, not on 1 January 1899.
+  - His father Salvatore Interlicchia, 25, a sulphur miner, registered the birth; his mother Rosalia Pecoraro was a spinner.
+  - This proves Salvatore as Alfred's father.
+- **Angelo Lauria's baptism, read from the image:** Chiesa Madre, Valguarnera, 18 September 1847, son of Giuseppe Lauria and Agata Trovato. Both parents are now attested in a record. Angelo's link to them stays a strong lead, since the identification rests on his age.
+  - Angelo's siblings: Concetta (1844), Cornelio and probably Pietro.
+- **Papa:**
+  - Samuel was not registered at Castiglione in 1916 (the whole register was read). Francavilla is the open lead.
+  - Filippo Papa's brother Vincenzo married Maria Catena Bonaventura at Castiglione in 1902.
+- **Mineo and Carluccio:** siblings of Frank Mineo (Anna, Concetta) and of Michelina Carluccio (Salvatore, Giacomo, probably Angelina). A re-read of the 1884 marriage confirms that Frank's mother was Rosa Sciandra; the index's "Hyacintha Sirena" is a misreading.
