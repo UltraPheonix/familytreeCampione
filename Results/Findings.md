@@ -1,63 +1,66 @@
-# Findings
+# Our family so far
 
-[The family page](The%20line.html) and [the interactive tree](Family%20tree.html) open in a browser once downloaded.
+[Open the private family tree](Family%20tree.html)
 
-## The Campione line
+## A story to start with
 
-| Generation | Couple | Confidence |
+In the autumn of 1779 Benjamin Smith (P051) and his new wife Lois Chase (P052) moved into the wooded hills of Vermont and became the first settlers on record in the new town of Bethel. Their son Asa, born on 6 September 1780, was the first child born there. That comes from the town's own 1895 history (S301). Lois's father, Dudley Chase, was one of the town's original grantees in 1778. Their son Ransford (P049) later took the family to Kentucky, which is how the Smith line reached Princeton and Louisville.
+
+## Each side of the family
+
+### Dad's side: Campione, from Valguarnera Caropepe in Sicily
+
+Joseph (P001), then Christopher (P002), then Joseph Angelo (P004). Then Angelo Campione, 1922-2020 (P006), born in Rochester (S002). His parents Giuseppe Angelo Campione, 1875-1945, and Caterina Lauria married in Valguarnera in 1906 (S007) and lived at 311 First Street, Rochester, through the 1930s (S400-S404). Behind Giuseppe the records go back five more generations in Valguarnera:
+
+| Generation | Couple | Evidence |
 | --- | --- | --- |
-| 4 | Angelo Campione (1922-2020) and Michaelina Interlicchio (1922-2013) | High: S001, S002, S003 |
-| 5 | Giuseppe Angelo Campione (1875-1945) and Caterina Lauria (about 1884-1962) | High: S002, S005, S007, S008 |
-| 6 | Gaetano Campione (1851-1923) and Vincenza Mugavero (born about 1855) | High: S007, S021, S022, S023 |
-| 7 | Giuseppe Campione (about 1803-1855) and Concetta Sottile (born 1830) | High: S021, S023, S024, S025 |
-| 8 | Gaetano Campione (died 1841) and Gaetana Ferrera (died 1847) | High for names: S024, S025, S026, S027 |
-| 9 | Giuseppe Campione and Maria Brunitto | Medium: named in one index entry, S027. His dates (about 1729-1784) are a probable match, S029 |
+| 6 | Gaetano Campione (1851-1923) and Vincenza Mugavero, baptised 23 Feb 1855 | S021-S023, S083 |
+| 7 | Giuseppe Campione (died 1855) and Concetta Sottile, baptised 19 Aug 1830, who married again in 1860 | S024, S025, S100-S102 |
+| 8 | Gaetano Campione (died 1841) and Gaetana Ferrera (died 1847); children baptised 1814, 1818, 1828 | S026, S027, S096-S098 |
+| 9 | Giuseppe Campione (about 1729-1784) and Maria Brunitto | S027, S029 |
 
-Angelo's own guestbook post (S004) names his father's siblings Ambrosio, Filippo and Concetta. Separate marriage records (S014, S015, S030) give all three the same parents, Gaetano and Vincenza.
+The wives' families are now traced too:
+- Lauria: Angelo Lauria and Giuseppa Scibona (S088-S094).
+- Mugavero: Ambrogio Mugavero and Caterina Gianforte (S083-S087).
+- Sottile: Luigi Sottile, died 1849, and Sebastiana di Sano (S103, S104).
+- Ferrera: Vittorio Ferrera and Apollonia Franchino (S105).
 
-## The Interlicchio line
+The Interlicchio and Mineo lines come from Calabria. Alfred Interlicchio was born at Strongoli in 1899 (S032), and his widowed mother Rosalie, born about 1875, lived with the family in Brooklyn in 1950 (S082). Rose Mineo was born at San Nicola dell'Alto in 1902 (S034).
 
-Michaelina's parents were Calabrian, not Sicilian: Alfred from Strongoli, a hill town above the Ionian coast, and Rose Mineo from San Nicola dell'Alto, an Arbereshe village founded by Albanian settlers in the 1500s where that language is still spoken (S032, S034, S077). The 1940 census lists the same children as Michaelina's obituary (S003, S033). High.
+Grandmother Margret was born Papa, and her family came from Francavilla (S080, family account).
 
-## The Smith line
+### Mom's side: Smith, from Kentucky and New England
 
-| Generation | Couple | Confidence |
+Meghan (P003), then James Urey Smith III (P041). The link from him to James Urey Smith Jr., 1914-1977 (P043), rests on the family's account (S001). From there the line is documented:
+
+| Generation | Couple | Evidence |
 | --- | --- | --- |
-| 3 | James Urey Smith III and Catherine Elizabeth Smith | Family account, S001 |
-| 4 | James Urey Smith Jr. (1914-1977) | Medium. The name, the III, Louisville and the profession fit; no record naming father and son has been opened |
-| 5 | James Urey Smith (1879-1925) and Elizabeth Russell (1888-1976) | High: S036, S037, S038, S043 |
-| 6 | John Parker Smith (1836-1911) and Nancy Bond Kevil (1852-1916) | High: S043, S044, S045 |
-| 7 | Ransford Smith (1793-1868) and Catharine Graves Howard (1803-1857) | Medium: S041, S042, contributed memorials |
-| 8 | Benjamin Smith (1753-1822) and Lois Chase (1756-1832) | Medium: S042, S049, contributed memorials |
+| 5 | James Urey Smith (1879-1925) and Elizabeth Russell (1888-1976) | S036-S038, S043 |
+| 6 | John Parker Smith (1836-1911) and Nancy Bond Kevil | S043-S045 |
+| 7 | Ransford Smith (1793-1868) and Catharine Graves Howard | S041, S042 (memorials only) |
+| 8 | Benjamin Smith (1753-1822) and Lois Chase | S042, S300, S301 |
+| 9-13 | Chase line: Dudley, Samuel, Daniel, Moses, then Aquila Chase of Newbury (land at Hampton, 1640) | S056, S309-S318 |
 
-The Kevil generations above Nancy come from a compiled genealogy (S050) and are leads.
+Grandmother Catherine was born Gunther, daughter of Carl Gunther and Eileen Caldwell (S081, family account).
 
-## Beyond 1600
+## Details that changed the picture
 
-Only the New England side reaches the sixteenth century.
+- The "Libona" in Caterina Lauria's marriage index is really Scibona. Five of her siblings' records agree (S088-S094).
+- Vincenza's father was Mugavero. The "Borgese" in the 1873 index is an error (S083-S087).
+- "Andrew Seibona", who married Vincenza "Jenny" Campione in 1927, was Andrew Scibona, a tailor living in her parents' house (S403, S404).
+- Samuel Dudley's wife was probably Abigail Rogers, widow of Richard King (S317). That explains why the sources disagree on her name.
+- Daniel Corbett was born at Woodstock on 29 December 1693 to Robert and "Abiel", not Priscilla (S315).
 
-| Branch | Reaches | Confidence |
-| --- | --- | --- |
-| Chase, Newbury MA | Aquila Chase, land grant at Hampton NH in 1640, died 1670 | High: S054, S056 |
-| Chase of Chesham, Bucks. | John Chase, born about 1455 | Low. The 1869 Chesham memoir gives the descent, but the link to the emigrant is disputed: S055 |
-| Wheeler of Cranfield, Beds. | George Wheeler, baptised before March 1606 | Medium: S059 |
-| Wheeler of Salisbury, Wilts. | John Wheeler, born about 1591 | Low: S058, and the baptism conflicts with other accounts |
-| Rogers of Essex | John Rogers of Moulsham, died 1601 | Low, and conditional on the Abigail question below |
-| Dudley | Stops at Francis Dudley of Concord, born about 1640 | His parents are unknown. No descent from Governor Thomas Dudley is shown |
-| Corbett | Robert Corbett, King Philip's War, married 1682 | Medium: S062 |
-| Campione, Valguarnera | Giuseppe, born about 1729 | Campiones appear in the town from 1600, but no link to this family is established |
-| Interlicchio and Mineo, Calabria | 1899 and 1902 | The registers exist and are filmed. The two birth acts would name the next generation: S075, S076 |
+## What we still cannot say
 
-## Conflicts
+- Who Giuseppe Campione's parents were. His baptism (about 1729) and marriage are not indexed; the parish books from 1630 survive and are filmed (S065).
+- Which of the two 1875 baby Giuseppes is ours (S013), and how old Gaetana Ferrera really was (Q006).
+- Whether Benjamin Smith of Bethel was the son of Benjamin and Abigail (Sprague) Smith of Pomfret, Connecticut. It is very likely, but it is still a lead (Q150).
+- Whether the emigrant Aquila Chase was the son of the Chesham family. The memoir's descent back to about 1455 is disputed (Q010, Q014).
+- The Papa, Gunther and Caldwell families: we have names only so far.
 
-- Gaetana Ferrera's death act says she was 49 in 1847. Her son's acts put his birth about 1803-1805. One age must be wrong.
-- The 1873 index gives Vincenza's father as Ambrogio Borgese, not Mugavero.
-- Two Giuseppe Campiones were born in Valguarnera in 1875, acts 97 and 430 (S013). Neither act has been opened. The parents are secure from his marriage and Social Security record.
-- The Campiones of Syracuse came from Marsala and show no link to this line.
-- No Francavilla record has been found.
-- Samuel Dudley's wife is called Abigail Rogers by compiled trees and Abigail King by a published Dudley account. The transcribed Concord entry reads King, so the Rogers line is probably wrong.
-- The emigrant Aquila Chase's English parentage is disputed.
+## Three next searches
 
-## Limits
-
-Most records were read as indexes. The page images still need checking, especially for spellings.
+1. **The 1727-1731 baptism books of Santo Cristoforo, Valguarnera** (FamilySearch, signed in): look for Giuseppe Campione, or his marriage to Maria Brunitto about 1765-1773. Either one names his parents.
+2. **Alfred Interlicchio's birth act**, Strongoli, 1 January 1899 (FamilySearch catalogue 728392). It names his father and Rosalie's maiden name.
+3. **The Pomfret, Connecticut town births** (Barbour index): Benjamin, son of Benjamin and Abigail, born 6 December 1753. A match would carry the Smith line into the Sprague family of Duxbury.
