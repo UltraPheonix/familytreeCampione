@@ -95,7 +95,7 @@ R095,P067,P068,spouse,supported,S054|S056,
 R096,P069,P067,parent,supported,S054|S056,
 R097,P070,P067,parent,supported,S054|S056,
 R098,P069,P070,spouse,supported,S058,
-R099,P071,P070,parent,lead,S058,
+R099,P071,P070,parent,supported,S058|S905,"Named in his will as ""my daughter Anne Chase"" (S905)."
 R100,P072,P070,parent,lead,S058,
 R101,P071,P072,spouse,lead,S058,
 R102,P073,P069,parent,lead,S054|S055,"Disputed. Named by the 1869 Chesham memoir, but no record proves the emigrant was his son."
@@ -313,8 +313,8 @@ R313,P024,P195,parent,supported,S003|S033,
 R314,P025,P195,parent,supported,S003|S033,
 R315,P024,P196,parent,supported,S003|S033,
 R316,P025,P196,parent,supported,S003|S033,
-R700,P500,P051,parent,lead,S302|S049|S303,"The Pomfret birth of Benjamin son of Benjamin and Abigail on 6 Dec 1753 matches Benjamin of Bethel's gravestone birth date exactly (S049), and the Pomfret family's names Asa and Ransford recur among his own children. But the Pomfret entry has been seen only as reported on Find a Grave."
-R701,P501,P051,parent,lead,S302|S305,As for R700.
+R700,P500,P051,parent,supported,S900|S902,"Identity rests on the exact birth date, 6 Dec 1753, in the Pomfret index (S900) and on the Bethel card (S902), and on shared family names (Q456)."
+R701,P501,P051,parent,supported,S900|S902,As R700.
 R702,P500,P501,spouse,lead,S305|S302,Married 19 Sept 1751 per the Sprague genealogy as cited on WikiTree.
 R703,P500,P502,parent,lead,S302,
 R704,P501,P502,parent,lead,S302,
@@ -658,3 +658,85 @@ R2281,P1552,P1553,sibling,family,S807,
 R2282,P1520,P1554,parent,family,S807,Parent inferred from the Smith surname (S807).
 R2283,P1520,P1555,parent,family,S807,Parent inferred from the Smith surname (S807).
 R2284,P1554,P1555,sibling,family,S807,
+R2400,P071,P1600,parent,supported,S905|S906,
+R2401,P072,P1600,parent,lead,S906|S907,The will names no wife; Agnes is mother by date and the baptisms naming Ann/Anne.
+R2402,P071,P1601,parent,supported,S905|S906,
+R2403,P072,P1601,parent,lead,S906|S907,The will names no wife; Agnes is mother by date and the baptisms naming Ann/Anne.
+R2404,P071,P1602,parent,supported,S905|S906,
+R2405,P072,P1602,parent,lead,S906|S907,The will names no wife; Agnes is mother by date and the baptisms naming Ann/Anne.
+R2406,P071,P1603,parent,supported,S905|S906,
+R2407,P072,P1603,parent,lead,S906|S907,The will names no wife; Agnes is mother by date and the baptisms naming Ann/Anne.
+R2408,P071,P1604,parent,supported,S905|S906,
+R2409,P072,P1604,parent,lead,S906|S907,The will names no wife; Agnes is mother by date and the baptisms naming Ann/Anne.
+R2410,P071,P1605,parent,supported,S905|S906,
+R2411,P072,P1605,parent,lead,S906|S907,The will names no wife; Agnes is mother by date and the baptisms naming Ann/Anne.
+R2412,P071,P1606,parent,supported,S905|S906,
+R2413,P072,P1606,parent,lead,S906|S907,The will names no wife; Agnes is mother by date and the baptisms naming Ann/Anne.
+R2414,P071,P1607,parent,supported,S905|S906,
+R2415,P072,P1607,parent,lead,S906|S907,The will names no wife; Agnes is mother by date and the baptisms naming Ann/Anne.
+R2416,P071,P1608,parent,supported,S905|S906,
+R2417,P072,P1608,parent,lead,S906|S907,The will names no wife; Agnes is mother by date and the baptisms naming Ann/Anne.
+R2418,P071,P1609,parent,supported,S905|S906,
+R2419,P072,P1609,parent,lead,S906|S907,The will names no wife; Agnes is mother by date and the baptisms naming Ann/Anne.
+R2420,P071,P1610,parent,lead,S906|S907,
+R2421,P072,P1610,parent,lead,S906|S907,The will names no wife; Agnes is mother by date and the baptisms naming Ann/Anne.
+R2422,P1611,P071,parent,lead,S907|S906,Dominick's 1615 will names John's wife Annes and children Edward and John (as abstracted by Davis/Withington).
+R2423,P1612,P069,parent,lead,S910,"Per the 2021 Register article as reported. Replaces the disputed Chesham parentage (R102, R103)."
+R2424,P1613,P069,parent,lead,S910,
+R2425,P1612,P1613,spouse,lead,S910,
+R2426,P069,P1614,sibling,lead,S054|S910,Brothers by the 1640 Hampton grant and a 1667 deed as cited; which parent they share is not proved.
+R2427,P520,P1615,parent,supported,S912|S915,
+R2428,P520,P1616,parent,supported,S912|S915,
+R2429,P520,P1618,parent,supported,S912,
+R2430,P1617,P1618,parent,supported,S912,Death record calls him son of Thomas and Sarah.
+R2431,P520,P1617,spouse,supported,S912|S915,
+R2432,P1617,P068,parent,lead,S915,"Only if Sarah was Thomas's wife by about 1665-68, when Ann was born; not shown."
+R2433,P520,P1619,spouse,supported,S912,Intention 3 April 1713.
+R2434,P1620,P518,parent,lead,S913,"Savage: George, s. of Hugh."
+R2435,P1621,P518,parent,lead,S913,
+R2436,P1620,P1621,spouse,lead,S913,
+R2437,P1622,P519,parent,lead,S913,"Savage: Mary, d. of John Folsom of Exeter."
+R2438,P1624,P097,parent,supported,S916,"His will names his daughter Sarah, wife of Elder Daniel Corbett. Contradicts P101 (Daniel Jones) and R-rows from S062."
+R2439,P1625,P097,parent,supported,S916,
+R2440,P1624,P1625,spouse,supported,S916,
+R2441,P1626,P1624,parent,supported,S914|S916,Per Ballou; Abraham's will names a son John.
+R2442,P1626,P1627,spouse,supported,S914,
+R2443,P1628,P1626,parent,lead,S914|S916,Ballou's inference; Savage does not say so.
+R2444,P1629,P1626,parent,lead,S914|S916,
+R2445,P1628,P1629,spouse,lead,S914,
+R2446,P1624,P1630,parent,supported,S916,
+R2447,P1625,P1630,parent,supported,S916,
+R2448,P1624,P1631,parent,supported,S916,
+R2449,P1625,P1631,parent,supported,S916,
+R2450,P1624,P1632,parent,supported,S916,
+R2451,P1625,P1632,parent,supported,S916,
+R2452,P1624,P1633,parent,supported,S916,
+R2453,P1625,P1633,parent,supported,S916,
+R2454,P1624,P1634,parent,supported,S916,
+R2455,P1625,P1634,parent,supported,S916,
+R2456,P1624,P1635,parent,supported,S916,
+R2457,P1625,P1635,parent,supported,S916,
+R2458,P1624,P1636,parent,supported,S916,
+R2459,P1625,P1636,parent,supported,S916,
+R2460,P084,P1637,parent,supported,S908,
+R2461,P085,P1637,parent,lead,S908|S909,Katherine is the mother by date; she died before the will was written.
+R2462,P084,P1638,parent,supported,S908,
+R2463,P085,P1638,parent,lead,S908|S909,Katherine is the mother by date; she died before the will was written.
+R2464,P084,P1639,parent,supported,S908,
+R2465,P085,P1639,parent,lead,S908|S909,Katherine is the mother by date; she died before the will was written.
+R2466,P084,P1640,parent,supported,S908,
+R2467,P085,P1640,parent,lead,S908|S909,Katherine is the mother by date; she died before the will was written.
+R2468,P084,P1641,parent,supported,S908,
+R2469,P085,P1641,parent,lead,S908|S909,Katherine is the mother by date; she died before the will was written.
+R2470,P084,P1642,parent,supported,S908,
+R2471,P085,P1642,parent,lead,S908|S909,Katherine is the mother by date; she died before the will was written.
+R2472,P084,P1643,parent,supported,S908,
+R2473,P085,P1643,parent,lead,S908|S909,Katherine is the mother by date; she died before the will was written.
+R2474,P1644,P514,parent,lead,S917,Duxbury birth names John and Lidea.
+R2475,P1645,P514,parent,lead,S917,
+R2476,P1644,P1645,spouse,lead,S917|S918,
+R2477,P1646,P1644,parent,lead,S918,Paternity questioned by some researchers (S918).
+R2478,P1647,P1644,parent,lead,S918,
+R2479,P1646,P1647,spouse,lead,S918,
+R2480,P1648,P1646,parent,lead,S918,
+R2481,P1649,P1647,parent,lead,S918,

@@ -6,6 +6,7 @@ Last updated: 24 December 2026, about 14:40 (Lisbon); session started 13:07. Res
 Joseph Campione (P001). Both parent lines: Campione (Sicily) with the Interlicchio and Mineo lines (Calabria), and Smith (Kentucky) with the New England lines above it. Living people: only the details Joseph gave (P001-P003).
 
 ## Branches covered
+- Smith (colonial): helper G merged (S900-S919); next are the Woolverstone register for Chase (Q450), John Jones of Mendon's 1753 will (Q452), and Benjamin Smith Sr.'s 1796 Pomfret estate (Q456).
 - Campione: last supported person Antonino Campione (P1306), father of Pietro (married 1714, S705). Next link: Antonino's marriage to Filippa about 1680-1695, or Pietro's baptism, in the Santo Cristoforo registers (S065).
 - Lauria (Caterina's family): Angelo Lauria and Giuseppa Libona (P019, P020) from S007. Next: Caterina's birth about 1883 and her parents' marriage, Valguarnera civil records.
 - Mugavero / Gianforte: Ambrogio Mugavero and Caterina Gianforte (P036, P037) from S021. Next: Vincenza's birth about 1855 and their marriage.

@@ -119,7 +119,7 @@ E117,P046,Death,21 November 1976,1976,,supported,S048,
 E118,P043,Death,17 May 1977,1977,"Pulaski County, Kentucky",supported,S039,
 E119,P007,Death,4 August 2013,2013,Florida,supported,S003,
 E120,P006,Death,17 October 2020,2020,Florida,supported,S002,
-E500,P051,Birth,6 December 1753,1753,"Pomfret, Windham County, Connecticut",lead,S302,"The date matches his gravestone (S049, E042). Place from the Pomfret record as reported on Find a Grave; not yet seen."
+E500,P051,Birth,6 December 1753,1753,"Pomfret, Windham County, Connecticut",supported,S302|S900|S902,Pomfret birth index (S900): son of Benjamin and Abigail. The same day is given on the Bethel town card (S902).
 E501,P051,"Militia service, Lexington Alarm",April 1775,1775,"from Woodstock, Connecticut",lead,S307|S303,A Benjamin Smith of Woodstock served 18 days. Find a Grave says Benjamin enlisted at Pomfret in April 1775; identity not proved.
 E502,P051,Continental service,1775-1776; discharged 1 January 1777,1776,"Connecticut regiments (Col. Durkee); Bunker Hill, Harlem, Trenton",lead,S303|S308,As claimed by the Find a Grave biography; the surviving printed rolls checked do not show his name.
 E503,P051|P061,Named in town charter,1778,1778,"Bethel, Vermont",supported,S301,Benjamin Smith and Dudley Chase among the charter associates.
@@ -324,3 +324,67 @@ E1305,P028,Birth,5 February 1779,1779,"Valguarnera Caropepe, Sicily",supported,S
 E1306,P1300,Death,before 1 September 1767,1767,"Valguarnera Caropepe, Sicily",supported,S701,"Called ""quondam"" (the late) at his son's marriage."
 E1307,P1302,Death,before 1 September 1767,1767,"Valguarnera Caropepe, Sicily",supported,S701,"Called ""quondam"" at his daughter's marriage."
 E1308,P1300|P1301,Marriage,May 1714 (probably 12 May),1714,"Valguarnera Caropepe, Sicily",supported,S705,"Banns 1, 3 and 6 May 1714. Image read."
+E1400,P051,Birth,6 December 1753,1753,"Pomfret, Windham County, Connecticut",supported,S900|S902,"Pomfret birth of Benjamin son of Benjamin and Abigail (S900), the same day as the Bethel town record gives for Benjamin husband of Lois Chase (S902). Proposed to replace E500 (lead, Find a Grave only)."
+E1401,P051,Death,12 August 1822,1822,"Bethel, Vermont",supported,S902,"Bethel town clerk's copy. Conflicts with E062 (12 September 1822, from Find a Grave); see Q455."
+E1402,P051,Burial,after 12 August 1822,1822,"Episcopal cemetery (Old Christ Church), Bethel, Vermont",supported,S902|S049,
+E1403,P051|P052,Marriage,9 December 1779,1779,New Hampshire; both of Cornish,supported,S903,State marriage card; both residences Cornish. Adds a record to E507.
+E1404,P500|P501,Marriage,20 September 1751,1751,"Pomfret, Windham County, Connecticut",supported,S901,Barbour index. E508 has 19 Sept from the Sprague genealogy.
+E1405,P500,Death,26 June 1796,1796,"Pomfret, Connecticut",supported,S904|S302,Burial index; adds a record to E510.
+E1406,P159,Birth,14 December 1791,1791,"Bethel, Vermont",supported,S919,Parents Benj. Smith and Lois.
+E1407,P071,Will,28 March 1668; proved 11 October 1670,1668,"Newbury, Massachusetts",supported,S905,"Names daughter Anne Chase and sons Edward and Adam of the City of Salisbury, England."
+E1408,P071,Death,between 28 March 1668 and 11 October 1670,1670,"Newbury, Massachusetts",supported,S905,
+E1409,P071|P072,Marriage,1 December 1611,1611,"St Edmund's, Salisbury, Wiltshire, England",lead,S907,"Phillimore, Wiltshire Parish Registers 8:43: 'John Whelyer & Agnes Yeoman'."
+E1410,P072,Death,15 August 1662,1662,"Newbury, Massachusetts",lead,S907,"Recorded as Anne, per Newbury VR II:748 as cited."
+E1411,P069,Will,10 December 1670; proved 28 March 1671,1670,"Newbury, Massachusetts",supported,S905,Names wife Ann and eleven children.
+E1412,P069,Death,21 December 1670,1670,"Newbury, Massachusetts",supported,S905,Date from the inventory; Newbury VR give 27 Dec 1670.
+E1413,P069,Baptism,7 January 1619/20,1620,"Woolverstone, Suffolk, England",lead,S910,"'Aquila ye sonne of Tho. Chasse', per the 2021 Register article as reported. Conflicts with E014 (Chesham 1618)."
+E1414,P1612,Burial,21 July 1627,1627,"Woolverstone, Suffolk, England",lead,S910,
+E1415,P1613,Burial,12 December 1624,1624,"Woolverstone, Suffolk, England",lead,S910,
+E1416,P073,Christening,14 August 1580,1580,"Chesham, Buckinghamshire, England",lead,S911,Son of Ric. and Joane Chaase. Supports E009 as a record; says nothing about the emigrant.
+E1417,P1600,Baptism,12 February 1612/3,1613,"St Thomas', Salisbury, Wiltshire, England",supported,S906,FamilySearch index; father John Wheeler.
+E1418,P1601,Baptism,5 December 1616,1616,"Salisbury, Wiltshire, England",supported,S906,FamilySearch index; father John Wheeler.
+E1419,P1602,Baptism,10 January 1618/9,1619,"Salisbury, Wiltshire, England",supported,S906,FamilySearch index; father John Wheeler.
+E1420,P1604,Baptism,18 January 1625/6,1626,"St Thomas', Salisbury, Wiltshire, England",supported,S906,FamilySearch index; father John Wheeler.
+E1421,P1605,Baptism,2 February 1627/8,1628,"St Thomas', Salisbury, Wiltshire, England",supported,S906,FamilySearch index; father John Wheeler.
+E1422,P1606,Baptism,13 December 1629,1629,"St Thomas', Salisbury, Wiltshire, England",supported,S906,FamilySearch index; father John Wheeler.
+E1423,P1607,Baptism,20 February 1631/2,1632,"St Thomas', Salisbury, Wiltshire, England",supported,S906,FamilySearch index; father John Wheeler.
+E1424,P1610,Baptism,11 October 1614,1614,"Salisbury, Wiltshire, England",lead,S906,FamilySearch index; father John Wheeler.
+E1425,P1609,Baptism,8 February 1634/5,1635,"St Edmund's, Salisbury, Wiltshire, England",lead,S907,Per WikiTree; not seen in the index search.
+E1426,P1600|P1601,Residence,28 March 1668,1668,"City of Salisbury, England",supported,S905,Named in their father's will.
+E1427,P084,Will,28 January 1684/5; proved 2 July 1687,1685,"Concord, Massachusetts",supported,S908,Names daughter Sarah Dudly.
+E1428,P084,Death,about 2 June 1687,1687,"Concord, Massachusetts",supported,S908|S909,Between the will and its probate; 2 June per compiled accounts.
+E1429,P085,Death,2 January 1684/5,1685,"Concord, Massachusetts",lead,S909,Concord VR p. 26 as cited.
+E1430,P1615,Birth,22 or 23 October 1677,1677,"Newbury, Massachusetts",supported,S912|S915,
+E1431,P1616,Birth,10 April 1680,1680,"Newbury, Massachusetts",supported,S912|S915,
+E1432,P1617,Death,6 November 1683,1683,"Newbury, Massachusetts",supported,S912,
+E1433,P1618,Death,"10 June 1755, aged 81",1755,"Newbury, Massachusetts",supported,S912,
+E1434,P520|P1619,Marriage intention,3 April 1713,1713,"Newbury, Massachusetts",supported,S912,Thomas Follinsby sr. and Mrs Jane Mosemore of Boston.
+E1435,P520,Residence,about 1667 onward,1667,"Newbury, Massachusetts; earlier Portsmouth, New Hampshire",supported,S915,Savage.
+E1436,P518|P519,Marriage,12 June 1672,1672,"Newbury, Massachusetts",lead,S913,Per Savage.
+E1437,P066,Birth,6 July 1685,1685,"Newbury, Massachusetts",lead,S913,Savage lists Sarah b. 6 July 1685 to George March; but Hugh March jr. also had a Sarah b. 27 Apr 1684 (Q451).
+E1438,P1620,Immigration,1638,1638,"From Southampton in the Confidence, aged 20",lead,S913,
+E1439,P1620,Death,"12 December 1693, aged 73",1693,"Newbury, Massachusetts",lead,S913,
+E1440,P1621,Death,14 December 1675,1675,"Newbury, Massachusetts",lead,S913,
+E1441,P097,Birth,1694,1694,"Hull, Massachusetts",supported,S916,Per Ballou.
+E1442,P097,Marriage,9 October 1755,1755,"Milford (then Mendon), Massachusetts",supported,S916,"As widow of Elder Daniel Corbett, to John Sawin of Watertown."
+E1443,P1624,Will,11 December 1749; proved 24 April 1753,1749,"Mendon (now Milford), Massachusetts",supported,S916,"Names daughter Sarah, wife of Elder Daniel Corbett."
+E1444,P1624,Death,"28 March 1753, in his 84th year",1753,"Mendon (now Milford), Massachusetts",supported,S916,"Gravestone, per Ballou."
+E1445,P1625,Death,"3 March 1750, in her 83rd year",1750,"Mendon (now Milford), Massachusetts",supported,S916,"Gravestone, per Ballou."
+E1446,P1624|P1625,Marriage,about 1693,1693,"probably Hull, Massachusetts",supported,S916,"Approximate, per Ballou."
+E1447,P1624,Residence,1703 or 1704 onward,1703,"The Dale, Mendon (later Milford), Massachusetts; earlier Hull",supported,S916,
+E1448,P1626,Will,8 January 1717 (postscript 21 January),1717,"Hull, Massachusetts",supported,S914,
+E1449,P1628,Immigration,1638,1638,"From Southampton in the Confidence, a tailor aged 36, of Caversham, Oxfordshire",lead,S914,Identification with Thomas of Hingham is Savage's 'perhaps'.
+E1450,P1630,Birth,1696,1696,"Hull, Massachusetts",supported,S916,Per Ballou.
+E1451,P1631,Birth,1697,1697,"Hull, Massachusetts",supported,S916,Per Ballou.
+E1452,P1632,Birth,1699,1699,"Hull, Massachusetts",supported,S916,Per Ballou.
+E1453,P1633,Birth,31 March 1702,1702,"Hull, Massachusetts",supported,S916,Per Ballou.
+E1454,P1634,Birth,17 September 1705,1705,"Mendon (the Dale), Massachusetts",supported,S916,Per Ballou.
+E1455,P1635,Birth,2 July 1708,1708,"Mendon (the Dale), Massachusetts",supported,S916,Per Ballou.
+E1456,P1636,Birth,27 December 1709,1709,"Mendon (the Dale), Massachusetts",supported,S916,Per Ballou.
+E1457,P098,Residence,1675-1676,1675,"Weymouth, Massachusetts",supported,S915|S916,Savage calls him Robert of Weymouth.
+E1458,P098,Military service,1675-1676,1676,"King Philip's War, in service on the Connecticut River",supported,S915,
+E1459,P098|P099,Marriage,23 February 1682,1682,"Mendon, Massachusetts",supported,S916,"Ballou gives the ceremony date; refines E025 (1682, lead)."
+E1460,P514,Birth,15 July 1686,1686,"Duxbury, Massachusetts",lead,S917,Son of John and Lidea; refines E525 with the town record.
+E1461,P1644,Death,6 March 1727/8,1728,"Lebanon, Connecticut",lead,S918,
+E1462,P1645,Death,18 July 1725,1725,"Lebanon, Connecticut",lead,S918,
+E1463,P1646,Death,26 March 1676,1676,Pawtucket (King Philip's War),lead,S918,

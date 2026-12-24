@@ -73,3 +73,10 @@ Grandmother Catherine was born Gunther, daughter of Carl H. Gunther and Eileen C
 1. **The 1680-1695 marriage books of Santo Cristoforo, Valguarnera** (FamilySearch, signed in): look for Antonino Campione and Filippa; their marriage would name the next generation. Pietro's baptism (about 1688-1694) is the other way in.
 2. **Alfred Interlicchio's birth act**, Strongoli, 1 January 1899 (FamilySearch catalogue 728392). It names his father and Rosalie's maiden name.
 3. **The Pomfret, Connecticut town births** (Barbour index): Benjamin, son of Benjamin and Abigail, born 6 December 1753. A match would carry the Smith line into the Sprague family of Duxbury.
+
+## Update, 24 December 2026: colonial New England and England
+
+- **Wheeler of Salisbury, Wiltshire.** John Wheeler of Newbury's will of 1668 names "my daughter Anne Chase" and his sons Edward and Adam "of the Citty of Salisbury in the Realme of England" (S905). Anne's ten brothers and sisters are now in the tree, with their Salisbury baptisms (S906). John married Agnes Yeoman at Salisbury in 1611, the earliest marriage proven on the Smith side.
+- **Benjamin Smith of Bethel** was born 6 December 1753 at Pomfret, Connecticut, son of Benjamin Smith and Abigail Sprague (S900-S902). The link rests on the exact birth date and on family names (Q456).
+- **Aquila Chase's English origin is now disputed.** A 2021 NEHGS Register article (S910) places his baptism at Woolverstone, Suffolk, in 1619/20, not Chesham, so the Chesham ancestors are kept under Leads (Q450).
+- **Jones of Mendon:** Elder John Jones's will (1749) names his daughter Sarah, wife of Daniel Corbett (S916). The "Daniel Jones" father (P101) is probably an error (Q452).
