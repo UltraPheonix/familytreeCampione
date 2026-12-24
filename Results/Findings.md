@@ -144,3 +144,17 @@ Grandmother Catherine was born Gunther, daughter of Carl H. Gunther and Eileen C
 - **O'Hara.** Edith O'Hara's mother was Katie E. Doherty, who married Henry O'Hara at Bridgeport on 29 Apr 1883. Henry's probable parents were Michael O'Hara and Mary Gilligan, both born in Ireland about 1818–1819 (leads).
 - **Caldwell.** James Stephen Caldwell died 1 Jan 1936 and Ellen (Quigley) on 26 Dec 1935; both are buried at Bloomfield. The deaths of their children Mary, Catherine Loretta (Clinch), James John and probably Thomas are added. William Gerard Caldwell died at Dallas in 1978.
 - **Still needed.** The 1970s–2000s obituaries for Mary Margaret Smith, the Caldwell uncles, John T. Fitzpatrick and Sylvester Smith are not indexed online. They need the newspapers themselves.
+
+## Audit of every connection (24 Dec 2026)
+
+An independent check of the tables found no cycles and no duplicates. All living people are name only. Changes made:
+- **Removed:** Daniel Jones as father of Sarah Jones. Elder John Jones's will names his daughter Sarah as wife of Eld. Daniel Corbett.
+- **Now marked unproven (lead):**
+  - Philip and Virginia Papa as Samuel J. Papa's parents. This matches by name, age and county only, and there is a rival Sam Papa in Rochester (Q1070).
+  - Benjamin Smith and Lois Chase as Ransford Smith's parents, and their children (Q1071). The source is a Find a Grave biography only.
+  - Ransford Smith's children other than John Parker Smith, Nancy and James Early, pending the 1850 census.
+  - The Woolverstone parents of Aquila Chase, until the 2021 NEHGR article is read.
+  - Andrew Russell as father of Judge W. E. Russell.
+  - Armilda as mother of Sarah E. Ingram.
+- **Strengthened:** the Chase line from Aquila to Dudley now cites the 1878 Chase memoir and the Newbury and Hampton records. Lois Chase's parentage cites Child's *History of Cornish* (1911).
+- **Still to confirm with Joseph:** Teddy and Bobby Wesley-Smith's parent (Q1072).

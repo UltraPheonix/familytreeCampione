@@ -335,8 +335,8 @@ E1410,P072,Death,15 August 1662,1662,"Newbury, Massachusetts",lead,S907,"Recorde
 E1411,P069,Will,10 December 1670; proved 28 March 1671,1670,"Newbury, Massachusetts",supported,S905,Names wife Ann and eleven children.
 E1412,P069,Death,21 December 1670,1670,"Newbury, Massachusetts",supported,S905,Date from the inventory; Newbury VR give 27 Dec 1670.
 E1413,P069,Baptism,7 January 1619/20,1620,"Woolverstone, Suffolk, England",lead,S910,"'Aquila ye sonne of Tho. Chasse', per the 2021 Register article as reported. Conflicts with E014 (Chesham 1618)."
-E1414,P1612,Burial,21 July 1627,1627,"Woolverstone, Suffolk, England",supported,S910|S810,
-E1415,P1613,Burial,12 December 1624,1624,"Woolverstone, Suffolk, England",supported,S910|S810,
+E1414,P1612,Burial,21 July 1627,1627,"Woolverstone, Suffolk, England",lead,S910|S810,
+E1415,P1613,Burial,12 December 1624,1624,"Woolverstone, Suffolk, England",lead,S910|S810,
 E1416,P073,Christening,14 August 1580,1580,"Chesham, Buckinghamshire, England",lead,S911,Son of Ric. and Joane Chaase. Supports E009 as a record; says nothing about the emigrant.
 E1417,P1600,Baptism,12 February 1612/3,1613,"St Thomas', Salisbury, Wiltshire, England",supported,S906,FamilySearch index; father John Wheeler.
 E1418,P1601,Baptism,5 December 1616,1616,"Salisbury, Wiltshire, England",supported,S906,FamilySearch index; father John Wheeler.
@@ -460,7 +460,7 @@ E1671,P252,Death,27 September 1893,1893,,supported,S1031,Four months before Haze
 E1672,P252,Burial,1893,1893,"Hutton Township, Coles County, Illinois",supported,S1031,
 E1673,P252|P1850|P1851|P1852,Census,1880,1880,"Hutton, Coles County, Illinois",supported,S1031,
 E1674,P253,Birth,2 October 1862,1862,"Hutton Township, Coles County, Illinois",supported,S1029,
-E1675,P253|P1853|P1854|P1855|P1856|P1857,Census,1880,1880,"Hutton, Coles County, Illinois",supported,S1032,
+E1675,P253|P1853|P1854|P1855|P1856|P1857,Census,1880,1880,"Hutton, Coles County, Illinois",lead,S1032,
 E1676,P253,Death,3 July 1934,1934,"Ashmore, Coles County, Illinois",supported,S1029,Housewife; aged 71.
 E1677,P253,Burial,5 July 1934,1934,"Hutton Township, Coles County, Illinois",supported,S1029,
 E1678,P1853,Birth,about 1814,1814,Kentucky,supported,S1032|S1029,

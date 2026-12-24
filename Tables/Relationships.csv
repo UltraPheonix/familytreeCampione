@@ -65,12 +65,12 @@ R065,P045,P046,spouse,supported,S043,
 R066,P047,P045,parent,supported,S040|S043,
 R067,P048,P045,parent,supported,S040|S043,
 R068,P047,P048,spouse,supported,S044,
-R069,P049,P047,parent,supported,S041|S042,
-R070,P050,P047,parent,supported,S041|S042,
+R069,P049,P047,parent,supported,S041|S042|S074,
+R070,P050,P047,parent,supported,S041|S042|S074,
 R071,P049,P050,spouse,supported,S042,
-R072,P051,P049,parent,supported,S042,
-R073,P052,P049,parent,supported,S042,
-R074,P051,P052,spouse,supported,S042,
+R072,P051,P049,parent,lead,S042,Downgraded to lead by the 24 Dec 2026 audit: Ransford Smith (b. 1793) as son of Benjamin Smith and Lois Chase of Bethel rests only on a Find a Grave contributor biography (S042). No record or published source cited. Child (1911) says Lois had twelve children but th
+R073,P052,P049,parent,lead,S042,Downgraded to lead by the 24 Dec 2026 audit: Ransford Smith (b. 1793) as son of Benjamin Smith and Lois Chase of Bethel rests only on a Find a Grave contributor biography (S042). No record or published source cited. Child (1911) says Lois had twelve children but th
+R074,P051,P052,spouse,supported,S042|S902|S2300,
 R075,P053,P046,parent,supported,S047,
 R076,P054,P046,parent,supported,S047,
 R077,P047,P060,parent,supported,S041,
@@ -80,21 +80,21 @@ R080,P056,P055,parent,lead,S050,
 R081,P057,P055,parent,lead,S050,
 R082,P058,P056,parent,lead,S050,
 R083,P059,P056,parent,lead,S050,
-R084,P061,P052,parent,supported,S056|S057,
-R085,P062,P052,parent,supported,S056|S057,
-R086,P061,P062,spouse,supported,S056,
-R087,P063,P061,parent,supported,S056,
-R088,P064,P061,parent,supported,S056,
-R089,P063,P064,spouse,supported,S056,
-R090,P065,P063,parent,supported,S056,
-R091,P066,P063,parent,supported,S056,
-R092,P065,P066,spouse,supported,S056,
-R093,P067,P065,parent,supported,S054|S056,
-R094,P068,P065,parent,supported,S054|S056,
-R095,P067,P068,spouse,supported,S054|S056,
-R096,P069,P067,parent,supported,S054|S056,
-R097,P070,P067,parent,supported,S054|S056,
-R098,P069,P070,spouse,supported,S058,
+R084,P061,P052,parent,supported,S056|S057|S2300,
+R085,P062,P052,parent,supported,S056|S057|S2300,
+R086,P061,P062,spouse,supported,S056|S316|S066,
+R087,P063,P061,parent,supported,S056|S066|S2300,
+R088,P064,P061,parent,supported,S056|S066|S2300,
+R089,P063,P064,spouse,supported,S056|S066|S2300,
+R090,P065,P063,parent,supported,S056|S066|S912,
+R091,P066,P063,parent,supported,S056|S066|S912,
+R092,P065,P066,spouse,supported,S056|S066|S912,
+R093,P067,P065,parent,supported,S054|S056|S066|S912,
+R094,P068,P065,parent,supported,S054|S056|S066|S912,
+R095,P067,P068,spouse,supported,S054|S056|S066|S912,
+R096,P069,P067,parent,supported,S054|S056|S066|S313|S905,
+R097,P070,P067,parent,supported,S054|S056|S066|S313|S905,
+R098,P069,P070,spouse,supported,S058|S066|S313|S905,
 R099,P071,P070,parent,supported,S058|S905,"Named in his will as ""my daughter Anne Chase"" (S905)."
 R100,P072,P070,parent,lead,S058,
 R101,P071,P072,spouse,lead,S058,
@@ -118,11 +118,10 @@ R118,P098,P096,parent,supported,S062|S315,"Woodstock birth record: Daniel son of
 R119,P099,P096,parent,lead,S062,"Rests on the Corbett genealogy (S062) only. The Woodstock birth record names Daniel's mother as Abiel (S315, R739). Kept as a lead until Q152 is settled."
 R120,P098,P099,spouse,supported,S062|S316,Mendon births of 1683 and 1685 name Robert and Priscilla as the parents (S316).
 R121,P100,P099,parent,lead,S062,
-R122,P101,P097,parent,lead,S062,
 R123,P082,P087,parent,supported,S060|S061,
 R124,P083,P087,parent,supported,S060|S061,
 R125,P082,P083,spouse,supported,S061,
-R126,P084,P083,parent,supported,S059|S061,
+R126,P084,P083,parent,supported,S059|S061|S908,
 R127,P085,P083,parent,lead,S059|S061,
 R128,P084,P085,spouse,lead,S059,
 R129,P086,P084,parent,lead,S059,
@@ -232,49 +231,49 @@ R232,P098,P151,parent,supported,S062|S316,
 R233,P099,P151,parent,supported,S062|S316,
 R234,P098,P152,parent,supported,S062|S316,
 R235,P099,P152,parent,supported,S062|S316,
-R236,P051,P153,parent,supported,S042|S073,
-R237,P052,P153,parent,supported,S042|S073,
-R238,P051,P154,parent,supported,S042|S073,
-R239,P052,P154,parent,supported,S042|S073,
-R240,P051,P155,parent,supported,S042|S073,
-R241,P052,P155,parent,supported,S042|S073,
-R242,P051,P156,parent,supported,S042|S073,
-R243,P052,P156,parent,supported,S042|S073,
-R244,P051,P157,parent,supported,S042|S073,
-R245,P052,P157,parent,supported,S042|S073,
-R246,P051,P158,parent,supported,S042|S073,
-R247,P052,P158,parent,supported,S042|S073,
-R248,P051,P159,parent,supported,S042|S073,
-R249,P052,P159,parent,supported,S042|S073,
-R250,P051,P160,parent,supported,S042|S073,
-R251,P052,P160,parent,supported,S042|S073,
-R252,P051,P161,parent,supported,S042|S073,
-R253,P052,P161,parent,supported,S042|S073,
-R254,P051,P162,parent,supported,S042|S073,
-R255,P052,P162,parent,supported,S042|S073,
+R236,P051,P153,parent,lead,S042|S073,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
+R237,P052,P153,parent,lead,S042|S073,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
+R238,P051,P154,parent,lead,S042|S073,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
+R239,P052,P154,parent,lead,S042|S073,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
+R240,P051,P155,parent,lead,S042|S073,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
+R241,P052,P155,parent,lead,S042|S073,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
+R242,P051,P156,parent,lead,S042|S073,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
+R243,P052,P156,parent,lead,S042|S073,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
+R244,P051,P157,parent,lead,S042|S073,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
+R245,P052,P157,parent,lead,S042|S073,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
+R246,P051,P158,parent,lead,S042|S073,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
+R247,P052,P158,parent,lead,S042|S073,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
+R248,P051,P159,parent,lead,S042|S073,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
+R249,P052,P159,parent,lead,S042|S073,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
+R250,P051,P160,parent,lead,S042|S073,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
+R251,P052,P160,parent,lead,S042|S073,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
+R252,P051,P161,parent,lead,S042|S073,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
+R253,P052,P161,parent,lead,S042|S073,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
+R254,P051,P162,parent,lead,S042|S073,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
+R255,P052,P162,parent,lead,S042|S073,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
 R256,P049,P163,spouse,supported,S042,
-R257,P049,P164,parent,supported,S042,
-R258,P163,P164,parent,supported,S042,
-R259,P049,P165,parent,supported,S042,
-R260,P163,P165,parent,supported,S042,
-R261,P049,P166,parent,supported,S042,
-R262,P050,P166,parent,supported,S042,
-R263,P049,P167,parent,supported,S042,
-R264,P050,P167,parent,supported,S042,
+R257,P049,P164,parent,lead,S042,Downgraded to lead by the 24 Dec 2026 audit: Ransford Smith's children by both wives cited only to Find a Grave (S042).
+R258,P163,P164,parent,lead,S042,Downgraded to lead by the 24 Dec 2026 audit: Ransford Smith's children by both wives cited only to Find a Grave (S042).
+R259,P049,P165,parent,lead,S042,Downgraded to lead by the 24 Dec 2026 audit: Ransford Smith's children by both wives cited only to Find a Grave (S042).
+R260,P163,P165,parent,lead,S042,Downgraded to lead by the 24 Dec 2026 audit: Ransford Smith's children by both wives cited only to Find a Grave (S042).
+R261,P049,P166,parent,lead,S042,Downgraded to lead by the 24 Dec 2026 audit: Ransford Smith's children by both wives cited only to Find a Grave (S042).
+R262,P050,P166,parent,lead,S042,Downgraded to lead by the 24 Dec 2026 audit: Ransford Smith's children by both wives cited only to Find a Grave (S042).
+R263,P049,P167,parent,lead,S042,Downgraded to lead by the 24 Dec 2026 audit: Ransford Smith's children by both wives cited only to Find a Grave (S042).
+R264,P050,P167,parent,lead,S042,Downgraded to lead by the 24 Dec 2026 audit: Ransford Smith's children by both wives cited only to Find a Grave (S042).
 R265,P049,P168,parent,supported,S042,
-R266,P050,P168,parent,supported,S042,
-R267,P049,P169,parent,supported,S042,
-R268,P050,P169,parent,supported,S042,
-R269,P049,P170,parent,supported,S042,
-R270,P050,P170,parent,supported,S042,
+R266,P050,P168,parent,lead,S042,Downgraded to lead by the 24 Dec 2026 audit: Ransford Smith's children by both wives cited only to Find a Grave (S042).
+R267,P049,P169,parent,lead,S042,Downgraded to lead by the 24 Dec 2026 audit: Ransford Smith's children by both wives cited only to Find a Grave (S042).
+R268,P050,P169,parent,lead,S042,Downgraded to lead by the 24 Dec 2026 audit: Ransford Smith's children by both wives cited only to Find a Grave (S042).
+R269,P049,P170,parent,lead,S042,Downgraded to lead by the 24 Dec 2026 audit: Ransford Smith's children by both wives cited only to Find a Grave (S042).
+R270,P050,P170,parent,lead,S042,Downgraded to lead by the 24 Dec 2026 audit: Ransford Smith's children by both wives cited only to Find a Grave (S042).
 R271,P049,P171,parent,supported,S042,
-R272,P050,P171,parent,supported,S042,
-R273,P049,P172,parent,supported,S042,
-R274,P050,P172,parent,supported,S042,
-R275,P049,P173,parent,supported,S042,
-R276,P050,P173,parent,supported,S042,
-R277,P049,P174,parent,supported,S042,
-R278,P050,P174,parent,supported,S042,
+R272,P050,P171,parent,lead,S042,Downgraded to lead by the 24 Dec 2026 audit: Ransford Smith's children by both wives cited only to Find a Grave (S042).
+R273,P049,P172,parent,lead,S042,Downgraded to lead by the 24 Dec 2026 audit: Ransford Smith's children by both wives cited only to Find a Grave (S042).
+R274,P050,P172,parent,lead,S042,Downgraded to lead by the 24 Dec 2026 audit: Ransford Smith's children by both wives cited only to Find a Grave (S042).
+R275,P049,P173,parent,lead,S042,Downgraded to lead by the 24 Dec 2026 audit: Ransford Smith's children by both wives cited only to Find a Grave (S042).
+R276,P050,P173,parent,lead,S042,Downgraded to lead by the 24 Dec 2026 audit: Ransford Smith's children by both wives cited only to Find a Grave (S042).
+R277,P049,P174,parent,lead,S042,Downgraded to lead by the 24 Dec 2026 audit: Ransford Smith's children by both wives cited only to Find a Grave (S042).
+R278,P050,P174,parent,lead,S042,Downgraded to lead by the 24 Dec 2026 audit: Ransford Smith's children by both wives cited only to Find a Grave (S042).
 R279,P047,P175,parent,supported,S040|S041,
 R280,P048,P175,parent,supported,S040|S041,
 R281,P047,P176,parent,supported,S040|S041,
@@ -290,8 +289,8 @@ R290,P060,P181,spouse,supported,S071,
 R291,P181,P182,parent,supported,S071,
 R292,P060,P182,parent,supported,S071,
 R293,P176,P183,parent,supported,S074,
-R294,P045,P184,parent,supported,S040,
-R295,P046,P184,parent,supported,S040,
+R294,P045,P184,parent,supported,S040|S037,
+R295,P046,P184,parent,supported,S040|S037,
 R296,P053,P185,parent,supported,S047,
 R297,P053,P186,parent,supported,S047,
 R298,P053,P187,parent,supported,S047,
@@ -469,8 +468,8 @@ R387,P241,P005,partner,supported,S112,
 R388,P243,P242,parent,supported,S114,
 R389,P244,P242,parent,supported,S114,
 R390,P243,P244,spouse,lead,S117,Married 29 April 1872 per the shared tree.
-R391,P242,P236,parent,supported,S116|S115|S114|S113,"Sam, born in Italy about 1917, in the 1930 Fairport household of Philip and Virginia Papa (S116). That Philip is Filippo of Castiglione: his 1942 draft card gives Filippo's exact birth date and names Virginia Papa (S115, S114). Samuel J. Papa, born in Italy in 1916, lived in rural Monroe County in 1935 (S113). No record names Samuel's parents outright (Q033)."
-R392,P245,P236,parent,supported,S116|S811,Mother Virginia in the 1930 household (S116); Vincenza in 1950 (S811).
+R391,P242,P236,parent,lead,S116|S115|S114|S113,"Sam, born in Italy about 1917, in the 1930 Fairport household of Philip and Virginia Papa (S116). That Philip is Filippo of Castiglione: his 1942 draft card gives Filippo's exact birth date and names Virginia Papa (S115, S114). Samuel J. Papa, born in Italy in 1916, lived in rural Monroe County in 1935 (S113). No record names Samuel's parents outright (Q033). Downgraded to lead by the 24 Dec 2026 audit: No record names Samuel J. Papa's parents. The 1930 Fairport household (read 24 Dec 2026) has Sam, 13, son, b. Italy ~1917, immigrated 1920, with Philip, 38, and Virginia, 37; tying this Sam to Samuel J. (b. 1916) rests o"
+R392,P245,P236,parent,lead,S116|S811,Mother Virginia in the 1930 household (S116); Vincenza in 1950 (S811). Downgraded to lead by the 24 Dec 2026 audit: As R391: mother Virginia/Vincenza is tied to Samuel J. only through the 1930 Fairport Sam.
 R393,P242,P245,spouse,supported,S116|S115|S811,
 R394,P246,P245,parent,lead,S117,
 R395,P247,P245,parent,lead,S117,
@@ -553,7 +552,7 @@ R1341,P053,P054,spouse,supported,S206,"Married 17 Jul 1878 (S206, finding aid se
 R1342,P320,P053,parent,supported,S206|S207,"The 1923 obituary calls him 'a son of the late Judge W. E. Russell' (S207); the finding aid names both parents (S206). Identity of P053: the lawyer of Lebanon matches Lucinda Caldwell as wife (S047, S206), sons Edwin, Sylvester A. Jr. and Gabriel (as in the 1900 household) and Elizabeth's birthplace 'Marion, Kentucky', which fits Marion County, whose seat is Lebanon."
 R437,P321,P053,parent,supported,S206|S208,"'her son, Mr. S. A. Russell' (S208); finding aid (S206)."
 R438,P320,P321,spouse,supported,S206|S208,She is called the widow of Judge W. E. Russell (S208).
-R439,P322,P320,parent,supported,S209,"'Mr Andrew Russell, the father of the late Judge W. E. Russell' (S209)."
+R439,P322,P320,parent,lead,S209,"'Mr Andrew Russell, the father of the late Judge W. E. Russell' (S209). Downgraded to lead by the 24 Dec 2026 audit: Andrew Russell as father of Judge W. E. Russell rests on a single 1920 newspaper reminiscence (S209). No record."
 R440,P054,P185,parent,supported,S206,"The finding aid names W. Edwin Russell (1882-1932) as a child of Sylvester and Lula (Lucinda) Caldwell, so he is a full brother of Elizabeth, not a half-brother."
 R441,P054,P187,parent,supported,S206,The finding aid's list of the four children of Sylvester and Lula Caldwell continues 'Sylvester A. Ru...' (cut off in the extract).
 R443,P323,P174,spouse,supported,S205,"James M. Early married second 'Miss Fannie E. Smith, a daughter of Ransford Smith' (S205). Matches P174 (Frances Elizabeth Smith, 1848-1933, married James Madison Early) by name, father and place."
@@ -673,9 +672,9 @@ R2419,P072,P1609,parent,lead,S906|S907,The will names no wife; Agnes is mother b
 R2420,P071,P1610,parent,lead,S906|S907,
 R2421,P072,P1610,parent,lead,S906|S907,The will names no wife; Agnes is mother by date and the baptisms naming Ann/Anne.
 R2422,P1611,P071,parent,supported,S907|S906|S1409,"Dominick's 1615 will names John's wife Annes and children Edward and John (S907), and John son of Dominicke was baptised at Salisbury 4 Nov 1591 (S1409), fitting the emigrant's age."
-R2423,P1612,P069,parent,supported,S910|S810,"Per the Woolverstone baptism of 7 Jan 1619/20 as quoted from the 2021 Register article (S910, S810), the current published identification of the emigrant."
-R2424,P1613,P069,parent,supported,S910|S810,"Per the Woolverstone baptism of 7 Jan 1619/20 as quoted from the 2021 Register article (S910, S810), the current published identification of the emigrant."
-R2425,P1612,P1613,spouse,supported,S910|S810,"Per the Woolverstone baptism of 7 Jan 1619/20 as quoted from the 2021 Register article (S910, S810), the current published identification of the emigrant."
+R2423,P1612,P069,parent,lead,S910|S810,"Per the Woolverstone baptism of 7 Jan 1619/20 as quoted from the 2021 Register article (S910, S810), the current published identification of the emigrant. Downgraded to lead by the 24 Dec 2026 audit: Thomas Chasse of Woolverstone as father of the emigrant Aquila rests on a 2021 Register article not seen (S910) and on web pages quoting it (S810). P1612's own note says ""Lead until that article is read""."
+R2424,P1613,P069,parent,lead,S910|S810,"Per the Woolverstone baptism of 7 Jan 1619/20 as quoted from the 2021 Register article (S910, S810), the current published identification of the emigrant. Downgraded to lead by the 24 Dec 2026 audit: The baptism names only the father. That the woman buried in 1624 as ""the wyfe of Thomas Chasse"" was Aquila's mother is an inference, and it is seen only second-hand."
+R2425,P1612,P1613,spouse,lead,S910|S810,"Per the Woolverstone baptism of 7 Jan 1619/20 as quoted from the 2021 Register article (S910, S810), the current published identification of the emigrant. Downgraded to lead by the 24 Dec 2026 audit: The baptism names only the father. That the woman buried in 1624 as ""the wyfe of Thomas Chasse"" was Aquila's mother is an inference, and it is seen only second-hand."
 R2426,P069,P1614,sibling,lead,S054|S910,Brothers by the 1640 Hampton grant and a 1667 deed as cited; which parent they share is not proved.
 R2427,P520,P1615,parent,supported,S912|S915,
 R2428,P520,P1616,parent,supported,S912|S915,
@@ -830,13 +829,13 @@ R2795,P252,P253,spouse,supported,S1030|S1029,Married 11 Feb 1883 at Hutton; supe
 R2796,P252,P264,parent,supported,S1031,Harry Bidle's NUMIDENT names Henry Bidle and Sarah E. Ingram.
 R2797,P252,P265,parent,supported,S1031,Carolyn Bidle's marriage names Henry Bidle and Sarah E. Ingram.
 R2798,P1853,P253,parent,supported,S1029|S1032,
-R2799,P1854,P253,parent,supported,S1032|S1029,Armilda in the 1880 household; the certificate's mother entry is only 'Couley'.
-R2800,P1853,P1854,spouse,supported,S1032,
+R2799,P1854,P253,parent,lead,S1032|S1029,"Armilda in the 1880 household; the certificate's mother entry is only 'Couley'. Downgraded to lead by the 24 Dec 2026 audit: The 1880 census shows only that Armilda was Arthur Ingram's wife. Arthur had an earlier wife (son Thomas b. ~1841), and Sarah E.'s 1934 death certificate (read) names her mother only as ""Couley"", b. Charleston, Ill., not"
+R2800,P1853,P1854,spouse,lead,S1032,
 R2801,P1853,P1855,parent,supported,S1032,
 R2802,P1853,P1856,parent,supported,S1032,
-R2803,P1854,P1856,parent,supported,S1032,
+R2803,P1854,P1856,parent,lead,S1032,
 R2804,P1853,P1857,parent,supported,S1032,
-R2805,P1854,P1857,parent,supported,S1032,
+R2805,P1854,P1857,parent,lead,S1032,
 R2806,P1858,P1859,parent,lead,S1033|S1034,Death notice index names parents Andrew and Elizabeth.
 R2807,P322,P1859,parent,lead,S1033|S1034,Andrew Russell of Columbia: same name and town as P322 (S209); not proved to be the same man.
 R2808,P322,P1858,spouse,lead,S1034|S1033,"1850 household of Andrew J. Russell, Adair County; identification with P322 probable, not proved."
