@@ -1,6 +1,6 @@
 # Campione family tree
 
-Nine generations on the Campione side, back to **Valguarnera Caropepe in central Sicily, about 1729**. On the maternal Smith side, the Chase branch reaches **Newbury, Massachusetts in the 1640s**, and compiled genealogies carry it back to **Chesham, Buckinghamshire in the 1450s**. The youngest generations come from the family and from obituaries. The older ones rest on records, except where marked.
+Nine generations on the Campione side, back to **Valguarnera Caropepe in central Sicily, about 1729**. On the maternal Smith side, the Chase branch reaches **Newbury, Massachusetts in the 1640s**, and a published memoir carries it back to **Chesham, Buckinghamshire in the 1500s** — though the memoir admits it cannot prove the link. The youngest generations come from the family and from obituaries. The older ones rest on records, except where marked.
 
 **Start here:** [The line](Results/The%20line.html) &mdash; the story in one page. Download the repository and open it in a browser.
 
@@ -10,7 +10,7 @@ Nine generations on the Campione side, back to **Valguarnera Caropepe in central
 | [Interactive tree](Results/Family%20tree.html) | Click any person: parents, children, events, sources |
 | [Findings](Results/Findings.md) | What was discovered, and what is still uncertain |
 | [Search log](Research/Search%20log.md) | Every search run, including the ones that failed |
-| [Tables](Tables) | 101 people, 142 links, 107 events, 64 sources as CSV |
+| [Tables](Tables) | 196 people, 319 links, 120 events, 73 sources as CSV |
 
 ## The Campione line
 
@@ -89,6 +89,19 @@ flowchart TD
 
 **Solid boxes** rest on records, memorials or family knowledge. **Dashed boxes and dashed arrows** are probable but not proved: the Kevil generations come from a compiled genealogy, and the link from James Urey Smith Jr. to his son still needs one document naming them together.
 
+## Relatives worth knowing about
+
+These are not ancestors but siblings and their children, on the Chase branch of the maternal line. They come with the same caveat as that branch: the descent from Lois Chase upward rests on compiled genealogies, not on records read here.
+
+| Person | Who they were | Relation to Lois Chase |
+| --- | --- | --- |
+| **Salmon P. Chase** (1808–1873) | Governor of Ohio, senator, Lincoln's Treasury Secretary, Chief Justice of the United States | Nephew |
+| **Philander Chase** (1775–1852) | Episcopal bishop; founded Kenyon College and Jubilee College | Brother |
+| **Dudley Chase** (1771–1846) | US senator for Vermont; chief justice of the Vermont supreme court | Brother |
+| **Jonathan Chase** (1732–1800) | Militia colonel who drew up the articles for Burgoyne's surrender at Saratoga | Uncle |
+| **John E. Osborne** (1858–1943) | Governor of Wyoming; married Selina Smith in 1907 | Married a great-niece |
+| **Katharine Garrett** (died 1984) | Left the Princeton house and an endowment to the county library; it opened as the Adsmore museum in 1986 | Great-great-niece |
+
 ## Back beyond 1600
 
 Only the New England side reaches the sixteenth century, and the oldest stretch of it is disputed. Everything dashed below rests on compiled genealogies rather than records seen here.
@@ -135,7 +148,11 @@ flowchart TD
   C52 --> SM["Her son <b>Ransford Smith</b><br/>1793–1868<br/>left Vermont for Kentucky"]:::rec
 ```
 
-**The one that would change things.** A published Dudley account names Samuel Dudley's wife as Abigail **King**; other compiled trees call her Abigail **Rogers**. If it was King, the whole Rogers branch above drops away. The Concord marriage entry of 1 November 1704 settles it.
+**Two that would change things.**
+
+The 1869 Chase memoir, which supplies the Chesham descent, says outright that it has **no documentary proof** that the emigrant Aquila belonged to that family. Its only argument is that the name Aquila appears just once in the Chesham register. The memoir as transcribed also starts at Thomas Chase of Hundrich; the further generations back to about 1455 come from a secondary website, not from the memoir, so they are doubly uncertain.
+
+A published Dudley account names Samuel Dudley's wife as Abigail **King**; other compiled trees call her Abigail **Rogers**. If it was King, the whole Rogers branch drops away. The Concord marriage entry of 1 November 1704 settles it.
 
 ## Where the family came from
 

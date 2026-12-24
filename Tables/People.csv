@@ -71,15 +71,15 @@ P069,Aquila Chase,,deceased,supported,S054|S056|S058,"The emigrant. Reached Hamp
 P070,Ann Wheeler,,deceased,supported,S058,"Baptised at Salisbury, Wiltshire, in 1621 by one account; other accounts give 1629 in New Hampshire."
 P071,John Wheeler,,deceased,lead,S058,"Of Salisbury, Wiltshire, about 1591 to 1670."
 P072,Agnes Yeoman,,deceased,lead,S058,About 1592 to 1662.
-P073,Aquila Chase of Chesham,,deceased,lead,S054|S055,"Born 1580 at Chesham, Buckinghamshire. Whether he was the emigrant's father is disputed and unproved."
+P073,Aquila Chase of Chesham,,deceased,lead,S054|S055|S066,"Baptised at Chesham on 14 August 1580, son of Richard Chase and Joan Bishop. The memoir admits it has no proof that he was the emigrant's father: its only argument is that the name Aquila appears just once in the Chesham register."
 P074,Martha Jelliman,,deceased,lead,S054,Married at Chesham in 1606.
-P075,Richard Chase,,deceased,lead,S054,"Of Chesham, 1542 to 1611."
+P075,Richard Chase,,deceased,lead,S054|S066,"Of Chesham, 1542 to 1611."
 P076,Joan Bishop,,deceased,lead,S054,Married Richard Chase in 1564.
-P077,Thomas Chase,,deceased,lead,S054,"Of Chesham, born 1520."
+P077,Thomas Chase,,deceased,lead,S054|S066,"Of Chesham, born 1520."
 P078,Elizabeth Bowshiew,,deceased,lead,S054,Married Thomas Chase in 1539; died 1569.
-P079,Matthew Chase,,deceased,lead,S054,"Of Chesham, born 1486."
+P079,Matthew Chase,,deceased,lead,S054|S066,"Of Chesham, born 1486."
 P080,Elizabeth Bould,,deceased,lead,S054,Married Matthew Chase in 1518.
-P081,John Chase,,deceased,lead,S054,"Of Chesham, born about 1455. The earliest name in any branch of this tree."
+P081,John Chase,,deceased,lead,S054|S066,"Of Chesham, born about 1455 by one website's account. The 1869 memoir as transcribed does not carry the line this far, so these earliest generations are doubly uncertain."
 P082,Francis Dudley,,deceased,supported,S060|S061,"Of Concord, Massachusetts, born about 1640. Served in King Philip's War. His own parents are not known, so the line stops here; he is not shown to descend from Governor Thomas Dudley."
 P083,Sarah Wheeler,,deceased,supported,S060|S061,Married Francis Dudley at Concord in 1665.
 P084,George Wheeler,,deceased,supported,S059|S061,"Baptised at Cranfield, Bedfordshire, before 23 March 1606; died at Concord in 1687."
@@ -100,3 +100,98 @@ P098,Robert Corbett,,deceased,lead,S062,A soldier in King Philip's War.
 P099,Priscilla Rockwood,,deceased,lead,S062,Married Robert Corbett at Mendon in 1682.
 P100,John Rockwood,,deceased,lead,S062,"Of Mendon, Massachusetts."
 P101,Daniel Jones,,deceased,lead,S062,"Elder, of Milford, Massachusetts."
+P102,Mercy Chase,,deceased,supported,S056|S066,"One of the fourteen children of Dudley Chase and Alice Corbett, and so a brother or sister of Lois."
+P103,Abigail Chase,,deceased,supported,S056|S066,"One of the fourteen children of Dudley Chase and Alice Corbett, and so a brother or sister of Lois."
+P104,Ithamar Chase,,deceased,supported,S056|S066,"Moved to Keene, then Cornish. Father of Salmon P. Chase."
+P105,Baruch Chase,,deceased,supported,S056|S066,"One of the fourteen children of Dudley Chase and Alice Corbett, and so a brother or sister of Lois."
+P106,Heber Chase,,deceased,supported,S056|S066,"One of the fourteen children of Dudley Chase and Alice Corbett, and so a brother or sister of Lois."
+P107,Rachel Chase,,deceased,supported,S056|S066,"One of the fourteen children of Dudley Chase and Alice Corbett, and so a brother or sister of Lois."
+P108,"Sarah Chase, child of Dudley Chase",,deceased,supported,S056|S066,"One of the fourteen children of Dudley Chase and Alice Corbett, and so a brother or sister of Lois."
+P109,Alice Chase,,deceased,supported,S056|S066,"One of the fourteen children of Dudley Chase and Alice Corbett, and so a brother or sister of Lois."
+P110,Daniel Corbett Chase,,deceased,supported,S056|S066,"One of the fourteen children of Dudley Chase and Alice Corbett, and so a brother or sister of Lois."
+P111,Simeon Chase,,deceased,supported,S056|S066,"One of the fourteen children of Dudley Chase and Alice Corbett, and so a brother or sister of Lois."
+P112,"John Chase, child of Dudley Chase",,deceased,supported,S056|S066,"One of the fourteen children of Dudley Chase and Alice Corbett, and so a brother or sister of Lois."
+P113,Salmon Chase (born 1761),,deceased,supported,S056|S066,"One of the fourteen children of Dudley Chase and Alice Corbett, and so a brother or sister of Lois."
+P114,Philander Chase,,deceased,supported,S056|S066|S067,Lois's youngest brother. Episcopal bishop of Ohio and then Illinois; founded Kenyon College in 1824 and Jubilee College in 1839. Raised his orphaned nephew Salmon.
+P115,"Dudley Chase, the senator",,deceased,supported,S056|S066|S068,"Lois's brother. United States senator for Vermont, 1813-17 and 1825-31, and chief justice of the Vermont supreme court."
+P116,Salmon P. Chase,,deceased,supported,S070,"Lois's nephew, so a first cousin of Joseph's direct ancestors. Governor of Ohio, United States senator, Lincoln's Secretary of the Treasury, and Chief Justice of the United States. His face was on the ten thousand dollar note."
+P117,Janet Ralston,,deceased,supported,S066|S070,"Of Keene, New Hampshire. Widowed in 1817 with ten children."
+P118,Kate Chase,,deceased,supported,S070,Born 1840. A famous hostess of Civil War Washington.
+P119,Jonathan Chase,,deceased,supported,S066|S069,Colonel of New Hampshire militia in the Revolution; drew up the articles of surrender for Burgoyne's army at Saratoga.
+P120,Samuel Chase the younger,,deceased,supported,S066,A child of Samuel Chase of Newbury and Cornish.
+P121,Sarah Chase of Newbury,,deceased,supported,S066,A child of Samuel Chase of Newbury and Cornish.
+P122,Elizabeth Chase,,deceased,supported,S066,A child of Samuel Chase of Newbury and Cornish.
+P123,Solomon Chase,,deceased,supported,S066,A child of Samuel Chase of Newbury and Cornish.
+P124,Anne Chase,,deceased,supported,S066,A child of Samuel Chase of Newbury and Cornish.
+P125,Mary Dudley Chase,,deceased,supported,S066,A child of Samuel Chase of Newbury and Cornish.
+P126,"Sarah Chase, child of Aquila Chase",,deceased,supported,S066,"A child of the emigrant Aquila Chase and Anne Wheeler, and so a brother or sister of Moses."
+P127,Anne Chase of Newbury,,deceased,supported,S066,"A child of the emigrant Aquila Chase and Anne Wheeler, and so a brother or sister of Moses."
+P128,Priscilla Chase,,deceased,supported,S066,"A child of the emigrant Aquila Chase and Anne Wheeler, and so a brother or sister of Moses."
+P129,Mary Chase,,deceased,supported,S066,"A child of the emigrant Aquila Chase and Anne Wheeler, and so a brother or sister of Moses."
+P130,Aquila Chase the younger,,deceased,supported,S066,"A child of the emigrant Aquila Chase and Anne Wheeler, and so a brother or sister of Moses."
+P131,Thomas Chase of Newbury,,deceased,supported,S066,"A child of the emigrant Aquila Chase and Anne Wheeler, and so a brother or sister of Moses."
+P132,John Chase of Newbury,,deceased,supported,S066,"A child of the emigrant Aquila Chase and Anne Wheeler, and so a brother or sister of Moses."
+P133,Elizabeth Chase of Newbury,,deceased,supported,S066,"A child of the emigrant Aquila Chase and Anne Wheeler, and so a brother or sister of Moses."
+P134,Ruth Chase,,deceased,supported,S066,"A child of the emigrant Aquila Chase and Anne Wheeler, and so a brother or sister of Moses."
+P135,Daniel Chase of Newbury,,deceased,supported,S066,"A child of the emigrant Aquila Chase and Anne Wheeler, and so a brother or sister of Moses."
+P136,Moses Chase the younger,,deceased,supported,S066,"A child of Moses Chase and Ann Follansbee, and so a brother or sister of Daniel."
+P137,Samuel Chase of Newbury,,deceased,supported,S066,"A child of Moses Chase and Ann Follansbee, and so a brother or sister of Daniel."
+P138,Elizabeth Chase of Newbury the younger,,deceased,supported,S066,"A child of Moses Chase and Ann Follansbee, and so a brother or sister of Daniel."
+P139,Stephen Chase,,deceased,supported,S066,"A child of Moses Chase and Ann Follansbee, and so a brother or sister of Daniel."
+P140,Hannah Chase,,deceased,supported,S066,"A child of Moses Chase and Ann Follansbee, and so a brother or sister of Daniel."
+P141,Joseph Chase,,deceased,supported,S066,"A child of Moses Chase and Ann Follansbee, and so a brother or sister of Daniel."
+P142,Benoni Chase,,deceased,supported,S066,"A child of Moses Chase and Ann Follansbee, and so a brother or sister of Daniel."
+P143,Mercy Corbett,,deceased,supported,S062,"A child of Elder Daniel Corbett and Sarah Jones, and so a brother or sister of Alice."
+P144,Daniel Corbett the younger,,deceased,supported,S062,Deacon. Married Mary Holbrook in 1741.
+P145,Sarah Corbett,,deceased,supported,S062,"A child of Elder Daniel Corbett and Sarah Jones, and so a brother or sister of Alice."
+P146,Nathaniel Corbett,,deceased,supported,S062,"A child of Elder Daniel Corbett and Sarah Jones, and so a brother or sister of Alice."
+P147,Bridget Corbett,,deceased,supported,S062,Married Aaron Morse.
+P148,Lois Corbett,,deceased,supported,S062,"A child of Elder Daniel Corbett and Sarah Jones, and so a brother or sister of Alice."
+P149,Eunice Corbett,,deceased,supported,S062,Married Samuel Warren.
+P150,Priscilla Corbett,,deceased,supported,S062,"A child of Elder Daniel Corbett and Sarah Jones, and so a brother or sister of Alice."
+P151,John Corbett,,deceased,lead,S062,A son of Robert Corbett and Priscilla Rockwood.
+P152,Joseph Corbett,,deceased,lead,S062,A son of Robert Corbett and Priscilla Rockwood.
+P153,Asa Smith,,deceased,supported,S042|S073,1780-1859
+P154,Narcissa Smith,,deceased,supported,S042|S073,1782-1846. Married a Lee.
+P155,Addison Smith,,deceased,supported,S042|S073,1784-1846. Went to Kentucky with Ransford and married her sister.
+P156,Jehosheba Smith,,deceased,supported,S042|S073,1786-1844
+P157,Marcia Smith,,deceased,supported,S042|S073,1787-1846. Married a Pratt.
+P158,Lucia Smith,,deceased,supported,S042|S073,1789-1880. Married a Russell.
+P159,Benjamin Smith the younger,,deceased,supported,S042|S073,1791-1819
+P160,Olivia Smith,,deceased,supported,S042|S073,1794-1878. Married a Flynn.
+P161,Dudley Chase Smith,,deceased,supported,S042|S073,1796-1880. Named for his mother's father.
+P162,Daniel Corbet Smith,,deceased,supported,S042|S073,1801-1872. Named for his mother's mother's father.
+P163,Sallie Hicks,,deceased,supported,S042,"Ransford Smith's first wife, married in Christian County, Kentucky, in 1823. Her sister Nancy married his brother Addison."
+P164,Josiah W. Smith,,deceased,supported,S042,1824-1826
+P165,Eleanor H. Smith,,deceased,supported,S042,1825-1897. Married Bartlett Creekmore.
+P166,Dudley Chase Smith of Kentucky,,deceased,supported,S042,1830-1832
+P167,Addison Smith the younger,,deceased,supported,S042,1832-1833
+P168,Nancy H. Smith,,deceased,supported,S042,1834-1860. Married her first cousin Franklin Iverson Howard.
+P169,Tryon Yancy Smith,,deceased,supported,S042,1837-1905
+P170,John B. Smith,,deceased,supported,S042,1840-1854
+P171,James Early Smith,,deceased,supported,S042,1843-1933
+P172,Mildred Catharine Smith,,deceased,supported,S042,1844-1875. Married her first cousin Walter L. D. Howard.
+P173,Firman Ransford Smith,,deceased,supported,S042,1845-1914
+P174,Frances Elizabeth Smith,,deceased,supported,S042,1848-1933. Married James Madison Early.
+P175,Maggie J. Smith,,deceased,supported,S040|S041,"Born about 1869, died as an infant in 1871."
+P176,Mayme Smith,,deceased,supported,S040|S041,"Born 1871. Married Robert Garrett, a dealer in property."
+P177,Infant daughter Smith,,deceased,supported,S040|S041,"Born 1873, died a week later."
+P178,Katharine Smith,,deceased,supported,S040|S041,Born 1875. Married James Williams.
+P179,Shell Ransford Smith,,deceased,supported,S040|S041,Born 1877. Married Lillian Hollingsworth.
+P180,Philadelphia Parker,,deceased,supported,S041,"John Parker Smith's first wife, married in 1856. She died in 1867, with no known children."
+P181,John Eugene Osborne,,deceased,supported,S071,"Governor of Wyoming, then a congressman and assistant secretary of state. Married Selina Smith in 1907."
+P182,Jean Curtis Osborne,,unknown,supported,S071,Born 1908. Wikipedia confuses her name with her mother's.
+P183,Katharine Garrett,,unknown,supported,S072,"Mayme's only child. She lived in the Princeton house for 83 years and on her death in 1984 left it, with money to run it, to the county library. It opened as the Adsmore museum in 1986."
+P184,Sylvester Russell Smith,,deceased,supported,S040,1921-1973. James Urey Smith Jr.'s brother.
+P185,Edwin Russell,,deceased,supported,S047,"A brother of Elizabeth Caldwell Russell, from the 1900 and 1910 censuses of Marion County, Kentucky."
+P186,Gabriel S. Russell,,deceased,supported,S047,"A brother of Elizabeth Caldwell Russell, from the 1900 and 1910 censuses of Marion County, Kentucky."
+P187,Sylvester A. Russell the younger,,deceased,supported,S047,"A brother of Elizabeth Caldwell Russell, from the 1900 and 1910 censuses of Marion County, Kentucky."
+P188,Pipino Lauria,,deceased,supported,S004,Named by Angelo Campione in 2001 as one of his mother's brothers and sisters.
+P189,Francesco Lauria,,deceased,supported,S004,Named by Angelo Campione in 2001 as one of his mother's brothers and sisters.
+P190,Agata Lauria,,deceased,supported,S004,Named by Angelo Campione in 2001 as one of his mother's brothers and sisters.
+P191,Grazia Lauria,,deceased,supported,S004,Named by Angelo Campione in 2001 as one of his mother's brothers and sisters.
+P192,Rosaria Lauria,,deceased,supported,S004,Named by Angelo Campione in 2001 as one of his mother's brothers and sisters.
+P193,Rosalie Interlicchio,,deceased,supported,S003|S033,"Married name Onorato. A brother or sister of Michaelina, from the 1940 census and her obituary."
+P194,Carmela Interlicchio,,deceased,supported,S003|S033," A brother or sister of Michaelina, from the 1940 census and her obituary."
+P195,Palma Interlicchio,,deceased,supported,S003|S033," A brother or sister of Michaelina, from the 1940 census and her obituary."
+P196,Salvatore Interlicchio,,deceased,supported,S003|S033," A brother or sister of Michaelina, from the 1940 census and her obituary."
