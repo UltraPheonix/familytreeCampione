@@ -730,3 +730,19 @@ E4923,P5119,Will,recorded in Will Book B,1848,"Caldwell County, Kentucky",lead,S
 E4924,P056|P311|P317|P5129|P5130,Census,1850,1850,"Caldwell County, Kentucky",lead,S2217,"Dwelling 847: Thomas 66 (S.C.), Sarah 46 (N.C.), Franklin R. 21, Martha 18, Mary A. 16."
 E4925,P055|P300|P301|P302,Census,1850,1850,"Caldwell County, Kentucky",supported,S2218,"Dwelling 854: James E. 27, Nancy 23 (Ireland), Joseph B. 6, Robert H. 5, a girl 2, Noah C. 0 (P308, a lead, not linked here)."
 E4926,P322|P1858,Marriage,28 April 1823,1823,Kentucky (probably Adair County),lead,S2219,Index: Andrew Russell and Elizab. Echols. The tree places it in Adair County (S2206).
+E4600,P3207,Birth,3 October 1899,1899,"San Mauro Marchesato, Crotone, Calabria (civil register index); San Nicola dell'Alto per his 1943 petition",supported,S2101|S2100,"Parents Francesco Mineo and Michelina Carluccio (S2101, index). Place conflict noted in Q997."
+E4601,P3207,Arrival,15 June 1910,1910,"New York (from Marseille, France)",supported,S2100,"As Giacinto Mineo, vessel unknown; last foreign residence San Nicola dell'Alto (petition)."
+E4602,P3207|P4510,Marriage,20 February 1920,1920,"Cumberland, Maryland",supported,S2100|S2102,"Petition gives the wife as 'Rosalia', born Barnesboro 6 Oct 1904 (Julia's date and place); newspaper index 'Jutta Bratt'."
+E4603,P3207,Naturalization,1943 (petition no. 385710),1943,"Brooklyn, New York (U.S. District Court, Eastern District)",supported,S2100,"Of 174 Taaffe Place, Brooklyn, service man. Petition filed after 5 Apr 1943."
+E4604,P4510,Repatriation,5 April 1943,1943,New York,supported,S2100,"Regained US citizenship (certificate 4082), lost by marrying an alien in 1920."
+E4605,P3206,Birth,16 April 1894,1894,"'Villarosso, Cartenezeta, Italy' (as written in his 1943 petition; not identified)",supported,S2104|S2108,"Cambria County naturalization index (1913) gives 27 April 1894, 'Villarica' (S2108, index only)."
+E4606,P3206,Arrival,24 October 1907,1907,New York (SS Campania from Naples),supported,S2104,"As Paolo Mineo; last foreign residence 'Santa Nichola, Italy' (San Nicola dell'Alto?). 1910 census: immigrated 1907 (S2105)."
+E4607,P3206|P4511,Marriage,28 December 1919,1919,"Barnesboro, Cambria County, Pennsylvania",supported,S2104,Per Paul's petition. The Cambria County licence (December 1919) was not found yet: Q995.
+E4608,P3206,Naturalization,30 June 1943,1943,"Brooklyn, New York (U.S. District Court, Eastern District)",supported,S2104,"Of 671 Myrtle Avenue, Brooklyn, machinist; petition no. 386283."
+E4609,P3200|P3201|P3205|P3203|P3206|P3207,Census,1910,1910,"Adamsburg, Westmoreland County, Pennsylvania",supported,S2105,"Index: Frank 45 (imm. 1905), Michelina 42, Joe 23, Carmine 18, Paul 16 (imm. 1907), Charles 10."
+E4610,P024|P025,Marriage licence,1919,1919,"Cambria County, Pennsylvania",supported,S2106,"Licence index: Rose Mineo and Alfred Interlicchia, docket vol. 60, p. 609. Date of the ceremony not seen; conflicts in year with the tree's 3 April 1920 (E907, lead)."
+E4611,P4515,Birth,22 March 1921,1921,"Brooklyn, New York",supported,S2103|S2100,
+E4612,P4515,Death,17 November 1994,1994,"last residence Las Vegas, Clark County, Nevada",supported,S2103,NUMIDENT death date.
+E4613,P4516,Birth,12 November 1923,1923,"Barnesboro, Cambria County, Pennsylvania",supported,S2100,
+E4614,P4514,Birth,4 December 1924,1924,"Brooklyn, New York",supported,S2100,
+E4615,P4511,Birth,20 August 1903,1903,"Barnesboro, Cambria County, Pennsylvania",supported,S2104,"Husband's petition; Find a Grave says Susquehanna County (E4318, S2008). The date agrees."

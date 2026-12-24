@@ -1187,15 +1187,15 @@ R5001,P3201,P025,parent,supported,S1513,"Mother 'Carlucci Michelina, his wife, c
 R5002,P3200,P3201,spouse,supported,S1513|S1501,Michelina Carlucci is 'his wife' in the 1901 birth act (S1513). Carl Mineo's 1916 marriage names his parents Frank Mineo and the late Magalina Kalucki (S1501).
 R5003,P3200,P3202,parent,supported,S1500,"Son in the 1920 household (S1500, image read)."
 R5004,P3200,P202,spouse,lead,S1500|S502|S1502,"Frank's wife 'Rosaline', 45, immigrated 1915, in 1920 (S1500) fits Rosalia Pecoraro (39, widowed, landed February 1915, going to a cousin Francesco Mi[...] in Pennsylvania, S502); the tree also makes Rosalia his second wife (S1502). No marriage record seen. If right, Alfred and Rose were step-brother and step-sister before they married."
-R5005,P3200,P3203,parent,lead,S1501,"Carl's 1916 marriage names his father Frank Mineo (S1501); same county as Rose's father, but not proved the same man."
-R5006,P3201,P3203,parent,lead,S1501,"'Magalina Kalucki Mineo, deceased' (S1501)."
+R5005,P3200,P3203,parent,supported,S1501|S2105,"Carl's 1916 marriage names his father Frank Mineo (S1501); same county as Rose's father, but not proved the same man."
+R5006,P3201,P3203,parent,supported,S1501|S2105,"'Magalina Kalucki Mineo, deceased' (S1501)."
 R5007,P3203,P3204,spouse,lead,S1501,"Married 12 Feb 1916, Cambria County (S1501)."
-R5008,P3200,P3205,parent,lead,S1502,Tree only.
-R5009,P3201,P3205,parent,lead,S1502,Tree only.
-R5010,P3200,P3206,parent,lead,S1502,Tree only.
-R5011,P3201,P3206,parent,lead,S1502,Tree only.
-R5012,P3200,P3207,parent,lead,S1502,Tree only.
-R5013,P3201,P3207,parent,lead,S1502,Tree only.
+R5008,P3200,P3205,parent,supported,S1502|S2105,Tree only.
+R5009,P3201,P3205,parent,supported,S1502|S2105,Tree only.
+R5010,P3200,P3206,parent,supported,S1502|S2105,Tree only.
+R5011,P3201,P3206,parent,supported,S1502|S2105,Tree only.
+R5012,P3200,P3207,parent,supported,S1502|S2100|S2101|S2105,Tree only.
+R5013,P3201,P3207,parent,supported,S1502|S2101|S2105,Tree only.
 R5014,P3208,P3200,parent,lead,S1502,Tree only; see Q752.
 R5015,P3209,P3200,parent,lead,S1502,Tree only; see Q752.
 R5016,P3208,P3209,spouse,lead,S1502,Married 26 May 1844 at Bagheria per the tree.
@@ -1236,15 +1236,15 @@ R7112,P3225,P4511,parent,lead,S2004|S2006|S2008,Sister of Julia and Mary per S20
 R7113,P3226,P4511,parent,lead,S2004|S2006|S2008,As R7112.
 R7114,P3225,P4512,parent,lead,S2004|S2006,Brother of Julia per S2006; parents from the Find a Grave links.
 R7115,P3226,P4512,parent,lead,S2004|S2006,As R7114.
-R7116,P3207,P4510,spouse,lead,S2007|S1502,"Find a Grave links Julia to Charles Mineo (3 Oct 1899 - 19 Apr 1977, Citrus Co., Fla.). The FamilySearch tree's Giacinto Mineo (P3207), son of Frank Mineo, has the same years 1899-1977; that they are one man is unproved (Q954)."
-R7117,P3206,P4511,spouse,lead,S2008|S1502,"Find a Grave links Minnie to a Paul Mineo (died 1970); the tree's Paolo Francesco 'Paul' Mineo (P3206) is 1894-1977, so the death year conflicts (Q954)."
+R7116,P3207,P4510,spouse,supported,S2007|S1502|S2100|S2102,"Find a Grave links Julia to Charles Mineo (3 Oct 1899 - 19 Apr 1977, Citrus Co., Fla.). The FamilySearch tree's Giacinto Mineo (P3207), son of Frank Mineo, has the same years 1899-1977; that they are one man is unproved (Q954)."
+R7117,P3206,P4511,spouse,supported,S2008|S1502|S2104,"Find a Grave links Minnie to a Paul Mineo (died 1970); the tree's Paolo Francesco 'Paul' Mineo (P3206) is 1894-1977, so the death year conflicts (Q954)."
 R7118,P4510,P4513,parent,supported,S2006,Named as her son in her 1992 obituary.
 R7119,P4510,P4514,parent,supported,S2006,Named as her son in her 1992 obituary.
 R7120,P4510,P4515,parent,supported,S2006,Named as her daughter in her 1992 obituary.
 R7121,P4510,P4516,parent,supported,S2006,Named as her daughter in her 1992 obituary.
-R7122,P3207,P4514,parent,lead,S2007,Find a Grave links Frank Charles Mineo to Charles Mineo; Charles's identity with P3207 is unproved.
-R7123,P3207,P4515,parent,lead,S2007,As R7122.
-R7124,P3207,P4516,parent,lead,S2007,As R7122.
+R7122,P3207,P4514,parent,supported,S2007|S2100,Find a Grave links Frank Charles Mineo to Charles Mineo; Charles's identity with P3207 is unproved.
+R7123,P3207,P4515,parent,supported,S2007|S2100|S2103,As R7122.
+R7124,P3207,P4516,parent,supported,S2007|S2100,As R7122.
 R6600,P1822,P4200,parent,lead,S1901,Child in the 1900 household (index); parents are leads.
 R6601,P1823,P4200,parent,lead,S1901,As above.
 R6602,P268,P4201,spouse,lead,S1905|S1906,Death index spouse 'Shirl'; same burial town. Not proved.
@@ -1322,3 +1322,4 @@ R8151,P056,P5129,parent,lead,S2217,In Thomas Kevil's 1850 household; no relation
 R8152,P311,P5129,parent,lead,S2217,"In the household of Thomas and Sarah Kevil, 1850; Sarah, 46, was of child-bearing age for both."
 R8153,P056,P5130,parent,lead,S2217,In Thomas Kevil's 1850 household; no relationship stated.
 R8154,P311,P5130,parent,lead,S2217,"In the household of Thomas and Sarah Kevil, 1850; Sarah, 46, was of child-bearing age for both."
+R7600,P3207,P4513,parent,supported,S2100,"James (M), born Dec. 22, 1930 at Brooklyn, listed as a child in Charles (Giacinto) Mineo's 1943 petition. Living: relationship only."

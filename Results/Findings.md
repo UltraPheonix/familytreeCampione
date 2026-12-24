@@ -165,3 +165,8 @@ An independent check of the tables found no cycles and no duplicates. All living
 - **Russell.** Sylvester A. Russell was born 9 Jan 1856 in Adair County to William E. Russell and Susan A. Elder (birth index). Andrew Russell married Elizabeth (Betsy) Echols in 1823, and W. E. Russell named a son Echols.
 - **Caldwell.** Lucinda ("Lulie") Caldwell's mother was Martha (Crow) Caldwell, named in her 1880 household. Her father was probably James F. Caldwell, and the family was at Bardstown in 1870. One more generation back, as leads: Gabriel Slaughter Caldwell and Lucinda Moss of Perryville.
 - **Howard.** Catharine Graves Howard's probable parents were Groves Lea Howard Sr. and Catherine Graves of Caswell County, N.C. (leads). His will in Caldwell County Will Book B is the record to read.
+
+## Update: the Mineo brothers and the Barrett sisters (helper S)
+
+- **Two Barrett sisters married two of Rose Mineo's brothers.** Charles (Giacinto) Mineo's naturalization petition gives his birth on 3 Oct 1899 and his marriage on 20 Feb 1920 at Cumberland, Md., to Julia Barrett. It names their children Madeline, Catherine, Frank and James. Paul Mineo's petition gives his marriage to Minnie Barrett at Barnesboro on 28 Dec 1919. The 1910 census at Adamsburg, Pa., lists Frank and Michelina Mineo with Joe, Carmine, Paul and Charles.
+- **Alfred and Rose's marriage licence was 1919, not 1920.** It is in the Cambria County licence index, vol. 60 p. 609. The application, which would name Alfred's father, is in an undigitised docket. The 1919 application files are digitised and partly searched.
