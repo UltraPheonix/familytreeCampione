@@ -620,3 +620,20 @@ E3901,P1819,Death,19 August 1950,1950,"Bridgeport, Connecticut",supported,S1801|
 E3902,P1819,Burial,22 August 1950,1950,"Saint Joseph Cemetery (New), Waterbury, Connecticut",supported,S1801,
 E3903,P1818,Death,29 March 1911,1911,"Waterbury, Connecticut",lead,S1802|S1803,"Identification with Michael N. Burke of the 1900 census is probable, not proven."
 E3904,P4100|P4101,Census,1880,1880,"Seymour, New Haven County, Connecticut",lead,S1800,"John, 45, laborer; Ellen, 60; daughters Julia, Bridget, Anna, Mary."
+E3000,P025,Birth,27 December 1901,1901,"San Nicola dell'Alto, Catanzaro (now Crotone), Calabria",supported,S1513|S1503,"Birth act no. 81 of 1901 (S1513, image read): born at 1:05 p.m. on 27 Dec 1901, registered 31 Dec. The SSDI and NUMIDENT give the same day (S1503). Conflicts with 25 December 1902 at San Nicola dell'Alto on her naturalization (S034); the FamilySearch tree's 31 December 1901 (S1502) is the registration date."
+E3001,P025,Death,11 September 2000,2000,"Lebanon, Pennsylvania (last residence)",supported,S1503,"SSDI: last residence Lebanon, Pennsylvania (S1503). The tree gives 4 September 2000 in Cambria County (S1502). Replaces the lead 'died 1990' of S409, which belongs to another Rose (S1505)."
+E3002,P025|P3200|P3202,Residence,1920,1920,"Barnesboro, Cambria County, Pennsylvania",supported,S1500|S1513,Rose (17) with her father Frank and brother Charles (S1500).
+E3003,P3200,Death,1924,1924,"Barnesboro area, Cambria County, Pennsylvania",lead,S1504|S1502,"Find a Grave index 1862-1924, burial Mount Carmel Cemetery, Northern Cambria (S1504); 14 October 1924 at Barnesboro per the tree, which cites a death certificate (S1502)."
+E3004,P3200,Birth,17 December 1862,1862,"Villarosa, Enna, Sicily (per tree)",lead,S1502|S1500,Tree only (S1502). The 1920 age of 57 fits a birth about 1862-1863 (S1500). Place doubtful (Q752).
+E3005,P3200|P025|P3202,Immigration,1904,1904,United States,supported,S1500,"Year of arrival given in the 1920 census for Frank, Rose and Charles (S1500). The tree gives Frank 1905 from an Ellis Island manifest (S1502)."
+E3006,P3203|P3204,Marriage,12 February 1916,1916,"Cambria County, Pennsylvania",lead,S1501,Index (S1501).
+E3007,P193,Death,1 November 2016,2016,Pennsylvania,supported,S1506|S1507,Died in Pennsylvania (S1506); Find a Grave gives the same date (S1507).
+E3008,P193,Burial,4 November 2016,2016,"Cemetery of the Holy Rood, Westbury, Nassau County, New York",supported,S1506|S1507,Graveside service and interment in section 5 (S1506).
+E3009,P193,Residence,1977-2005,1977,"Cornwall, Lebanon County, Pennsylvania",supported,S1507,"Public records and residence database (S1507). Formerly of Keeler Avenue, Merrick, N.Y. (S1506)."
+E3010,P038,Birth,1 November 1909,1909,Italy (very probably Valguarnera),supported,S1508,SSDI/NUMIDENT birth date of Vincenzina Scibona (S1508). The place is inferred: her parents married at Valguarnera in 1906 and her brother Angelo was born there in 1912 (S016).
+E3011,P038,Death,30 December 2003,2003,"Rochester, Monroe County, New York",supported,S1508,SSDI (S1508).
+E3012,P038,Burial,after 30 December 2003,2004,"Holy Sepulchre Cemetery, Rochester, New York",supported,S1508,Find a Grave index; burial date not given (S1508).
+E3013,P2019,Birth,4 March 1936,1936,"Brooklyn, Kings County, New York",supported,S1510,
+E3014,P2019,Death,24 April 2025,2025,"Albany area, New York (obituary in the Times Union)",supported,S1510,
+E3015,P2010,Birth,28 February 1906,1906,"Barnesboro, Cambria County, Pennsylvania",supported,S1511,"NUMIDENT (S1511). The 1940 census says born New York, aged 36 (S1102)."
+E3016,P2010,Death,25 November 2001,2001,"Nassau County, New York",supported,S1511,SSDI (S1511).

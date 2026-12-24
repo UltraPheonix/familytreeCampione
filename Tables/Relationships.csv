@@ -1187,3 +1187,43 @@ R6513,P1818,P4108,parent,lead,S1803,
 R6514,P1819,P4106,parent,lead,S1803,
 R6515,P1819,P4107,parent,lead,S1803,
 R6516,P1819,P4108,parent,lead,S1803,
+R5000,P3200,P025,parent,supported,S1513|S1500|S1503,"Rose's birth act (S1513, image read) names her father Francesco Mineo, 40, miner, of San Nicola dell'Alto, and gives her birth as 27 Dec 1901, the date in her Social Security record (S1503). The Frank Mineo of Barnesboro, 57 and a coal miner in 1920 with a daughter Rose, 17 (S1500), is the same man by age, trade and family. Earlier reasoning: A Rose Mineo, 17, daughter, arrived 1904, lived with Frank Mineo at Barnesboro in 1920 (S1500), the town where the tree places Rose's marriage to Alfred that year. Frank's wife then was 'Rosaline', 45, arrived 1915: very probably Alfred's widowed mother Rosalia Pecoraro, who landed in February 1915 aged 39 bound for a 'cousin Francesco Mi[...]' at a Pennsylvania town read 'Calvera/Culver' (S502), evidently Colver, Cambria County. "
+R5001,P3201,P025,parent,supported,S1513,"Mother 'Carlucci Michelina, his wife, contadina' in Rose's birth act (S1513, image read)."
+R5002,P3200,P3201,spouse,supported,S1513|S1501,Michelina Carlucci is 'his wife' in the 1901 birth act (S1513). Carl Mineo's 1916 marriage names his parents Frank Mineo and the late Magalina Kalucki (S1501).
+R5003,P3200,P3202,parent,supported,S1500,"Son in the 1920 household (S1500, image read)."
+R5004,P3200,P202,spouse,lead,S1500|S502|S1502,"Frank's wife 'Rosaline', 45, immigrated 1915, in 1920 (S1500) fits Rosalia Pecoraro (39, widowed, landed February 1915, going to a cousin Francesco Mi[...] in Pennsylvania, S502); the tree also makes Rosalia his second wife (S1502). No marriage record seen. If right, Alfred and Rose were step-brother and step-sister before they married."
+R5005,P3200,P3203,parent,lead,S1501,"Carl's 1916 marriage names his father Frank Mineo (S1501); same county as Rose's father, but not proved the same man."
+R5006,P3201,P3203,parent,lead,S1501,"'Magalina Kalucki Mineo, deceased' (S1501)."
+R5007,P3203,P3204,spouse,lead,S1501,"Married 12 Feb 1916, Cambria County (S1501)."
+R5008,P3200,P3205,parent,lead,S1502,Tree only.
+R5009,P3201,P3205,parent,lead,S1502,Tree only.
+R5010,P3200,P3206,parent,lead,S1502,Tree only.
+R5011,P3201,P3206,parent,lead,S1502,Tree only.
+R5012,P3200,P3207,parent,lead,S1502,Tree only.
+R5013,P3201,P3207,parent,lead,S1502,Tree only.
+R5014,P3208,P3200,parent,lead,S1502,Tree only; see Q752.
+R5015,P3209,P3200,parent,lead,S1502,Tree only; see Q752.
+R5016,P3208,P3209,spouse,lead,S1502,Married 26 May 1844 at Bagheria per the tree.
+R5017,P193,P3210,spouse,supported,S1506|S1507|S003,Rosalie's husband (S1506); she is P193 by birth date and residence (S1507).
+R5018,P193,P3211,parent,supported,S1506,
+R5019,P3210,P3211,parent,supported,S1506,
+R5020,P193,P3212,parent,supported,S1506,
+R5021,P3210,P3212,parent,supported,S1506,
+R5022,P3211,P3213,spouse,supported,S1506,Son-in-law of Rosalie; paired with Marie by surname.
+R5023,P3212,P3214,spouse,supported,S1506,Son-in-law of Rosalie; paired with Francine by surname.
+R5024,P3211,P3215,parent,lead,S1506,"Grandchildren surnamed Lee; the obituary does not say which daughter is the mother, but the surname points to Marie and Robert Lee."
+R5025,P3213,P3215,parent,lead,S1506,As R5024.
+R5026,P3211,P3217,parent,lead,S1506,As R5024.
+R5027,P3213,P3217,parent,lead,S1506,As R5024.
+R5028,P3215,P3216,spouse,supported,S1506,'Anthony Lee (Rachel)'.
+R5029,P2019,P3218,parent,supported,S1510,"Daughter of Gladys (S1510). Not listed among James Sr.'s children in 2012 (S1101), so no link to him is made."
+R5030,P3218,P3219,spouse,supported,S1510,"Son-in-law Ernie Papa, paired with Linda Papa by surname."
+R5031,P2020,P3220,spouse,supported,S1510,"The only daughter-in-law, and James the only son."
+R5032,P2022,P3221,spouse,supported,S1510,Paired by surname.
+R5033,P2021,P3222,spouse,supported,S1510,Paired by surname.
+R5034,P3223,P2019,parent,supported,S1510,
+R5035,P3224,P2019,parent,supported,S1510,
+R5036,P3223,P3224,spouse,supported,S1510,
+R5037,P3225,P2010,parent,supported,S1511,From Mary's Social Security application index (S1511).
+R5038,P3226,P2010,parent,supported,S1511,
+R5039,P3225,P3226,spouse,supported,S1511,Named together as Mary's parents.

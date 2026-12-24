@@ -120,3 +120,13 @@ Grandmother Catherine was born Gunther, daughter of Carl H. Gunther and Eileen C
 - **Margaret Gillespie Papa's siblings.** Corrine (Gillespie) Dibble, born 1935 at Rochester, died 1998 at Victor, N.Y. Mary Louise (Gillespie) Martindale Carapezza, 1928–2006, died at Palmetto, Florida. Donald B. Gillespie, 1913/14–1966, is buried at Scottsville. Arthur H. Gillespie of Scottsville was probably the 301st Bomb Group ball-turret gunner killed over Austria on 2 Nov 1943; this is a lead. Elizabeth has no record after 1940.
 - **Catherine F. Denley Gunther.** A probable 1880 match at Great Neck: Kate Denley, 11, daughter of John Denley, born in Ireland. This is a lead (Q800). Her 1957 Connecticut death certificate would settle it.
 - **James Madison.** No documented link to the President's family was found. The only Madison in the tree is James Madison Early, husband of Ransford Smith's daughter Frances, who was named after the President. The famous relative this side can actually document is Chief Justice Salmon P. Chase (Q803).
+
+## Update: Rose Mineo's parents and Italian-American cousins (helper M)
+
+- **Rose Mineo's parents are proved.** Her birth act (San Nicola dell'Alto, no. 81 of 1901) records Rosina, born 27 Dec 1901, daughter of Francesco Mineo, a 40-year-old miner, and Michelina Carlucci. She died 11 Sep 2000 at Lebanon, Pa.
+- **Barnesboro.** In 1920 Frank Mineo was a coal miner at Barnesboro, Pa., with Rose and her brother Charles. His wife then, "Rosaline", arrived 1915, was very probably Alfred's widowed mother, Rosalia Pecoraro (a lead). If so, Alfred and Rose were stepsiblings before they married.
+- **Deaths found.** Rosalie Interlicchio Onorato (1921–2016); Jenny Campione Scibona (1909–2003, Rochester); Gladys Cataldo Interlicchio (1936–2025); Rosalie Interlicchio Moraski (1926–2023). Their living descendants were added by name only.
+
+## Update: Julia Nagle Burke (mother's side)
+
+- Julia Amelia Nagle Burke, Eileen Caldwell Gunther's grandmother, was born 29 Jan 1865 and died 19 Aug 1950, and is buried at St. Joseph's, Waterbury. Probably she was the Julia Neagle at Seymour, Conn., in 1880, daughter of John Neagle and Ellen (Mulcahy per the shared tree), with sisters Ellen, Bridget, Hannah and Mary. Her husband was probably Michael J. Burke (died 1911), and their children were Sarah, John Francis, Phillip and Ella. These are leads (Q900).
