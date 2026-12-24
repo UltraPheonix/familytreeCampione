@@ -298,9 +298,9 @@ P251,Margaret VanOsdal,Margaret Valaria VanOsdol|Minnie V. Gillespie,deceased,su
 P252,Henry Bidle,,deceased,supported,S117|S1030|S1031,"Henry Bidle, 22 April 1857 to 27 September 1893; son of George Bidle and Christiana Arril; married Sarah E. Ingram at Hutton, Coles County, Illinois, 11 February 1883 (S1030). Records of two of Hazel's brothers and sisters name Henry and Sarah as their parents; Hazel herself was born four months after his death, and no record of hers names him (R400 stays a lead)."
 P253,Sarah E. Ingram,Sarah E. Bidle|Sarah Elizabeth Ingram,deceased,supported,S117|S123,"Hazel's mother, a widow at Casey, Illinois, in 1900 and 1910 (S123). Maiden name Ingram and dates 1862-1934 from the shared tree (S117)."
 P254,Robert William Janes,,deceased,supported,S112|S117|S802|S803|S806,"Husband of Diana Papa; born 7 January 1937; lived at Harford, Pennsylvania; 1937-2014 per the shared tree; died before his father-in-law (S806, S112)."
-P255,Mary Gillespie,Mary Louise Gillespie|Mary Lou,deceased,supported,S119,"Margaret Gillespie's brother or sister, in the 1930 household at Ecorse, Michigan (S119). Name only."
-P256,Donald Gillespie,,unknown,supported,S119,"Margaret Gillespie's brother or sister, in the 1930 household at Ecorse, Michigan (S119). Name only."
-P257,Arthur Gillespie,,unknown,supported,S119,"Margaret Gillespie's brother or sister, in the 1930 household at Ecorse, Michigan (S119). Name only."
+P255,Mary Gillespie,Mary Louise Gillespie|Mary Lou|Mary L. Carapezza|Mary G. Martindale,deceased,supported,S119|S1602,"Margaret Gillespie's sister, in the 1930 household at Ecorse, Michigan (S119). Born 24 Jan 1928 at Ecorse; died 11 Mar 2006, last of Palmetto, Florida; married names Martindale and Carapezza (S1602)."
+P256,Donald Gillespie,Donald B. Gillespie,deceased,supported,S119|S1606|S1122,"Margaret Gillespie's brother, in the 1930 household at Ecorse (S119). Donald B. Gillespie, 1913/14-1966, buried at Scottsville (S1606); with wife Mary and five children at Scottsville in 1950 (S1122)."
+P257,Arthur Gillespie,Arthur H. Gillespie,deceased,supported,S119|S1604|S1605,"Margaret Gillespie's brother, in the 1930 household at Ecorse (S119). Probably Sgt. Arthur H. Gillespie of Scottsville, ball-turret gunner, 301st Bomb Group, killed in action over Austria 2 Nov 1943 (S1604, S1605); the identification is a lead (see E3306)."
 P258,Elizabeth Gillespie,,unknown,supported,S119,"Margaret Gillespie's brother or sister, in the 1930 household at Ecorse, Michigan (S119). Name only."
 P259,Josephine Gillespie,,deceased,supported,S122,"Harrison's brother or sister, in the 1900 household at Humboldt, Illinois (S122)."
 P260,Chauncy B. Gillespie,,deceased,supported,S122,"Harrison's brother or sister, in the 1900 household at Humboldt, Illinois (S122)."
@@ -580,7 +580,7 @@ P2092,George T. Gillespie,,living,supported,S1122,Living: name only.
 P2093,Robert J. Gillespie,,living,supported,S1122,Living: name only.
 P2094,Thomas J. Gillespie,,living,supported,S1122,Living: name only.
 P2095,Donna M. Gillespie,,living,supported,S1122,Living: name only.
-P2096,Corrine S. Gillespie,Corrine Gillispie,living,supported,S1121|S1124,Living: name only.
+P2096,Corrine S. Gillespie,Corrine Gillispie|Corrine Shirley Gillespie|Corrine S. Dibble,deceased,supported,S1121|S1124|S1601,"Born 11 March 1935 at Rochester, daughter of Harrison V. Gillespie and Hazel Bidle; married a Dibble (Claude Elmer Dibble Jr. per the shared tree, P3503, lead); died 28 September 1998, last of Victor, Ontario County, N.Y. (S1601)."
 P2300,Eileen Foley Fitzpatrick,,living,supported,S1200,Living: name only.
 P2301,Paul Fitzpatrick,,living,supported,S1200,Living: name only.
 P2302,William J. Fitzpatrick III,William Fitzpatrick 3rd,living,supported,S1200|S1204,Living: name only.
@@ -697,3 +697,8 @@ P2627,Lucia Brunitto,,deceased,lead,S1303,"1755-1826 per tree profile GR2P-415; 
 P2628,Giuseppe Lauria (about 1820-1860),,deceased,lead,S1303,"Father of Angelo Lauria (P019) per the FamilySearch tree (S1303, profile GRZ8-3Y7), which gives Angelo a birth on 16 Sep 1847 at Valguarnera and a death on 14 Aug 1937 there, and his wife as Giuseppa Scibona (1854-1924). Not checked against a record."
 P2629,Agata Trovato,,deceased,lead,S1303,"Mother of Angelo Lauria (P019) per the FamilySearch tree (S1303, profile GRZZ-RS1); born about 1821. Not checked against a record."
 P1557,Rosemary Sims Norris,,living,family,S807,Living: name only.
+P3500,John Denley (born about 1820),,deceased,lead,S1600,"Head of the 1880 household at Great Neck; aged 60, born Ireland (S1600). Father of Kate Denley (P3502). Possibly Catherine F. Denley Gunther's father if Q800 holds; not proved."
+P3501,Annie Denley (born about 1865),,deceased,lead,S1600,"Daughter of John Denley, 15, born New York, at Great Neck in 1880 (S1600)."
+P3502,Kate Denley (born about 1869),Catherine Denley,deceased,lead,S1600,"Daughter of John Denley, 11, born New York, at Great Neck in 1880 (S1600). Possibly the same woman as Catherine F. Denley Gunther (P1801, born April 1868 in New York; her son Carl was born at Great Neck in 1906). Kept separate until a record joins them (Q800)."
+P3503,Claude Elmer Dibble Jr.,,deceased,lead,S1603,"Husband of Corrine Shirley Gillespie (P2096) per the FamilySearch tree, which gives 1933-1997 and a marriage at Wheatland, Monroe County, 10 Jan 1953 (S1603). Her NUMIDENT confirms the married name Dibble but not his given name (S1601)."
+P3504,Charles Anthony Carapezza,Charles A. Carapezza,deceased,lead,S1607|S1605,"Born 23 June 1926; died 8 March 2009, Manatee County, Florida; buried Mansion Memorial Park, Ellenton (S1607). Probably the husband of Mary Louise Gillespie (P255), who died as Mary L. Carapezza in the same county in 2006 (S1602); a Charles A. Carapezza sponsored the WWII Registry entry for Arthur Gillespie of Scottsville (S1605). No marriage record seen."

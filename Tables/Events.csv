@@ -603,3 +603,15 @@ E2400,P1306|P1307,Marriage,5 August 1668,1668,"Valguarnera Caropepe, Sicily",sup
 E2401,P1300,Baptism,10 April 1687,1687,"Valguarnera Caropepe, Sicily",supported,S1300,"Baptised Petrus Laurentius, son of Antonino and Filippa Campione; image read. Identified with the Pietro who married Francesca Gravina in 1714 (S705), son of Antonino and Filippa Mardena: same parents' names, and the only Pietro in their family in the shared tree (see Q650)."
 E2402,P2604,Baptism,2 December 1640,1640,"Valguarnera Caropepe, Sicily",lead,S1302,"Parents Pietro and Maria Campione, of Assoro(?); image read."
 E2403,P019,Birth,16 September 1847,1847,"Valguarnera Caropepe, Sicily",lead,S1303,From the FamilySearch tree only; death 14 Aug 1937 at Valguarnera per the same tree. Not checked.
+E3300,P2096,Birth,11 March 1935,1935,"Rochester, Monroe, New York, United States",supported,S1601,"NUMIDENT. Depends on Q801 (P2096 is deceased, not living)."
+E3301,P2096,Death,28 September 1998,1998,,supported,S1601,"NUMIDENT; last residence Victor, Ontario County, New York (a residence, not necessarily the place of death)."
+E3302,P2096|P3503,Marriage,10 January 1953,1953,"Wheatland, Monroe, New York, United States",lead,S1603,User-contributed tree only.
+E3303,P255,Birth,24 January 1928,1928,"Ecorse, Wayne, Michigan, United States",supported,S1602,NUMIDENT.
+E3304,P255,Death,11 March 2006,2006,,supported,S1602,"NUMIDENT and SSDI; last residence Palmetto, Manatee County, Florida."
+E3305,P257,Birth,12 February 1923,1923,"River Rouge, Wayne, Michigan, United States",lead,S1603,"Tree date; the censuses give born Michigan about 1923 (S119, S1121)."
+E3306,P257,Death,2 November 1943,1943,Over Austria (air combat),lead,S1604|S1605|S1603,"Sgt. (S/Sgt.) Arthur H. Gillespie, ball turret gunner, 32nd Sq., 301st Bomb Group, killed in action 2 Nov 1943 (MACR 1095) (S1604); the tree gives the same date and 'Austria' (S1603); an AAF Arthur Gillespie of Scottsville is in the WWII Registry (S1605). Strong but assembled from three partial sources; read MACR 1095 or his casualty file to make it supported."
+E3307,P256,Death,1966,1966,,supported,S1606,Find a Grave index year only (born 1913 there; censuses imply about 1914).
+E3308,P256,Burial,1966,1966,"Scottsville, Monroe, New York, United States",supported,S1606,Find a Grave index.
+E3309,P3504,Birth,23 June 1926,1926,,lead,S1607,
+E3310,P3504,Death,8 March 2009,2009,"Manatee County, Florida, United States",lead,S1607,"SSDI; buried Mansion Memorial Park, Ellenton."
+E3311,P3500|P3501|P3502,Residence,1880,1880,"Great Neck, North Hempstead, Queens (now Nassau), New York, United States",lead,S1600,1880 census.

@@ -114,3 +114,9 @@ Grandmother Catherine was born Gunther, daughter of Carl H. Gunther and Eileen C
 - **Pietro Campione** was baptised Petrus Laurentius on 10 April 1687, son of Antonino and Filippa (S1300).
 - **Antonino Campione and Filippa Mordenca** married at Valguarnera on 5 August 1668 (S1301, image read). The act names his parents, Pietro Campione (living) and the late Maria de Vi[ta], and hers, the late Filippo Mordenca and Domenica Commendo(?).
 - A 1640 baptism of Josepha, daughter of Pietro and Maria Campione "terrae Asori", points to **Assoro** as the family's earlier home (S1302, lead; Q652). Valguarnera was founded only in 1628 and its baptisms start in 1630, so the next step is the Assoro registers.
+
+## Update: modern generations and the Gillespie siblings (helper N)
+
+- **Margaret Gillespie Papa's siblings.** Corrine (Gillespie) Dibble, born 1935 at Rochester, died 1998 at Victor, N.Y. Mary Louise (Gillespie) Martindale Carapezza, 1928–2006, died at Palmetto, Florida. Donald B. Gillespie, 1913/14–1966, is buried at Scottsville. Arthur H. Gillespie of Scottsville was probably the 301st Bomb Group ball-turret gunner killed over Austria on 2 Nov 1943; this is a lead. Elizabeth has no record after 1940.
+- **Catherine F. Denley Gunther.** A probable 1880 match at Great Neck: Kate Denley, 11, daughter of John Denley, born in Ireland. This is a lead (Q800). Her 1957 Connecticut death certificate would settle it.
+- **James Madison.** No documented link to the President's family was found. The only Madison in the tree is James Madison Early, husband of Ransford Smith's daughter Frances, who was named after the President. The famous relative this side can actually document is Chief Justice Salmon P. Chase (Q803).

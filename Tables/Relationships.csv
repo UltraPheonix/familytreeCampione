@@ -1166,3 +1166,7 @@ R4054,P2628,P019,parent,lead,S1303,
 R4055,P2629,P019,parent,lead,S1303,
 R4056,P2628,P2629,spouse,lead,S1303,
 R4561,P1557,P1556,parent,family,S807,
+R5500,P3500,P3502,parent,lead,S1600,Kate is John's daughter in the 1880 census; lead only because her identity with P1801 is unproved.
+R5501,P3500,P3501,parent,lead,S1600,1880 census.
+R5502,P3503,P2096,spouse,lead,S1603|S1601,Married 10 Jan 1953 per the tree; her NUMIDENT alias Dibble agrees.
+R5503,P3504,P255,spouse,lead,S1602|S1607|S1605,"Inferred from her married name Carapezza, the shared county of death, and his sponsorship of her brother Arthur's WWII Registry entry. A second marriage, to a Martindale, is implied by her NUMIDENT; no husband named."
