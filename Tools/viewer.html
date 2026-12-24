@@ -416,7 +416,7 @@ body[data-view="family"] #treeView{right:0;bottom:0;background:var(--bg)}
 #rowlabs{display:none;position:absolute;left:0;top:0;bottom:0;width:0;z-index:4;pointer-events:none}
 #rowlabs div{position:absolute;left:10px;transform:translateY(-50%);font:500 12.5px var(--sans);color:var(--muted);background:rgba(233,237,241,.92);padding:2px 8px;border-radius:12px;white-space:nowrap}
 #rowlabs.anim div{transition:top .5s cubic-bezier(.3,.7,.2,1)}
-body[data-view="fan"] #rowlabs,body[data-view="life"] #rowlabs,body[data-view="fan"] .whopill,body[data-view="life"] .whopill{display:none}
+body[data-view="fan"] .tip,body[data-view="life"] .tip,body[data-view="fan"] #rowlabs,body[data-view="life"] #rowlabs,body[data-view="fan"] .whopill,body[data-view="life"] .whopill{display:none}
 #treeView #world{top:0}
 #alt{top:54px}
 .life{padding-top:16px}
@@ -582,8 +582,8 @@ function cardMeta(id){const y=years(id);const pl=shortPlace(life(id).bp);return 
 const FEM=new Set('mary margaret margret catherine catharine katherine kate elizabeth ellen eileen emily anne ann anna annie hannah sarah julia rose rosemary rosina rosalie rosalia susan lucinda nancy abbie abigail edith hazel corrine virginia vincenza michelina filippa maria giuseppa jenny jennie lori meghan maggie mickey grace lois esther ruth martha jane joan joanna alice helen ella nellie bridget frances dorothy patricia barbara linda gladys marie francine lorraine rachel michelle sandy priscilla deborah debbie judith judy joyce carol caroline charlotte clara eliza emma florence harriet isabella louise lucy lydia mabel phoebe rebecca sophia theresa teresa agnes amelia angela antonina carmela concetta grazia lucia nunzia rosaria santa sebastiana serafina tina vita audrey gail kathleen mildred matilda mathilde jemima mercy prudence patience thankful submit dorcas experience desire hepzibah keziah zeruiah'.split(' '));
 const MAS=new Set('andrea luca nicola battista elia joshua mattia'.split(' '));
 const SEX=new Map();
-function firstName(n){return (n||'').toLowerCase().replace(/["“”'].*?["“”']/g,' ').replace(/\b(dr|sgt|hon|rev|mrs|mr|capt|col|lt|deacon|judge|gov)\.?\s+/g,'').trim().split(/[\s.]+/)[0]||''}
-function guessName(n){const f=firstName(n);if(!f)return'';if(FEM.has(f))return'F';if(MAS.has(f))return'M';if(/[aeiou]$/.test(f)&&/a$/.test(f))return'F';return'M'}
+function firstName(n){return (n||'').toLowerCase().replace(/["“”'].*?["“”']/g,' ').replace(/\b(dr|sgt|hon|rev|mrs|mr|capt|col|lt|deacon|judge|gov)\.?\s+/g,'').trim().split(/[\s.,]+/)[0]||''}
+function guessName(n){if(/\b(wife|daughter|widow|mother|sister) of\b/i.test(n))return'F';if(/\b(husband|son|father|brother) of\b/i.test(n))return'M';const f=firstName(n);if(!f)return'';if(FEM.has(f))return'F';if(MAS.has(f))return'M';if(/[aeiou]$/.test(f)&&/a$/.test(f))return'F';return'M'}
 for(const p of D.People) SEX.set(p.id,guessName(p.name));
 const sex=id=>SEX.get(id)||'';
 
@@ -1072,7 +1072,7 @@ function find(q,lim){const ws=norm(q).split(/\s+/).filter(Boolean);if(!ws.length
 
 /* ---------- pages ---------- */
 const SUFFIX=/^(jr|sr|ii|iii|iv|v)\.?$/i;
-function surname(n){let w=(n||'').split(',')[0].replace(/\s+of\s+[A-Z].*$/,'').replace(/\(.*?\)/g,' ').replace(/["“”].*?["“”]/g,' ').replace(/[?]/g,' ').replace(/\S*\d\S*/g,' ').trim().split(/\s+/);while(w.length>1&&SUFFIX.test(w[w.length-1]))w.pop();return w.length>1?w[w.length-1]:w[0]||'?'}
+function surname(n){const wm=(n||'').match(/,\s*(?:wife|widow) of\s+(.+)$/i);if(wm)return surname(wm[1]);let w=(n||'').replace(/\(.*?\)/g,' ').split(',')[0].replace(/\s+of\s+[A-Z].*$/,'').replace(/["“”].*?["“”]/g,' ').replace(/[?]/g,' ').replace(/\S*\d\S*/g,' ').trim().split(/\s+/);while(w.length>1&&SUFFIX.test(w[w.length-1]))w.pop();return w.length>1?w[w.length-1]:w[0]||'?'}
 function peoplePage(){
   const v=$('#pageView');const f=store.get('pf',{q:'',proven:false,line:''});
   v.innerHTML=`<div class="page"><h1>Everyone in the tree</h1><p class="sub">${D.People.length} people, ${D.Sources.length} sources, ${D.Relationships.length} recorded links. Living relatives are listed by name only.</p>
