@@ -313,3 +313,15 @@ This is Kevin Norris's mother's side (Rosemary Sims's ancestry), from FamilySear
   - Dudley of Concord and Littleton: Mary Dudley's siblings Abigail, Mercy, Peter and Rogers.
 - **New evidence that Abigail, wife of Samuel Dudley, was born a Rogers:** a "Mrs Abigail Rogers" married at Concord in 1699, and she named a son Rogers Dudley.
 - **Dead ends:** ancestors whose own parents are unknown (Corbett, Follansbee, Pin, Clark, Crane and others) can't be given siblings.
+
+## Update: early Kentucky, Virginia and Carolina siblings (helper AN, 24 Dec 2026)
+- **174 people added**, most of them leads from compiled genealogies, because the browser dropped early in the run.
+- **Graves (proved):** John Herndon Graves of Caswell County, North Carolina (died 1829), was Catherine Graves Howard's father. His estate division gives "Mrs. Katy Howard" a full share, and the 1838 settlement pays "Groves Howard and wife Catherine". Her nine siblings and five Kimbrough nieces and nephews were added.
+- **Howard:** Groves Howard Sr.'s parents were Francis Ross Howard (1739-1785) and Ann Eleanor Allen, with ten siblings (leads).
+- **Nichols, Godwin and Early (Bassett's Webster County families):**
+  - Sarah Salenia Nichols's sisters and her Early half-siblings.
+  - Noah Nichols's eleven siblings.
+  - Kearney Godwin's parents, William Godwin (died about 1752, Bertie County) and Martha.
+  - Probably the source of the name James Early Kevil: James Early may have been Sarah Salenia's half-brother.
+- **Elder:** Joseph Elder's parents were Guy Elder (1732-1805) and Eleanor Ogle of Maryland, with twelve siblings (leads, from one website).
+- **Caldwell:** Gabriel S. Caldwell and Lucinda Moss are now proved, because their daughters' death records name them. Added their children Tinnie Grinstead and Aurelia Smith.
