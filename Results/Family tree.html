@@ -32,6 +32,7 @@ nav.tabs button:hover{color:var(--ink)}
 .stage{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:36px;padding:26px 0 80px;align-items:start}
 .stage.full{grid-template-columns:minmax(0,1fr)}
 .chartbox{position:relative;min-width:0}
+.center{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 14px;font-size:14px;color:var(--soft)}.center span{margin-right:4px}.center .chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
 .legend{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0 0 6px;padding:0;list-style:none;font-size:14px;color:var(--soft)}
 .legend li{display:flex;align-items:center;gap:7px;cursor:default}
 .legend i{width:12px;height:12px;border-radius:2px;display:inline-block}
@@ -153,8 +154,8 @@ const regionOf=place=>place?(REG.find(r=>r.re.test(place))||UNK):UNK
 const evs=D.Events.slice().sort((a,b)=>(a.sort_year?+a.sort_year:1e9)-(b.sort_year?+b.sort_year:1e9))
 const evOf=id=>evs.filter(e=>e.person_ids.includes(id))
 const visible=x=>st.leads||x.status!=='lead'
-function birth(id){return evOf(id).find(e=>/^(birth|baptism)/i.test(e.event))}
-function death(id){return evOf(id).find(e=>/^(death|burial)/i.test(e.event))}
+function birth(id){return evOf(id).filter(visible).find(e=>/^(birth|baptism)/i.test(e.event))}
+function death(id){return evOf(id).filter(visible).find(e=>/^(death|burial)/i.test(e.event))}
 function yr(e){if(!e)return'';if(e.sort_year)return (/about|abt|circa|c\.|before|after|or/i.test(e.date_text||'')?'c. ':'')+e.sort_year;let m=(e.date_text||'').match(/\d{3,4}/);return m?m[0]:''}
 function years(id){const p=P.get(id);if(p.privacy==='living')return'';const b=yr(birth(id)),d=yr(death(id));if(!b&&!d)return'';return (b||'?')+'–'+(d||(p.privacy==='deceased'?'?':''))}
 function region(id){const b=birth(id);return regionOf(b&&b.place)}
@@ -229,13 +230,16 @@ function chrome(v,usedRegions,zoom){
     li.onmouseenter=()=>{v.querySelectorAll('[data-reg]').forEach(c=>c.classList.toggle('dim',c.dataset.reg!==r.k));lg.querySelectorAll('li').forEach(l=>l.classList.toggle('dim',l!==li))}
     li.onmouseleave=()=>{v.querySelectorAll('.dim').forEach(c=>c.classList.remove('dim'))}
     lg.append(li)}
+  const near=[main[0].id];for(let g=0;g<2;g++)for(const id of near.slice())parentsOf(id).forEach(r=>{if(!near.includes(r.from_id))near.push(r.from_id)})
+  const cen=el('div',{class:'center'},el('span',{},'Centre on'))
+  for(const id of near){const p=P.get(id);cen.append(el('button',{class:'chip'+(id===st.root?' on':''),'aria-pressed':String(id===st.root),onclick:()=>{if(id!==st.root){st.history.push(st.root);st.root=id;st.sel=id;render()}}},p.name.replace(/\s*\(.*?\)/,'')))}
   const opts=el('div',{class:'opts'})
   const cb=el('input',{type:'checkbox'});cb.checked=st.leads;cb.onchange=()=>{st.leads=cb.checked;render()}
   opts.append(el('label',{},cb,'Show unproven links'))
   if(st.history.length)opts.append(el('button',{class:'btn',onclick:()=>{st.root=st.history.pop();st.sel=st.root;render()}},'Back'))
   if(st.root!==main[0].id)opts.append(el('button',{class:'btn',onclick:()=>{st.history=[];st.root=st.sel=main[0].id;render()}},'Return to '+P.get(main[0].id).name.split(' ')[0]))
   if(zoom)opts.append(zoom)
-  v.prepend(lg,opts)
+  v.prepend(cen,lg,opts)
 }
 const tip=el('div',{class:'tip',role:'presentation'})
 function showTip(e,id){const p=P.get(id),b=birth(id),t=$('#view');if(!t.contains(tip))t.append(tip);tip.replaceChildren(el('b',{},p.name),[years(id),b&&b.place&&p.privacy!=='living'?b.place:''].filter(Boolean).join(', '));const r=t.getBoundingClientRect();let x=e.clientX-r.left+14,y=e.clientY-r.top+14;if(x>r.width-270)x=e.clientX-r.left-274;tip.style.left=x+'px';tip.style.top=y+'px';tip.style.opacity=1}
