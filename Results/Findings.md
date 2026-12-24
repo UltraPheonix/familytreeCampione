@@ -190,3 +190,9 @@ An independent check of the tables found no cycles and no duplicates. All living
 - **Maria di Vita.** The Assoro registers (Diocese of Nicosia) give Pietro Campione's wife as Maria di Vita. They record the marriages of two more of their sons: Giovanni, who married Decolina Malaguarnera on 9 Sep 1674, and Gasparo, who married Antonina Piazza on 22 Jul 1675. Indexes add a daughter Rosaria (baptised 1652) and Innocentia (died 1652). Pietro was living in 1674 and probably dead by 1675.
 - **Gravina.** Carmine Gravina married Giovanna Arena at Valguarnera on 29 Oct 1691. She was the daughter of Paolo and Santa Arena; he was the son of the late Giovanni(?) Gravina and Maria Silvestro(?). This adds a generation.
 - **Papa.** No Papa birth is registered at Castiglione di Sicilia for late Feb to early Mar 1916. A Vincenza Santoro of Francavilla married Salvatore Senderi in 1907, which conflicts with the tree's Vincenza (Q1163).
+
+## Update: the Sims and Spalding family (Rosemary Sims Norris's parents)
+
+- **John Anthony "Tony" Sims** (1921–2007) was born at New Hope, Nelson County, Kentucky. He was a Navy veteran of the Second World War and an X-ray technician with the VA for 32 years, and is buried at St. Ann's, Howardstown. He married **Anna Christine Spalding** (1922–2012), and they were married 61 years.
+- **His parents** were James Timothy Sims (1871/72–1954, distiller) and Mary Lee "Minnie" Settles. **Hers** were Francis Hugh Spalding (1902–1965) and Mary Catherine Bryan. One generation further back, from their marriage records: John Pius Sims and Nannie Bowling; Benjamin and Olivia (Masterson) Settles; Jessie Spalding and Nannie Richardson; Joe Bryan and Christena Burch. All were Nelson County Catholics.
+- John's 2007 obituary names Rosemary's husband as Mike Norris (Q1293).

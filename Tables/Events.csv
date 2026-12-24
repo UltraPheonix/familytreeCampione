@@ -763,3 +763,34 @@ E5803,P6004,baptism,24 Jan 1652,1652,"Assoro, Enna, Sicilia, Italia",lead,S2502,
 E5804,P6005,death,3 Oct 1652,1652,"San Leone, Assoro, Enna, Sicilia, Italia",lead,S2503,
 E5805,P1308|P1309,marriage,29 Oct 1691,1691,"Santo Cristoforo, Valguarnera Caropepe, Enna, Sicilia, Italia",supported,S2504,"Banns 18, 22, 28 Oct 1691."
 E5806,P6010,marriage,4 Mar 1916,1916,"Catania, Catania, Sicilia, Italia",lead,S2507,To Nunzia Lombardo (index).
+E6700,P6301,birth,11 August 1921,1921,"New Hope, Nelson County, Kentucky",supported,S2903|S2904|S2902,
+E6701,P6301,military service,World War II,1942,United States Navy,supported,S2902,"""U.S. Navy veteran of World War II"" per the obituary; dates of service not found."
+E6702,P6301|P6302,marriage,about 1945,1945,,lead,S2902|S2906,"""Wife of 61 years"" in Feb 2007 and Find a Grave ""m. 1945""; no marriage record found."
+E6703,P6301|P6302,census,10 April 1950,1950,"Louisville, Jefferson County, Kentucky",supported,S2900,"John A. 28, X-ray technician, Veterans Administration; Christine 27."
+E6704,P6301,occupation,retired by 2007,2007,"Veterans Administration, Louisville",supported,S2902|S2900,"X-ray technician for the Veterans Administration, 32 years."
+E6705,P6301,death,31 January 2007,2007,"his residence, Louisville, Jefferson County, Kentucky",supported,S2902|S2903,
+E6706,P6301,burial,February 2007,2007,"St. Ann Church Cemetery, Howardstown, Nelson County, Kentucky",supported,S2902,"Funeral Mass at Church of the Ascension, Louisville."
+E6707,P6302,birth,17 October 1922,1922,"Howardstown, Nelson County, Kentucky",supported,S2907|S2906,Place only from Find a Grave.
+E6708,P6302|P7012|P7013|P7018|P7019,census,1940,1940,"New Hope, Magisterial District 1, Nelson County, Kentucky",supported,S2908,Christein 17 in her parents' household.
+E6709,P6302,death,3 July 2012,2012,"Louisville, Jefferson County, Kentucky",supported,S2905|S2906,Place only from Find a Grave.
+E6710,P6302,burial,July 2012,2012,"Saint Ann Cemetery, Nelson County, Kentucky",lead,S2906,
+E6711,P7000,birth,19 December 1872,1872,"Athertonville, Kentucky",supported,S2914,Death-certificate abstract; Find a Grave header says 1871.
+E6712,P7000|P7001,marriage,26 June 1906,1906,"Nelson County, Kentucky",supported,S2913,
+E6713,P7000|P7001|P7007|P7008|P7009,census,1920,1920,"New Hope, Nelson County, Kentucky",supported,S2920,
+E6714,P7000|P7001|P7005|P7008|P7009|P7011,census,1940,1940,"New Hope, Magisterial District 1, Nelson County, Kentucky",supported,S2916,
+E6715,P7000,death,20 March 1954,1954,"Flaget Memorial Hospital, Bardstown, Nelson County, Kentucky",supported,S2914,State index agrees on date.
+E6716,P7000,burial,22 March 1954,1954,"St. Vincent de Paul Cemetery, New Hope, Nelson County, Kentucky",supported,S2914,
+E6717,P7001,birth,26 January 1884,1884,"New Hope, Nelson County, Kentucky",lead,S2915,
+E6718,P7001,death,3 September 1960,1960,"New Hope, Nelson County, Kentucky",lead,S2915,
+E6719,P7001,burial,September 1960,1960,"St. Vincent de Paul Cemetery, New Hope, Nelson County, Kentucky",lead,S2915,
+E6720,P7007,death,19 June 1966,1966,"Bardstown, Nelson County, Kentucky",supported,S2917,
+E6721,P7009,marriage,15 February 1947,1947,"New Hope, Nelson County, Kentucky",supported,S2918,To Thomas Romeo Moore.
+E6722,P7011,birth,3 December 1925,1925,"New Hope, Nelson County, Kentucky",supported,S2919,
+E6723,P7011,death,December 1979,1979,,supported,S2919,
+E6724,P7012|P7013,marriage,10 January 1922,1922,"New Haven, Nelson County, Kentucky",supported,S2909,
+E6725,P7012,birth,27 December 1902,1902,,supported,S2912,
+E6726,P7012,death,9 January 1965,1965,Kentucky,supported,S2910|S2912,Indexed place is a standardisation error (see S2910).
+E6727,P7012,burial,January 1965,1965,"St. Ann's Cemetery, Howardstown, Nelson County, Kentucky",supported,S2910|S2912,
+E6728,P7013,birth,3 January 1900,1900,"New Haven, Nelson County, Kentucky",lead,S2911,
+E6729,P7013,death,27 January 1973,1973,"Louisville, Jefferson County, Kentucky",lead,S2911,
+E6730,P7013,burial,January 1973,1973,"Saint Ann Cemetery, Nelson County, Kentucky",lead,S2911,

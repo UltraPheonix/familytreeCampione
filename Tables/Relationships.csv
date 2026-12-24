@@ -1354,6 +1354,41 @@ R9614,P246,P6010,parent,lead,S2507,Index: father Antonino.
 R9615,P247,P6010,parent,lead,S2507,Index: mother Giuseppa Cati.
 R10100,P6300,P1554,parent,family,S807,
 R10101,P6300,P1555,parent,family,S807,
-R10102,P6301,P6302,spouse,family,S807,
-R10103,P6301,P1557,parent,family,S807,
-R10104,P6302,P1557,parent,family,S807,
+R10102,P6301,P6302,spouse,supported,S807|S2900|S2902,
+R10103,P6301,P1557,parent,supported,S807|S2900|S2902,
+R10104,P6302,P1557,parent,supported,S807|S2900|S2902,
+R11100,P7000,P7001,spouse,supported,S2913,"Married 26 Jun 1906, Nelson County."
+R11101,P7000,P6301,parent,supported,S2903|S2904,NUMIDENT names parents James T. Sims and Mary L. Settle; the 2007 obituary (S2902) confirms John's birthplace New Hope.
+R11102,P7001,P6301,parent,supported,S2903|S2904,
+R11103,P7002,P7003,spouse,supported,S2913|S2914,Both records name them as James Timothy Sims's parents; no marriage record seen.
+R11104,P7002,P7000,parent,supported,S2913|S2914,
+R11105,P7003,P7000,parent,supported,S2913|S2914,
+R11106,P7004,P7005,spouse,lead,S2915,Only from the Find a Grave biography.
+R11107,P7004,P7001,parent,lead,S2915,Only from the Find a Grave biography.
+R11108,P7005,P7001,parent,supported,S2916,"Mother-in-law of the head (James Sims) in 1940, i.e. mother of his wife Minnie Lee."
+R11109,P7000,P7006,parent,lead,S2915,
+R11110,P7001,P7006,parent,lead,S2915,
+R11111,P7000,P7007,parent,supported,S2917,
+R11112,P7001,P7007,parent,supported,S2917,
+R11113,P7000,P7008,parent,supported,S2920|S2916,
+R11114,P7001,P7008,parent,supported,S2920|S2916,
+R11115,P7000,P7009,parent,supported,S2918,
+R11116,P7001,P7009,parent,supported,S2918,
+R11117,P7000,P7010,parent,lead,S2902,
+R11118,P7001,P7010,parent,lead,S2902,
+R11119,P7000,P7011,parent,supported,S2919,
+R11120,P7001,P7011,parent,supported,S2919,
+R11121,P7012,P7013,spouse,supported,S2909,"Married 10 Jan 1922, New Haven, Nelson County."
+R11122,P7012,P6302,parent,supported,S2908|S2921|S2906,Christine (17) in the 1940 household; Christine Sims a sister in Robert Edwin Spalding's obituary index naming parents Hugh and Catherine.
+R11123,P7013,P6302,parent,supported,S2907|S2908|S2921,Birth index gives Anna C. Spalding's mother as Cathrine Bryan.
+R11124,P7014,P7015,spouse,supported,S2909|S2910,Named together as Francis Hugh's parents.
+R11125,P7014,P7012,parent,supported,S2909|S2910,
+R11126,P7015,P7012,parent,supported,S2909|S2910,
+R11127,P7016,P7017,spouse,supported,S2909,Named together as Catherine's parents.
+R11128,P7016,P7013,parent,supported,S2909,
+R11129,P7017,P7013,parent,supported,S2909,
+R11130,P7012,P7018,parent,supported,S2908|S2921,
+R11131,P7013,P7018,parent,supported,S2908|S2921,
+R11132,P7012,P7019,parent,supported,S2908|S2921,
+R11133,P7013,P7019,parent,supported,S2908|S2921,
+R11134,P1557,P7020,spouse,supported,S2902,The 2007 obituary lists daughter Rosie Norris with husband Mike. Whether Mike is Kevin's father is not stated (Q1293).
