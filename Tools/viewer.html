@@ -180,10 +180,10 @@ function header(){
   if(!names.length)names.push(rootS)
   const uniq=[...new Set(names)]
   $('#title').innerHTML='';$('#title').append(uniq.length>1?`The ${uniq.slice(0,-1).join(', ')} and ${uniq[uniq.length-1]} families`:`The ${rootS} family`)
-  document.title=$('#title').textContent+' · Private archive'
+  document.title=$('#title').textContent
   const gens=depth(main[0].id)+1,yrs=evs.filter(e=>e.status!=='lead'&&e.sort_year).map(e=>+e.sort_year),places=new Set(evs.filter(e=>e.status!=='lead'&&e.place).map(e=>e.place))
   $('#lede').textContent=`${main.length} people across ${gens} generations, from records in ${places.size} places. The earliest documented event is from ${Math.min(...yrs)}. Connections that aren’t proven yet are kept apart under Leads.`
-  $('#foot').textContent=`Private archive, ${D.Sources.length} sources. Built from the project tables; edit them and run Tools/build.py to update this page. Do not share it as it stands: it includes living people.`
+  $('#foot').textContent=`${D.Sources.length} sources. Living people are shown by name only. Built from the project tables with Tools/build.py.`
 }
 
 // ---- search ----

@@ -2,8 +2,8 @@ id,name,aliases,privacy,status,source_ids,notes
 P001,Joseph Campione,,living,family,S001,The tree starts here.
 P002,Christopher Campione,,living,supported,S001|S002,
 P003,Meghan Smith Campione,,living,supported,S001|S002,
-P004,Joseph Angelo Campione,,unknown,supported,S001|S002|S003,
-P005,Margret Caldwell Campione,Margret Papa,living,family,S001|S080,Born Margret Papa; her family is from Francavilla (S080). Treated as living. Only details the family gave are recorded.
+P004,Joseph Angelo Campione,,living,supported,S001|S002|S003,Living: name only.
+P005,Margret Caldwell Campione,Margret Papa,living,family,S001|S080,Born Papa; the Papa family came from Francavilla (S080). Living: names only.
 P006,Angelo Campione,Angelo F. Campione,deceased,supported,S001|S002|S004|S008,Identified by the family; the obituary's household matches.
 P007,Michaelina Interlicchio,Mickey; Michaelina P. Campione,deceased,supported,S002|S003,
 P008,Giuseppe Angelo Campione,Joseph Campione; Josephum Campione,deceased,supported,S001|S002|S005|S007|S008|S009|S010|S011,The one who came to America. Married in Valguarnera in 1906 and living in Rochester by 1917-18. The middle name Angelo is from family memory.
@@ -38,8 +38,8 @@ P037,Caterina Gianforte,,deceased,supported,S021|S083|S084|S086|S087,
 P038,"Vincenza ""Jenny"" Campione",Jenny Campione|Jennie Scibona,deceased,supported,S002|S031|S403|S404,"Seventeen when she married Andrew Scibona in 1927 (S031). The 1939-1940 Rochester directories list 'Scibona Andrew (Jennie)' at 311 First Street, her parents' house (S403, S404), so she is the sister Jenny named in Angelo's obituary (S002). Predeceased Angelo. Merged on 24 Dec 2026 with the former P023 (Jenny)."
 P039,Andrew Scibona,Andrew Seibona,unknown,supported,S031|S403|S404,"Tailor, of 311 First Street, Rochester, in 1940 (S403). The 1927 marriage index reads 'Seibona'."
 P040,Francesca Lamartina,,unknown,supported,S030,Nineteen when she married in 1919.
-P041,James Urey Smith III,,unknown,supported,S001|S035,"A Louisville lawyer. Identified by his uncommon full name, city and profession."
-P042,Catherine Elizabeth Smith,Catherine Elizabeth Gunther,unknown,family,S001|S081,"Born Catherine Elizabeth Gunther, daughter of Carl Gunther and Eileen Caldwell (S081)."
+P041,James Urey Smith III,,living,supported,S001,Living: name only.
+P042,Catherine Elizabeth Smith,Catherine Elizabeth Gunther,living,family,S001|S081,"Born Gunther, daughter of Carl Gunther and Eileen Caldwell (S081). Living: names only."
 P043,James Urey Smith Jr.,,deceased,supported,S036|S037|S038|S039,"Born in Princeton, Kentucky; grew up in Louisville after his father died."
 P044,Mary Margaret Fitzpatrick,,deceased,lead,S046,Named only in a shared tree so far.
 P045,James Urey Smith,Did,deceased,supported,S038|S040|S043|S045,Known as Did. His childhood home in Princeton is now the Adsmore museum.
@@ -180,7 +180,7 @@ P179,Shell Ransford Smith,,deceased,supported,S040|S041,Born 1877. Married Lilli
 P180,Philadelphia Parker,,deceased,supported,S041,"John Parker Smith's first wife, married in 1856. She died in 1867, with no known children."
 P181,John Eugene Osborne,,deceased,supported,S071,"Governor of Wyoming, then a congressman and assistant secretary of state. Married Selina Smith in 1907."
 P182,Jean Curtis Osborne,,unknown,supported,S071,Born 1908. Wikipedia confuses her name with her mother's.
-P183,Katharine Garrett,,unknown,supported,S072|S074,"Mayme's only child. She lived in the Princeton house for 83 years and on her death in 1984 left it, with money to run it, to the county library. It opened as the Adsmore museum in 1986."
+P183,Katharine Garrett,,deceased,supported,S072|S074,"Mayme's only child. She lived in the Princeton house for 83 years and on her death in 1984 left it, with money to run it, to the county library. It opened as the Adsmore museum in 1986."
 P184,Sylvester Russell Smith,,deceased,supported,S040,1921-1973. James Urey Smith Jr.'s brother.
 P185,Edwin Russell,,deceased,supported,S047,"Listed with Elizabeth in Sylvester Russell's household in the 1900 census. The wife there is Alice, so he may be a half-brother."
 P186,Gabriel S. Russell,,deceased,supported,S047,"Listed with Elizabeth in Sylvester Russell's household in the 1900 census. The wife there is Alice, so he may be a half-brother."
@@ -258,8 +258,8 @@ P223,Gaetano Rosario Ferrera,,deceased,supported,S105,"Brother or sister of Gaet
 P700,Krista Campione,,living,supported,S002|S003,Named as the wife of Joseph (P004) in his parents' obituaries of 2013 and 2020. Living: name only.
 P701,Kathleen Campione,Kathy; Kathleen DelVecchio,living,supported,S002|S003,"Daughter of Angelo and Michaelina, named in both their obituaries. Living: name only."
 P702,Anthony DelVecchio,,living,supported,S002|S003,"Husband of Kathleen (P701), named in both obituaries. Living: name only."
-P703,Vincent Briganti,,unknown,supported,S405,Married Palma Interlicchio in Brooklyn in 1954 (index).
-P704,Josephine Bartolillo,Josephine Interlicchio,unknown,supported,S406,Married Salvatore Interlicchio in Brooklyn in 1955 (index).
+P703,Vincent Briganti,,unknown,supported,S405,"May be living, so only the name and the link are shown."
+P704,Josephine Bartolillo,Josephine Interlicchio,unknown,supported,S406,"May be living, so only the name and the link are shown."
 P705,Alfonse A. Rivoli,,unknown,lead,S407,"Only from a paywalled marriage-index snippet naming Carmela S. Interlicchio. Probably the father of James and Alfred Rivoli named in S408. Possible matches with dates (an Alfonse Rivoli 1924-2008, an Alfonso Rivoli 1921-1989) are unproven."
 P706,Frank J. D'Alimonte,,deceased,supported,S408,"Born in the Bronx; WWII Army veteran; employee representative, Large Division, Pitney Bowes. Lived in New Milford, Conn., then Port Charlotte, Florida, from 1988. Very probably the husband of Connie (Carmela) Interlicchio: see R1007."
 P707,Thomas J. Campione Sr.,Thos Campione,deceased,supported,S410|S414|S411|S412,"Rochester. Husband of Katherine Mallo; brother of Frances T. Russolesi and Joseph P. Campione. Died before December 2011. Probably a son of Filippo and Francesca (lead, R1008): a 'Thos, student' lived at Philip and Frances Campione's house in 1940, and he named sons Philip and Angelo. He is probably NOT Angelo's brother Tom (P022): his sister Frances is not among Angelo's siblings in S002."

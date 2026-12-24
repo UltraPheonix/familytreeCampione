@@ -225,8 +225,6 @@ E704,P014|P040,Residence,1940,1940,"62 Aurora Street, Rochester, New York",suppo
 E705,P014,Occupation,1932-1940,1932,"Rochester, New York",supported,S400|S401|S402,Shoe worker.
 E706,P038|P039,Residence,1939-1940,1939,"311 First Street, Rochester, New York",supported,S403|S404,Andrew Scibona and Jennie lived in the same house as her parents.
 E707,P039,Occupation,1940,1940,"Rochester, New York",supported,S403,Tailor.
-E708,P195|P703,Marriage,1954,1954,"Brooklyn, New York",supported,S405,License index.
-E709,P196|P704,Marriage,1955,1955,"Brooklyn, New York",supported,S406,License index.
 E710,P194|P705,Marriage,date not seen,,New York City,lead,S407,
 E711,P706,Birth,21 April 1927,1927,"Bronx, New York",supported,S408,
 E712,P706,Military service,Second World War,1944,,supported,S408,U.S. Army; inurned with military honors.

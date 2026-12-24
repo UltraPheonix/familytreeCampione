@@ -56,7 +56,7 @@ R056,P024,P025,spouse,supported,S033,
 R057,P041,P003,parent,family,S001,
 R058,P042,P003,parent,family,S001,
 R059,P041,P042,spouse,family,S001,
-R060,P043,P041,parent,family,S001|S035|S036,"Family account: Joseph thinks his grandfather's father had the same name. The name, the III after a Jr., the city and the profession fit (S035, S036). No record naming the father has been opened, so this rests on the family account (restart 24 Dec 2026: changed from supported)."
+R060,P043,P041,parent,family,S001|S036,"Family account: Joseph thinks his grandfather's father had the same name. No record naming father and son has been opened, so this rests on the family's account."
 R061,P044,P041,parent,lead,S046,
 R062,P043,P044,spouse,lead,S046,
 R063,P045,P043,parent,supported,S038|S040,
@@ -420,8 +420,8 @@ R1000,P004,P700,spouse,supported,S002|S003,Named as Joseph's wife in both obitua
 R1001,P006,P701,parent,supported,S002|S003,
 R1002,P007,P701,parent,supported,S002|S003,
 R1003,P701,P702,spouse,supported,S002|S003,
-R1004,P195,P703,spouse,supported,S405,Index only. Her later surname Balsam (S003) implies a second marriage; see Q208.
-R1005,P196,P704,spouse,supported,S406,Index only.
+R1004,P195,P703,spouse,supported,S405,Index entry only.
+R1005,P196,P704,spouse,supported,S406,Index entry only.
 R1006,P194,P705,spouse,lead,S407,Paywalled index snippet; date and place not seen.
 R1007,P194,P706,spouse,lead,S003|S408|S407,"Michaelina's sister was 'Connie (D'Alimonte)' in 2013, when Michaelina lived in Florida. Frank D'Alimonte of Port Charlotte, Florida, died 2013, married 32 years to Connie, and his children include James and Alfred Rivoli; Carmela S. Interlicchio married an Alfonse A. Rivoli, and her father was Alfred. Strong but circumstantial: no record names her as Frank's wife."
 R1008,P014,P707,parent,lead,S402|S410,"1940: 'Thos, student' living at Phillip and Frances Campione's house, 62 Aurora. Thomas named sons Philip and Angelo. Nothing names his parents."
