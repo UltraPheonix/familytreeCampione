@@ -1,18 +1,18 @@
 id,name,aliases,privacy,status,source_ids,notes
-P001,J. C. (living),,living,family,S001,Starting person. Initials only.
-P002,C. C. (living),,living,family,S001,Initials only.
-P003,M. S. C. (living),,living,family,S001,Maternal Smith line. Initials only.
-P004,J. A. C.,,unknown,family,S001,Shown by initials because not confirmed deceased.
-P005,M. C. C.,,unknown,family,S001,Caldwell line. Shown by initials because not confirmed deceased.
+P001,Joseph Campione,,living,family,S001,The tree starts here.
+P002,Christopher Campione,,living,supported,S001|S002,
+P003,Meghan Smith Campione,,living,supported,S001|S002,
+P004,Joseph Angelo Campione,,unknown,supported,S001|S002|S003,
+P005,Margret Caldwell Campione,,unknown,family,S001,Her Caldwell family has not been traced yet.
 P006,Angelo Campione,Angelo F. Campione,deceased,supported,S001|S002|S004|S008,Identified by the family; the obituary's household matches.
 P007,Michaelina Interlicchio,Mickey; Michaelina P. Campione,deceased,supported,S002|S003,
-P008,Giuseppe Angelo Campione,Joseph Campione; Josephum Campione,deceased,supported,S001|S002|S005|S007|S008|S009|S010|S011,"The immigrant. The middle name Angelo is from family memory. His wife, son, birth year and parents agree across records."
-P009,Caterina Lauria,Catherine Campione; Catherinam Lauria,deceased,supported,S002|S004|S007|S008|S012,Records imply births from about 1883 to 1885.
-P010,Gaetano Campione,Cajetano Campione,deceased,supported,S005|S007|S014|S015|S017|S018|S019,"Father of Giuseppe. Life dates come from a shared tree and are leads. Do not confuse with Gaetano Campione (1870-1956) of Rochester, husband of Maria Lombardo."
-P011,Vincenza Mugavero,Vincentia Mugavero; Vincenza Mocanara,deceased,supported,S005|S006|S007|S017|S018,Surname badly garbled in some indexes. Named in full in the 1906 marriage and the 1890 and 1892 baptisms.
+P008,Giuseppe Angelo Campione,Joseph Campione; Josephum Campione,deceased,supported,S001|S002|S005|S007|S008|S009|S010|S011,The one who came to America. Married in Valguarnera in 1906 and living in Rochester by 1917-18. The middle name Angelo is from family memory.
+P009,Caterina Lauria,Catherine Campione; Catherinam Lauria,deceased,supported,S002|S004|S007|S008|S012,Married Giuseppe in Valguarnera in 1906. Records imply a birth between 1883 and 1885.
+P010,Gaetano Campione,Cajetano Campione,deceased,supported,S005|S007|S021|S022|S023,"Lived his whole recorded life in Valguarnera: born, married and died there. His son Giuseppe went to Rochester."
+P011,Vincenza Mugavero,Vincentia Mugavero; Vincenza Mocanara,deceased,supported,S005|S007|S017|S018|S021,"Eighteen when she married. Her eldest known sons were named for the two grandfathers, Giuseppe and Ambrogio."
 P012,Ambrogio Campione,Ambrosio,deceased,supported,S004|S014,Named by his nephew Angelo; the marriage gives the same parents' first names.
 P013,Concetta Campione,,deceased,supported,S004|S015,Named by her nephew Angelo; the marriage gives the same parents' first names.
-P014,Filippo Campione,Phillip,deceased,supported,S004|S019,"Named by his nephew Angelo. The shared tree gives 1895-1957, which would fit a Phillip Campione buried in Rochester; not yet proved."
+P014,Filippo Campione,Phillip,deceased,supported,S004|S030,"Also went to Rochester, and married there in 1919."
 P015,Josepha Campione,Giuseppa,unknown,supported,S018,
 P016,Rosa Campione,,unknown,supported,S017,
 P017,Francesco Spitalieri,,unknown,supported,S015,Born about 1878; son of Salvatore and Giovanna Miraglia.
@@ -21,10 +21,41 @@ P019,Angelo Lauria,Angelus Lauria,deceased,supported,S007,Father of Caterina.
 P020,Josepha Libona,Giuseppa Libona,deceased,supported,S007,Mother of Caterina. Surname as indexed; the page image needs checking.
 P021,Angelo Campione (born 1912),Angelus Campione,unknown,supported,S016,"Elder child of the same couple. The name was used again in 1922, which suggests he died young, but no death record has been found."
 P022,Tom Campione,,deceased,supported,S002,Predeceased his brother Angelo.
-P023,Jenny Campione,,deceased,supported,S002,Predeceased her brother Angelo. Married name unknown.
-P024,Alfred Interlicchio,,unknown,supported,S003,
-P025,Rose Interlicchio,,unknown,supported,S003,Maiden name unknown.
-P026,Giuseppe Campione (born about 1815),,deceased,lead,S020,"Farmer, according to the shared tree."
-P027,Concetta Sottile,,deceased,lead,S020,Born about 1830 according to the shared tree.
-P028,Gaetano Campione (died 1841),,deceased,lead,S020,
-P029,Gaetana Ferrera,,deceased,lead,S020,1798-1847 according to the shared tree.
+P023,Jenny Campione,,deceased,supported,S002,"Predeceased her brother Angelo. Possibly the Vincenza who married in 1927, since Jenny was a common American form of that name."
+P024,Alfred Interlicchio,Alfredo,deceased,supported,S003|S032|S033,From Strongoli in Calabria; settled in Brooklyn.
+P025,Rose Mineo,Rosina; Rose Interlicchio,deceased,supported,S003|S033|S034,"From San Nicola dell'Alto in Calabria, a village founded by Albanian settlers."
+P026,Giuseppe Campione (about 1803-1855),,deceased,supported,S023|S024|S025,"Married at 45 to a bride of 19, and died five years later, when his son Gaetano was three."
+P027,Concetta Sottile,,deceased,supported,S021|S023|S024|S028,Widowed at 24 with a small son.
+P028,Gaetano Campione (died 1841),,deceased,supported,S024|S026|S027,
+P029,Gaetana Ferrera,,deceased,supported,S024|S026,"Her death act says 49, which would make her too young to be the mother of a son born about 1803. One of the ages must be wrong."
+P030,Giuseppe Campione (about 1729-1784),Joseph Campione,deceased,supported,S027|S029,"The earliest proven ancestor. His name comes from his son's death act. The 1784 burial, with a wife Maria 'Bruniro', is very probably his."
+P031,Maria Brunitto,Maria Bruniro,deceased,supported,S027|S029,
+P032,Vittorio Ferrera,,deceased,supported,S026,
+P033,Appolonia Facchino,,deceased,supported,S026,
+P034,Luigi Sottile,,deceased,supported,S024|S028,
+P035,Sebastiana di Sano,,deceased,supported,S024|S028,
+P036,Ambrogio Mugavero,,deceased,supported,S021,The 1873 index gives his surname as Borgese. Mugavero is assumed from his daughter; the page image needs checking.
+P037,Caterina Gianforte,,deceased,supported,S021,
+P038,Vincenza Campione,,deceased,supported,S031,Seventeen when she married in 1927.
+P039,Andrew Seibona,,unknown,supported,S031,Spelling as indexed.
+P040,Francesca Lamartina,,unknown,supported,S030,Nineteen when she married in 1919.
+P041,James Urey Smith III,,unknown,supported,S001|S035,"A Louisville lawyer. Identified by his uncommon full name, city and profession."
+P042,Catherine Elizabeth Smith,,unknown,family,S001,Her birth family has not been traced yet.
+P043,James Urey Smith Jr.,,deceased,supported,S036|S037|S038|S039,"Born in Princeton, Kentucky; grew up in Louisville after his father died."
+P044,Mary Margaret Fitzpatrick,,deceased,lead,S046,Named only in a shared tree so far.
+P045,James Urey Smith,Did,deceased,supported,S038|S040|S043|S045,Known as Did. His childhood home in Princeton is now the Adsmore museum.
+P046,Elizabeth Caldwell Russell,,deceased,supported,S037|S038|S043|S047|S048,"Widowed by 1930, she raised two sons in Louisville."
+P047,John Parker Smith,,deceased,supported,S041|S043|S044|S045,"Came to Princeton about 1871, sold groceries, then ran the Commercial Hotel."
+P048,Nancy Bond Kevil,Nannie,deceased,supported,S040|S041|S043|S044|S045,
+P049,Ransford Smith,,deceased,supported,S041|S042,Born in Vermont. After the War of 1812 he and his brother Addison moved to Kentucky.
+P050,Catharine Graves Howard,,deceased,supported,S041|S042,Widow of John S. Parker when she married Ransford in 1829.
+P051,Benjamin Smith,,deceased,supported,S042|S049,"Of Bethel, Vermont. Twelve children."
+P052,Lois Chase,,deceased,supported,S042,
+P053,Sylvester A. Russell,,deceased,supported,S047,
+P054,Lucinda Caldwell,,deceased,supported,S047,A Caldwell on the Smith side. Whether this is where the family's Caldwell name comes from is an open question.
+P055,James Early Kevil,,deceased,lead,S050|S051,The link to Nancy comes from a compiled genealogy.
+P056,Thomas S. Kevil,,deceased,lead,S050,
+P057,Lucretia Mitchusson,,deceased,lead,S050,
+P058,Benjamin Kevil,,deceased,lead,S050,From South Carolina; described as a Revolutionary War veteran.
+P059,Elizabeth Akin,Betsy,deceased,lead,S050,
+P060,Selina Smith Osborne,Lena,deceased,supported,S040|S041,"Married John E. Osborne, a former governor of Wyoming."

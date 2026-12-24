@@ -18,3 +18,12 @@ No result does not prove that an event never happened.
 | 2026-12-24 | P010, P026 | FamilySearch Family Tree | Profiles GRVT-CRV, G5XY-GWF | S019, S020, leads only | Open the attached civil records |
 | 2026-12-24 | Campione | Geneanet | Campione, Valguarnera | Giovanna, married 1775; Angela, born 1791. No link established | Revisit after generation 8 |
 | 2026-12-24 | Smith | Web obituaries | Maternal grandparents' names | No reliable match | Needs birth years and places |
+| 2026-12-24 | P010, P026-P031 | FamilySearch, Enna civil registration | Acts attached to profiles GRVT-CRV, G5XY-GWF, PHZF-L4Y, PHZF-R2N | S021-S028; generations 7 to 9 | View page images |
+| 2026-12-24 | P030 | FamilySearch, Piazza Armerina parish records | Campione baptisms 1720-1735 | No match for a birth about 1729; S029 burial found | Browse 1727-1731 |
+| 2026-12-24 | P030, P031 | FamilySearch, Piazza Armerina parish records | Their marriage and children, 1748-1785 | No marriage; S053 probable daughter; no baptism for Gaetano | Browse 1750-1785 |
+| 2026-12-24 | Campione | FamilySearch, Piazza Armerina parish records | Campione before 1700 | S052 in 1600, others 1648 and 1667; not linked | None |
+| 2026-12-24 | P014, P038 | FamilySearch, New York county marriages | Children of the two couples | S030, S031 | None |
+| 2026-12-24 | P008 | FamilySearch, New York arrivals 1900-1921 | Giuseppe Campione, born 1873-1877 | Search returned nothing | Try 1913-1917 and spelling variants |
+| 2026-12-24 | P024, P025 | FamilySearch | Alfred and Rose Interlicchio, Brooklyn | S032, S033, S034 | Strongoli civil records |
+| 2026-12-24 | P043, P045 | FamilySearch | James Urey Smith, Kentucky | S036-S039, S043-S047 | None |
+| 2026-12-24 | P041 | Newspapers.com | Courier-Journal, 19 May 1977, page 47 | Page could not be opened | Read it at a library |

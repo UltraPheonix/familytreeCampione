@@ -1,44 +1,45 @@
-# Our family so far
+# Findings
 
-[Open the interactive tree](Family%20tree.html) (download it first; GitHub shows only the code)
-
-## A story to start with
-
-In August 2001 Angelo Campione, born in Rochester in 1922, posted in the online guestbook of his parents' Sicilian town. He had visited in 1984 for the feast of Saint Christopher. He named his father Giuseppe, his mother Caterina Lauria, and his father's siblings Ambrosio, Filippo and Concetta (S004).
-
-The parish registers bear him out. Ambrogio's 1912 marriage and Concetta's 1909 marriage both name parents called Gaetano and Vincenza (S014, S015). Giuseppe's own 1906 marriage names the same couple, with the mother's full name: Vincenza Mugavero (S007).
+[The line, as a story](The%20line.html) and [the interactive tree](Family%20tree.html) open in a browser once downloaded.
 
 ## The Campione line
 
 | Generation | Couple | Confidence |
 | --- | --- | --- |
-| 4 | Angelo Campione (1922–2020) and Michaelina Interlicchio (1922–2013) | High: S001, S002, S003 |
-| 5 | Giuseppe Angelo Campione (1875–1945) and Caterina Lauria (about 1884–1962) | High: S002, S007, S008 |
-| 6 | Gaetano Campione and Vincenza Mugavero | High for names: S005, S007. Low for their dates: S019 |
-| 7 | Giuseppe Campione (born about 1815) and Concetta Sottile | Low until the records are opened: S020 |
-| 8 | Gaetano Campione (died 1841) and Gaetana Ferrera (1798–1847) | Low until the records are opened: S020 |
+| 4 | Angelo Campione (1922-2020) and Michaelina Interlicchio (1922-2013) | High: S001, S002, S003 |
+| 5 | Giuseppe Angelo Campione (1875-1945) and Caterina Lauria (about 1884-1962) | High: S002, S005, S007, S008 |
+| 6 | Gaetano Campione (1851-1923) and Vincenza Mugavero (born about 1855) | High: S007, S021, S022, S023 |
+| 7 | Giuseppe Campione (about 1803-1855) and Concetta Sottile (born 1830) | High: S021, S023, S024, S025 |
+| 8 | Gaetano Campione (died 1841) and Gaetana Ferrera (died 1847) | High for names: S024, S025, S026, S027 |
+| 9 | Giuseppe Campione and Maria Brunitto | Medium: named in one index entry, S027. His dates (about 1729-1784) are a probable match, S029 |
 
-**Migration.** Giuseppe and Caterina married in Valguarnera on 21 February 1906. Their son Angelo was born there in December 1912 (S016). By 1917–18 Giuseppe was registered for the draft in Rochester (S009). The ship record has not been found.
+Angelo's own guestbook post (S004) names his father's siblings Ambrosio, Filippo and Concetta. Separate marriage records (S014, S015, S030) give all three the same parents, Gaetano and Vincenza.
 
-## The Lauria line
+## The Interlicchio line
 
-Caterina's parents were Angelo Lauria and Josepha Libona (S007). Angelo's post names her siblings: Pipino, Francesco, Agata, Grazia and Rosaria (S004).
+Michaelina's parents were Calabrian: Alfred from Strongoli and Rose Mineo from San Nicola dell'Alto (S032, S034). The 1940 census lists the same children as Michaelina's obituary (S003, S033). High.
 
-## Details that changed the picture
+## The Smith line
 
-- The family settled in **Rochester, not Syracuse**. The Campiones buried in Syracuse trace to Marsala and show no link to this line.
-- "Vincenza Mocanara" in one Social Security index is Vincenza Mugavero.
-- Rochester had at least one other Gaetano Campione (1870–1956, wife Maria Lombardo). He is a different man.
+| Generation | Couple | Confidence |
+| --- | --- | --- |
+| 3 | James Urey Smith III and Catherine Elizabeth Smith | Family account, S001 |
+| 4 | James Urey Smith Jr. (1914-1977) | Medium. The name, the III, Louisville and the profession fit; no record naming father and son has been opened |
+| 5 | James Urey Smith (1879-1925) and Elizabeth Russell (1888-1976) | High: S036, S037, S038, S043 |
+| 6 | John Parker Smith (1836-1911) and Nancy Bond Kevil (1852-1916) | High: S043, S044, S045 |
+| 7 | Ransford Smith (1793-1868) and Catharine Graves Howard (1803-1857) | Medium: S041, S042, contributed memorials |
+| 8 | Benjamin Smith (1753-1822) and Lois Chase (1756-1832) | Medium: S042, S049, contributed memorials |
 
-## What we still cannot say
+The Kevil generations above Nancy come from a compiled genealogy (S050) and are leads.
 
-- The parish and US records were mostly read as indexes. The page images still need checking.
-- Which of two 1875 birth acts is Giuseppe's (S013).
-- Whether Francavilla belongs to the Interlicchio line or another branch.
-- Nothing has been found yet on the Smith or Caldwell lines.
+## Conflicts
 
-## Three next searches
+- Gaetana Ferrera's death act says she was 49 in 1847. Her son's acts put his birth about 1803-1805. One age must be wrong.
+- The 1873 index gives Vincenza's father as Ambrogio Borgese, not Mugavero.
+- Two Giuseppe Campiones were born in Valguarnera in 1875, acts 97 and 430 (S013). Neither act has been opened. The parents are secure from his marriage and Social Security record.
+- The Campiones of Syracuse came from Marsala and show no link to this line.
+- No Francavilla record has been found.
 
-1. Gaetano's 1873 marriage and 1923 death acts, to prove generation 7.
-2. The May 1850 marriage of Giuseppe Campione and Concetta Sottile, to prove generation 8.
-3. New York passenger arrivals, 1906–1917, for Campione and Lauria from Valguarnera.
+## Limits
+
+Most records were read as indexes. The page images still need checking, especially for spellings.

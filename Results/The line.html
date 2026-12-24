@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Campione line</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Piazzolla:ital,opsz,wght@0,8..30,400;0,8..30,600;0,8..30,800;1,8..30,400&family=Archivo:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --stone:#E7E5DB; --stone-2:#DEDBCF; --ink:#15180F; --ink-soft:#4A4E3F;
+  --oxblood:#6E2015; --sulfur:#A87B22; --rule:#C3C0B2;
+  --serif:"Piazzolla",Georgia,"Times New Roman",serif;
+  --sans:"Archivo","Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--stone);color:var(--ink);
+  font-family:var(--serif);font-size:18px;line-height:1.55;
+  font-variant-numeric:oldstyle-num;
+}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+a{color:inherit}
+h1,h2,h3{font-weight:800;line-height:1.05;letter-spacing:-.015em;margin:0}
+
+/* ---------- hero: the descent ---------- */
+.hero{padding:9vh 0 4vh}
+.hero h1{font-size:clamp(3.2rem,11vw,7.5rem);letter-spacing:-.04em}
+.hero .sub{
+  font-family:var(--sans);font-size:.95rem;line-height:1.5;color:var(--ink-soft);
+  max-width:46ch;margin:1.1rem 0 0;font-variant-numeric:lining-num;
+}
+.stair{margin:6vh 0 0;border-top:1px solid var(--rule)}
+.step{
+  display:grid;grid-template-columns:5.5rem 1fr auto;gap:1.2rem;align-items:baseline;
+  padding:.62rem 0;border-bottom:1px solid var(--rule);text-decoration:none;
+}
+.step:hover .nm,.step:focus-visible .nm{color:var(--oxblood)}
+.step .yr{
+  font-family:var(--sans);font-size:.8rem;color:var(--ink-soft);
+  font-variant-numeric:lining-num;letter-spacing:.02em;
+}
+.step .nm{font-size:clamp(1.05rem,2.4vw,1.6rem);font-weight:600;transition:color .15s}
+.step .pl{font-family:var(--sans);font-size:.76rem;color:var(--ink-soft);text-align:right}
+.step .nm i{font-weight:400;font-style:italic;color:var(--ink-soft);margin-left:.5ch;font-size:.82em}
+/* each generation steps further right: the descent made visible */
+.step .nm{padding-left:calc(var(--d,0) * 1.1ch)}
+
+/* ---------- section headings ---------- */
+section{padding:7vh 0 0}
+.head{display:flex;align-items:flex-end;justify-content:space-between;gap:2rem;flex-wrap:wrap;
+  border-bottom:3px solid var(--ink);padding-bottom:.4rem;margin-bottom:2.2rem}
+.head h2{font-size:clamp(1.7rem,4.5vw,2.6rem)}
+.head p{margin:0;font-family:var(--sans);font-size:.8rem;color:var(--ink-soft);max-width:34ch}
+
+/* ---------- the ladder ---------- */
+.gen{
+  display:grid;grid-template-columns:7rem 1fr;gap:1.6rem;
+  padding:1.9rem 0;border-bottom:1px solid var(--rule);
+}
+.gen:last-child{border-bottom:0}
+.gen .meta{font-family:var(--sans);font-size:.78rem;color:var(--ink-soft);font-variant-numeric:lining-num}
+.gen .meta b{display:block;font-size:1.45rem;font-weight:600;color:var(--ink);
+  font-family:var(--serif);letter-spacing:-.01em;margin-bottom:.15rem}
+.couple{display:flex;flex-wrap:wrap;align-items:baseline;gap:.2rem 1rem;margin-bottom:.5rem}
+.couple .p{font-size:1.32rem;font-weight:600;letter-spacing:-.01em}
+.couple .p span{font-weight:400;color:var(--ink-soft);font-size:1rem;margin-left:.45rem;
+  font-variant-numeric:lining-num}
+.couple .amp{color:var(--sulfur);font-size:1.3rem;font-style:italic}
+.gen p{margin:0;max-width:62ch;color:var(--ink-soft)}
+.gen p em{font-style:italic;color:var(--ink)}
+.cites{margin-top:.7rem;display:flex;flex-wrap:wrap;gap:.35rem}
+.cite{
+  font-family:var(--sans);font-size:.7rem;letter-spacing:.01em;text-decoration:none;
+  border:1px solid var(--rule);border-radius:2px;padding:.14rem .42rem;color:var(--ink-soft);
+  background:var(--stone-2);
+}
+.cite:hover,.cite:focus-visible{border-color:var(--oxblood);color:var(--oxblood)}
+.unproven{border-left:3px solid var(--sulfur);padding-left:1.1rem;margin-left:-1.1rem}
+.flag{font-family:var(--sans);font-size:.7rem;color:var(--sulfur);letter-spacing:.03em;
+  display:inline-block;margin-bottom:.3rem}
+
+/* ---------- branches ---------- */
+.branches{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:3rem;align-items:start}
+.branch h3{font-size:1.2rem;margin-bottom:.1rem}
+.branch .where{font-family:var(--sans);font-size:.74rem;color:var(--sulfur);margin-bottom:.6rem}
+.branch p{margin:0 0 .6rem;font-size:.97rem;color:var(--ink-soft);max-width:40ch}
+.branch ul{margin:0;padding:0;list-style:none;border-top:1px solid var(--rule)}
+.branch li{padding:.4rem 0;border-bottom:1px solid var(--rule);font-size:.95rem;
+  display:flex;justify-content:space-between;gap:1rem}
+.branch li span{font-family:var(--sans);font-size:.72rem;color:var(--ink-soft);
+  text-align:right;white-space:nowrap;font-variant-numeric:lining-num}
+
+/* ---------- open questions ---------- */
+.q{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem 3rem}
+.q div{border-top:2px solid var(--ink);padding-top:.7rem}
+.q h3{font-size:1.02rem;margin-bottom:.3rem;font-weight:600}
+.q p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+
+footer{margin-top:8vh;padding:2rem 0 4rem;border-top:1px solid var(--rule);
+  font-family:var(--sans);font-size:.78rem;color:var(--ink-soft)}
+footer a{color:var(--oxblood)}
+footer p{max-width:60ch}
+
+@media (max-width:620px){
+  body{font-size:17px}
+  .step{grid-template-columns:4.2rem 1fr;gap:.8rem}
+  .step .pl{display:none}
+  .step .nm{padding-left:calc(var(--d,0) * .55ch)}
+  .gen{grid-template-columns:1fr;gap:.5rem}
+  .gen .meta b{display:inline;margin-right:.5rem}
+  .q{grid-template-columns:1fr}
+  .unproven{margin-left:0}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <h1>Campione</h1>
+  <p class="sub">Nine generations, from a hill town in central Sicily to Rochester, New York. From Angelo back, every name comes from an obituary or a birth, marriage, death or parish record. Choose a name to see what it rests on.</p>
+
+  <nav class="stair" aria-label="The direct line, newest first">
+    <a class="step" href="#g1" style="--d:0"><span class="yr">today</span><span class="nm">Joseph Campione</span><span class="pl"></span></a>
+    <a class="step" href="#g1" style="--d:1"><span class="yr"></span><span class="nm">Christopher Campione</span><span class="pl"></span></a>
+    <a class="step" href="#g1" style="--d:2"><span class="yr"></span><span class="nm">Joseph Angelo Campione</span><span class="pl"></span></a>
+    <a class="step" href="#g4" style="--d:3"><span class="yr">1922</span><span class="nm">Angelo Campione</span><span class="pl">Rochester, New York</span></a>
+    <a class="step" href="#g5" style="--d:4"><span class="yr">1875</span><span class="nm">Giuseppe Angelo Campione <i>the emigrant</i></span><span class="pl">Valguarnera &rarr; Rochester</span></a>
+    <a class="step" href="#g6" style="--d:5"><span class="yr">1851</span><span class="nm">Gaetano Campione</span><span class="pl">Valguarnera Caropepe</span></a>
+    <a class="step" href="#g7" style="--d:6"><span class="yr">c. 1803</span><span class="nm">Giuseppe Campione</span><span class="pl">Valguarnera Caropepe</span></a>
+    <a class="step" href="#g8" style="--d:7"><span class="yr">d. 1841</span><span class="nm">Gaetano Campione</span><span class="pl">Valguarnera Caropepe</span></a>
+    <a class="step" href="#g9" style="--d:8"><span class="yr">c. 1729</span><span class="nm">Giuseppe Campione</span><span class="pl">Valguarnera Caropepe</span></a>
+  </nav>
+</header>
+
+<section id="line">
+  <div class="head">
+    <h2>The line, read backwards</h2>
+    <p>Giuseppe, Gaetano, Giuseppe, Gaetano. The two names alternate for four generations, which is how Sicilian families named sons after grandfathers.</p>
+  </div>
+
+  <div class="gen" id="g1">
+    <div class="meta"><b>Parents</b></div>
+    <div>
+      <div class="couple"><span class="p">Christopher Campione</span><span class="amp">&amp;</span><span class="p">Meghan Smith</span></div>
+      <p>Joseph's parents. His father's line runs back through Sicily; his mother's Smith line runs back through Kentucky, and has its own branch below.</p>
+    </div>
+  </div>
+
+  <div class="gen">
+    <div class="meta"><b>Grandparents</b></div>
+    <div>
+      <div class="couple"><span class="p">Joseph Angelo Campione</span><span class="amp">&amp;</span><span class="p">Margret Caldwell</span></div>
+      <p>He carries the names of his grandfather Giuseppe and his father Angelo. Margret's own family has not been traced yet.</p>
+    </div>
+  </div>
+
+  <div class="gen" id="g4">
+    <div class="meta"><b>1922</b>born Rochester</div>
+    <div>
+      <div class="couple">
+        <span class="p">Angelo Campione<span>1922&ndash;2020</span></span><span class="amp">&amp;</span>
+        <span class="p">Michaelina Interlicchio<span>1922&ndash;2013</span></span>
+      </div>
+      <p>The first generation born in America, and the one who kept the connection. He visited Valguarnera in 1984 for the feast of Saint Christopher, and in 2001 he posted in the town's online guestbook naming his parents, his uncles <em>Ambrosio</em> and <em>Filippo</em>, and his aunt <em>Concetta</em> &mdash; the note that opened this whole line. He married Michaelina in Brooklyn in 1946; they died in Florida, aged 98 and 90.</p>
+      <div class="cites">
+        <a class="cite" href="https://www.dignitymemorial.com/obituaries/pompano-beach-fl/angelo-campione-9857366">Obituary, 2020</a>
+        <a class="cite" href="http://www.valguarnera.com/guestbook_old.htm">His 2001 guestbook post</a>
+        <a class="cite" href="https://www.familysearch.org/ark:/61903/1:1:KQPP-FTB">1940 census</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="gen" id="g5">
+    <div class="meta"><b>1875</b>Valguarnera &rarr; Rochester</div>
+    <div>
+      <div class="couple">
+        <span class="p">Giuseppe Angelo Campione<span>1875&ndash;1945</span></span><span class="amp">&amp;</span>
+        <span class="p">Caterina Lauria<span>c.1884&ndash;1962</span></span>
+      </div>
+      <p>The one who crossed. Born in Valguarnera on 4 March 1875, married there on 21 February 1906 &mdash; he was 31, she was 23. A first son called Angelo was baptised in the town in December 1912, so Caterina was still in Sicily then. By 1917&ndash;18 Giuseppe was registering for the draft in Rochester as an Italian citizen. The Angelo born there in 1922 was given the name again, which suggests the first boy died young. He died there in 1945, she in 1962. Both are buried in Holy Sepulchre Cemetery.</p>
+      <div class="cites">
+        <a class="cite" href="https://www.familysearch.org/ark:/61903/1:1:XQGC-SW5N">Marriage, 1906</a>
+        <a class="cite" href="https://www.familysearch.org/ark:/61903/1:1:WZQ4-ZCZM">Draft card, 1917&ndash;18</a>
+        <a class="cite" href="https://www.familysearch.org/ark:/61903/1:1:6KMT-GH9R">Social Security file</a>
+        <a class="cite" href="https://www.findagrave.com/memorial/173940494/giuseppe-campione">Grave</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="gen" id="g6">
+    <div class="meta"><b>1851</b>Valguarnera Caropepe</div>
+    <div>
+      <div class="couple">
+        <span class="p">Gaetano Campione<span>1851&ndash;1923</span></span><span class="amp">&amp;</span>
+        <span class="p">Vincenza Mugavero<span>b. c.1855</span></span>
+      </div>
+      <p>Born, married and died in the same town. He was 21 and she was 18 when they married on 31 January 1873. At least six of their children are on record: Giuseppe, Ambrogio, Concetta, Filippo, Josepha and Rosa. Two of their sons &mdash; Giuseppe and Filippo &mdash; ended up in Rochester.</p>
+      <div class="cites">
+        <a class="cite" href="https://www.familysearch.org/ark:/61903/1:1:XQ84-PGZZ">Birth act, 1851</a>
+        <a class="cite" href="https://www.familysearch.org/ark:/61903/1:1:6NZQ-ZZ1X">Marriage act, 1873</a>
+        <a class="cite" href="https://www.familysearch.org/ark:/61903/1:1:XQXB-Q3RD">Death act, 1923</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="gen" id="g7">
+    <div class="meta"><b>c.1803</b>Valguarnera Caropepe</div>
+    <div>
+      <div class="couple">
+        <span class="p">Giuseppe Campione<span>c.1803&ndash;1855</span></span><span class="amp">&amp;</span>
+        <span class="p">Concetta Sottile<span>b. 1830</span></span>
+      </div>
+      <p>He married at 45; she was 19. Their son Gaetano was born the following year, and Giuseppe died in 1855, when the boy was three. Concetta was widowed at 24. Her own parents were Luigi Sottile and Sebastiana di Sano.</p>
+      <div class="cites">
+        <a class="cite" href="https://www.familysearch.org/ark:/61903/1:1:6NZQ-NNFW">Marriage act, 1850</a>
+        <a class="cite" href="https://www.familysearch.org/ark:/61903/1:1:6NZQ-9TMF">Death act, 1855</a>
+        <a class="cite" href="https://www.familysearch.org/ark:/61903/1:1:XQ84-6FDX">Her birth act, 1830</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="gen" id="g8">
+    <div class="meta"><b>d. 1841</b>Valguarnera Caropepe</div>
+    <div>
+      <div class="couple">
+        <span class="p">Gaetano Campione<span>d. 1841</span></span><span class="amp">&amp;</span>
+        <span class="p">Gaetana Ferrera<span>d. 1847</span></span>
+      </div>
+      <p>Both named in their son's marriage and death acts. He died in November 1841, she in August 1847 &mdash; her act gives her age as 49, which cannot be right if her son was born about 1803, so one of the ages must be wrong. Her parents were Vittorio Ferrera and Appolonia Facchino.</p>
+      <div class="cites">
+        <a class="cite" href="https://www.familysearch.org/ark:/61903/1:1:6NZ3-YZ7N">His death act, 1841</a>
+        <a class="cite" href="https://www.familysearch.org/ark:/61903/1:1:6NZQ-SDZL">Her death act, 1847</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="gen unproven" id="g9">
+    <div class="meta"><b>c.1729</b>Valguarnera Caropepe</div>
+    <div>
+      <span class="flag">the oldest name so far</span>
+      <div class="couple">
+        <span class="p">Giuseppe Campione<span>c.1729&ndash;1784</span></span><span class="amp">&amp;</span>
+        <span class="p">Maria Brunitto</span>
+      </div>
+      <p>His name survives only because the clerk who recorded his son's death in 1841 wrote down both parents. A burial in the same town in September 1784, of a Joseph Campione aged 55 whose wife was Maria <em>Bruniro</em>, is very probably him. That puts his birth around 1729, nearly 300 years ago.</p>
+      <div class="cites">
+        <a class="cite" href="https://www.familysearch.org/ark:/61903/1:1:6NZ3-YZ7N">Named in the 1841 act</a>
+        <a class="cite" href="https://www.familysearch.org/ark:/61903/1:1:X78S-J75N">Burial, 1784</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="branches">
+  <div class="head">
+    <h2>The branches that married in</h2>
+    <p>Four families that joined the line, and where each came from.</p>
+  </div>
+
+  <div class="branches">
+    <div class="branch">
+      <h3>Lauria</h3>
+      <p class="where">Valguarnera Caropepe, Sicily</p>
+      <p>Caterina's family. Her 1906 marriage names her parents; Angelo's guestbook post names her brothers and sisters, so her generation is nearly complete.</p>
+      <ul>
+        <li>Angelo Lauria <span>father</span></li>
+        <li>Josepha Libona <span>mother</span></li>
+        <li>Pipino, Francesco <span>brothers</span></li>
+        <li>Agata, Grazia, Rosaria <span>sisters</span></li>
+      </ul>
+    </div>
+
+    <div class="branch">
+      <h3>Mugavero</h3>
+      <p class="where">Valguarnera Caropepe, Sicily</p>
+      <p>Vincenza's family, from her 1873 marriage act. The index gives her father's surname as Borgese rather than Mugavero, so the original page still needs a look.</p>
+      <ul>
+        <li>Ambrogio Mugavero <span>father</span></li>
+        <li>Caterina Gianforte <span>mother</span></li>
+      </ul>
+    </div>
+
+    <div class="branch">
+      <h3>Interlicchio &amp; Mineo</h3>
+      <p class="where">Calabria &rarr; Brooklyn</p>
+      <p>Michaelina's parents, the one Italian branch that is not Sicilian. Alfred came from Strongoli, near the Ionian coast; Rose from San Nicola dell'Alto, a village founded by Albanian settlers.</p>
+      <ul>
+        <li>Alfred Interlicchio <span>b. 1899, Strongoli</span></li>
+        <li>Rose Mineo <span>b. 1902, San Nicola</span></li>
+        <li>Rosalie, Carmela, Palma, Salvatore <span>her siblings</span></li>
+      </ul>
+    </div>
+
+    <div class="branch">
+      <h3>Smith</h3>
+      <p class="where">Vermont &rarr; Kentucky</p>
+      <p>Joseph's mother's line, who were settlers moving west. Ransford Smith left Bethel, Vermont after the War of 1812 and reached Kentucky. The family's house in Princeton is now the Adsmore museum.</p>
+      <ul>
+        <li>James Urey Smith III <span>Louisville</span></li>
+        <li>James Urey Smith Jr. <span>1914&ndash;1977</span></li>
+        <li>James Urey "Did" Smith <span>1879&ndash;1925</span></li>
+        <li>John Parker Smith <span>1836&ndash;1911</span></li>
+        <li>Ransford Smith <span>1793&ndash;1868</span></li>
+        <li>Benjamin Smith <span>1753&ndash;1822</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="open">
+  <div class="head">
+    <h2>Not settled yet</h2>
+    <p>Kept separate from the proven line on purpose. Each one has a specific record that would answer it.</p>
+  </div>
+  <div class="q">
+    <div>
+      <h3>Giuseppe's parents, before 1729</h3>
+      <p>No baptism for him has been indexed. The Valguarnera baptism books would have to be read page by page for 1727&ndash;1731. Other Campiones were being baptised in the town as early as 1600.</p>
+    </div>
+    <div>
+      <h3>The Louisville Smith link</h3>
+      <p>Joseph's grandfather was a lawyer in Louisville, which fits James Urey Smith III. No record opened so far names James Urey Smith Jr. as his father; the <em>Courier-Journal</em> for 19 May 1977 may.</p>
+    </div>
+    <div>
+      <h3>The crossing</h3>
+      <p>No passenger list has been found. The likely window is 1913&ndash;1917, though Giuseppe may have gone ahead.</p>
+    </div>
+    <div>
+      <h3>Francavilla</h3>
+      <p>The family also remembers a Francavilla. Nothing in the records points there yet. Worth asking which relative that was said about.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p><strong>A note on confidence.</strong> The Sicilian records were read as indexes, not yet as page images, so spellings may change. The 1784 burial is a strong match rather than a certainty. The link between the two youngest James Urey Smiths rests on name, city and profession.</p>
+  <p>Full tables, sources and failed searches: <a href="Family%20tree.html">the interactive tree</a> &middot; <a href="Findings.md">Findings</a> &middot; <a href="../Research/Search%20log.md">Search log</a></p>
+</footer>
+
+</div>
+</body>
+</html>
