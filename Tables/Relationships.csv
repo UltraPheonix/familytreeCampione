@@ -68,15 +68,15 @@ R068,P047,P048,spouse,supported,S044,
 R069,P049,P047,parent,supported,S041|S042|S074,
 R070,P050,P047,parent,supported,S041|S042|S074,
 R071,P049,P050,spouse,supported,S042,
-R072,P051,P049,parent,lead,S042,Downgraded to lead by the 24 Dec 2026 audit: Ransford Smith (b. 1793) as son of Benjamin Smith and Lois Chase of Bethel rests only on a Find a Grave contributor biography (S042). No record or published source cited. Child (1911) says Lois had twelve children but th
-R073,P052,P049,parent,lead,S042,Downgraded to lead by the 24 Dec 2026 audit: Ransford Smith (b. 1793) as son of Benjamin Smith and Lois Chase of Bethel rests only on a Find a Grave contributor biography (S042). No record or published source cited. Child (1911) says Lois had twelve children but th
+R072,P051,P049,parent,supported,S042|S2306,"Ransford's Bethel, Vt., birth card: ""Ransford Smith, 1792 May 8, mother Lois, father Benj. Smith"" (S2306). The gravestone gives 1793, and brother Benjamin's card is dated Dec 1791, so one year is wrong."
+R073,P052,P049,parent,supported,S042|S2306,"Ransford's Bethel, Vt., birth card: ""Ransford Smith, 1792 May 8, mother Lois, father Benj. Smith"" (S2306). The gravestone gives 1793, and brother Benjamin's card is dated Dec 1791, so one year is wrong."
 R074,P051,P052,spouse,supported,S042|S902|S2300,
 R075,P053,P046,parent,supported,S047,
 R076,P054,P046,parent,supported,S047,
 R077,P047,P060,parent,supported,S041,
 R078,P048,P060,parent,supported,S041,
 R079,P055,P048,parent,supported,S050|S074|S200|S202,
-R080,P056,P055,parent,lead,S050,
+R080,P056,P055,parent,supported,S050|S2302,
 R081,P057,P055,parent,lead,S050,
 R082,P058,P056,parent,lead,S050,
 R083,P059,P056,parent,lead,S050,
@@ -231,26 +231,26 @@ R232,P098,P151,parent,supported,S062|S316,
 R233,P099,P151,parent,supported,S062|S316,
 R234,P098,P152,parent,supported,S062|S316,
 R235,P099,P152,parent,supported,S062|S316,
-R236,P051,P153,parent,lead,S042|S073,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
-R237,P052,P153,parent,lead,S042|S073,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
-R238,P051,P154,parent,lead,S042|S073,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
-R239,P052,P154,parent,lead,S042|S073,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
-R240,P051,P155,parent,lead,S042|S073,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
-R241,P052,P155,parent,lead,S042|S073,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
-R242,P051,P156,parent,lead,S042|S073,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
-R243,P052,P156,parent,lead,S042|S073,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
-R244,P051,P157,parent,lead,S042|S073,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
-R245,P052,P157,parent,lead,S042|S073,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
-R246,P051,P158,parent,lead,S042|S073,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
-R247,P052,P158,parent,lead,S042|S073,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
-R248,P051,P159,parent,lead,S042|S073,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
-R249,P052,P159,parent,lead,S042|S073,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
-R250,P051,P160,parent,lead,S042|S073,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
-R251,P052,P160,parent,lead,S042|S073,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
-R252,P051,P161,parent,lead,S042|S073,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
-R253,P052,P161,parent,lead,S042|S073,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
-R254,P051,P162,parent,lead,S042|S073,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
-R255,P052,P162,parent,lead,S042|S073,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
+R236,P051,P153,parent,supported,S042|S073|S2306,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
+R237,P052,P153,parent,supported,S042|S073|S2306,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
+R238,P051,P154,parent,supported,S042|S073|S2306,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
+R239,P052,P154,parent,supported,S042|S073|S2306,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
+R240,P051,P155,parent,supported,S042|S073|S2306,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
+R241,P052,P155,parent,supported,S042|S073|S2306,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
+R242,P051,P156,parent,supported,S042|S073|S2306,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
+R243,P052,P156,parent,supported,S042|S073|S2306,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
+R244,P051,P157,parent,supported,S042|S073|S2306,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
+R245,P052,P157,parent,supported,S042|S073|S2306,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
+R246,P051,P158,parent,supported,S042|S073|S2306,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
+R247,P052,P158,parent,supported,S042|S073|S2306,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
+R248,P051,P159,parent,supported,S042|S073|S2306,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
+R249,P052,P159,parent,supported,S042|S073|S2306,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
+R250,P051,P160,parent,supported,S042|S073|S2306,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
+R251,P052,P160,parent,supported,S042|S073|S2306,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
+R252,P051,P161,parent,supported,S042|S073|S2306,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
+R253,P052,P161,parent,supported,S042|S073|S2306,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
+R254,P051,P162,parent,supported,S042|S073|S2306,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
+R255,P052,P162,parent,supported,S042|S073|S2306,"Downgraded to lead by the 24 Dec 2026 audit: Children of Benjamin Smith and Lois Chase cited only to Find a Grave memorials (S042, S073)."
 R256,P049,P163,spouse,supported,S042,
 R257,P049,P164,parent,lead,S042,Downgraded to lead by the 24 Dec 2026 audit: Ransford Smith's children by both wives cited only to Find a Grave (S042).
 R258,P163,P164,parent,lead,S042,Downgraded to lead by the 24 Dec 2026 audit: Ransford Smith's children by both wives cited only to Find a Grave (S042).
@@ -538,7 +538,7 @@ R1325,P300,P309,parent,lead,S203,Child named by Bassett (S203); OCR or compiled 
 R1328,P056,P311,spouse,lead,S203|S205,Married 7 Dec 1821 in Hopkins County (S203). The 1885 history names a couple 'Thomas and Sarah Kevil of Caldwell County' (S205); that this Thomas is P056 rests on Bassett.
 R1329,P311,P055,parent,lead,S203,"Bassett makes Sarah Nichols the mother of James Early Kevil, born 28 Nov 1822, after the Dec 1821 marriage. Conflicts with R081 (Lucretia Mitchusson, S050). See Q100."
 R1330,P056,P316,parent,lead,S205|S203,Daughter of Thomas Kevil per the 1885 history (S205); identified with P056 by Bassett (S203).
-R1331,P056,P317,parent,lead,S205|S203,Daughter of Thomas Kevil per the 1885 history (S205); identified with P056 by Bassett (S203).
+R1331,P056,P317,parent,supported,S205|S203|S2302,Daughter of Thomas Kevil per the 1885 history (S205); identified with P056 by Bassett (S203).
 R1332,P056,P318,parent,lead,S205|S203,Daughter of Thomas Kevil per the 1885 history (S205); identified with P056 by Bassett (S203).
 R1333,P311,P317,parent,lead,S205|S203,The 1885 history names her parents as Thomas and Sarah Kevil (S205).
 R1334,P311,P318,parent,lead,S205|S203,The 1885 history names her parents as Thomas and Sarah Kevil (S205).
@@ -552,7 +552,7 @@ R1341,P053,P054,spouse,supported,S206,"Married 17 Jul 1878 (S206, finding aid se
 R1342,P320,P053,parent,supported,S206|S207,"The 1923 obituary calls him 'a son of the late Judge W. E. Russell' (S207); the finding aid names both parents (S206). Identity of P053: the lawyer of Lebanon matches Lucinda Caldwell as wife (S047, S206), sons Edwin, Sylvester A. Jr. and Gabriel (as in the 1900 household) and Elizabeth's birthplace 'Marion, Kentucky', which fits Marion County, whose seat is Lebanon."
 R437,P321,P053,parent,supported,S206|S208,"'her son, Mr. S. A. Russell' (S208); finding aid (S206)."
 R438,P320,P321,spouse,supported,S206|S208,She is called the widow of Judge W. E. Russell (S208).
-R439,P322,P320,parent,lead,S209,"'Mr Andrew Russell, the father of the late Judge W. E. Russell' (S209). Downgraded to lead by the 24 Dec 2026 audit: Andrew Russell as father of Judge W. E. Russell rests on a single 1920 newspaper reminiscence (S209). No record."
+R439,P322,P320,parent,supported,S209|S2304|S2305,"'Mr Andrew Russell, the father of the late Judge W. E. Russell' (S209). Downgraded to lead by the 24 Dec 2026 audit: Andrew Russell as father of Judge W. E. Russell rests on a single 1920 newspaper reminiscence (S209). No record."
 R440,P054,P185,parent,supported,S206,"The finding aid names W. Edwin Russell (1882-1932) as a child of Sylvester and Lula (Lucinda) Caldwell, so he is a full brother of Elizabeth, not a half-brother."
 R441,P054,P187,parent,supported,S206,The finding aid's list of the four children of Sylvester and Lula Caldwell continues 'Sylvester A. Ru...' (cut off in the extract).
 R443,P323,P174,spouse,supported,S205,"James M. Early married second 'Miss Fannie E. Smith, a daughter of Ransford Smith' (S205). Matches P174 (Frances Elizabeth Smith, 1848-1933, married James Madison Early) by name, father and place."
@@ -838,7 +838,7 @@ R2804,P1853,P1857,parent,supported,S1032,
 R2805,P1854,P1857,parent,lead,S1032,
 R2806,P1858,P1859,parent,lead,S1033|S1034,Death notice index names parents Andrew and Elizabeth.
 R2807,P322,P1859,parent,lead,S1033|S1034,Andrew Russell of Columbia: same name and town as P322 (S209); not proved to be the same man.
-R2808,P322,P1858,spouse,lead,S1034|S1033,"1850 household of Andrew J. Russell, Adair County; identification with P322 probable, not proved."
+R2808,P322,P1858,spouse,supported,S1034|S1033|S2303,"1850 household of Andrew J. Russell, Adair County; identification with P322 probable, not proved."
 R2809,P322,P1860,parent,lead,S1034,1850 household; relationships not stated in 1850.
 R2810,P1858,P1860,parent,lead,S1034,1850 household; relationships not stated in 1850.
 R2811,P322,P1861,parent,lead,S1034,1850 household; relationships not stated in 1850.
@@ -1299,27 +1299,35 @@ R8128,P5112,P5116,parent,lead,S2213,FamilySearch tree only.
 R8129,P5117,P5111,parent,lead,S2211,"James, 19, in Gabriel S. Caldwell's 1850 Boyle County household; no relationship stated."
 R8130,P5118,P5111,parent,lead,S2211,As above.
 R8131,P5117,P5118,spouse,lead,S2211|S2212,Both in the 1850 household and buried at Perryville; marriage record not seen.
-R8132,P5119,P050,parent,lead,S2214|S2215,"Find a Grave contributors: daughter Catharine, named 'Catherine Howard Smith' in the summary of his will. Will itself (S2216) not read."
+R8132,P5119,P050,parent,supported,S2214|S2215|S2301,"Find a Grave contributors: daughter Catharine, named 'Catherine Howard Smith' in the summary of his will. Will itself (S2216) not read."
 R8133,P5120,P050,parent,lead,S2214|S2215,As above.
-R8134,P5119,P5120,spouse,lead,S2215,"Married 12 Feb 1792, Granville County, N.C., per contributor."
-R8135,P5119,P5121,parent,lead,S2215,Named in the contributor's summary of Groves Howard's will.
+R8134,P5119,P5120,spouse,supported,S2215|S2301,"Married 12 Feb 1792, Granville County, N.C., per contributor."
+R8135,P5119,P5121,parent,supported,S2215|S2301,Named in the contributor's summary of Groves Howard's will.
 R8136,P5120,P5121,parent,lead,S2215,Contributor's family links.
-R8137,P5119,P5122,parent,lead,S2215,Named in the contributor's summary of Groves Howard's will.
+R8137,P5119,P5122,parent,supported,S2215|S2301,Named in the contributor's summary of Groves Howard's will.
 R8138,P5120,P5122,parent,lead,S2215,Contributor's family links.
-R8139,P5119,P5123,parent,lead,S2215,Named in the contributor's summary of Groves Howard's will.
+R8139,P5119,P5123,parent,supported,S2215|S2301,Named in the contributor's summary of Groves Howard's will.
 R8140,P5120,P5123,parent,lead,S2215,Contributor's family links.
-R8141,P5119,P5124,parent,lead,S2215,Named in the contributor's summary of Groves Howard's will.
+R8141,P5119,P5124,parent,supported,S2215|S2301,Named in the contributor's summary of Groves Howard's will.
 R8142,P5120,P5124,parent,lead,S2215,Contributor's family links.
-R8143,P5119,P5125,parent,lead,S2215,Named in the contributor's summary of Groves Howard's will.
+R8143,P5119,P5125,parent,supported,S2215|S2301,Named in the contributor's summary of Groves Howard's will.
 R8144,P5120,P5125,parent,lead,S2215,Contributor's family links.
-R8145,P5119,P5126,parent,lead,S2215,Named in the contributor's summary of Groves Howard's will.
+R8145,P5119,P5126,parent,supported,S2215|S2301,Named in the contributor's summary of Groves Howard's will.
 R8146,P5120,P5126,parent,lead,S2215,Contributor's family links.
-R8147,P5119,P5127,parent,lead,S2215,Named in the contributor's summary of Groves Howard's will.
+R8147,P5119,P5127,parent,supported,S2215|S2301,Named in the contributor's summary of Groves Howard's will.
 R8148,P5120,P5127,parent,lead,S2215,Contributor's family links.
-R8149,P5119,P5128,parent,lead,S2215,Named in the contributor's summary of Groves Howard's will.
+R8149,P5119,P5128,parent,supported,S2215|S2301,Named in the contributor's summary of Groves Howard's will.
 R8150,P5120,P5128,parent,lead,S2215,Contributor's family links.
 R8151,P056,P5129,parent,lead,S2217,In Thomas Kevil's 1850 household; no relationship stated.
 R8152,P311,P5129,parent,lead,S2217,"In the household of Thomas and Sarah Kevil, 1850; Sarah, 46, was of child-bearing age for both."
 R8153,P056,P5130,parent,lead,S2217,In Thomas Kevil's 1850 household; no relationship stated.
 R8154,P311,P5130,parent,lead,S2217,"In the household of Thomas and Sarah Kevil, 1850; Sarah, 46, was of child-bearing age for both."
 R7600,P3207,P4513,parent,supported,S2100,"James (M), born Dec. 22, 1930 at Brooklyn, listed as a child in Charles (Giacinto) Mineo's 1943 petition. Living: relationship only."
+R8600,P1858,P320,parent,lead,S2304|S2219|S1033,"Elizabeth (Echols), 52, in Andrew J. Russell's 1850 household with Edward, 20, lawyer (S2304); married Andrew 1823 (S2219, S2303); W. E. Russell named a son Echols J. Russell (S1036). 1850 states no relationships."
+R8601,P056,P5400,parent,lead,S2302,'My son Drury M. Kevil' (S2302). Lead only while P056 is a lead; becomes supported with Q1081.
+R8602,P056,P5401,parent,lead,S2302,'My son William H. Kevil' (S2302). As R8601.
+R8603,P056,P5402,parent,lead,S2302,'My daughter N. Frances Jane Kevil' (S2302). As R8601.
+R8604,P056,P5403,parent,lead,S2302,"Legacy in trust for Aley H. Hayes and her children, grouped with his sons; relationship not stated."
+R8605,P5404,P5123,spouse,lead,S2301,Groves Howard's will names 'my daughter Leah Barnett' and 'my son in law John Barnett' (S2301). Lead until P5123 is upgraded (Q1080).
+R8606,P051,P5405,parent,supported,S2306,Birth index names father Benj. Smith (S2306).
+R8607,P052,P5405,parent,supported,S2306,Birth index names mother Lois (S2306).

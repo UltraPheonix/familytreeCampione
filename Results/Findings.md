@@ -170,3 +170,11 @@ An independent check of the tables found no cycles and no duplicates. All living
 
 - **Two Barrett sisters married two of Rose Mineo's brothers.** Charles (Giacinto) Mineo's naturalization petition gives his birth on 3 Oct 1899 and his marriage on 20 Feb 1920 at Cumberland, Md., to Julia Barrett. It names their children Madeline, Catherine, Frank and James. Paul Mineo's petition gives his marriage to Minnie Barrett at Barnesboro on 28 Dec 1919. The 1910 census at Adamsburg, Pa., lists Frank and Michelina Mineo with Joe, Carmine, Paul and Charles.
 - **Alfred and Rose's marriage licence was 1919, not 1920.** It is in the Cambria County licence index, vol. 60 p. 609. The application, which would name Alfred's father, is in an undigitised docket. The 1919 application files are digitised and partly searched.
+
+## Update: proved from original wills and birth records (helper U)
+
+- **Ransford Smith's parents are proved.** His Bethel, Vt., birth card reads "Ransford Smith, 1792 May 8, mother Lois, father Benj. Smith". Eleven siblings with the same parents carry the names Dudley Chase, Heber Chase and Daniel Corbet. That ties Lois to Dudley Chase and Alice Corbett, which restores the Chase line and the link to Salmon P. Chase.
+- **Catharine Graves Howard's father is proved.** Groves Howard's 1848 will names "my daughter Catharine Smith" among his children, and his wife Catharine. Which wife was the mother is not stated.
+- **James E. Kevil's father is proved.** Thomas Kevil's will (1855, recorded 1867) names "my son James E. Kevil" as executor.
+- **Russell.** The 1850 census image shows Edward Russell, 20, lawyer, in Andrew Russell's household, and the 1823 marriage of Andrew Russell and Elizabeth Echols is recorded. W. E. Russell's father link is now supported; his mother is still a lead.
+- **Caldwell.** In the 1860 census, Lucinda, aged 1, is in J. F. Caldwell's Perryville household with M. A., Lizzie and Gabey. This supports a birth about 1859.

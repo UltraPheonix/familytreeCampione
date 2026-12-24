@@ -120,6 +120,12 @@ body.picking .card:not(.focus){outline:2px dashed #9DB3D3;outline-offset:2px}
 .facts dt{color:var(--muted)}
 .facts dd{margin:0}
 .pin h2{font:700 17px var(--serif);margin:24px 0 8px;padding-top:14px;border-top:1px solid var(--hair)}
+.fold{border-top:1px solid var(--hair);margin-top:14px}
+.fold summary{font:700 17px var(--serif);padding:14px 0 8px;cursor:pointer;list-style:none;display:flex;align-items:baseline;gap:6px}
+.fold summary::-webkit-details-marker{display:none}
+.fold summary::after{content:"Show";margin-left:auto;font:500 13px var(--sans);color:var(--rubric)}
+.fold[open] summary::after{content:"Hide"}
+.fold summary small{font:400 13px var(--sans);color:var(--faint)}
 .pin h2 small{font:400 13px var(--sans);color:var(--faint);margin-left:6px}
 .rel{list-style:none;margin:0;padding:0}
 .rel li a{display:flex;gap:10px;align-items:baseline;padding:6px 8px;margin:0 -8px;border-radius:7px;text-decoration:none}
@@ -278,6 +284,14 @@ body[data-view="fan"] #world,body[data-view="life"] #world,body[data-view="fan"]
 @media print{.top,.noprint,#treeView,#panel{display:none!important}#pageView{position:static;overflow:visible}body,#pageView{background:#fff}.page{padding:0}.sheet{border:0;padding:0}}
 
 /* tree chrome */
+.optbtn{border:1px solid var(--rule);background:var(--sheet);border-radius:10px;height:40px;padding:0 14px;font-weight:500;cursor:pointer;box-shadow:0 2px 8px rgba(28,43,74,.08)}
+.optbtn:hover,.optbtn[aria-expanded="true"]{border-color:var(--ink)}
+.opts{position:absolute;left:0;bottom:48px;width:300px;background:var(--sheet);border:1px solid var(--rule);border-radius:12px;padding:10px 14px;box-shadow:0 12px 30px rgba(28,43,74,.16)}
+.orow{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0;border-top:1px solid var(--hair);font-size:14.5px}
+.orow:first-child{border-top:0;flex-direction:column;align-items:stretch}
+.orow select{width:100%;height:36px;border:1px solid var(--rule);border-radius:8px;font:inherit;padding:0 8px;background:#fff}
+.orow label{display:flex;gap:8px;align-items:center;cursor:pointer}
+.orow .pill{box-shadow:none}
 .tbar{position:absolute;left:0;right:0;top:0;height:54px;display:flex;align-items:center;gap:12px;padding:0 14px;background:rgba(251,252,253,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--rule);z-index:6}
 .tb-back{border:1px solid var(--rule);background:#fff;width:36px;height:36px;border-radius:9px;cursor:pointer;font-size:18px;flex:none}
 .tb-back:hover{border-color:var(--ink)}
@@ -382,13 +396,16 @@ body.pages #pageView{display:block}
   </div>
   <div class="notes"><div class="tip" id="tip" hidden>Click anyone to put them in the centre. Drag to move around, and scroll or pinch to zoom. <button id="tipx" aria-label="Dismiss">Got it</button></div><div class="hint" id="hint" hidden></div><div class="hint pick" id="pickbar" hidden></div></div>
   <div class="hud bl">
-    <div class="pill whopill"><label class="lab" for="who">Show</label><select id="who">
-      <option value="auto">Joseph's blood relatives</option>
-      <option value="blood">This person's blood relatives</option>
-      <option value="all">Blood relatives and spouses</option></select></div>
-    <div class="pill"><span class="lab">Generations up</span><button id="upm" aria-label="Fewer ancestor generations">−</button><span class="val" id="upv"></span><button id="upp" aria-label="More ancestor generations">+</button></div>
-    <div class="pill dnpill"><span class="lab">down</span><button id="dnm" aria-label="Fewer descendant generations">−</button><span class="val" id="dnv"></span><button id="dnp" aria-label="More descendant generations">+</button></div>
-    <div class="pill"><label><input type="checkbox" id="leads"> Show unproven</label></div>
+    <button class="optbtn" id="optbtn" aria-expanded="false" aria-controls="opts">View options</button>
+    <div class="opts" id="opts" hidden>
+      <div class="orow whopill"><label for="who">Show</label><select id="who">
+        <option value="auto">Joseph's blood relatives</option>
+        <option value="blood">This person's blood relatives</option>
+        <option value="all">Blood relatives and spouses</option></select></div>
+      <div class="orow"><span>Generations above</span><div class="pill"><button id="upm" aria-label="Fewer generations above">−</button><span class="val" id="upv"></span><button id="upp" aria-label="More generations above">+</button></div></div>
+      <div class="orow dnpill"><span>Generations below</span><div class="pill"><button id="dnm" aria-label="Fewer generations below">−</button><span class="val" id="dnv"></span><button id="dnp" aria-label="More generations below">+</button></div></div>
+      <div class="orow"><label><input type="checkbox" id="leads"> Show unproven people</label></div>
+    </div>
   </div>
   <div class="hud br zpill">
     <button id="zi" aria-label="Zoom in" title="Zoom in">+</button><button id="zo" aria-label="Zoom out" title="Zoom out">−</button><button id="fit" aria-label="Fit everyone on screen" title="Fit everyone on screen">&#10530;</button><button id="me" aria-label="Back to Joseph" title="Back to Joseph">&#8962;</button>
@@ -527,7 +544,7 @@ const JBC={};
 function jbSet(L){const k=L?1:0;if(JBC[k])return JBC[k];const out=new Set(MEUP[k].keys());const q=[...out];
   while(q.length){const x=q.shift();for(const c of children(x,L)) if(!out.has(c)){out.add(c);q.push(c)}}JBC[k]=out;return out}
 /* ---------- state ---------- */
-const st={view:store.get('view','tree'),mode:store.get('mode','auto'),focus:ME,up:store.get('up',3),dn:store.get('dn',2),leads:store.get('leads',false),trail:[],k:store.get('k',0.9),tx:0,ty:0,first:true};
+const st={view:store.get('view','tree'),mode:store.get('mode','auto'),focus:ME,up:store.get('up2',2),dn:store.get('dn2',1),leads:store.get('leads',false),trail:[],k:store.get('k',0.9),tx:0,ty:0,first:true};
 
 /* ---------- tree layout ---------- */
 const isMobile=()=>matchMedia('(max-width:900px)').matches;
@@ -670,7 +687,7 @@ function camera(prevFocus){
 }
 function fit(anim){
   const r=tv.getBoundingClientRect();const b=st.bbox;if(!b)return;const pad=isMobile()?30:70;
-  const bw=b.x1-b.x0,bh=b.y1-b.y0;let k=Math.min((r.width-pad)/bw,(r.height-pad-120)/bh,1.05);k=Math.max(k,isMobile()?0.55:0.74);st.k=k;
+  const bw=b.x1-b.x0,bh=b.y1-b.y0;let k=Math.min((r.width-pad)/bw,(r.height-pad-120)/bh,1.05);k=Math.max(k,isMobile()?0.6:0.85);st.k=k;
   const cx=(b.x0+b.x1)/2,cy=(b.y0+b.y1)/2;
   st.tx=r.width/2-cx*k;st.ty=54+(r.height-54-60)/2-cy*k;
   // if fitting pushed the focus off screen, centre on focus instead
@@ -704,15 +721,17 @@ function setPick(id){st.pickFrom=id;const b=$('#pickbar');if(id){b.innerHTML=`Cl
 
 /* controls */
 function syncControls(){$('#upv').textContent=st.up;$('#dnv').textContent=st.dn;$('#upm').disabled=st.up<=1;$('#upp').disabled=st.up>=8;$('#dnm').disabled=st.dn<=0;$('#dnp').disabled=st.dn>=5;$('#leads').checked=st.leads;$('#who').value=st.mode;document.querySelectorAll('.vseg button').forEach(b=>{const on=b.dataset.v===st.view;b.classList.toggle('on',on);b.setAttribute('aria-checked',on)});document.body.dataset.view=st.view}
-$('#upm').onclick=()=>{st.up=Math.max(1,st.up-1);store.set('up',st.up);syncControls();renderView()};
-$('#upp').onclick=()=>{st.up=Math.min(8,st.up+1);store.set('up',st.up);syncControls();renderView()};
-$('#dnm').onclick=()=>{st.dn=Math.max(0,st.dn-1);store.set('dn',st.dn);syncControls();renderView()};
-$('#dnp').onclick=()=>{st.dn=Math.min(5,st.dn+1);store.set('dn',st.dn);syncControls();renderView()};
+$('#upm').onclick=()=>{st.up=Math.max(1,st.up-1);store.set('up2',st.up);syncControls();renderView()};
+$('#upp').onclick=()=>{st.up=Math.min(8,st.up+1);store.set('up2',st.up);syncControls();renderView()};
+$('#dnm').onclick=()=>{st.dn=Math.max(0,st.dn-1);store.set('dn2',st.dn);syncControls();renderView()};
+$('#dnp').onclick=()=>{st.dn=Math.min(5,st.dn+1);store.set('dn2',st.dn);syncControls();renderView()};
 $('#leads').onchange=e=>{st.leads=e.target.checked;store.set('leads',st.leads);renderView();renderPanel()};
 $('#fit').onclick=()=>fit(true);$('#zi').onclick=()=>zoomAt(1.2,null,null,true);$('#zo').onclick=()=>zoomAt(1/1.2,null,null,true);
 $('#me').onclick=()=>go(ME);
 function setMode(m){st.mode=m;store.set('mode',m);syncControls();renderView()}
 $('#who').onchange=e=>setMode(e.target.value);
+$('#optbtn').onclick=e=>{e.stopPropagation();const o=$('#opts');o.hidden=!o.hidden;$('#optbtn').setAttribute('aria-expanded',!o.hidden)};
+document.addEventListener('pointerdown',e=>{if(!e.target.closest('.hud.bl')){$('#opts').hidden=true;$('#optbtn').setAttribute('aria-expanded',false)}});
 $('#back').onclick=()=>{if(history.length>1)history.back();else go(ME)};
 $('#tipx').onclick=()=>{store.set('tip',1);$('#tip').hidden=true};if(!store.get('tip',0))$('#tip').hidden=false;
 document.querySelectorAll('.vseg button').forEach(b=>b.onclick=()=>{st.view=b.dataset.v;store.set('view',st.view);syncControls();renderView()});
@@ -851,9 +870,9 @@ function renderPanel(){
     ${relGroup(sps.length>1?'Spouses':'Spouse',sps)}
     ${relGroup('Children',kids)}
     ${relGroup('Brothers and sisters',sibs)}
-    ${ev.length?`<h2>Life events<small>${ev.length}</small></h2><ul class="ev">${ev.map(e=>`<li class="${e.status==='lead'?'lead':''}"><div class="h">${esc(e.event)}${e.status==='lead'?' <span class="badge lead">unproven</span>':''}</div><div class="d">${esc(e.date_text)}${e.place?', '+esc(e.place):''}</div>${e.notes?`<div class="x">${linkify(e.notes)}</div>`:''}<div class="d">Sources: ${srcLinks(e.source_ids)||'none'}</div></li>`).join('')}</ul>`:''}
-    ${qs.length?`<h2>Open questions<small>${qs.length}</small></h2>${qs.map(q=>`<div class="qs"><div>${linkify(q.question)}</div>${q.next_search?`<div class="st">Next: ${linkify(q.next_search)}</div>`:''}</div>`).join('')}`:''}
-    ${srcs.length?`<h2>Sources<small>${srcs.length}</small></h2><ul class="srcs">${srcs.map(s=>{const o=S.get(s);return`<li><a href="#/s/${s}" style="text-decoration:none"><span class="sid">${s}</span>${esc(o.title)}</a> <span class="kd">${esc(o.kind)}</span>${o.url?` <a class="ext" href="${esc(o.url)}" target="_blank" rel="noopener">open record</a>`:''}</li>`}).join('')}</ul>`:''}
+    ${ev.length?`<details class="fold"><summary>Life events<small>${ev.length}</small></summary><ul class="ev">${ev.map(e=>`<li class="${e.status==='lead'?'lead':''}"><div class="h">${esc(e.event)}${e.status==='lead'?' <span class="badge lead">unproven</span>':''}</div><div class="d">${esc(e.date_text)}${e.place?', '+esc(e.place):''}</div>${e.notes?`<div class="x">${linkify(e.notes)}</div>`:''}<div class="d">Sources: ${srcLinks(e.source_ids)||'none'}</div></li>`).join('')}</ul></details>`:''}
+    ${qs.length?`<details class="fold"><summary>Open questions<small>${qs.length}</small></summary>${qs.map(q=>`<div class="qs"><div>${linkify(q.question)}</div>${q.next_search?`<div class="st">Next: ${linkify(q.next_search)}</div>`:''}</div>`).join('')}</details>`:''}
+    ${srcs.length?`<details class="fold"><summary>Sources<small>${srcs.length}</small></summary><ul class="srcs">${srcs.map(s=>{const o=S.get(s);return`<li><a href="#/s/${s}" style="text-decoration:none"><span class="sid">${s}</span>${esc(o.title)}</a> <span class="kd">${esc(o.kind)}</span>${o.url?` <a class="ext" href="${esc(o.url)}" target="_blank" rel="noopener">open record</a>`:''}</li>`}).join('')}</ul></details>`:''}
   `;
   $('#panel').scrollTop=0;
   $('#tracebtn').onclick=()=>{setPick(id);if(isMobile())document.body.classList.remove('open')};
