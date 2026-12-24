@@ -112,7 +112,7 @@ def main():
     check(template.count("__TABLES__") == 1, "Missing template marker")
     counts = {t: len(rows) for t, rows in data.items()}
     try:
-        from layout import whole_family_layout  # optional, needs Graphviz
+        from layout import whole_family_layout
         lay = whole_family_layout(data)
     except ImportError:
         lay = None
@@ -124,7 +124,7 @@ def main():
     with NamedTemporaryFile("w",encoding="utf-8",delete=False,dir=out.parent) as tmp:
         tmp.write(template.replace("__TABLES__",raw))
     os.replace(tmp.name, out)
-    print("Built Results/Family tree.html", counts, "(Graphviz layout)" if lay else "")
+    print("Built Results/Family tree.html", counts, "(tree map laid out)" if lay else "")
 
 if __name__ == "__main__":
     try:

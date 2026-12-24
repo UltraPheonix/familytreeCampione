@@ -53,7 +53,7 @@ a.btn{text-decoration:none;display:inline-block}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px 24px;margin:18px 0 0;padding:0;list-style:none}
 .facts li{border-top:1px solid var(--rule);padding-top:8px}.facts small{display:block;color:var(--faint);font-size:12.5px}
 .focus .story{font-size:16.5px;line-height:1.6;margin:18px 0 0;max-width:68ch}
-.focus h3{font:600 13px/1.4 var(--sans);color:var(--soft);margin:24px 0 8px}
+.focus h3{font:600 13px/1.4 var(--sans);color:var(--soft);margin:24px 0 8px}.focus>h3:first-child{margin-top:0}
 .sp{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:10px}
 .sp .amp{color:var(--faint);font-size:13px}
 .strip{display:flex;gap:10px;overflow-x:auto;padding:2px 2px 8px;scrollbar-width:thin;justify-content:safe center}
@@ -113,6 +113,7 @@ svg .nm{font-family:var(--serif)}
 .ped .card:hover rect.bg{stroke:var(--ink)}
 .ped path.link{fill:none;stroke:var(--line);stroke-width:1.2}
 .ped path.link.lead{stroke-dasharray:4 4}
+.ped{position:relative}.rowlabs{position:absolute;left:0;top:0;bottom:0;pointer-events:none}.rowlabs span{position:absolute;left:8px;transform:translateY(-50%);font-size:12px;color:var(--soft);background:rgba(251,251,248,.9);padding:2px 7px;border-radius:999px;white-space:nowrap}
 .ped path.link.couple{stroke:#7d8a84;stroke-width:2}
 /* profile */
 aside.profile{position:sticky;top:18px;background:var(--sheet);border:1px solid var(--rule);border-radius:4px;padding:26px 26px 22px;max-height:calc(100vh - 36px);overflow:auto}
@@ -208,16 +209,146 @@ footer{color:var(--faint);font-size:13px;padding:0 0 40px}
 @media (max-width:820px){.quad,.how{grid-template-columns:1fr}}
 @media (max-width:640px){.bar-in{flex-wrap:wrap;gap:8px 14px;padding-top:10px}.brand{font-size:19px}header.bar .find{flex-basis:100%;max-width:none;order:3}nav.tabs button{padding:10px 10px 9px}.focus{padding:20px 18px}.ex-gp{gap:10px}.pc{min-width:0;max-width:none;flex:1 1 140px}.ex-pair .pc{flex:1 1 0}.hero{padding-top:26px}.center{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:4px;margin-right:-18px}.center .chip{white-space:nowrap;flex:none}.lede{font-size:15.5px}.ov-stats b{font-size:34px}.ov-stats{gap:10px 28px}.qd{padding:16px 16px 10px}.ped{height:70vh}.wrap{padding:0 18px}header.top{grid-template-columns:1fr;padding-top:28px}.ev{grid-template-columns:1fr;gap:4px}.century{font-size:42px}aside.profile{padding:20px 18px}.profile h2{font-size:29px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* ================= v3 design system ================= */
+:root{--paper:#f5f6f3;--sheet:#ffffff;--ink:#121c26;--soft:#56616c;--faint:#8d969e;--rule:#e1e4de;--line:#b9c0b9;--accent:#1f4e5f;--accent-soft:#e2ecef;--r:14px;
+  --shadow:0 1px 2px rgba(18,28,38,.05),0 10px 30px rgba(18,28,38,.07)}
+body{font-size:16px;background:var(--paper)}
+.wrap{max-width:1240px;padding:0 28px}
+/* app bar */
+header.bar{background:rgba(255,255,255,.92);border-bottom:1px solid var(--rule)}
+.bar-in{height:64px;padding:0 28px!important;gap:28px}
+.brand{font:400 21px/1 var(--serif);letter-spacing:-.01em;color:var(--ink)}
+header.bar .wrap:last-child{display:none}
+.navtop{display:flex;gap:2px}
+.navtop a,.tabbar a{color:var(--soft);text-decoration:none;font-size:15px;padding:8px 13px;border-radius:999px;white-space:nowrap}
+.navtop a:hover{color:var(--ink);background:#f0f2ee}
+.navtop a[aria-current=page]{color:var(--accent);background:var(--accent-soft);font-weight:600}
+header.bar .find{max-width:340px}
+.find input{border-radius:999px;padding:10px 16px 10px 40px;background:#f3f4f1 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%238d969e' stroke-width='2'%3E%3Ccircle cx='7' cy='7' r='5.5'/%3E%3Cpath d='m11 11 4 4'/%3E%3C/svg%3E") no-repeat 15px 50%;border:1px solid transparent;font-size:15px}
+.find input:focus{background-color:#fff;border-color:var(--line);outline:none;box-shadow:0 0 0 3px var(--accent-soft)}
+.hits{border-radius:12px;box-shadow:var(--shadow);border-color:var(--rule);padding:6px}
+.hits button{border-radius:8px;padding:9px 12px}
+.tabbar{display:none}
+/* page frame */
+.stage{display:block;padding:28px 0 90px}
+#profile[hidden]{display:none}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr);padding:34px 0 0}
+.hero h1{font:400 clamp(40px,6vw,76px)/.98 var(--serif);letter-spacing:-.025em;max-width:14ch}
+.hero .lede{font-size:18px;max-width:58ch;margin-top:18px}
+.cta{border-radius:999px;background:var(--accent);font-weight:600;padding:13px 24px}
+.cta:hover{background:#173d4b}
+.cta.ghost{background:#fff;color:var(--accent);border:1px solid var(--line)}
+.ov-stats{margin:40px 0 8px;gap:14px 56px}
+.ov-stats b{font-size:46px;color:var(--ink)}
+.ov-h{font:400 32px/1.1 var(--serif);letter-spacing:-.01em;margin:64px 0 6px}
+.ov-sub{font-size:16px}
+.linesbox{background:#fff;border:1px solid var(--rule);border-radius:var(--r);padding:20px 20px 10px;box-shadow:0 1px 2px rgba(18,28,38,.04)}
+.how{margin-top:48px;gap:18px}
+.how li{border:0;background:#fff;border-radius:var(--r);padding:20px 22px;box-shadow:0 1px 2px rgba(18,28,38,.04);border:1px solid var(--rule)}
+.how b{font-size:21px}
+.quad{gap:18px}
+.qd{border-radius:var(--r);padding:22px 24px 12px;background:#fff;border-color:var(--rule)}
+.qd h3{font-size:25px}
+.oldest button{border-radius:var(--r);background:#fff;padding:16px 18px;border-color:var(--rule)}
+.oldest button:hover,.qd li button:hover{border-color:var(--accent)}
+/* person cards */
+.pc{border-radius:12px;border-color:var(--rule);padding:11px 15px 11px 18px;transition:border-color .12s,box-shadow .12s}
+.pc:before{top:10px;bottom:10px;width:4px}
+.pc:hover{border-color:var(--accent);box-shadow:0 4px 14px rgba(18,28,38,.08)}
+.pc b{font-size:17px}
+.pc.small b{font-size:15px}
+.ex-lab{font-size:12.5px;letter-spacing:.02em;color:var(--faint);margin:22px 0 9px}
+.stem{background:var(--line)}
+.focus{border-radius:20px;border-color:var(--rule);box-shadow:var(--shadow);padding:30px 34px 28px;max-width:820px}
+.focus h1{font-size:clamp(32px,4.4vw,50px)}
+.kin{background:var(--accent-soft);color:var(--accent);font-weight:600;font-size:13.5px;padding:5px 13px}
+.facts li{border-top:1px solid var(--rule)}
+.focus .story{color:#26323e}
+.life{border-left:2px solid var(--rule)}
+.life li:before{left:-5px;background:var(--accent);width:8px;height:8px}
+.cite button,.path a{color:var(--accent)}
+.btn,a.btn{border-radius:10px;border:1px solid var(--line);background:#fff;padding:8px 14px;color:var(--ink);font-size:14.5px}
+.btn:hover,a.btn:hover{border-color:var(--accent);color:var(--accent)}
+/* chart pages: full-bleed canvas with floating tools */
+.stage.canvas{padding:0 0 40px}
+.canvasbox{position:relative;margin:18px 0 0}
+.canvasbox .ped,.canvasbox .fanwrap{height:calc(100vh - 64px - 40px);min-height:520px;border:1px solid var(--rule);border-radius:var(--r);background:#fff}
+.fanwrap{display:flex;align-items:center;justify-content:center;padding:64px 18px 70px;overflow:hidden}
+.fanwrap svg{width:100%;height:100%}
+.tools button,.tools label{white-space:nowrap}
+.tools{position:absolute;z-index:6;left:14px;top:14px;right:14px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;pointer-events:none}
+.tools>*{pointer-events:auto}
+.tools .grp{display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.96);border:1px solid var(--rule);border-radius:12px;padding:5px;box-shadow:0 2px 10px rgba(18,28,38,.06)}
+.tools .grp>span{font-size:13px;color:var(--soft);padding:0 4px 0 8px}
+.tools select{border:0;background:transparent;font-size:14px;padding:5px 6px;max-width:230px}
+.tools button{border:0;background:transparent;border-radius:8px;padding:6px 11px;cursor:pointer;font-size:14px}
+.tools button:hover{background:#f0f2ee}
+.tools button.on{background:var(--accent);color:#fff}
+.tools .push{margin-left:auto}
+.tools label{display:flex;gap:6px;align-items:center;font-size:13.5px;color:var(--soft);padding:2px 8px;cursor:pointer}
+.keypop{position:absolute;z-index:6;left:14px;bottom:14px;background:rgba(255,255,255,.96);border:1px solid var(--rule);border-radius:12px;padding:10px 14px;box-shadow:0 2px 10px rgba(18,28,38,.06);max-width:calc(100% - 28px)}
+.keypop .legend{margin:0;gap:5px 14px;font-size:13px}
+.canvasnote{color:var(--soft);font-size:14px;margin:10px 2px 0}
+aside.profile.panel{position:fixed;z-index:15;top:78px;right:22px;width:390px;max-height:calc(100vh - 100px);overflow:auto;background:#fff;border:1px solid var(--rule);border-radius:18px;box-shadow:var(--shadow);padding:24px 24px 20px}
+.panel .x{position:absolute;top:12px;right:12px;width:34px;height:34px;border-radius:50%;border:0;background:#f0f2ee;cursor:pointer;font-size:18px;line-height:1;color:var(--soft)}
+.panel .x:hover{background:#e6e9e3;color:var(--ink)}
+.profile h2{font-size:31px;padding-right:36px}
+.ped .card rect.bg{fill:#fff;stroke:#d6dbd4}
+.ped .card.anc rect.bg{stroke:#8aa0a6;stroke-width:1.5}
+.ped .card.sel rect.bg{stroke:var(--accent);stroke-width:2.5}
+.ped .card:hover rect.bg{stroke:var(--accent)}
+svg .cell.sel path{stroke:var(--accent)}
+.rowlabs span{background:rgba(255,255,255,.95);border:1px solid var(--rule);color:var(--soft)}
+/* lists */
+.list{max-width:820px;margin:0 auto}
+.listhead{max-width:820px;margin:8px auto 0}
+.listhead h1{font:400 44px/1.05 var(--serif);letter-spacing:-.02em;margin:0}
+.listhead p{color:var(--soft);margin:10px 0 0;max-width:62ch}
+.seg{border-radius:12px;padding:4px;background:#eceee9;border:0;gap:2px}
+.seg button{border-radius:9px;background:transparent;padding:7px 14px;font-size:14.5px;color:var(--soft)}
+.seg button.on{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(18,28,38,.12);font-weight:600}
+.century{font-size:48px;color:var(--accent)}
+.ev{border-top:1px solid var(--rule)}
+.src{border-top:1px solid var(--rule)}
+.filter{border-radius:999px;padding:10px 16px}
+footer{text-align:center;padding:30px 0 50px}
+@media (max-width:1100px){.navtop a{padding:8px 9px;font-size:14.5px}header.bar .find{max-width:240px}}
+@media (max-width:760px){
+  .bar-in{height:auto;padding:10px 16px!important;gap:10px;flex-wrap:wrap}
+  .brand{font-size:18px;flex:1}
+  .navtop{display:none}
+  header.bar .find{flex-basis:100%;max-width:none;order:3}
+  .tabbar{display:flex;position:fixed;z-index:30;left:0;right:0;bottom:0;background:rgba(255,255,255,.97);border-top:1px solid var(--rule);padding:6px 4px calc(6px + env(safe-area-inset-bottom));justify-content:space-around;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+  .tabbar a{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11px;padding:4px 6px;border-radius:10px;flex:1}
+  .tabbar a svg{width:22px;height:22px}
+  .tabbar a[aria-current=page]{color:var(--accent);font-weight:600}
+  .wrap{padding:0 16px}
+  .stage{padding-bottom:110px}
+  .hero{padding-top:18px}.hero .lede{font-size:16px}
+  .ov-stats{gap:12px 26px;margin-top:28px}.ov-stats b{font-size:34px}
+  .ov-h{font-size:26px;margin-top:44px}
+  .focus{padding:22px 18px 20px;border-radius:16px}
+  .canvasbox .ped,.canvasbox .fanwrap{height:calc(100vh - 210px);min-height:420px}
+  .tools{left:8px;right:8px;top:8px}.tools .grp{padding:3px}.tools select{max-width:150px}
+  .keypop{display:none}
+  aside.profile.panel{left:0;right:0;top:auto;bottom:0;width:auto;max-height:62vh;border-radius:20px 20px 0 0;padding:22px 18px calc(84px + env(safe-area-inset-bottom))}
+  .listhead h1{font-size:34px}
+  footer{padding-bottom:100px}
+}
 </style></head>
 <body>
 <header class="bar"><div class="wrap bar-in">
   <a class="brand" href="#/home" id="brand">Family tree</a>
+  <nav class="navtop" aria-label="Sections"></nav>
   <div class="find"><input id="q" type="search" placeholder="Search for a person…" aria-label="Search for a person" autocomplete="off"><div class="hits" id="hits" hidden></div></div>
 </div><div class="wrap"><nav class="tabs" aria-label="Sections"></nav></div></header>
 <div class="wrap">
 <div class="stage" id="stage"><main id="view" class="chartbox"></main><aside class="profile" id="profile" aria-live="polite"></aside></div>
 <footer id="foot"></footer>
 </div>
+<nav class="tabbar" aria-label="Sections"></nav>
 <script type="application/json" id="data">__TABLES__</script>
 <script>
 const D=JSON.parse(document.getElementById('data').textContent)
@@ -317,9 +448,10 @@ document.addEventListener('click',e=>{if(!e.target.closest('.find'))hits.hidden=
 
 function focusPerson(id){const p=P.get(id);if(p&&p.status==='lead'&&!st.leads)st.leads=true;go('family',id)}
 // ---- routing: #/section/person ----
-const SECT={home:'Home',family:'Family',ancestors:'Ancestors','tree-map':'Tree map',timeline:'Timeline',places:'Places',records:'Records'}
+const SECT={home:'Home',family:'Family',ancestors:'Ancestors','tree-map':'Tree map',history:'History',records:'Records'}
+const ICON={home:'M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z',family:'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm-7 9a7 7 0 0 1 14 0',ancestors:'M12 21V12M12 12 5 6M12 12l7-6M5 6V3M19 6V3',  'tree-map':'M4 4h6v5H4zM14 4h6v5h-6zM9 15h6v5H9zM7 9v3h10V9M12 12v3',history:'M12 7v5l3 2M21 12a9 9 0 1 1-9-9 9 9 0 0 1 9 9z',records:'M7 3h8l4 4v14H7zM15 3v4h4M10 12h6M10 16h6'}
 function go(sec,id){const h='#/'+sec+(id?'/'+id:'');if(location.hash===h)route();else location.hash=h}
-function route(){const m=location.hash.match(/^#\/([\w-]+)(?:\/([A-Z]\d+))?/);const sec=m&&SECT[m[1]]?m[1]:'home';st.sec=sec;st.tab=SECT[sec]
+function route(){const m=location.hash.match(/^#\/([\w-]+)(?:\/([A-Z]\d+))?/);let sec=m&&SECT[m[1]]?m[1]:'home';if(m&&(m[1]==='timeline'||m[1]==='places')){sec='history';st.hist=m[1]};st.sec=sec;st.tab=SECT[sec]
   if(m&&m[2]&&P.has(m[2])){st.sel=m[2];if(sec==='ancestors'||sec==='tree-map'){}}
   if(sec==='family'&&!(m&&m[2]))st.sel=st.sel||ME
   render();scrollTo({top:0,behavior:'instant'})}
@@ -328,21 +460,21 @@ addEventListener('hashchange',route)
 // ---- tabs ----
 const TABS=Object.keys(SECT)
 const HINT={}
-function tabs(){const n=$('nav.tabs');n.replaceChildren();for(const k of TABS)n.append(el('button',{'aria-current':k===st.sec?'page':false,'aria-selected':String(k===st.sec),onclick:()=>{st.srcFocus=null;go(k,k==='family'||k==='ancestors'||k==='tree-map'?st.sel:'')}},SECT[k]))}
+function tabs(){for(const n of [$('.navtop'),$('.tabbar')]){n.replaceChildren();for(const k of TABS){const href='#/'+k+((k==='family'||k==='ancestors'||k==='tree-map')&&st.sel?'/'+st.sel:'')
+  const a=el('a',{href,'aria-current':k===st.sec?'page':false,onclick:()=>{st.srcFocus=null}});if(n.classList.contains('tabbar')){const ic=sv('svg',{viewBox:'0 0 24 24',fill:'none',stroke:'currentColor','stroke-width':1.7,'stroke-linecap':'round','stroke-linejoin':'round'});ic.append(sv('path',{d:ICON[k]}));a.append(ic,k==='tree-map'?'Map':SECT[k])}else a.append(SECT[k]);n.append(a)}}}
 
 function render(){
   tabs();const v=$('#view'),stage=$('#stage');v.replaceChildren()
-  const chart=st.sec==='ancestors'||st.sec==='tree-map';stage.classList.toggle('full',!chart);$('#profile').hidden=!chart
+  const chart=st.sec==='ancestors'||st.sec==='tree-map';stage.classList.toggle('canvas',chart);const pf=$('#profile');pf.classList.toggle('panel',chart);pf.hidden=!chart||!st.panel
   if(st.sec==='ancestors')st.root=st.ancRoot||ME;if(st.sec==='tree-map')st.root=ME;if(!st.sel||!P.has(st.sel))st.sel=ME
   if(!main.length){v.append(el('p',{class:'empty'},'No people yet. Add your first relative to Tables/People.csv and rebuild.'));return}
   if(st.sec==='home')overview(v)
   if(st.sec==='family')explorer(v)
   if(st.sec==='ancestors')ancestors(v)
   if(st.sec==='tree-map')whole(v)
-  if(st.sec==='timeline')timeline(v)
-  if(st.sec==='places')places(v)
+  if(st.sec==='history')history(v)
   if(st.sec==='records')records(v)
-  if(chart)profile()
+  if(chart&&st.panel)profile()
 }
 
 // ---- chart chrome ----
@@ -353,25 +485,28 @@ function chrome(v,usedRegions,zoom){
     li.onmouseenter=()=>{v.querySelectorAll('[data-reg]').forEach(c=>c.classList.toggle('dim',c.dataset.reg!==r.k));lg.querySelectorAll('li').forEach(l=>l.classList.toggle('dim',l!==li))}
     li.onmouseleave=()=>{v.querySelectorAll('.dim').forEach(c=>c.classList.remove('dim'))}
     lg.append(li)}
-  const near=[main[0].id];for(let g=0;g<2;g++)for(const id of near.slice())parentsOf(id).forEach(r=>{if(!near.includes(r.from_id))near.push(r.from_id)})
-  if(!near.includes(st.root))near.push(st.root)
-  const selx=el('select',{'aria-label':'Start the chart from'});for(const id of near){const o=el('option',{value:id},P.get(id).name.replace(/\s*\(.*?\)/,'')+(id===ME?'':' ('+bloodKin(id)+')'));if(id===st.root)o.selected=true;selx.append(o)}
-  selx.onchange=()=>{st.history.push(st.root);st.root=st.ancRoot=selx.value;st.sel=selx.value;render()}
-  const cen=el('div',{class:'toolbar'},el('span',{},'Start from'),selx)
-  if(st.sec==='ancestors'){const seg=el('div',{class:'seg',role:'group','aria-label':'Chart style'});for(const[k,t]of[['fan','Fan'],['ped','Pedigree']])seg.append(el('button',{class:st.anc===k?'on':'','aria-pressed':String(st.anc===k),onclick:()=>{st.anc=k;st.ancPicked=true;render()}},t));cen.prepend(seg)}
-  const opts=el('div',{class:'opts'})
-  const cb=el('input',{type:'checkbox'});cb.checked=st.leads;cb.onchange=()=>{st.leads=cb.checked;render()}
-  opts.append(el('label',{},cb,'Show unproven links'))
-  if(st.history.length)opts.append(el('button',{class:'btn',onclick:()=>{st.root=st.history.pop();st.sel=st.root;render()}},'Back'))
-  if(st.root!==main[0].id)opts.append(el('button',{class:'btn',onclick:()=>{st.history=[];st.root=st.ancRoot=st.sel=main[0].id;render()}},'Back to '+P.get(main[0].id).name.split(' ')[0]))
-  if(zoom)opts.append(zoom)
-  const key=el('details',{class:'key'},el('summary',{},'Colours show where each person was born'),lg)
-  v.prepend(cen,key,opts)
+  const chartEl=v.querySelector('.ped,.fanwrap'),cb=el('div',{class:'canvasbox'});chartEl.before(cb);cb.append(chartEl)
+  const tools=el('div',{class:'tools'})
+  if(st.sec==='ancestors'){
+    const g1=el('div',{class:'grp',role:'group','aria-label':'Chart style'});for(const[k,t]of[['fan','Fan'],['ped','Pedigree']])g1.append(el('button',{class:st.anc===k?'on':'','aria-pressed':String(st.anc===k),onclick:()=>{st.anc=k;st.ancPicked=true;render()}},t))
+    const near=[ME];for(let g=0;g<2;g++)for(const id of near.slice())parentsOf(id).forEach(r=>{if(!near.includes(r.from_id))near.push(r.from_id)})
+    if(!near.includes(st.root))near.push(st.root)
+    const selx=el('select',{'aria-label':'Start the chart from'});for(const id of near){const o=el('option',{value:id},short(dn(P.get(id).name),26)+(id===ME?'':' · '+bloodKin(id)));if(id===st.root)o.selected=true;selx.append(o)}
+    selx.onchange=()=>{st.history.push(st.root);st.root=st.ancRoot=selx.value;st.sel=selx.value;render()}
+    tools.append(g1,el('div',{class:'grp'},el('span',{},'From'),selx))}
+  const g3=el('div',{class:'grp push'})
+  const ck=el('input',{type:'checkbox'});ck.checked=st.leads;ck.onchange=()=>{st.leads=ck.checked;render()}
+  if(st.sec==='ancestors')g3.append(el('label',{title:'Show links that no record proves yet'},ck,'Unproven'))
+  if(st.root!==ME&&st.sec==='ancestors')g3.append(el('button',{onclick:()=>{st.history=[];st.root=st.ancRoot=st.sel=ME;render()}},'Back to '+MEN))
+  if(zoom)for(const b of [...zoom.children])g3.append(b)
+  tools.append(g3)
+  cb.append(tools,el('div',{class:'keypop'},lg))
+  v.querySelectorAll(':scope>.intro').forEach(n=>n.className='canvasnote')
 }
 const tip=el('div',{class:'tip',role:'presentation'})
 function showTip(e,id){if(matchMedia('(hover: none)').matches)return;const p=P.get(id),b=birth(id);if(!document.body.contains(tip))document.body.append(tip);tip.replaceChildren(el('b',{},p.name),[years(id),b&&b.place&&p.privacy!=='living'?b.place:''].filter(Boolean).join(', '),kinship(id)?el('div',{style:'opacity:.75;margin-top:2px'},kinship(id)):'');let x=e.clientX+14,y=e.clientY+14;if(x>innerWidth-280)x=e.clientX-274;if(y>innerHeight-90)y=e.clientY-80;tip.style.left=x+'px';tip.style.top=y+'px';tip.style.opacity=1}
 function hideTip(){tip.style.opacity=0}
-function pick(id){st.sel=id;history.replaceState(null,'','#/'+st.sec+'/'+id);document.querySelectorAll('.cell.sel,.card.sel').forEach(c=>c.classList.remove('sel'));document.querySelectorAll(`[data-id="${id}"]`).forEach(c=>c.classList.add('sel'));profile();if(innerWidth<=1000&&!reduce)$('#profile').scrollIntoView({behavior:'smooth',block:'start'})}
+function pick(id){st.sel=id;st.panel=true;$('#profile').hidden=false;history.replaceState(null,'','#/'+st.sec+'/'+id);document.querySelectorAll('.cell.sel,.card.sel').forEach(c=>c.classList.remove('sel'));document.querySelectorAll(`[data-id="${id}"]`).forEach(c=>c.classList.add('sel'));profile()}
 
 // ---- fan chart ----
 function fan(v){
@@ -430,7 +565,7 @@ function fan(v){
     grp.onmousemove=e=>showTip(e,s.id);grp.onmouseleave=hideTip
   }
   for(const m of more){const span=SPAN/2**m.g,am=-SPAN/2+span*(m.k-2**m.g)+span/2,[x,y]=pt(R+5,am);svg.append(sv('circle',{cx:x,cy:y,r:2.2,fill:'#56616b'}))}
-  v.append(svg);chrome(v,used)
+  v.append(el('div',{class:'fanwrap'},svg));chrome(v,used)
   v.append(el('p',{class:'intro',style:'margin-top:10px'},'Each ring is one generation further back. Colours show where each person was born. A dot on the outer edge means the line goes further: double-click that person to put them at the centre. Select any name to read about them.'))
 }
 
@@ -470,14 +605,14 @@ function pedigree(v){
   box.onpointerup=e=>{drag.on=false;box.classList.remove('drag');setTimeout(()=>drag.moved=false,0)}
   box.onwheel=e=>{e.preventDefault();const r=box.getBoundingClientRect();zoomBy(e.deltaY>0?1.12:1/1.12,(e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height)}
   const z=el('span',{class:'zoom'},el('button',{'aria-label':'Zoom in',onclick:()=>zoomBy(1/1.25)},'+'),el('button',{'aria-label':'Zoom out',onclick:()=>zoomBy(1.25)},'−'),el('button',{onclick:fit},'Fit'))
-  v.append(box);chrome(v,used,z);requestAnimationFrame(()=>{const r=box.getBoundingClientRect(),ar=r.width/r.height,w=Math.min(maxX+40,(NARROWP?2.3:4.2)*GX),h=w/ar;vb={x:-20,y:nodes[0].y+H/2-h/2,w,h};set()})
+  v.append(box);chrome(v,used,z);requestAnimationFrame(()=>{const r=box.getBoundingClientRect(),ar=r.width/r.height,w=Math.min(maxX+40,NARROWP?W+GX*.55:4.2*GX),h=w/ar;vb={x:-20,y:nodes[0].y+H/2-h/2,w,h};set()})
   v.append(el('p',{class:'intro',style:'margin-top:10px'},'Drag to move, scroll or use the buttons to zoom. Select a card to read about that person; double-click to start the chart from them.'))
 }
 
 
 // ---- whole family: every connected person, one row per generation ----
 function panzoom(box,svg,W0,H0,focus,X0=0){
-  let vb={x:X0,y:0,w:W0-X0,h:H0};const set=()=>svg.setAttribute('viewBox',`${vb.x} ${vb.y} ${vb.w} ${vb.h}`)
+  let vb={x:X0,y:0,w:W0-X0,h:H0};const set=()=>{svg.setAttribute('viewBox',`${vb.x} ${vb.y} ${vb.w} ${vb.h}`);if(box._onset)box._onset(vb)}
   const zoomBy=(f,cx=.5,cy=.5)=>{const nx=vb.x+vb.w*cx,ny=vb.y+vb.h*cy;vb.w*=f;vb.h*=f;vb.x=nx-vb.w*cx;vb.y=ny-vb.h*cy;set()}
   const drag={on:false,moved:false}
   box.onpointerdown=e=>{drag.on=true;drag.moved=false;drag.x=e.clientX;drag.y=e.clientY;drag.vx=vb.x;drag.vy=vb.y;box.setPointerCapture(e.pointerId)}
@@ -485,21 +620,21 @@ function panzoom(box,svg,W0,H0,focus,X0=0){
   box.onpointerup=()=>{drag.on=false;box.classList.remove('drag');setTimeout(()=>drag.moved=false,0)}
   box.onwheel=e=>{e.preventDefault();const r=box.getBoundingClientRect();zoomBy(e.deltaY>0?1.12:1/1.12,(e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height)}
   const fit=()=>{const r=box.getBoundingClientRect(),ar=r.width/r.height,WW=W0-X0;let w=WW+240,h=H0+80;if(w/h>ar)h=w/ar;else w=h*ar;vb={x:X0-200-(w-WW-240)/2,y:-40-(h-H0-80)/2,w,h};set()}
-  const home=()=>{const r=box.getBoundingClientRect(),ar=r.width/r.height,w=innerWidth<640?620:1250,h=w/ar;vb={x:focus.x-w/2,y:focus.y-h/2,w,h};set()}
+  const home=()=>{const r=box.getBoundingClientRect(),ar=r.width/r.height,w=r.width*(innerWidth<640?1.5:1.15),h=w/ar;vb={x:focus.x-w/2,y:focus.y-h*.62,w,h};set()}
   const pts=new Map();box.addEventListener('pointerdown',e=>pts.set(e.pointerId,[e.clientX,e.clientY]));box.addEventListener('pointerup',e=>pts.delete(e.pointerId));box.addEventListener('pointercancel',e=>pts.delete(e.pointerId))
   let pinch=0;box.addEventListener('pointermove',e=>{if(!pts.has(e.pointerId))return;pts.set(e.pointerId,[e.clientX,e.clientY]);if(pts.size===2){const[a,b]=[...pts.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]);if(pinch){const r=box.getBoundingClientRect();zoomBy(pinch/d,((a[0]+b[0])/2-r.left)/r.width,((a[1]+b[1])/2-r.top)/r.height);drag.vx=vb.x;drag.vy=vb.y;drag.x=e.clientX;drag.y=e.clientY}pinch=d}else pinch=0})
   requestAnimationFrame(home)
-  return {drag,zoom:el('span',{class:'zoom'},el('button',{'aria-label':'Zoom in',onclick:()=>zoomBy(1/1.25)},'+'),el('button',{'aria-label':'Zoom out',onclick:()=>zoomBy(1.25)},'−'),el('button',{onclick:fit},'Whole tree'),el('button',{onclick:home},'Back to '+P.get(st.root).name.split(' ')[0]))}
+  return {drag,zoom:el('span',{class:'zoom'},el('button',{'aria-label':'Zoom in',onclick:()=>zoomBy(1/1.25)},'+'),el('button',{'aria-label':'Zoom out',onclick:()=>zoomBy(1.25)},'−'),el('button',{onclick:fit,title:'Show the whole tree'},'Fit all'),el('button',{onclick:home,title:'Back to '+MEN},MEN))}
 }
 function whole(v){if(D.Layout&&!st.leads)return wholeDot(v);return wholeJS(v)}
 function wholeDot(v){
   const L=D.Layout,W=L.w,H=L.h,N=L.nodes,ids=Object.keys(N)
-  const box=el('div',{class:'ped'}),svg=sv('svg',{role:'img','aria-label':'Whole family tree'}),gb=sv('g'),gl=sv('g'),gn=sv('g');svg.append(gb,gl,gn)
-  const ys=[...new Set(ids.map(i=>N[i][1]))].sort((a,b)=>a-b),xs=ids.map(i=>N[i][0]),minX=Math.min(...xs),maxX=Math.max(...xs)+W,maxY=Math.max(...ys)+H
+  const box=el('div',{class:'ped'}),svg=sv('svg',{role:'img','aria-label':'Whole family tree'}),gb=sv('g'),gl=sv('g'),gn=sv('g');svg.append(gb,gl,gn);const rowLab=[]
+  const ys0=[...new Set(ids.map(i=>N[i][1]))].sort((a,b)=>a-b),ys=ys0.filter((y,i)=>!i||y-ys0[i-1]>H),xs=ids.map(i=>N[i][0]),minX=Math.min(...xs),maxX=Math.max(...xs)+W,maxY=Math.max(...ys)+H
   // generation bands and labels
   ys.forEach((y,i)=>{if(i%2===0)gb.append(sv('rect',{x:minX-4000,y:y-30,width:maxX-minX+8000,height:H+60,fill:'#eef0ea'}))
     const by=ids.filter(id=>N[id][1]===y).map(id=>parseInt((yr(birth(id))||'').replace(/\D/g,''))).filter(Boolean).sort((a,b)=>a-b)
-    if(by.length){const lab='born c. '+Math.round(by[Math.floor(by.length/2)]/10)*10;for(const lx of [minX-24]){const t=sv('text',{x:lx,y:y+H/2+5,'text-anchor':'end','font-size':15,fill:'#8b949b'});t.textContent=lab;gb.append(t)}}})
+    if(by.length)rowLab.push([y,'born c. '+Math.round(by[Math.floor(by.length/2)]/10)*10])})
   const cx=id=>N[id][0]+W/2,ct=id=>N[id][1],cm=id=>N[id][1]+H/2,cb=id=>N[id][1]+H
   for(const u of L.unions){const ps=u.p.filter(x=>N[x]);if(!ps.length)continue
     let ux,uy
@@ -522,6 +657,8 @@ function wholeDot(v){
     gn.append(gg)}
   box.append(svg);v.append(box)
   const f=N[st.sel]?st.sel:N[st.root]?st.root:ME
+  const labs=el('div',{class:'rowlabs','aria-hidden':'true'});box.append(labs)
+  box._onset=vb=>{const r=box.getBoundingClientRect(),k=r.height/vb.h;labs.replaceChildren(...rowLab.filter(([y])=>y>vb.y-H&&y<vb.y+vb.h).map(([y,t])=>el('span',{style:`top:${(y-14-vb.y)*k}px`},t)))}
   pz=panzoom(box,svg,maxX,maxY,{x:N[f][0]+W/2,y:N[f][1]+H/2},minX)
   chrome(v,used,pz.zoom)
   v.append(el('p',{class:'intro',style:'margin-top:10px'},`${ids.length} people on ${ys.length} generation rows, oldest at the top. Couples sit side by side with their children below. Drag to move, scroll or pinch to zoom, and select anyone to read about them. Bold names are ${MEN}’s direct ancestors.`))
@@ -704,15 +841,16 @@ function explorer(v){
 }
 function ancestors(v){if(st.anc==='ped'||(!st.ancPicked&&innerWidth<640&&(st.anc='ped')))pedigree(v);else fan(v)}
 function records(v){
-  const which=st.rec||'sources',seg=el('div',{class:'seg',role:'group',style:'margin:18px 0 6px'})
+  const which=st.rec||'sources',seg=el('div',{class:'seg',role:'group',style:'margin:22px 0 4px'})
   for(const[k,t]of[['sources',`Sources (${D.Sources.length})`],['leads','Unproven links'],['questions',`Open questions (${D.Questions.length})`]])seg.append(el('button',{class:which===k?'on':'',onclick:()=>{st.rec=k;render()}},t))
-  v.append(seg);({sources,leads,questions})[which](v)}
+  v.append(el('div',{class:'listhead'},el('h1',{},'The evidence'),el('p',{},'Every record the tree rests on, the links that are still unproven, and the questions that remain open.'),seg));({sources,leads,questions})[which](v)}
 
 // ---- profile ----
 function srcBtns(ids){const c=el('div',{class:'cite'});for(const id of ids||[]){const s=S.get(id);if(s)c.append(el('button',{onclick:()=>openSource(id),title:s.title},s.title.length>44?s.title.slice(0,42)+'…':s.title))}return c}
-function chip(id){const p=P.get(id),r=region(id);return el('button',{class:'chip',onclick:()=>pick(id)},el('i',{style:`background:${r.fill}`}),p.name,years(id)?el('span',{style:'color:var(--soft)'},years(id)):'')}
+function chip(id){const p=P.get(id),r=region(id);return el('button',{class:'chip',onclick:()=>st.panel!==undefined&&(st.sec==='ancestors'||st.sec==='tree-map')?pick(id):go('family',id)},el('i',{style:`background:${r.fill}`}),p.name,years(id)?el('span',{style:'color:var(--soft)'},years(id)):'')}
 function profile(){
   const a=$('#profile'),id=st.sel,p=P.get(id);a.replaceChildren();if(!p)return
+  a.append(el('button',{class:'x','aria-label':'Close',onclick:()=>{st.panel=false;a.hidden=true}},'×'))
   const living=p.privacy==='living'
   a.append(el('h2',{},p.name))
   if(years(id))a.append(el('p',{class:'years'},years(id)))
@@ -736,9 +874,11 @@ function openSource(id){st.rec='sources';st.srcFocus=id;go('records');const t=do
 
 // ---- timeline ----
 function names(ids){return ids.map(i=>P.get(i)).filter(Boolean)}
-function personLinks(ids){const f=document.createDocumentFragment();names(ids).forEach((p,i)=>{if(i)f.append(', ');f.append(el('a',{href:'#',onclick:e=>{e.preventDefault();focusPerson(p.id,false)}},p.name))});return f}
+function personLinks(ids){const f=document.createDocumentFragment();names(ids).forEach((p,i)=>{if(i)f.append(', ');f.append(el('a',{href:'#/family/'+p.id},dn(p.name)))});return f}
+function history(v){const w=st.hist||'timeline',seg=el('div',{class:'seg',role:'group',style:'margin:22px 0 4px'})
+  for(const[k,t]of[['timeline','Timeline'],['places','Places']])seg.append(el('button',{class:w===k?'on':'',onclick:()=>{st.hist=k;render()}},t))
+  v.append(el('div',{class:'listhead'},el('h1',{},w==='timeline'?'Through the years':'Where they lived'),el('p',{},w==='timeline'?'Every dated event, oldest first. The dot shows the region where it happened; select a name to open that person.':'Every town in the records, grouped by region, with the people who were born, married, lived or died there.'),seg));(w==='timeline'?timeline:places)(v)}
 function timeline(v){
-  v.append(el('p',{class:'intro'},'Every dated event in the working tree, oldest first. The dot shows where the event happened.'))
   const box=el('div',{class:'list'});let cur=null
   for(const e of evs.filter(e=>e.status!=='lead')){
     const c=e.sort_year?Math.floor(+e.sort_year/100)*100:null
@@ -749,7 +889,6 @@ function timeline(v){
   v.append(box)
 }
 function places(v){
-  v.append(el('p',{class:'intro'},'Where the family was born, married, lived and died, grouped by region.'))
   const box=el('div',{class:'list'}),by=new Map()
   for(const e of evs.filter(e=>e.status!=='lead'&&e.place)){if(!by.has(e.place))by.set(e.place,[]);by.get(e.place).push(e)}
   for(const r of [...REG,UNK]){const ps=[...by.keys()].filter(pl=>regionOf(pl)===r).sort();if(!ps.length)continue
@@ -766,7 +905,7 @@ function sources(v){
     for(const x of D.Sources.filter(x=>!s||JSON.stringify(x).toLowerCase().includes(s))){
       const links=el('div',{class:'links'});if(x.url)links.append(el('a',{href:x.url,target:'_blank',rel:'noopener noreferrer'},'View online'));if(x.file_link)links.append(el('a',{href:x.file_link,target:'_blank'},'Open the file'))
       box.append(el('div',{class:'src'+(x.id===st.srcFocus?' focus':''),id:'src-'+x.id},el('div',{class:'k'},`${x.id}, ${x.kind}${use.get(x.id)?`, cited ${use.get(x.id)} time${use.get(x.id)>1?'s':''}`:''}`),el('h4',{},x.title),el('p',{},[x.citation,x.locator].filter(Boolean).join('. ')+(x.accessed?`. Seen ${x.accessed}.`:'')),x.notes?el('p',{class:'empty'},x.notes):'',links))}}
-  f.oninput=draw;draw();v.append(f,box)
+  f.oninput=draw;draw();v.append(el('div',{class:'list',style:'margin-top:18px'},f,box))
 }
 function leads(v){
   v.append(el('p',{class:'intro'},'Possible connections that no record proves yet. They stay out of the main tree until the evidence is there. Turn on “Show unproven links” on a chart to see them in place.'))
