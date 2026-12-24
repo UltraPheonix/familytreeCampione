@@ -675,7 +675,7 @@ E4335,P4500,Death,25 May 2005,2005,"San Diego, California",supported,S2000,
 E4336,P4500,Birth,about 1947,1947,"Rochester, New York",supported,S2000,Age 58 at death; estimated year.
 E4337,P4500,Occupation,2005,2005,,supported,S2000,Heavy-equipment operator.
 E4000,P1822|P1823,Marriage,22 June 1882,1882,"Bridgeport, Fairfield, Connecticut",supported,S1900,"Thos Fitzpatrick (about 39) and Abigail Segerson (29). Same couple as the 1900/1910 household only by name, age and town."
-E4001,P1822|P1823|P224|P1824|P1825|P1826|P4200,Census,1900,1900,"Bridgeport, Fairfield, Connecticut",supported,S1901,"Thomas (Feb 1845 Ireland), Abbie (Feb 1854 Ireland, immigrated 1872), Thomas, John J., Mary, William (Mar 1892), Abbie (Jan 1896)."
+E4001,P1822|P1823|P224|P1824|P1825|P1826|P4200,Census,1900,1900,"Bridgeport, Fairfield, Connecticut",lead,S1901,"Thomas (Feb 1845 Ireland), Abbie (Feb 1854 Ireland, immigrated 1872), Thomas, John J., Mary, William (Mar 1892), Abbie (Jan 1896)."
 E4002,P1822,Death,1915,1915,,lead,S1902,"Find a Grave index: Thomas Fitzpatrick 1844-1915, buried Stratford."
 E4003,P1823,Death,12 July 1913,1913,,lead,S1902,"Find a Grave index: Abigail Segerson Fitzpatrick, 1854 - 12 Jul 1913, buried Stratford."
 E4004,P224,Burial,1968,1968,"Stratford, Fairfield, Connecticut",supported,S1903,"Find a Grave index: William Joseph Fitzpatrick Sr., 21 Mar 1892 - 17 Jan 1968."
