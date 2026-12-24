@@ -1,0 +1,37 @@
+# Where to resume
+
+Last updated: 24 December 2026, session started 13:07 (Lisbon). Restart on the family-history starter kit, then an expansion pass.
+
+## Starting person and scope
+Joseph Campione (P001). Both parent lines: Campione (Sicily) with the Interlicchio and Mineo lines (Calabria), and Smith (Kentucky) with the New England lines above it. Living people: only the details Joseph gave (P001-P003).
+
+## Branches covered
+- Campione: last supported person Giuseppe Campione, about 1729-1784 (P030), strongest source S027 with S029. Next link: his baptism about 1727-1731, or his marriage to Maria Brunitto, in the Santo Cristoforo registers (S065).
+- Lauria (Caterina's family): Angelo Lauria and Giuseppa Libona (P019, P020) from S007. Next: Caterina's birth about 1883 and her parents' marriage, Valguarnera civil records.
+- Mugavero / Gianforte: Ambrogio Mugavero and Caterina Gianforte (P036, P037) from S021. Next: Vincenza's birth about 1855 and their marriage.
+- Sottile / di Sano and Ferrera / Facchino: from S024, S026, S028. Next: their marriages, 1810s-1830s.
+- Interlicchio: Alfred (P024), born Strongoli 1 January 1899 (S032). Next: his birth act.
+- Mineo: Rose (P025), born San Nicola dell'Alto 25 December 1902 (S034). Next: her birth act (Catanzaro archive).
+- Smith, Kentucky: James Urey Smith (1879-1925, P045) is supported. The links above John Parker Smith rest on Find a Grave memorials (S041, S042). Helper A is searching for independent evidence.
+- New England: Chase to Aquila of Newbury (1640s). Helper B is extending the wives' lines.
+
+## New findings, corrections and unresolved conflicts
+- Restart: R060 (James U. Smith Jr. to James U. Smith III) changed from supported to family. It rests on Joseph's account and on fitting details, not on a record naming the father.
+- The Interlicchia families in the Valguarnera guestbook (Felice, to Rochester 1907; Cristofero) are a separate Sicilian family; ours is Calabrian. Not linked.
+- Open: Gaetana Ferrera's age (S026 note), Vincenza's father's surname (S021 note), the two 1875 Giuseppes (S013 note: act 97 fits the 4 March birth date).
+
+## Files reviewed and files still waiting
+Inbox is empty. No photos, documents or interviews have been supplied yet.
+
+## Access limits and searches to skip next time
+- FamilySearch and findagrave.com refuse the fetch tool; Find a Grave refuses automated browsing. Do not retry from the cloud browser.
+- Antenati refuses the cloud browser (403). It works only in Joseph's own Chrome.
+- Open-web searches for Interlicchio, Mugavero, Lauria and Libona in Calabria and Sicily return nothing useful (24 Dec 2026).
+
+## Next three actions
+1. P024 Alfred Interlicchio: Antenati, Archivio di Stato (Catanzaro or Crotone), Strongoli, Nati 1899, first acts of January. Variants Interlicchio, Interlichio, Interlicchia. The act names his parents and grandfather.
+2. P025 Rose Mineo: Antenati, Archivio di Stato di Catanzaro, San Nicola dell'Alto, Nati 1902, last acts of December (and early January 1903). Variants Mineo, Minei. The act names her parents.
+3. P009 Caterina Lauria: FamilySearch, Italy Enna civil registration, births at Valguarnera 1881-1884, parents Angelo Lauria and Giuseppa Libona. Then their marriage, about 1870-1882.
+
+## Last build and checks
+13:12: build passed (196 people, 316 relationships, 120 events, 79 sources, 16 questions). Every person, link and event has a source; no lead person has a non-lead link.

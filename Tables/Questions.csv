@@ -1,11 +1,11 @@
 id,person_ids,question,status,next_search,source_ids,notes
 Q001,P030,"Who were the parents of Giuseppe Campione, born about 1729?",open,"Browse the Valguarnera baptism books for 1727-1731 page by page. No indexed baptism matches. His marriage to Maria Brunitto, about 1750-1772, would also name them.",S029|S052,
 Q002,P041|P043,Can the Smith link in Louisville be proved with one record?,open,"Read the Courier-Journal for 19 May 1977, page 47, for James U. Smith Jr.'s obituary, or ask a relative.",S035|S039,
-Q003,P005,Who were Margret Caldwell's parents?,open,Ask the family for her birth year and birthplace. Nothing can be searched without them.,S001,
+Q003,P005,Who were Margret Papa's parents?,open,"Born Papa, family from Francavilla (S080). She is living, so research starts with her parents or grandparents: their names, or a Rochester-area Papa immigrant from a Francavilla, would let the line be searched.",S001|S080,
 Q004,P042,What was Catherine Elizabeth Smith's birth family?,open,Ask the family for her maiden name.,S001,
 Q005,P008|P009,When did Giuseppe and Caterina sail to America?,open,"Their children were born in Valguarnera about 1910 and in December 1912, so search New York arrivals for 1913-1917.",S009|S016|S031,
 Q006,P029,How old was Gaetana Ferrera?,open,Check the page images of her 1847 death act and her son's 1850 marriage act.,S024|S026,
-Q007,P024|P025,Is Francavilla part of the story?,open,No Francavilla record has been found. Ask which relative it was said about.,S032|S034,
+Q007,P005,Which Francavilla did the Papa family come from?,open,"The family memory of Francavilla belongs to Margret Papa's side (S080), not to the Campione or Interlicchio lines. Candidates include Francavilla di Sicilia (Messina) and Francavilla Fontana (Puglia). Ask the family, or find her parents' or grandparents' immigration and naturalization records in Rochester, which give the town.",S080,
 Q008,P055|P048,Was James Early Kevil Nancy's father?,open,"Find Nancy in his 1860 census household in Caldwell County, Kentucky.",S050,
 Q009,P088,Was Samuel Dudley's wife Abigail Rogers or Abigail King?,open,"The transcribed Concord entry of 1 November 1701 reads Abigail King, which goes against the Rogers line. View the original page, and look for a Rogers daughter who married a Dudley.",S060|S061,
 Q010,P069|P073,Was the emigrant Aquila Chase the son of Aquila Chase of Chesham?,open,"Look for the Chesham baptism of 1618 in the parish register itself, and compare it with the 1869 Chase memoir. Several researchers say the link is unproved.",S054|S055,

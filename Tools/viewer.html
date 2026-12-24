@@ -1,60 +1,418 @@
 <!doctype html>
-<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer"><title>Family tree · Private archive</title>
 <style>
-*{box-sizing:border-box}body{margin:0 auto;padding:36px 5% 70px;max-width:1190px;background:#faf8f1;color:#243f39;font:16px/1.55 system-ui;overflow-wrap:anywhere}
-h1,h2,h3{font:normal 44px/1.1 Georgia,serif;margin:.45em 0}h2{font-size:31px}h3{font-size:22px}p{margin:.55em 0}a{color:#196258}
-nav,.row{display:flex;gap:7px;flex-wrap:wrap;align-items:center}nav{padding:16px 0;border-block:1px solid #c4d3c9;margin:22px 0}
-small,b{font:600 12px/1.6 system-ui;letter-spacing:.08em;text-transform:uppercase;color:#825130}button,input{background:white;border:1px solid #c8d5cc;padding:9px 13px;border-radius:9px;font:inherit;color:inherit;max-width:100%;text-align:left;cursor:pointer}input{width:100%;cursor:text}
-button:hover,button:focus-visible{border-color:#125547;background:#e4efe7}button.on{color:white;background:#155349}article,aside{background:#fffefa;border:1px solid #dadfd6;border-radius:15px;padding:20px;margin:14px 0;min-width:0}aside{background:#edf2eb}.grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;align-items:start}
-.branch{border-left:1px solid #82a39a;margin-left:12px;padding:6px 0 0 20px}.branch>button{position:relative}.branch>button:before{content:"";position:absolute;width:20px;top:50%;left:-21px;border-top:1px solid #82a39a}.branch .branch{margin-top:2px}
-.row{margin:10px 0}.row button{padding:5px 9px;font-size:14px}hr{border:none;border-top:1px solid #cbd9ce;margin:18px 0}#hits{max-height:240px;overflow:auto}#hits:empty{margin:0}
-@media(max-width:730px){.grid{display:block}body{padding:24px 4%}h1{font-size:37px}article,aside{padding:14px}.branch{margin-left:5px;padding-left:11px}.branch>button:before{width:11px;left:-12px}button{font-size:14px}}
-</style>
-<small>Family history &nbsp; / &nbsp; Private archive</small><h1>Our family tree</h1>
-<div id="info"></div><nav aria-label="Views"></nav><main></main>
+:root{
+  --paper:#f4f5f1;--sheet:#fbfbf8;--ink:#1c2630;--soft:#56616b;--faint:#8b949b;--rule:#d3d8d1;--line:#a9b1ab;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  --sans:"Avenir Next",Avenir,"Segoe UI",system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box}
+html{background:var(--paper)}
+body{margin:0;color:var(--ink);font:16px/1.55 var(--sans);overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.wrap{max-width:1320px;margin:0 auto;padding:0 32px}
+header.top{padding:40px 0 18px;display:grid;grid-template-columns:1fr minmax(240px,360px);gap:24px;align-items:end}
+h1{font:400 clamp(38px,5.4vw,68px)/1 var(--serif);letter-spacing:-.015em;margin:0}
+h1 em{font-style:italic}
+.lede{margin:14px 0 0;color:var(--soft);max-width:62ch;font-size:17px}
+.find{position:relative}
+.find input{width:100%;padding:12px 14px;border:1px solid var(--rule);border-radius:4px;background:var(--sheet)}
+.find input::placeholder{color:var(--faint)}
+.hits{position:absolute;z-index:5;left:0;right:0;top:calc(100% + 4px);background:var(--sheet);border:1px solid var(--rule);border-radius:4px;max-height:320px;overflow:auto;box-shadow:0 12px 30px rgba(28,38,48,.12)}
+.hits button{display:block;width:100%;text-align:left;padding:9px 14px;border:0;background:none;cursor:pointer}
+.hits button:hover,.hits button:focus-visible{background:#eceee8}
+.hits small{color:var(--faint);margin-left:6px}
+nav.tabs{display:flex;gap:2px;border-bottom:1px solid var(--rule);margin-top:10px;overflow-x:auto;scrollbar-width:none}
+nav.tabs button{background:none;border:0;padding:12px 14px 11px;cursor:pointer;color:var(--soft);border-bottom:2px solid transparent;white-space:nowrap;margin-bottom:-1px}
+nav.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--ink)}
+nav.tabs button:hover{color:var(--ink)}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:36px;padding:26px 0 80px;align-items:start}
+.stage.full{grid-template-columns:minmax(0,1fr)}
+.chartbox{position:relative;min-width:0}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0 0 6px;padding:0;list-style:none;font-size:14px;color:var(--soft)}
+.legend li{display:flex;align-items:center;gap:7px;cursor:default}
+.legend i{width:12px;height:12px;border-radius:2px;display:inline-block}
+.legend li.dim{opacity:.35}
+.opts{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;font-size:14px;color:var(--soft);margin:4px 0 0}
+.opts label{display:flex;gap:7px;align-items:center;cursor:pointer}
+.opts .zoom{margin-left:auto;display:flex;gap:4px}
+.opts .zoom button,.chip,.btn{border:1px solid var(--rule);background:var(--sheet);border-radius:4px;padding:5px 11px;cursor:pointer}
+.opts .zoom button:hover,.chip:hover,.btn:hover{border-color:var(--ink)}
+svg{display:block;width:100%;height:auto;user-select:none;-webkit-user-select:none}
+svg .cell{cursor:pointer;transition:opacity .2s}
+svg .cell path{stroke:var(--paper);stroke-width:1.2}
+svg .cell:hover path,svg .cell:focus path{filter:brightness(1.07)}
+svg .cell.sel path{stroke:var(--ink);stroke-width:2.4}
+svg .cell.lead path{fill-opacity:.38;stroke-dasharray:3 3;stroke:var(--soft)}
+svg .cell.dim{opacity:.18}
+svg .cell:focus{outline:none}
+svg text{pointer-events:none;font-family:var(--sans)}
+svg .nm{font-family:var(--serif)}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:#fff;font-size:13px;line-height:1.35;padding:7px 10px;border-radius:4px;max-width:260px;opacity:0;transition:opacity .12s;z-index:4}
+.tip b{font:400 15px/1.2 var(--serif);display:block}
+.ped{border:1px solid var(--rule);border-radius:4px;background:var(--sheet);touch-action:none;cursor:grab;height:min(74vh,760px)}
+.ped svg{height:100%}
+.ped.drag{cursor:grabbing}
+.ped .card rect.bg{fill:#fff;stroke:var(--rule)}
+.ped .card.sel rect.bg{stroke:var(--ink);stroke-width:2}
+.ped .card.lead rect.bg{stroke-dasharray:4 3;fill:#f7f7f3}
+.ped .card{cursor:pointer}
+.ped .card:hover rect.bg{stroke:var(--ink)}
+.ped path.link{fill:none;stroke:var(--line);stroke-width:1.2}
+.ped path.link.lead{stroke-dasharray:4 4}
+/* profile */
+aside.profile{position:sticky;top:18px;background:var(--sheet);border:1px solid var(--rule);border-radius:4px;padding:26px 26px 22px;max-height:calc(100vh - 36px);overflow:auto}
+.profile h2{font:400 34px/1.08 var(--serif);margin:0;letter-spacing:-.01em}
+.profile .years{font:400 21px/1.2 var(--serif);color:var(--soft);margin:6px 0 0}
+.profile .aka{color:var(--soft);font-size:14px;margin:6px 0 0}
+.badge{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--soft);margin-top:12px}
+.badge i{width:9px;height:9px;border-radius:50%;display:inline-block;border:1.5px solid currentColor}
+.badge.supported i{background:currentColor}
+.badge.lead i{border-style:dashed}
+.profile h3{font:600 13px/1.4 var(--sans);color:var(--soft);margin:22px 0 8px;letter-spacing:.01em}
+.profile p{margin:.5em 0}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:14px;display:inline-flex;align-items:center;gap:7px;text-align:left}
+.chip i{width:8px;height:8px;border-radius:50%}
+.life{list-style:none;margin:0;padding:0;border-left:1px solid var(--rule)}
+.life li{position:relative;padding:0 0 12px 16px}
+.life li:before{content:"";position:absolute;left:-4px;top:8px;width:7px;height:7px;border-radius:50%;background:var(--ink)}
+.life .when{font-weight:600}
+.life .where{color:var(--soft)}
+.cite{display:flex;flex-wrap:wrap;gap:4px 10px;margin-top:3px;font-size:13px}
+.cite button{border:0;background:none;padding:0;color:var(--soft);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.cite button:hover{color:var(--ink)}
+.empty{color:var(--soft)}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+/* lists */
+.list{max-width:860px}
+.century{font:400 54px/1 var(--serif);margin:42px 0 10px;color:var(--ink);letter-spacing:-.02em}
+.century:first-child{margin-top:8px}
+.ev{display:grid;grid-template-columns:118px minmax(0,1fr);gap:18px;padding:12px 0;border-top:1px solid var(--rule)}
+.ev .d{font-weight:600}
+.ev .d small{display:block;font-weight:400;color:var(--soft)}
+.ev .t{display:flex;gap:10px;align-items:baseline}
+.ev .t i{flex:none;width:9px;height:9px;border-radius:50%;transform:translateY(-1px)}
+.ev h4{margin:0;font:400 19px/1.3 var(--serif)}
+.ev p{margin:3px 0 0;color:var(--soft)}
+.region{margin:36px 0 6px;display:flex;align-items:center;gap:12px}
+.region h2{font:400 36px/1.1 var(--serif);margin:0}
+.region i{width:14px;height:14px;border-radius:2px}
+.place{padding:12px 0;border-top:1px solid var(--rule)}
+.place h4{margin:0 0 6px;font:400 19px/1.3 var(--serif)}
+.src{padding:16px 0;border-top:1px solid var(--rule)}
+.src h4{margin:0;font:400 20px/1.3 var(--serif)}
+.src .k{color:var(--soft);font-size:14px}
+.src p{margin:5px 0}
+.src .links{display:flex;gap:14px;font-size:14px}
+.src.focus{background:#eceee8;margin:0 -14px;padding:16px 14px;border-radius:4px}
+.intro{color:var(--soft);max-width:66ch;margin:4px 0 18px}
+.filter{width:100%;max-width:420px;padding:10px 12px;border:1px solid var(--rule);border-radius:4px;background:var(--sheet);margin-bottom:8px}
+footer{color:var(--faint);font-size:13px;padding:0 0 40px}
+@media (max-width:1000px){.stage{grid-template-columns:minmax(0,1fr)}aside.profile{position:static;max-height:none}}
+@media (max-width:640px){.wrap{padding:0 18px}header.top{grid-template-columns:1fr;padding-top:28px}.ev{grid-template-columns:1fr;gap:4px}.century{font-size:42px}aside.profile{padding:20px 18px}.profile h2{font-size:29px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div><h1 id="title">Our family tree</h1><p class="lede" id="lede"></p></div>
+  <div class="find"><input id="q" type="search" placeholder="Find a person" aria-label="Find a person" autocomplete="off"><div class="hits" id="hits" hidden></div></div>
+</header>
+<nav class="tabs" role="tablist" aria-label="Views"></nav>
+<div class="stage" id="stage"><div id="view" class="chartbox"></div><aside class="profile" id="profile" aria-live="polite"></aside></div>
+<footer id="foot"></footer>
+</div>
 <script type="application/json" id="data">__TABLES__</script>
 <script>
-const D=JSON.parse(document.querySelector('#data').textContent),main=document.querySelector('main'),nav=document.querySelector('nav')
-const all=D.People, ppl=all.filter(x=>x.status!=='lead'), rel=D.Relationships.filter(x=>x.status!=='lead'), events=D.Events.filter(x=>x.status!=='lead').sort((a,b)=>(a.sort_year?+a.sort_year:Infinity)-(b.sort_year?+b.sort_year:Infinity))
-const name=id=>all.find(x=>x.id===id).name, parent=r=>r.type.endsWith('parent'), family=id=>rel.filter(r=>r.person_ids.includes(id))
-function el(box,tag,txt='',cls=''){let x=document.createElement(tag);x.className=cls;x.textContent=txt;box.append(x);return x}
-function btn(box,txt,fn,cls=''){let b=el(box,'button',txt,cls);b.onclick=fn;return b}
-function join(...v){return v.filter(Boolean).join(' · ')}
-function link(box,title,url){if(url){let a=el(box,'a',title);a.href=url;a.target='_blank';a.rel='noopener noreferrer'}}
-function source(box,s){let a=el(box,'article');el(a,'small',join(s.id,s.kind));el(a,'h3',s.title);el(a,'p',join(s.citation,s.locator,s.accessed));el(a,'p',s.notes);let row=el(a,'div','','row');link(row,'Open local file',s.file_link);link(row,'Public record ↗',s.url)}
-function refs(box,x){if(!x.source_ids.length)return;let row=el(box,'div','','row');for(let id of x.source_ids){let s=D.Sources.find(v=>v.id===id);btn(row,id+' · '+s.title,()=>show('Sources',id))}}
-function eventCard(box,e){let a=el(box,'article');el(a,'small',join(e.date_text||e.sort_year,e.place,e.status));el(a,'h3',e.event);el(a,'p',e.person_ids.map(name).join(', '));el(a,'p',e.notes);refs(a,e)}
-let root=ppl[0]?.id,prev=[]
-function person(box,id,extra='',cls=''){btn(box,name(id)+extra,()=>{if(id!==root){prev.push(root);root=id}show('Tree')},cls)}
-function tree(){
-if(!root){let a=el(main,'article');el(a,'small','Getting started');el(a,'h2','Your first branch starts here');el(a,'p','Add a name, a place and a rough decade to Family notes.txt. Put any records in Inbox. Ask Codex to use the four-hour prompt and rebuild this page.');link(a,'Open the starter guide','../START%20HERE.html');return}
-let x=ppl.find(p=>p.id===root),q=el(main,'input');q.type='search';q.placeholder='Find someone by name or alias';q.setAttribute('aria-label',q.placeholder)
-let hits=el(main,'div','','row');q.oninput=()=>{hits.replaceChildren();let s=q.value.trim().toLowerCase();if(!s)return;for(let p of ppl.filter(p=>join(p.name,p.aliases,p.id).toLowerCase().includes(s)))person(hits,p.id,' · '+p.id);if(!hits.children.length)hits.textContent='No match in the main tree.'}
-let g=el(main,'div','','grid'),a=el(g,'article'),b=el(g,'aside');el(a,'small','Ancestors · Select a name to refocus')
-let controls=el(a,'div','','row');if(prev.length)btn(controls,'← Back',()=>{root=prev.pop();show('Tree')});if(root!==ppl[0].id)btn(controls,'Start over',()=>{prev=[];root=ppl[0].id;show('Tree')})
-person(a,root,'','on')
-function draw(box,id,d){let rows=family(id).filter(r=>r.to_id===id&&parent(r));if(d===5){if(rows.length)el(box,'p','Select this name to see earlier generations.');return}
-for(let r of rows){let c=el(box,'div','','branch');person(c,r.from_id);el(c,'div',join(r.type.replaceAll('_',' '),r.status));draw(c,r.from_id,d+1)}}
-draw(a,root,0)
-el(b,'small',join(x.id,x.status,x.privacy));el(b,'h2',x.name);el(b,'p',x.aliases);el(b,'p',x.notes);refs(b,x)
-let shared=new Set()
-for(let r of family(root)){let direct=r.from_id===root,other=direct?r.to_id:r.from_id,kind=r.type.replaceAll('_',' ')
-if(parent(r)&&!direct)for(let t of family(other))if(parent(t)&&t.from_id===other&&t.to_id!==root)shared.add(t.to_id)
-if(parent(r)&&direct)kind=kind.replace('parent','child')
-el(b,'hr');el(b,'small',join(kind,r.status));person(el(b,'div','','row'),other);el(b,'p',r.notes);refs(b,r)}
-if(shared.size){el(b,'hr');el(b,'small','Also linked to a parent figure');let row=el(b,'div','','row');for(let id of shared)person(row,id)}
-for(let e of events.filter(e=>e.person_ids.includes(root)))eventCard(b,e)}
-function show(tab,focus){
-nav.replaceChildren();main.replaceChildren()
-for(let t of ['Tree','Timeline','Places','Sources','Leads','Questions'])btn(nav,t,()=>show(t),t===tab?'on':'')
-if(tab==='Tree')tree()
-if(tab==='Timeline')events.forEach(e=>eventCard(main,e))
-if(tab==='Places')for(let place of [...new Set(events.map(e=>e.place).filter(Boolean))].sort()){el(main,'h2',place);events.filter(e=>e.place===place).forEach(e=>eventCard(main,e))}
-if(tab==='Sources'){if(focus)btn(main,'← All sources',()=>show('Sources'));D.Sources.filter(s=>!focus||s.id===focus).forEach(s=>source(main,s))}
-if(tab==='Leads'){for(let x of [...all,...D.Relationships,...D.Events].filter(x=>x.status==='lead')){if(x.event){eventCard(main,x);continue}let a=el(main,'article');el(a,'small','Unverified · '+x.id);el(a,'h3',x.name||name(x.from_id)+' · '+x.type.replaceAll('_',' ')+' · '+name(x.to_id));el(a,'p',x.notes);refs(a,x)}}
-if(tab==='Questions')for(let x of D.Questions){let a=el(main,'article');el(a,'small',join(x.status,x.person_ids.map(name).join(', ')));el(a,'h3',x.question);el(a,'p',x.next_search);el(a,'p',x.notes);refs(a,x)}
-if(!main.children.length)el(main,'p','No entries in this view yet.');window.scrollTo(0,0)}
-document.getElementById('info').textContent=ppl.length+' in the working tree · '+D.Sources.length+' sources · Unverified links appear under Leads.'
-show('Tree')
-</script></html>
+const D=JSON.parse(document.getElementById('data').textContent)
+const $=(s,r=document)=>r.querySelector(s)
+const P=new Map(D.People.map(p=>[p.id,p])),S=new Map(D.Sources.map(s=>[s.id,s]))
+const NS='http://www.w3.org/2000/svg'
+const PARENT=t=>/parent$/.test(t)
+const st={tab:'Fan chart',root:null,sel:null,leads:false,history:[]}
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches
+
+// ---- regions, from each person's own birth place ----
+const REG=[
+ {k:'sicily',label:'Sicily',fill:'#e8bf55',ink:'#3a2a00',re:/sicil|valguarnera|enna|piazza armerina|caltanissetta|palermo|catania|messina/i},
+ {k:'calabria',label:'Calabria',fill:'#6db1ad',ink:'#0c3432',re:/calabri|strongoli|san nicola dell|catanzaro|crotone|cosenza|reggio/i},
+ {k:'italy',label:'Elsewhere in Italy',fill:'#d9a07c',ink:'#3c1d08',re:/ital/i},
+ {k:'ny',label:'New York',fill:'#c3cbd5',ink:'#1c2630',re:/new york|brooklyn|rochester|syracuse|irondequoit|kings county|monroe county/i},
+ {k:'south',label:'Kentucky and the South',fill:'#8da2d4',ink:'#13204a',re:/kentucky|louisville|princeton|caldwell county|tennessee|virginia|carolina|georgia|alabama|florida|indiana|ohio|missouri/i},
+ {k:'ne',label:'New England',fill:'#b8a4ca',ink:'#2d1e3c',re:/massachusetts|new hampshire|vermont|connecticut|maine|rhode island|newbury|hampton|concord|mendon|sutton|cornish|boston/i},
+ {k:'england',label:'England',fill:'#a7bd8d',ink:'#22321a',re:/england|buckingham|bedford|wiltshire|essex|chesham|cranfield|salisbury|london|bucks/i},
+]
+const UNK={k:'unk',label:'No birthplace recorded',fill:'#dfe2dc',ink:'#3f4952'}
+const regionOf=place=>place?(REG.find(r=>r.re.test(place))||UNK):UNK
+
+// ---- derived facts ----
+const evs=D.Events.slice().sort((a,b)=>(a.sort_year?+a.sort_year:1e9)-(b.sort_year?+b.sort_year:1e9))
+const evOf=id=>evs.filter(e=>e.person_ids.includes(id))
+const visible=x=>st.leads||x.status!=='lead'
+function birth(id){return evOf(id).find(e=>/^(birth|baptism)/i.test(e.event))}
+function death(id){return evOf(id).find(e=>/^(death|burial)/i.test(e.event))}
+function yr(e){if(!e)return'';if(e.sort_year)return (/about|abt|circa|c\.|before|after|or/i.test(e.date_text||'')?'c. ':'')+e.sort_year;let m=(e.date_text||'').match(/\d{3,4}/);return m?m[0]:''}
+function years(id){const p=P.get(id);if(p.privacy==='living')return'';const b=yr(birth(id)),d=yr(death(id));if(!b&&!d)return'';return (b||'?')+'–'+(d||(p.privacy==='deceased'?'?':''))}
+function region(id){const b=birth(id);return regionOf(b&&b.place)}
+function parentsOf(id){return D.Relationships.filter(r=>PARENT(r.type)&&r.to_id===id&&visible(r)&&P.has(r.from_id)&&visible(P.get(r.from_id)))}
+function childrenOf(id){return D.Relationships.filter(r=>PARENT(r.type)&&r.from_id===id&&visible(r)).map(r=>r.to_id)}
+function spousesOf(id){return D.Relationships.filter(r=>!PARENT(r.type)&&r.type!=='sibling'&&r.type!=='half_sibling'&&r.person_ids.includes(id)&&visible(r)).map(r=>r.person_ids.find(x=>x!==id))}
+function siblingsOf(id){const ps=parentsOf(id).map(r=>r.from_id),set=new Set();ps.forEach(p=>childrenOf(p).forEach(c=>c!==id&&set.add(c)));D.Relationships.filter(r=>/sibling/.test(r.type)&&r.person_ids.includes(id)&&visible(r)).forEach(r=>set.add(r.person_ids.find(x=>x!==id)));return [...set]}
+function surname(n){const w=n.replace(/\(.*?\)/g,'').replace(/,.*$/,'').trim().split(/\s+/).filter(x=>!/^(jr\.?|sr\.?|ii|iii|iv|the)$/i.test(x));return w[w.length-1]}
+function short(n,max){n=n.replace(/\s*\(.*?\)\s*/g,' ').replace(/,.*$/,'').trim();if(n.length<=max)return n;const w=n.split(' ');if(w.length>2){const s=w[0]+' '+w[w.length-1];if(s.length<=max)return s}if(w.length>1){const s=w[0][0]+'. '+w[w.length-1];if(s.length<=max)return s}return n.slice(0,Math.max(1,max-1))+'…'}
+function depth(id,seen=new Set()){if(seen.has(id))return 0;seen.add(id);let m=0;for(const r of parentsOf(id))m=Math.max(m,1+depth(r.from_id,seen));return m}
+const main=D.People.filter(p=>p.status!=='lead')
+st.root=st.sel=main[0]&&main[0].id
+
+function el(tag,attrs={},...kids){const x=document.createElement(tag);for(const[k,v]of Object.entries(attrs)){if(k==='class')x.className=v;else if(k.startsWith('on'))x[k]=v;else if(v!==false&&v!=null)x.setAttribute(k,v)}for(const c of kids.flat())if(c!=null&&c!=='')x.append(c.nodeType?c:document.createTextNode(c));return x}
+function sv(tag,attrs={}){const x=document.createElementNS(NS,tag);for(const[k,v]of Object.entries(attrs))x.setAttribute(k,v);return x}
+
+// ---- header ----
+function header(){
+  if(!main.length){$('#lede').textContent='The tree is empty. Add your first relative to the tables and rebuild.';return}
+  const rootS=surname(P.get(main[0].id).name)
+  const names=[]
+  for(const r of parentsOf(main[0].id)){const gp=parentsOf(r.from_id);const line=gp.length?gp[0].from_id:r.from_id;names.push(surname(P.get(line).name))}
+  if(!names.length)names.push(rootS)
+  const uniq=[...new Set(names)]
+  $('#title').innerHTML='';$('#title').append(uniq.length>1?`The ${uniq.slice(0,-1).join(', ')} and ${uniq[uniq.length-1]} families`:`The ${rootS} family`)
+  document.title=$('#title').textContent+' · Private archive'
+  const gens=depth(main[0].id)+1,yrs=evs.filter(e=>e.status!=='lead'&&e.sort_year).map(e=>+e.sort_year),places=new Set(evs.filter(e=>e.status!=='lead'&&e.place).map(e=>e.place))
+  $('#lede').textContent=`${main.length} people across ${gens} generations, from records in ${places.size} places. The earliest documented event is from ${Math.min(...yrs)}. Connections that aren’t proven yet are kept apart under Leads.`
+  $('#foot').textContent=`Private archive, ${D.Sources.length} sources. Built from the project tables; edit them and run Tools/build.py to update this page. Do not share it as it stands: it includes living people.`
+}
+
+// ---- search ----
+const q=$('#q'),hits=$('#hits')
+q.oninput=()=>{const s=q.value.trim().toLowerCase();hits.replaceChildren();if(!s){hits.hidden=true;return}
+  const found=D.People.filter(p=>(p.name+' '+(p.aliases||'')+' '+p.id).toLowerCase().includes(s)).slice(0,30)
+  for(const p of found)hits.append(el('button',{onclick:()=>{hits.hidden=true;q.value='';focusPerson(p.id,true)}},p.name,el('small',{},[years(p.id),p.status==='lead'?'unproven':''].filter(Boolean).join(', '))))
+  if(!found.length)hits.append(el('button',{disabled:true},'No one by that name yet'))
+  hits.hidden=false}
+q.onkeydown=e=>{if(e.key==='Escape'){hits.hidden=true;q.blur()}if(e.key==='ArrowDown'){const b=hits.querySelector('button');b&&b.focus();e.preventDefault()}}
+document.addEventListener('click',e=>{if(!e.target.closest('.find'))hits.hidden=true})
+
+function focusPerson(id,recenter){
+  const p=P.get(id);if(p.status==='lead'&&!st.leads)st.leads=true
+  st.sel=id;if(recenter&&st.root!==id){st.history.push(st.root);st.root=id}
+  if(!/Fan|Pedigree/.test(st.tab))st.tab='Fan chart'
+  render()
+}
+
+// ---- tabs ----
+const TABS=['Fan chart','Pedigree','Timeline','Places','Sources','Leads','Questions']
+function tabs(){const n=$('nav.tabs');n.replaceChildren();for(const t of TABS)n.append(el('button',{role:'tab','aria-selected':String(t===st.tab),onclick:()=>{st.tab=t;st.srcFocus=null;render()}},t))}
+
+function render(){
+  tabs();const v=$('#view'),stage=$('#stage');v.replaceChildren()
+  const chart=/Fan|Pedigree/.test(st.tab);stage.classList.toggle('full',!chart);$('#profile').hidden=!chart
+  if(!main.length){v.append(el('p',{class:'empty'},'No people yet. Add your first relative to Tables/People.csv and rebuild.'));return}
+  if(st.tab==='Fan chart')fan(v)
+  if(st.tab==='Pedigree')pedigree(v)
+  if(st.tab==='Timeline')timeline(v)
+  if(st.tab==='Places')places(v)
+  if(st.tab==='Sources')sources(v)
+  if(st.tab==='Leads')leads(v)
+  if(st.tab==='Questions')questions(v)
+  if(chart)profile()
+}
+
+// ---- chart chrome ----
+function chrome(v,usedRegions,zoom){
+  const lg=el('ul',{class:'legend','aria-label':'Birthplace colours'})
+  for(const r of [...REG,UNK].filter(r=>usedRegions.has(r.k))){
+    const li=el('li',{'data-k':r.k},el('i',{style:`background:${r.fill}`}),r.label)
+    li.onmouseenter=()=>{v.querySelectorAll('[data-reg]').forEach(c=>c.classList.toggle('dim',c.dataset.reg!==r.k));lg.querySelectorAll('li').forEach(l=>l.classList.toggle('dim',l!==li))}
+    li.onmouseleave=()=>{v.querySelectorAll('.dim').forEach(c=>c.classList.remove('dim'))}
+    lg.append(li)}
+  const opts=el('div',{class:'opts'})
+  const cb=el('input',{type:'checkbox'});cb.checked=st.leads;cb.onchange=()=>{st.leads=cb.checked;render()}
+  opts.append(el('label',{},cb,'Show unproven links'))
+  if(st.history.length)opts.append(el('button',{class:'btn',onclick:()=>{st.root=st.history.pop();st.sel=st.root;render()}},'Back'))
+  if(st.root!==main[0].id)opts.append(el('button',{class:'btn',onclick:()=>{st.history=[];st.root=st.sel=main[0].id;render()}},'Return to '+P.get(main[0].id).name.split(' ')[0]))
+  if(zoom)opts.append(zoom)
+  v.prepend(lg,opts)
+}
+const tip=el('div',{class:'tip',role:'presentation'})
+function showTip(e,id){const p=P.get(id),b=birth(id),t=$('#view');if(!t.contains(tip))t.append(tip);tip.replaceChildren(el('b',{},p.name),[years(id),b&&b.place&&p.privacy!=='living'?b.place:''].filter(Boolean).join(', '));const r=t.getBoundingClientRect();let x=e.clientX-r.left+14,y=e.clientY-r.top+14;if(x>r.width-270)x=e.clientX-r.left-274;tip.style.left=x+'px';tip.style.top=y+'px';tip.style.opacity=1}
+function hideTip(){tip.style.opacity=0}
+function pick(id){st.sel=id;document.querySelectorAll('.cell.sel,.card.sel').forEach(c=>c.classList.remove('sel'));document.querySelectorAll(`[data-id="${id}"]`).forEach(c=>c.classList.add('sel'));profile();if(innerWidth<=1000&&!reduce)$('#profile').scrollIntoView({behavior:'smooth',block:'start'})}
+
+// ---- fan chart ----
+function fan(v){
+  const SPAN=240,NARROW=innerWidth<640,TH=NARROW?[0,74,70,92,104,96]:[0,72,68,66,112,108,100,92],R0=76
+  const slots=[],more=[];const used=new Set()
+  ;(function walk(id,k,g){slots.push({id,k,g});if(g>=TH.length-1){if(parentsOf(id).length)more.push({k,g});return}const ps=parentsOf(id);ps.slice(0,2).forEach((r,i)=>walk(r.from_id,2*k+i,g+1))})(st.root,1,0)
+  const maxG=Math.max(...slots.map(s=>s.g));let radii=[0,R0];for(let g=1;g<=maxG;g++)radii.push(radii[g]+TH[g])
+  const R=radii[maxG+1]||R0,pad=8
+  const top=R,bottom=Math.max(R0,R*Math.cos(Math.PI*(SPAN/2-180+0)/180)*-1)
+  const w=2*R+2*pad,h=R+Math.max(R0+10,-R*Math.cos((SPAN/2)*Math.PI/180))+2*pad
+  const svg=sv('svg',{viewBox:`${-R-pad} ${-R-pad} ${w} ${h}`,role:'img','aria-label':'Fan chart of ancestors'})
+  const pt=(r,a)=>{a=a*Math.PI/180;return[r*Math.sin(a),-r*Math.cos(a)]}
+  function arc(ri,ro,a0,a1){const big=a1-a0>180?1:0,[x0,y0]=pt(ro,a0),[x1,y1]=pt(ro,a1),[x2,y2]=pt(ri,a1),[x3,y3]=pt(ri,a0);return`M${x0} ${y0}A${ro} ${ro} 0 ${big} 1 ${x1} ${y1}L${x2} ${y2}A${ri} ${ri} 0 ${big} 0 ${x3} ${y3}Z`}
+  const defs=sv('defs');svg.append(defs)
+  // empty ring guides
+  for(let g=1;g<=Math.min(maxG+1,TH.length-1);g++){if(g>maxG)break;const p=sv('path',{d:arc(radii[g],radii[g+1],-SPAN/2,SPAN/2),fill:'none',stroke:'#e3e6e0','stroke-width':1});svg.append(p)}
+  let n=0
+  for(const s of slots){
+    const p=P.get(s.id),reg=region(s.id);used.add(reg.k)
+    const grp=sv('g',{class:'cell'+(p.status==='lead'?' lead':'')+(s.id===st.sel?' sel':''),tabindex:0,role:'button','aria-label':p.name+(years(s.id)?', '+years(s.id):''),'data-id':s.id,'data-reg':reg.k})
+    if(s.g===0){
+      grp.append(sv('circle',{r:R0,fill:reg.fill,stroke:'var(--paper)','stroke-width':2}))
+      const path=sv('path',{d:`M${-R0} 0 A${R0} ${R0} 0 0 1 ${R0} 0`,fill:'none'});grp.firstChild.setAttribute('class','');
+      const t1=sv('text',{y:-8,'text-anchor':'middle',class:'nm','font-size':19,fill:reg.ink});t1.textContent=short(p.name,16)
+      const t2=sv('text',{y:16,'text-anchor':'middle','font-size':12.5,fill:reg.ink,opacity:.8});t2.textContent=years(s.id)||(p.privacy==='living'?'':'')
+      grp.append(t1,t2)
+      grp.querySelector('circle').outerHTML;svg.append(grp)
+    } else {
+      const span=SPAN/2**s.g,a0=-SPAN/2+span*(s.k-2**s.g),a1=a0+span,ri=radii[s.g],ro=radii[s.g+1],am=(a0+a1)/2,rm=(ri+ro)/2
+      grp.append(sv('path',{d:arc(ri,ro,a0,a1),fill:reg.fill}))
+      const arcLen=rm*span*Math.PI/180,th=ro-ri
+      if(s.g<=3){
+        const id='a'+(n++),flip=Math.abs(am)>90,rr=rm+(flip?-4:4)
+        const [sx,sy]=pt(rr+(flip?0:0),flip?a1:a0),[ex,ey]=pt(rr,flip?a0:a1)
+        defs.append(sv('path',{id,d:`M${sx} ${sy}A${rr} ${rr} 0 0 ${flip?0:1} ${ex} ${ey}`}))
+        const fs=s.g===1?17:s.g===2?15.5:14,max=Math.floor(arcLen/(fs*.52))
+        const t=sv('text',{class:'nm','font-size':fs,fill:reg.ink,dy:flip?fs*.95:-fs*.25})
+        const tp=sv('textPath',{href:'#'+id,startOffset:'50%','text-anchor':'middle'});tp.textContent=short(p.name,max);t.append(tp)
+        const id2='b'+(n++),rr2=rm+(flip?14:-14),[sx2,sy2]=pt(rr2,flip?a1:a0),[ex2,ey2]=pt(rr2,flip?a0:a1)
+        defs.append(sv('path',{id:id2,d:`M${sx2} ${sy2}A${rr2} ${rr2} 0 0 ${flip?0:1} ${ex2} ${ey2}`}))
+        const t2=sv('text',{'font-size':11.5,fill:reg.ink,opacity:.8,dy:flip?11:-1});const tp2=sv('textPath',{href:'#'+id2,startOffset:'50%','text-anchor':'middle'});tp2.textContent=years(s.id);t2.append(tp2)
+        grp.append(t,t2)
+      } else if(arcLen>=9){
+        const fs=Math.min(13,Math.max(7,arcLen*.62)),[x,y]=pt(rm,am),rot=am>=0?am-90:am+90,max=Math.floor((th-6)/(fs*.5))
+        const two=arcLen>=fs*2.3&&th>=40
+        const t=sv('text',{x,y,transform:`rotate(${rot} ${x} ${y})`,'text-anchor':'middle','dominant-baseline':'central','font-size':fs,fill:reg.ink,class:'nm'})
+        if(two){const a=sv('tspan',{x,dy:-fs*.45});a.textContent=short(p.name,max);const b=sv('tspan',{x,dy:fs*1.05,'font-size':fs*.8,opacity:.8,'font-family':'var(--sans)'});b.textContent=years(s.id);t.append(a,b)}
+        else t.textContent=short(p.name,max)
+        grp.append(t)
+      }
+      svg.append(grp)
+    }
+    grp.onclick=()=>pick(s.id)
+    grp.ondblclick=()=>{if(s.id!==st.root){st.history.push(st.root);st.root=s.id;st.sel=s.id;render()}}
+    grp.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(s.id)}}
+    grp.onmousemove=e=>showTip(e,s.id);grp.onmouseleave=hideTip
+  }
+  for(const m of more){const span=SPAN/2**m.g,am=-SPAN/2+span*(m.k-2**m.g)+span/2,[x,y]=pt(R+5,am);svg.append(sv('circle',{cx:x,cy:y,r:2.2,fill:'#56616b'}))}
+  v.append(svg);chrome(v,used)
+  v.append(el('p',{class:'intro',style:'margin-top:10px'},'Each ring is one generation further back. Colours show where each person was born. A dot on the outer edge means the line goes further: double-click that person to put them at the centre. Select any name to read about them.'))
+}
+
+// ---- pedigree ----
+function pedigree(v){
+  const W=232,H=58,GX=290,GY=14,MAXG=8,NARROWP=innerWidth<640
+  const nodes=[],links=[];let slot=0;const used=new Set()
+  function lay(id,g,seen){const ps=g<MAXG?parentsOf(id).filter(r=>!seen.has(r.from_id)):[];const node={id,g};nodes.push(node)
+    if(!ps.length){node.y=slot++*(H+GY)}else{const kids=ps.map(r=>{const c=lay(r.from_id,g+1,new Set([...seen,id]));links.push({a:node,b:c,lead:r.status==='lead'||P.get(r.from_id).status==='lead'});return c});node.y=(kids[0].y+kids[kids.length-1].y)/2}
+    node.more=g>=MAXG&&parentsOf(id).length>0;return node}
+  lay(st.root,0,new Set())
+  const box=el('div',{class:'ped'}),svg=sv('svg',{role:'img','aria-label':'Pedigree chart'})
+  const gAll=sv('g');svg.append(gAll)
+  for(const l of links){const x1=l.a.g*GX+W,y1=l.a.y+H/2,x2=l.b.g*GX,y2=l.b.y+H/2,mx=x1+(x2-x1)/2;gAll.append(sv('path',{class:'link'+(l.lead?' lead':''),d:`M${x1} ${y1}H${mx}V${y2}H${x2}`}))}
+  for(const nd of nodes){const p=P.get(nd.id),reg=region(nd.id);used.add(reg.k)
+    const g=sv('g',{class:'card'+(nd.id===st.sel?' sel':'')+(p.status==='lead'?' lead':''),transform:`translate(${nd.g*GX} ${nd.y})`,tabindex:0,role:'button','aria-label':p.name,'data-id':nd.id,'data-reg':reg.k})
+    g.append(sv('rect',{class:'bg',width:W,height:H,rx:3}),sv('rect',{width:6,height:H,rx:2,fill:reg.fill}))
+    const t=sv('text',{x:18,y:24,class:'nm','font-size':16.5,fill:'#1c2630'});t.textContent=short(p.name,25)
+    const b=birth(nd.id),sub=[years(nd.id),p.privacy!=='living'&&b&&b.place?b.place.split(',')[0]:''].filter(Boolean).join(', ')
+    const t2=sv('text',{x:18,y:43,'font-size':12.5,fill:'#56616b'});t2.textContent=sub.length>34?sub.slice(0,33)+'…':sub
+    g.append(t,t2)
+    if(nd.more){const m=sv('text',{x:W+10,y:H/2+4,'font-size':12.5,fill:'#56616b'});m.textContent='more ›';g.append(m)}
+    g.onclick=()=>{if(drag.moved)return;pick(nd.id)}
+    g.ondblclick=()=>{if(nd.id!==st.root){st.history.push(st.root);st.root=st.sel=nd.id;render()}}
+    g.onkeydown=e=>{if(e.key==='Enter'){pick(nd.id)}}
+    if(nd.more)g.addEventListener('click',()=>{if(!drag.moved){st.history.push(st.root);st.root=st.sel=nd.id;render()}})
+    gAll.append(g)}
+  box.append(svg)
+  const maxX=Math.max(...nodes.map(n=>n.g))*GX+W+70,maxY=Math.max(H,slot*(H+GY))
+  let vb={x:-20,y:-20,w:maxX+40,h:maxY+40}
+  const fit=()=>{const r=box.getBoundingClientRect(),ar=r.width/r.height;let w=maxX+40,h=maxY+40;if(w/h>ar)h=w/ar;else w=h*ar;vb={x:-20-(w-maxX-40)/2,y:-20-(h-maxY-40)/2,w,h};if(vb.h>2600){vb.h=2600/1;vb.w=vb.h*ar;vb.x=-20;vb.y=(nodes[0].y+H/2)-vb.h/2}set()}
+  const set=()=>svg.setAttribute('viewBox',`${vb.x} ${vb.y} ${vb.w} ${vb.h}`)
+  const zoomBy=(f,cx=.5,cy=.5)=>{const nx=vb.x+vb.w*cx,ny=vb.y+vb.h*cy;vb.w*=f;vb.h*=f;vb.x=nx-vb.w*cx;vb.y=ny-vb.h*cy;set()}
+  const drag={on:false,moved:false}
+  box.onpointerdown=e=>{drag.on=true;drag.moved=false;drag.x=e.clientX;drag.y=e.clientY;drag.vx=vb.x;drag.vy=vb.y;box.setPointerCapture(e.pointerId)}
+  box.onpointermove=e=>{if(!drag.on)return;const r=box.getBoundingClientRect(),k=vb.w/r.width,dx=e.clientX-drag.x,dy=e.clientY-drag.y;if(Math.abs(dx)+Math.abs(dy)>4){drag.moved=true;box.classList.add('drag')}vb.x=drag.vx-dx*k;vb.y=drag.vy-dy*k;set()}
+  box.onpointerup=e=>{drag.on=false;box.classList.remove('drag');setTimeout(()=>drag.moved=false,0)}
+  box.onwheel=e=>{e.preventDefault();const r=box.getBoundingClientRect();zoomBy(e.deltaY>0?1.12:1/1.12,(e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height)}
+  const z=el('span',{class:'zoom'},el('button',{'aria-label':'Zoom in',onclick:()=>zoomBy(1/1.25)},'+'),el('button',{'aria-label':'Zoom out',onclick:()=>zoomBy(1.25)},'−'),el('button',{onclick:fit},'Fit'))
+  v.append(box);chrome(v,used,z);requestAnimationFrame(()=>{const r=box.getBoundingClientRect(),ar=r.width/r.height,w=Math.min(maxX+40,(NARROWP?2.3:4.2)*GX),h=w/ar;vb={x:-20,y:nodes[0].y+H/2-h/2,w,h};set()})
+  v.append(el('p',{class:'intro',style:'margin-top:10px'},'Drag to move, scroll or use the buttons to zoom. Select a card to read about that person; double-click to start the chart from them.'))
+}
+
+// ---- profile ----
+function srcBtns(ids){const c=el('div',{class:'cite'});for(const id of ids||[]){const s=S.get(id);if(s)c.append(el('button',{onclick:()=>openSource(id),title:s.title},s.title.length>44?s.title.slice(0,42)+'…':s.title))}return c}
+function chip(id){const p=P.get(id),r=region(id);return el('button',{class:'chip',onclick:()=>pick(id)},el('i',{style:`background:${r.fill}`}),p.name,years(id)?el('span',{style:'color:var(--soft)'},years(id)):'')}
+function profile(){
+  const a=$('#profile'),id=st.sel,p=P.get(id);a.replaceChildren();if(!p)return
+  const living=p.privacy==='living'
+  a.append(el('h2',{},p.name))
+  if(years(id))a.append(el('p',{class:'years'},years(id)))
+  if(p.aliases&&!living)a.append(el('p',{class:'aka'},'Also written '+p.aliases.split('|').join(', ')))
+  const lab={supported:'Documented by records',family:'From the family’s own account',lead:'Unproven: kept out of the main tree'}[p.status]
+  a.append(el('div',{class:'badge '+p.status},el('i'),lab))
+  if(living){a.append(el('p',{class:'empty',style:'margin-top:14px'},'Living. Only the name is shown.'))}
+  else if(p.notes)a.append(el('p',{style:'margin-top:14px'},p.notes))
+  const fam=[['Parents',parentsOf(id).map(r=>r.from_id)],['Spouses',spousesOf(id)],['Children',childrenOf(id)],['Brothers and sisters',siblingsOf(id)]]
+  for(const[t,ids]of fam){const list=[...new Set(ids)].filter(x=>P.has(x)&&visible(P.get(x)));if(!list.length)continue;a.append(el('h3',{},t),el('div',{class:'chips'},list.map(chip)))}
+  if(!living){const es=evOf(id).filter(visible);if(es.length){a.append(el('h3',{},'Life'));const ul=el('ul',{class:'life'});for(const e of es)ul.append(el('li',{},el('div',{},el('span',{class:'when'},e.date_text||e.sort_year||'Date unknown'),' ',e.event),e.place?el('div',{class:'where'},e.place):'',e.notes?el('div',{},e.notes):'',srcBtns(e.source_ids)));a.append(ul)}}
+  if(p.source_ids&&p.source_ids.length){a.append(el('h3',{},'Sources'),srcBtns(p.source_ids))}
+  const act=el('div',{class:'actions'})
+  if(id!==st.root)act.append(el('button',{class:'btn',onclick:()=>{st.history.push(st.root);st.root=id;render()}},'Start the chart here'))
+  a.append(act)
+}
+function openSource(id){st.tab='Sources';st.srcFocus=id;render();const t=document.getElementById('src-'+id);if(t)t.scrollIntoView({block:'center'})}
+
+// ---- timeline ----
+function names(ids){return ids.map(i=>P.get(i)).filter(Boolean)}
+function personLinks(ids){const f=document.createDocumentFragment();names(ids).forEach((p,i)=>{if(i)f.append(', ');f.append(el('a',{href:'#',onclick:e=>{e.preventDefault();focusPerson(p.id,false)}},p.name))});return f}
+function timeline(v){
+  v.append(el('p',{class:'intro'},'Every dated event in the working tree, oldest first. The dot shows where the event happened.'))
+  const box=el('div',{class:'list'});let cur=null
+  for(const e of evs.filter(e=>e.status!=='lead')){
+    const c=e.sort_year?Math.floor(+e.sort_year/100)*100:null
+    if(c!==cur){cur=c;box.append(el('div',{class:'century'},c==null?'Undated':c+'s'))}
+    const r=regionOf(e.place)
+    box.append(el('div',{class:'ev'},el('div',{class:'d'},e.sort_year||'',e.date_text&&e.date_text!==e.sort_year?el('small',{},e.date_text):''),el('div',{},el('div',{class:'t'},el('i',{style:`background:${r.fill}`}),el('h4',{},e.event,' — ',personLinks(e.person_ids))),e.place?el('p',{},e.place):'',e.notes?el('p',{},e.notes):'',srcBtns(e.source_ids))))
+  }
+  v.append(box)
+}
+function places(v){
+  v.append(el('p',{class:'intro'},'Where the family was born, married, lived and died, grouped by region.'))
+  const box=el('div',{class:'list'}),by=new Map()
+  for(const e of evs.filter(e=>e.status!=='lead'&&e.place)){if(!by.has(e.place))by.set(e.place,[]);by.get(e.place).push(e)}
+  for(const r of [...REG,UNK]){const ps=[...by.keys()].filter(pl=>regionOf(pl)===r).sort();if(!ps.length)continue
+    box.append(el('div',{class:'region'},el('i',{style:`background:${r.fill}`}),el('h2',{},r===UNK?'Other places':r.label)))
+    for(const pl of ps){const es=by.get(pl),yrs=es.map(e=>+e.sort_year).filter(Boolean),ids=[...new Set(es.flatMap(e=>e.person_ids))]
+      box.append(el('div',{class:'place'},el('h4',{},pl),el('p',{class:'empty',style:'margin:0 0 8px'},`${es.length} event${es.length>1?'s':''}${yrs.length?', '+Math.min(...yrs)+(Math.max(...yrs)!==Math.min(...yrs)?'–'+Math.max(...yrs):''):''}`),el('div',{class:'chips'},ids.filter(i=>P.has(i)).map(chip))))}}
+  v.append(box)
+}
+function sources(v){
+  v.append(el('p',{class:'intro'},'Every record and account the tree rests on. Links open the original where it is online.'))
+  const f=el('input',{class:'filter',type:'search',placeholder:'Filter sources','aria-label':'Filter sources'}),box=el('div',{class:'list'})
+  const use=new Map();for(const x of [...D.People,...D.Relationships,...D.Events])for(const s of x.source_ids||[])use.set(s,(use.get(s)||0)+1)
+  const draw=()=>{box.replaceChildren();const s=f.value.toLowerCase()
+    for(const x of D.Sources.filter(x=>!s||JSON.stringify(x).toLowerCase().includes(s))){
+      const links=el('div',{class:'links'});if(x.url)links.append(el('a',{href:x.url,target:'_blank',rel:'noopener noreferrer'},'View online'));if(x.file_link)links.append(el('a',{href:x.file_link,target:'_blank'},'Open the file'))
+      box.append(el('div',{class:'src'+(x.id===st.srcFocus?' focus':''),id:'src-'+x.id},el('div',{class:'k'},`${x.id}, ${x.kind}${use.get(x.id)?`, cited ${use.get(x.id)} time${use.get(x.id)>1?'s':''}`:''}`),el('h4',{},x.title),el('p',{},[x.citation,x.locator].filter(Boolean).join('. ')+(x.accessed?`. Seen ${x.accessed}.`:'')),x.notes?el('p',{class:'empty'},x.notes):'',links))}}
+  f.oninput=draw;draw();v.append(f,box)
+}
+function leads(v){
+  v.append(el('p',{class:'intro'},'Possible connections that no record proves yet. They stay out of the main tree until the evidence is there. Turn on “Show unproven links” on a chart to see them in place.'))
+  const box=el('div',{class:'list'})
+  for(const x of [...D.People,...D.Relationships,...D.Events].filter(x=>x.status==='lead')){
+    const title=x.name?x.name:x.event?`${x.event} — ${names(x.person_ids).map(p=>p.name).join(', ')}`:`${P.get(x.from_id).name} → ${x.type.replace('_',' ')} of ${P.get(x.to_id).name}`
+    box.append(el('div',{class:'src'},el('div',{class:'k'},x.id+(x.date_text?', '+x.date_text:'')+(x.place?', '+x.place:'')),el('h4',{},title),x.notes?el('p',{class:'empty'},x.notes):'',srcBtns(x.source_ids)))}
+  v.append(box)
+}
+function questions(v){
+  v.append(el('p',{class:'intro'},'What we still want to know, and the search most likely to answer it.'))
+  const box=el('div',{class:'list'})
+  for(const x of D.Questions)box.append(el('div',{class:'src'},el('div',{class:'k'},x.id+', '+x.status),el('h4',{},x.question),x.person_ids.length?el('div',{class:'chips',style:'margin:6px 0'},x.person_ids.filter(i=>P.has(i)).map(chip)):'',el('p',{},x.next_search||''),x.notes?el('p',{class:'empty'},x.notes):'',srcBtns(x.source_ids)))
+  v.append(box)
+}
+header();render()
+</script></body></html>
