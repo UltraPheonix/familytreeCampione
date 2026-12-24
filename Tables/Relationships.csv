@@ -467,7 +467,7 @@ R386,P237,P240,parent,supported,S112,
 R387,P241,P005,partner,supported,S112,
 R388,P243,P242,parent,supported,S114,
 R389,P244,P242,parent,supported,S114,
-R390,P243,P244,spouse,lead,S117,Married 29 April 1872 per the shared tree.
+R390,P243,P244,spouse,supported,S114|S3561|S4400|S4401|S4402,"Four civil and church records name Antonino Papa and Isabella Laviano together as parents of Maria Catena (b. ~1874), Vincenzo (b. ~1875), Carmelo (b. ~1879) and Filippo (1887); the 29 Apr 1872 marriage date stays from the shared tree."
 R391,P242,P236,parent,lead,S116|S115|S114|S113,"Sam, born in Italy about 1917, in the 1930 Fairport household of Philip and Virginia Papa (S116). That Philip is Filippo of Castiglione: his 1942 draft card gives Filippo's exact birth date and names Virginia Papa (S115, S114). Samuel J. Papa, born in Italy in 1916, lived in rural Monroe County in 1935 (S113). No record names Samuel's parents outright (Q033). Downgraded to lead by the 24 Dec 2026 audit: No record names Samuel J. Papa's parents. The 1930 Fairport household (read 24 Dec 2026) has Sam, 13, son, b. Italy ~1917, immigrated 1920, with Philip, 38, and Virginia, 37; tying this Sam to Samuel J. (b. 1916) rests o"
 R392,P245,P236,parent,lead,S116|S811,Mother Virginia in the 1930 household (S116); Vincenza in 1950 (S811). Downgraded to lead by the 24 Dec 2026 audit: As R391: mother Virginia/Vincenza is tied to Samuel J. only through the 1930 Fairport Sam.
 R393,P242,P245,spouse,supported,S116|S115|S811,
@@ -772,12 +772,12 @@ R2738,P1819,P1821,parent,supported,S1016,
 R2739,P1822,P224,parent,supported,S1021|S1018|S1022|S1901|S1903,"The 1900 Bridgeport household of Thomas and Abbie Fitzpatrick has a son William born Mar 1892 (S1901), matching William Joseph Fitzpatrick, born 21 Mar 1892 at Bridgeport (S1903); brother John at his 1919 wedding and sister Abbie M. in his 1968 notice. His death certificate would make it certain."
 R2740,P1823,P224,parent,supported,S1021|S1901|S1903,"The 1900 Bridgeport household of Thomas and Abbie Fitzpatrick has a son William born Mar 1892 (S1901), matching William Joseph Fitzpatrick, born 21 Mar 1892 at Bridgeport (S1903); brother John at his 1919 wedding and sister Abbie M. in his 1968 notice. His death certificate would make it certain."
 R2741,P1822,P1823,spouse,supported,S1021,Husband and wife in 1910 (index).
-R2742,P1822,P1824,parent,supported,S1021,Child in the 1910 household (index).
-R2743,P1823,P1824,parent,supported,S1021,Child in the 1910 household (index).
-R2744,P1822,P1825,parent,supported,S1021,Child in the 1910 household (index).
-R2745,P1823,P1825,parent,supported,S1021,Child in the 1910 household (index).
-R2746,P1822,P1826,parent,lead,S1021,Child in the 1910 household (index).
-R2747,P1823,P1826,parent,lead,S1021,Child in the 1910 household (index).
+R2742,P1822,P1824,parent,supported,S1021|S4300,Child in the 1910 household (index).
+R2743,P1823,P1824,parent,supported,S1021|S4300,Child in the 1910 household (index).
+R2744,P1822,P1825,parent,supported,S1021|S4300,Child in the 1910 household (index).
+R2745,P1823,P1825,parent,supported,S1021|S4300,Child in the 1910 household (index).
+R2746,P1822,P1826,parent,supported,S1021|S4300,Child in the 1910 household (index).
+R2747,P1823,P1826,parent,supported,S1021|S4300,Child in the 1910 household (index).
 R2748,P224,P1827,spouse,lead,S1022,"Second marriage, after 1952; read the 1968 notice image."
 R2749,P1828,P225,parent,supported,S1020|S1018,
 R2750,P1829,P225,parent,supported,S1020,
@@ -856,7 +856,7 @@ R2822,P055,P305,parent,supported,S1041|S1047,Upgrades R1316.
 R2823,P300,P305,parent,supported,S1041|S1047,Upgrades R1317.
 R2824,P055,P303,parent,supported,S1047,Manson in the 1880 household; upgrades R1314.
 R2825,P300,P303,parent,supported,S1047,Upgrades R1315.
-R2826,P1556,P1521,spouse,family,S807,
+R2826,P1556,P1521,spouse,supported,S807|S3666,
 R2827,P1556,P1550,parent,family,S807,
 R2828,P1556,P1551,parent,family,S807,
 R3000,P194,P2000,parent,supported,S1100,Her obituary names her daughters Kathryn and Rosemary and sons James and Alfred Rivoli. Frank D'Alimonte's obituary (S408) calls all four his children too.
@@ -1164,7 +1164,7 @@ R4053,P1303,P2627,parent,lead,S1303,
 R4054,P2628,P019,parent,lead,S1303|S3551,"The 1847 baptism of an Angelo to Giuseppe Lauria and Agata Trovato is found (S3551); identity with P019 is a strong inference (the only rival Angelo, born 1852, is too young), so kept as lead."
 R4055,P2629,P019,parent,lead,S1303|S3551,"The 1847 baptism of an Angelo to Giuseppe Lauria and Agata Trovato is found (S3551); identity with P019 is a strong inference (the only rival Angelo, born 1852, is too young), so kept as lead."
 R4056,P2628,P2629,spouse,supported,S1303|S3551,
-R4561,P1557,P1556,parent,family,S807,
+R4561,P1557,P1556,parent,supported,S807|S3666,
 R5500,P3500,P3502,parent,lead,S1600,Kate is John's daughter in the 1880 census; lead only because her identity with P1801 is unproved.
 R5501,P3500,P3501,parent,lead,S1600,1880 census.
 R5502,P3503,P2096,spouse,supported,S1603|S1601|S2012|S2013,"Corrine is buried at Maplewood, Henrietta, as ""wf. of Claude""; Claude Elmer Dibble Jr. (1933-1997) is in the same cemetery."
@@ -3171,3 +3171,43 @@ R15134,P9620,P9673,parent,supported,S3664,
 R15135,P9621,P9673,parent,supported,S3664,
 R15136,P227,P9674,spouse,supported,S3665,
 R15137,P226,P9675,spouse,family,S3662,"The 1977 obituary lists a married daughter as Mrs. Thomas Hale; Edith K. married Lawrence P. Beer (S3665), so Mrs. Hale is Margaret E."
+R20600,P243,P13000,parent,supported,S4402,Civil marriage 1897 names her parents Antonino and Isabella Laviano.
+R20601,P244,P13000,parent,supported,S4402,Civil marriage 1897 names her parents Antonino and Isabella Laviano.
+R20602,P13001,P13000,spouse,supported,S4402,Married at Castiglione di Sicilia 21 Jan 1897.
+R20603,P243,P13002,parent,supported,S4401,Civil marriage 1907 names his parents Antonino and Isabella Laviano.
+R20604,P244,P13002,parent,supported,S4401,Civil marriage 1907 names his parents Antonino and Isabella Laviano.
+R20605,P13002,P13003,spouse,supported,S4401,Married at Castiglione di Sicilia 9 May 1907.
+R20606,P13001,P13004,parent,supported,S4403,Birth index names both parents.
+R20607,P13000,P13004,parent,supported,S4403,Birth index names both parents.
+R20608,P13001,P13005,parent,supported,S4403,Birth index names both parents.
+R20609,P13000,P13005,parent,supported,S4403,Birth index names both parents.
+R20610,P13001,P13006,parent,supported,S4403,Birth index names both parents.
+R20611,P13000,P13006,parent,supported,S4403,Birth index names both parents.
+R20612,P13001,P13007,parent,supported,S4403,Birth index names both parents.
+R20613,P13000,P13007,parent,supported,S4403,Birth index names both parents.
+R20614,P13001,P13008,parent,supported,S4403,Birth index names both parents.
+R20615,P13000,P13008,parent,supported,S4403,Birth index names both parents.
+R20616,P13001,P13009,parent,supported,S4403,Birth index names both parents.
+R20617,P13000,P13009,parent,supported,S4403,Birth index names both parents.
+R20618,P13002,P13010,parent,supported,S4404,Birth or baptism index names both parents.
+R20619,P13003,P13010,parent,supported,S4404,Birth or baptism index names both parents.
+R20620,P13002,P13011,parent,supported,S4404,Birth or baptism index names both parents.
+R20621,P13003,P13011,parent,supported,S4404,Birth or baptism index names both parents.
+R20622,P13002,P13012,parent,lead,S4404,Death index names parents Carmelo and Maria Zullo; identification of the couple not proved.
+R20623,P13003,P13012,parent,lead,S4404,Death index names parents Carmelo and Maria Zullo; identification of the couple not proved.
+R20624,P9313,P13013,parent,supported,S4405,Birth or death index names both parents.
+R20625,P9314,P13013,parent,supported,S4405,Birth or death index names both parents.
+R20626,P9313,P13014,parent,supported,S4405,Birth or death index names both parents.
+R20627,P9314,P13014,parent,supported,S4405,Birth or death index names both parents.
+R20628,P9313,P13015,parent,supported,S4405,Birth or death index names both parents.
+R20629,P9314,P13015,parent,supported,S4405,Birth or death index names both parents.
+R20630,P9313,P13016,parent,supported,S4405,Birth or death index names both parents.
+R20631,P9314,P13016,parent,supported,S4405,Birth or death index names both parents.
+R20632,P246,P13017,parent,lead,S4406,Death index names parents Antonino and Giuseppa Cati.
+R20633,P247,P13017,parent,lead,S4406,Death index names parents Antonino and Giuseppa Cati.
+R21400,P261,P13500,spouse,supported,S4500|S4501,Marriage index naming her parents (S4500); husband and wife in 1920 (S4501).
+R21401,P13500,P13501,parent,supported,S4501|S4502,Daughter of the head in 1920 and 1930.
+R21402,P261,P13501,parent,supported,S4501|S4502|S4504,"Daughter in the household of Sam and his wife Janet (1920, 1930); Janet Sidwell's child Margaret Wetzel in a newspaper index (S4504)."
+R21403,P263,P13502,spouse,supported,S4505|S4506,Marriage index naming her parents; her death record names him as spouse.
+R19800,P1823,P12500,parent,supported,S4300,Abigail's 1913 death notice names Catherine among her three surviving daughters (S4300).
+R19801,P1822,P12500,parent,lead,S4300,"Probable: the 1913 notice names Catherine as a daughter of Abigail, wife of Thomas, but does not say Thomas was her father (Abigail married Thomas in 1882, S1900)."

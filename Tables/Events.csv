@@ -676,7 +676,7 @@ E4337,P4500,Occupation,2005,2005,,supported,S2000,Heavy-equipment operator.
 E4000,P1822|P1823,Marriage,22 June 1882,1882,"Bridgeport, Fairfield, Connecticut",supported,S1900,"Thos Fitzpatrick (about 39) and Abigail Segerson (29). Same couple as the 1900/1910 household only by name, age and town."
 E4001,P1822|P1823|P224|P1824|P1825|P1826|P4200,Census,1900,1900,"Bridgeport, Fairfield, Connecticut",lead,S1901,"Thomas (Feb 1845 Ireland), Abbie (Feb 1854 Ireland, immigrated 1872), Thomas, John J., Mary, William (Mar 1892), Abbie (Jan 1896)."
 E4002,P1822,Death,1915,1915,,lead,S1902,"Find a Grave index: Thomas Fitzpatrick 1844-1915, buried Stratford."
-E4003,P1823,Death,12 July 1913,1913,,lead,S1902,"Find a Grave index: Abigail Segerson Fitzpatrick, 1854 - 12 Jul 1913, buried Stratford."
+E4003,P1823,Death,12 July 1913,1913,"Bridgeport, Fairfield, Connecticut (806 Broad Street)",supported,S1902|S4300,"Pneumonia, aged 59; Sacred Heart parish (S4300)."
 E4004,P224,Burial,1968,1968,"Stratford, Fairfield, Connecticut",supported,S1903,"Find a Grave index: William Joseph Fitzpatrick Sr., 21 Mar 1892 - 17 Jan 1968."
 E4005,P1826,Birth,13 January 1896,1896,"Bridgeport, Fairfield, Connecticut",lead,S1904,Abigail Fitzpatrick; lead only because her parents' link (Q504) is a lead.
 E4006,P1826,Death,19 November 1980,1980,"Trumbull, Fairfield, Connecticut",lead,S1904,Death index; residence Bridgeport; born 13 Jan 1896.
@@ -1916,3 +1916,32 @@ E11943,P12168,Birth,about 1846,1846,Kentucky,lead,S2211,
 E11944,P12169,Birth,about 1850,1850,Kentucky,lead,S2211,
 E11945,P12170,Death,1 Jan 1929,1929,"Frankfort, Franklin County, Kentucky",lead,S4207,
 E11946,P12173,Birth,17 Apr 1854,1854,"Boyle County, Kentucky",lead,S4208,
+E12800,P13000|P13001,marriage,21 January 1897,1897,"Castiglione di Sicilia, Catania, Sicily, Italy",supported,S4402,"Civil act no. 4; bride 23, groom 31."
+E12801,P13000,birth,about 1874,1874,"Castiglione di Sicilia, Catania, Sicily, Italy",supported,S4402,Age 23 at marriage in January 1897; birthplace Castiglione.
+E12802,P13001,birth,about 1866,1866,"Francavilla di Sicilia, Messina, Sicily, Italy",supported,S4402,Age 31 at marriage in January 1897.
+E12803,P13002|P13003,marriage,9 May 1907,1907,"Castiglione di Sicilia, Catania, Sicily, Italy",supported,S4401,"Civil act no. 32; groom 28, bride 20."
+E12804,P13002,birth,about 1879,1879,"Castiglione di Sicilia, Catania, Sicily, Italy",supported,S4401,Age 28 at marriage in May 1907.
+E12805,P9313|P9314,marriage,29 June 1902,1902,"Castiglione di Sicilia, Catania, Sicily, Italy",supported,S4400,Civil marriage; the church marriage followed on 26 Jul 1902 (S3561).
+E12806,P9313,birth,about 1875,1875,"Castiglione di Sicilia, Catania, Sicily, Italy",supported,S4400,Birth year from the 1902 civil marriage index.
+E12807,P13004,birth,26 May 1898,1898,"Castiglione di Sicilia, Catania, Sicily, Italy",supported,S4403,
+E12808,P13004,death,19 October 1898,1898,"Castiglione di Sicilia, Catania, Sicily, Italy",supported,S4403,
+E12809,P13005,birth,28 August 1899,1899,"Castiglione di Sicilia, Catania, Sicily, Italy",supported,S4403,
+E12810,P13006,birth,4 April 1902,1902,"Castiglione di Sicilia, Catania, Sicily, Italy",supported,S4403,
+E12811,P13007,birth,16 March 1905,1905,"Castiglione di Sicilia, Catania, Sicily, Italy",supported,S4403,
+E12812,P13008,birth,24 September 1908,1908,"Castiglione di Sicilia, Catania, Sicily, Italy",supported,S4403,
+E12813,P13009,birth,12 December 1910,1910,"Castiglione di Sicilia, Catania, Sicily, Italy",supported,S4403,
+E12814,P13010,birth,3 June 1908,1908,"probably Castiglione di Sicilia, Catania, Sicily, Italy",supported,S4404,Place not shown in the index entry.
+E12815,P13011,birth,28 October 1919,1919,"Castiglione di Sicilia, Catania, Sicily, Italy",supported,S4404,Baptised 23 Nov 1919.
+E12816,P13012,death,26 October 1910,1910,"Kaggi (birthplace as indexed), Messina, Sicily, Italy",lead,S4404,Infant.
+E12817,P13013,birth,10 May 1903,1903,"Castiglione di Sicilia, Catania, Sicily, Italy",supported,S4405,
+E12818,P13014,death,6 February 1907,1907,"Castiglione di Sicilia, Catania, Sicily, Italy",supported,S4405,Born about 1905.
+E12819,P13015,birth,23 November 1907,1907,"Castiglione di Sicilia, Catania, Sicily, Italy",supported,S4405,
+E12820,P13016,birth,28 March 1908 (indexed; probably 1909),1909,"Castiglione di Sicilia, Catania, Sicily, Italy",supported,S4405,Index year conflicts with sister Carmela's birth on 23 Nov 1907.
+E12821,P13016,death,16 June 1910,1910,"Castiglione di Sicilia, Catania, Sicily, Italy",supported,S4405,
+E12822,P13017,death,21 June 1896,1896,"Francavilla di Sicilia, Messina, Sicily, Italy",lead,S4406,Infant.
+E13300,P261|P13500,Marriage,8 Sep 1917,1917,"Coles County, Illinois",supported,S4500,County marriage index.
+E13301,P261|P13500|P13501,Census,1920,1920,"Casey, Clark County, Illinois",supported,S4501,"Household 43; foster son Floyd Baker, 7, also present (not added)."
+E13302,P261,Burial,1958 (death year per memorial index),1958,"Macedonia Cemetery, Union Township, Cumberland County, Illinois",supported,S4503,Find a Grave index gives 1892-1958.
+E13303,P263|P13502,Marriage,23 Dec 1927,1927,"Coles County, Illinois",supported,S4505,County marriage index.
+E13304,P263,Death,1 Mar 1938,1938,"Clear Lake, Sangamon County, Illinois",supported,S4506,"Born 10 Dec 1895 per the death record; buried 3 Mar 1938, Hutton Township, Coles County."
+E13305,P1849,Birth,21 Mar 1901,1901,"Humboldt Township, Coles County, Illinois",supported,S4507,Illinois births index.

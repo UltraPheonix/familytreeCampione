@@ -333,3 +333,22 @@ This is Kevin Norris's mother's side (Rosemary Sims's ancestry), from FamilySear
   - It names three daughters, including **Gail Maureen Smith**, who is new to the tree. The two married daughters are Margaret E. and Edith K.; which is which is Q1960.
   - It also mentions six grandchildren as of 1977.
 - All of them are living, so the tree shows names only.
+
+## Update: modern Smith and Norris families, and the last helpers' results (24 Dec 2026)
+- **Kevin and Sue Smith (Kentucky vital-record indexes):**
+  - W. Kevin Smith married Susan L. Barry ("Sue").
+  - Three children are recorded to her: William Kevin Smith Jr., John Barry Smith and Kathleen Fitzpatrick Smith. The Fitzpatrick middle name matches Kevin's mother.
+  - All living: names only.
+- **James U. Smith Jr.'s daughters:**
+  - The same index has the births of Margaret E., Edith K. and William K. Smith to Mary Fitzpatrick.
+  - Edith K. married Lawrence P. Beer, so Margaret E. is "Mrs. Thomas Hale" (Q1960 resolved). Living: names only.
+- **Kevin Norris:** the index records him as a son of Rosemary Sims and as the husband of Emily C. Smith, which proves both links. Living: names only.
+- **Papa:** two more proved siblings of Filippo Papa, both children of Antonino Papa and Isabella Laviano:
+  - Maria Catena (married Filippo Oliveri).
+  - Carmelo (married Maria Catena Zullo).
+  - Their children were added. Antonino and Isabella's link is now proved by four records.
+- **Gillespie:** Janet married Samuel S. Sidwell, and Florence married E. Harold Hutton (she died 1938).
+- **Fitzpatrick:**
+  - Abigail (Segerson) Fitzpatrick died on 12 July 1913 at 806 Broad Street, Bridgeport, aged 59 (Bridgeport Evening Farmer).
+  - Her notice names a daughter Catherine who was new to the tree.
+  - It also says John J. Fitzpatrick had managed the Park theatre.
