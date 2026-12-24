@@ -178,3 +178,4 @@ No result does not prove that an event never happened.
 | 2026-12-24 | Q402 | Web search | Kunkel / Summ obituaries Trumbull naming Carleen or Gwen | Nothing relevant | Obituaries of Peter W. Kunkel's and John E. Summ's parents |
 | 2026-12-24 | P184 Sylvester Russell Smith | FamilySearch records | Sylvester Smith born 1919-1923 Kentucky; Sylvester R Smith 1950 | S1217: born 11 Mar 1921 Grenada, Mississippi; died 8 Apr 1973; buried Louisville; "Sr." | His 1950 household and his son Sylvester Russell Smith Jr. |
 | 2026-12-24 | Gillespie/VanOsdol | not searched | | Another session was searching Gillespie records at the same time; left to avoid duplicating | |
+| 2026-12-24 | P242/P236 Papa | FamilySearch 1942 draft, 1930 and 1950 censuses | Philip Francis Papa contact; Phillip and Vincenza 1950 | draft names Virginia Papa; 1950 Vincenza b. 1887; links Filippo to the 1930 household with son Sam | Samuel's 1916 birth act or arrival record |

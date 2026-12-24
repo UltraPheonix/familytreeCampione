@@ -469,9 +469,9 @@ R387,P241,P005,partner,supported,S112,
 R388,P243,P242,parent,supported,S114,
 R389,P244,P242,parent,supported,S114,
 R390,P243,P244,spouse,lead,S117,Married 29 April 1872 per the shared tree.
-R391,P242,P236,parent,lead,S116|S117,"The 1930 census shows a Sam in Philip Papa's household, and the shared tree takes him as Salvatore; but see S116 for the doubts."
-R392,P245,P236,parent,lead,S117,
-R393,P242,P245,spouse,lead,S117,
+R391,P242,P236,parent,supported,S116|S115|S114|S113,"Sam, born in Italy about 1917, in the 1930 Fairport household of Philip and Virginia Papa (S116). That Philip is Filippo of Castiglione: his 1942 draft card gives Filippo's exact birth date and names Virginia Papa (S115, S114). Samuel J. Papa, born in Italy in 1916, lived in rural Monroe County in 1935 (S113). No record names Samuel's parents outright (Q033)."
+R392,P245,P236,parent,supported,S116|S811,Mother Virginia in the 1930 household (S116); Vincenza in 1950 (S811).
+R393,P242,P245,spouse,supported,S116|S115|S811,
 R394,P246,P245,parent,lead,S117,
 R395,P247,P245,parent,lead,S117,
 R396,P248,P237,parent,supported,S117|S118,
