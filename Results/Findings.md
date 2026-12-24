@@ -277,3 +277,14 @@ This is Kevin Norris's mother's side (Rosemary Sims's ancestry), from FamilySear
 - **The nine other children of Daniel Chase and Sarah March of Newbury** (married 1706), brothers and sisters of Samuel Chase of Cornish: Daniel (born 1709), Anne, Joshua, Judith, Nehemiah, Sarah, Caleb, Moody and Moses.
 - **The nine other children of Richard Chase and Joan Bishop of Chesham**, baptised 1565-1591, brothers and sisters of Aquila Chase of Chesham: Robert, Henry, Lydia, Ezekiel, Dorcas, Jason, Thomas, Abigail and Mordecai. They are leads, like the Chesham line itself.
 - **Rogers:** the other children of Rev. Nathaniel Rogers and Margaret Crane: Mary (wife of Rev. William Hubbard), John (President of Harvard), Nathaniel, Timothy and Ezekiel. Leads, like their parents.
+
+## Update: Margaret Gillespie's American lines (helper AK, 24 Dec 2026)
+- **76 people added.**
+- **Ingram:**
+  - Arthur Ingram (born 25 Sep 1813, Shelby County, Kentucky; died 1898) married first Elizabeth Rennels (licence 1835; she died in 1855) and second Armelda Connely (26 July 1857, Coles County).
+  - Martha (Ingram) Gossett's death record names Arthur and Elizabeth Rennels, which proves the two Arthurs are one man. Elizabeth's children are now proved as Sarah's half-siblings.
+- **Bidle:**
+  - George Bidle was born 25 September 1833 in Württemberg (Esslingen), son of Albricht and Elizabeth Bidle. He and his brother Gottlieb landed at New York in April 1852. He married Christiana Airey of Perry County, Ohio, on 17 January 1856.
+  - Gottlieb's family of ten children and the sisters Louisa and Fredrica were added.
+- **Gillespie and Boyle:** George Gillespie and Dr. William Gillespie married Mary Ann and Margaret Boyle on licences of the same day in 1850. That strengthens, but does not prove, George as Dr. Robert Gillespie's son. Mary Ann's probable parents are a James and a Margaret Boyle of Scotland (leads).
+- **VanOsdol:** Nathan Vanosdol's wife was Elizabeth Crowley. Boston's link to Nathan is still unproved. Rachel Jenkins was probably the daughter of John and Malinda Jenkins (lead).

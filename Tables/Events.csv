@@ -1537,3 +1537,72 @@ E9338,P9646,Baptism,12 January 1588,1588,"Chesham, Buckinghamshire, England",lea
 E9339,P9647,Baptism,31 July 1591,1591,"Chesham, Buckinghamshire, England",lead,S066,
 E9340,P9648,Baptism,8 February 1628,1628,"Coggeshall, Essex, England",lead,S063,
 E9341,P9649,Baptism,23 January 1630,1630,"Coggeshall, Essex, England",lead,S063,
+E10200,P1853|P1854,Marriage,26 July 1857,1857,"Coles County, Illinois",supported,S3906,
+E10201,P1853|P9605,Marriage licence,17 October 1835,1835,"Vermillion County, Indiana",lead,S3907,Indexed as Anthony Ingram and Betsey Rennuls; probably Arthur and Elizabeth.
+E10202,P1853|P9606|P1855,Census,1850,1850,"Hutton, Coles County, Illinois",supported,S3904,Household 147. Household members who are lead persons are in a separate lead event.
+E10203,P1853|P1854|P10503,Census,1860,1860,"Hutton Township, Coles County, Illinois",supported,S3905,Household members who are lead persons are in a separate lead event.
+E10204,P9605,Death,February 1855,1855,"Sec. 33, Hutton Township, Coles County, Illinois",lead,S3901,"'His mother died there in February, 1855' (John Ingram's 1879 sketch). Lead only because P9605 is still a lead person; raise to supported if Q1600 is applied."
+E10205,P9605,Birth,about 1820,1820,"Madison County, Kentucky",lead,S3903|S3904,Place from her daughter's 1928 death record; age 30 in 1850. Lead only because P9605 is still a lead person; raise to supported if Q1600 is applied.
+E10206,P1853,Birth,25 September 1813,1813,"Shelby County, Kentucky",supported,S3903|S3908|S3904,County from his daughter Martha's death record (S3903); day from the Find a Grave index (S3908); age 37 in 1850.
+E10207,P1853,Death,3 May 1898,1898,"Hutton Township, Coles County, Illinois",lead,S3908,Find a Grave index only.
+E10208,P1854,Death,9 February 1892,1892,"Coles County, Illinois",supported,S3908,"Buried 10 Feb 1892, Liberty Cemetery (burial index HPSX-7SPZ)."
+E10209,P1854,Birth,30 June 1835,1835,Illinois (Indiana in 1860),supported,S3908|S3909|S3905,Day from the Find a Grave index; 15 in 1850 (Illinois); 25 in 1860 (Indiana).
+E10210,P1853|P9605|P9606,Residence,about 1838,1838,"Sec. 33, Hutton Township, Coles County, Illinois",lead,S3901,Moved to Coles County when John was 18 months old. Lead only because P9605 is still a lead person; raise to supported if Q1600 is applied.
+E10211,P10503,Birth,9 January 1855,1855,"Hutton Township, Coles County, Illinois",supported,S3901|S3903,
+E10212,P10503|P10504,Marriage,16 April 1874,1874,"Hutton Township, Coles County, Illinois",supported,S3901,Place: 'while at home' (Hutton).
+E10213,P10503,Death,13 January 1928,1928,"Charleston, Coles County, Illinois",supported,S3903,"Buried 15 Jan 1928, Hutton Township."
+E10214,P10504,Birth,3 June 1850,1850,"Hutton Township, Coles County, Illinois",supported,S3901,
+E10215,P9606|P9607,Marriage,1 October 1857,1857,"Hutton Township, Coles County, Illinois",supported,S3901,"Almorinda Garrison, daughter of Peter Garrison."
+E10216,P10514|P10515|P1854|P10516|P10517|P10518,Census,1850,1850,"Hutton, Coles County, Illinois",supported,S3909,"Household 149, two doors from Arthur Ingrum. Household members who are lead persons are in a separate lead event."
+E10217,P10516,Birth,17 March 1837,1837,"Hutton Township, Coles County, Illinois",supported,S3910,
+E10218,P10516,Death,17 April 1921,1921,"Charleston, Coles County, Illinois",supported,S3910,
+E10219,P10517,Death,25 October 1928,1928,"Charleston, Coles County, Illinois",supported,S3910,
+E10220,P10518|P10519,Marriage,28 December 1850,1850,"Hutton Township, Coles County, Illinois",supported,S3901,
+E10221,P10527,Death,1866,1866,"Hutton Township, Coles County, Illinois",lead,S3900,"Aged 85, per the 1879 history."
+E10222,P10526,Settlement,1832,1832,"Hutton Township, Coles County, Illinois",lead,S3900,
+E10223,P1850,Birth,25 September 1833,1833,"Wurttemberg, Germany (probably Esslingen)",supported,S3901|S3912,Date and kingdom from his 1879 sketch; town from his brother's 1887 sketch ('Essling').
+E10224,P1850|P10536,Immigration,April 1852,1852,New York City (from Bremen),supported,S3901|S3912,Landed at New York in April 1852 after 34 days by sailing vessel from Bremen.
+E10225,P1850,Residence,1852-1854,1852,"Louisville, Kentucky",supported,S3901|S3912,"Worked two years as a wagon-maker, after four months [two, per S3912] on a farm near Brunswick, New Jersey."
+E10226,P1850,Residence,about 1855-1865,1855,"Westfield, Clark County, Illinois",supported,S3901|S3912,"Went to his sister's at Westfield when taken ill at Terre Haute; his sons were born at Westfield 1857-1860 (S3651, S3653)."
+E10227,P1850|P1851,Marriage,17 January 1856,1856,"Hutton Township, Coles County, Illinois",supported,S3901|S3914,
+E10228,P1850,Residence,fall 1865 onward,1865,"Hutton Township, Coles County, Illinois",supported,S3901,250-acre farm; Justice of the Peace nine years; school director in 1879.
+E10229,P1850,Death,6 August 1893,1893,"Coles County, Illinois",lead,S3916,"Find a Grave index; buried Mound Cemetery, Charleston."
+E10230,P1851,Birth,13 July 1834,1834,Ohio (probably Perry County),supported,S3916|S3913|S3901,"Day from the Find a Grave index (lead); 16 in 1850, born Ohio; 'of Perry Co., Ohio' (S3901)."
+E10231,P1851,Death,2 July 1892,1892,"Coles County, Illinois",lead,S3916,"Find a Grave index; buried Mound Cemetery, Charleston."
+E10232,P10530|P10531|P10532|P1851,Census,1850,1850,"Hutton, Coles County, Illinois",supported,S3913,Household 127.
+E10233,P10530,Tax list,1831,1831,"Madison Township, Perry County, Ohio",supported,S3915,
+E10234,P10530,Death,3 January 1868,1868,"Hutton Township, Coles County, Illinois",lead,S3915,Find a Grave index; Stringtown Cemetery.
+E10235,P10532|P10533,Marriage,28 March 1852,1852,"Coles County, Illinois",supported,S3914,
+E10236,P10536,Birth,21 January 1835,1835,"Esslingen ('Essling'), Wurttemberg",supported,S3912,
+E10237,P10536|P10537,Marriage,30 October 1856,1856,"Coles County, Illinois",supported,S3912,
+E10238,P10544,Birth,12 October 1861,1861,"Campbell, Coles County, Illinois",supported,S3912,
+E10239,P10544|P10552,Marriage,6 March 1883,1883,Illinois or Indiana (place not stated),supported,S3912,
+E10240,P10538,Death,spring 1886,1886,"Louisville, Kentucky",supported,S3912,
+E10241,P1852,Birth,20 October 1860,1860,"Westfield, Clark County, Illinois",supported,S3901,Confirms E9303.
+E10242,P2902|P10556,Marriage licence,4 September 1850,1850,"Ohio County, Indiana",supported,S3917,Same day as George Gillespie and Mary Ann Boyle (E2703).
+E10243,P1836,Birth,24 June 1828,1828,Indiana,lead,S3919|S1024,"Day from the Find a Grave index; 52 in 1880, born Indiana."
+E10244,P1836,Death,20 February 1885,1885,,lead,S3919,"Find a Grave index; buried Union Cemetery, Rising Sun, Ohio County, Indiana."
+E10245,P1836|P10556|P10557,Census,1850,1850,"Ohio County, Indiana",supported,S3918,Boyle household 556. Household members who are lead persons are in a separate lead event.
+E10246,P10553,Death,4 October 1838,1838,,lead,S3919,"Find a Grave index; buried Union Cemetery, Rising Sun."
+E10247,P1835,Burial,December 1901,1901,"Arcola Township Cemetery, Arcola, Douglas County, Illinois",lead,S3919,"Find a Grave index (6 Mar 1823-20 Dec 1901), agreeing with the shared tree (E2705, E2706)."
+E10248,P2902,Death,8 October 1891,1891,,lead,S3919,"Find a Grave index; buried Union Cemetery, Rising Sun."
+E10249,P1841,Death,18 October 1920,1920,,supported,S3922,"VA pension payment card and Find a Grave index; buried Cedar Hedge Cemetery, Rising Sun."
+E10250,P1841,Birth,9 June 1839,1839,Indiana,lead,S3922|S1412,Day from the Find a Grave index; 11 in 1850.
+E10251,P2910,Death,10 December 1887,1887,,lead,S3922,"Find a Grave index (Nathan Allen Vanosdol, born 25 May 1813); buried New Hope Cemetery."
+E10252,P2910|P2911|P10558,Census,1880,1880,"Cass Township, Ohio County, Indiana",supported,S3921,
+E10253,P10558|P10559,Marriage licence,26 March 1882,1882,"Switzerland County, Indiana",supported,S3921,
+E10254,P10560,Birth,12 May 1855,1855,"New Hope, Cass Township, Ohio County, Indiana",supported,S3921,
+E10255,P10560,Death,4 March 1930,1930,"Tiffin, Seneca County, Ohio",supported,S3921,"Buried Dillsboro, Indiana."
+E10256,P2910|P2911|P10563|P10564,Church membership,1839,1839,"New Hope M.E. Church, Section 11, Cass Township, Ohio County, Indiana",supported,S1400,"Charter members (History of Dearborn and Ohio Counties, 1885, p. 590)."
+E10257,P1842|P10566|P10567,Census,1850,1850,"Ohio County, Indiana",supported,S3923,Household 823. Household members who are lead persons are in a separate lead event.
+E10258,P10565,Census,1880,1880,"Cass Township, Ohio County, Indiana",supported,S3924,Household members who are lead persons are in a separate lead event.
+E10259,P2901,Residence,1870,1870,"Cass Township, Ohio County, Indiana",supported,S3925,"Margaret Gillespie, 70, born Scotland, with Margaret and John."
+E10260,P1835|P1836|P1837|P1838|P1839|P250|P1840,Census,1870,1870,"Rising Sun, Randolph Township, Ohio County, Indiana",supported,S3925,"George 47, Mary 42 and children."
+E10261,P1838,Death,28 September 1907,1907,,supported,S3925,"As Ella Gillespie Munson; buried 30 Sept 1907 at Arcola, Illinois."
+E10262,P2905|P10575,Marriage licence,11 September 1857,1857,"Ohio County, Indiana",lead,S3925,Robert B. Gillespie is a lead person.
+E10263,P9605|P10500|P10501|P10502,Census,1850,1850,"Hutton, Coles County, Illinois",lead,S3904,"Arthur Ingrum household 147 (E10202): Elizabeth 30, Mary J. 6, James 5, Wm H. 2. Lead because these are lead persons; raise P9605 with Q1600."
+E10264,P10500|P10501|P10507,Census,1860,1860,"Hutton Township, Coles County, Illinois",lead,S3905,"Art Ingram household (E10203): Mary Jane 16, Jas 14, Jos W. 1."
+E10265,P10520|P10521|P10522|P10523|P10524|P10525,Census,1850,1850,"Hutton, Coles County, Illinois",lead,S3909,"John Conneley household 149 (E10216): Eliza, John, Irena H., Cynthia, Wm T., Mary J."
+E10266,P10554,Census,1850,1850,"Ohio County, Indiana",lead,S3918,"First-listed Margaret Boyle (indexed 12, born Scotland) in Boyle household 556 (E10245)."
+E10267,P10568|P10569|P10570|P10571|P10572|P10573|P10574,Census,1850,1850,"Ohio County, Indiana",lead,S3923,"John Jenkins household 823 (E10257): Sarah, Alexander, Mary J., Nancy, Margaret, Louisa, Julian."
+E10268,P2912,Census,1880,1880,"Cass Township, Ohio County, Indiana",lead,S3924,"Malisa Richmond, 43, wife of Peter Richmond (E10258)."

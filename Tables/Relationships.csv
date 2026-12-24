@@ -820,17 +820,17 @@ R2786,P1841,P1848,parent,supported,S1027|S1028,
 R2787,P1842,P1848,parent,supported,S1027|S1028,
 R2788,P250,P1849,parent,supported,S1043,
 R2789,P251,P1849,parent,supported,S1043,
-R2790,P1850,P252,parent,lead,S1030|S1031,
-R2791,P1851,P252,parent,lead,S1030|S1031,
-R2792,P1850,P1851,spouse,supported,S1030|S1031,
+R2790,P1850,P252,parent,supported,S1030|S1031|S3901,
+R2791,P1851,P252,parent,supported,S1030|S1031|S3901,
+R2792,P1850,P1851,spouse,supported,S1030|S1031|S3914|S3901,"Married 17 Jan 1856, Hutton Twp., Coles County (S3914, S3901)."
 R2793,P1850,P1852,parent,supported,S1031,
 R2794,P1851,P1852,parent,supported,S1031,
 R2795,P252,P253,spouse,supported,S1030|S1029,Married 11 Feb 1883 at Hutton; supersedes the shared-tree lead R404.
 R2796,P252,P264,parent,supported,S1031,Harry Bidle's NUMIDENT names Henry Bidle and Sarah E. Ingram.
 R2797,P252,P265,parent,supported,S1031,Carolyn Bidle's marriage names Henry Bidle and Sarah E. Ingram.
 R2798,P1853,P253,parent,supported,S1029|S1032,
-R2799,P1854,P253,parent,supported,S1032|S1029|S3654,"Armilda in the 1880 household; the certificate's mother entry is only 'Couley'. Downgraded to lead by the 24 Dec 2026 audit: The 1880 census shows only that Armilda was Arthur Ingram's wife. Arthur had an earlier wife (son Thomas b. ~1841), and Sarah E.'s 1934 death certificate (read) names her mother only as ""Couley"", b. Charleston, Ill., not Confirmed by Stephen P. Ingram's 1900 marriage naming Arthur Ingram and Armelda Connelly (S3654)."
-R2800,P1853,P1854,spouse,supported,S1032|S3654,Confirmed by Stephen P. Ingram's 1900 marriage naming Arthur Ingram and Armelda Connelly (S3654).
+R2799,P1854,P253,parent,supported,S1032|S1029|S3654|S3901|S3906,"Sarah was born 2 Oct 1862, seven years after Elizabeth Rennels died (Feb 1855, S3901) and five years after Arthur married Armelda Connely (S3906); her certificate gives the mother as Couley [Conley] (S1029)."
+R2800,P1853,P1854,spouse,supported,S1032|S3654|S3906,"Married 26 July 1857, Coles County (S3906)."
 R2801,P1853,P1855,parent,supported,S1032,
 R2802,P1853,P1856,parent,supported,S1032,
 R2803,P1854,P1856,parent,supported,S1032|S3654,Confirmed by Stephen P. Ingram's 1900 marriage naming Arthur Ingram and Armelda Connelly (S3654).
@@ -2062,10 +2062,10 @@ R15002,P1851,P9601,parent,supported,S3651|S3652,
 R15003,P9601,P9602,spouse,supported,S3651,
 R15004,P9601,P9603,spouse,supported,S3652,
 R15005,P1852,P9604,spouse,supported,S3653,
-R15006,P1853,P9606,parent,lead,S3657,
-R15007,P9605,P9606,parent,lead,S3657,
-R15008,P9605,P1855,parent,lead,S3656|S3658,
-R15009,P1853,P9605,spouse,lead,S3656|S3657,
+R15006,P1853,P9606,parent,supported,S3657|S3901|S3903|S3904,
+R15007,P9605,P9606,parent,supported,S3657|S3901|S3903|S3904,
+R15008,P9605,P1855,parent,supported,S3656|S3658|S3901|S3903|S3904,
+R15009,P1853,P9605,spouse,supported,S3656|S3657|S3901|S3903|S3904|S3907,"Licence 17 Oct 1835, Vermillion Co., Ind., indexed Anthony Ingram and Betsey Rennuls (S3907); together in 1850 (S3904)."
 R15010,P9606,P9607,spouse,supported,S3657,
 R15011,P1855,P9608,spouse,supported,S3658,
 R15012,P1856,P9609,spouse,supported,S3655,
@@ -2390,3 +2390,138 @@ R15103,P092,P9651,parent,lead,S063,
 R15104,P091,P9652,parent,lead,S063,
 R15105,P092,P9652,parent,lead,S063,
 R15106,P9648,P9653,spouse,lead,S063,
+R16300,P1853,P10500,parent,lead,S3904|S3905,In Arthur's 1850 and 1860 households; no relationship stated.
+R16301,P9605,P10500,parent,lead,S3904,In the 1850 household with Elizabeth; no relationship stated.
+R16302,P1853,P10501,parent,lead,S3904|S3905,In Arthur's 1850 and 1860 households; no relationship stated.
+R16303,P9605,P10501,parent,lead,S3904,In the 1850 household with Elizabeth; no relationship stated.
+R16304,P1853,P10502,parent,lead,S3904,In Arthur's 1850 household; no relationship stated.
+R16305,P9605,P10502,parent,lead,S3904,In the 1850 household with Elizabeth; no relationship stated.
+R16306,P1853,P10503,parent,supported,S3901|S3903,"'Daughter of Arthur Ingram, of Hutton Tp.' (S3901); father Arthur Ingram on her death record (S3903)."
+R16307,P9605,P10503,parent,lead,S3903,"Mother Elizabeth Rennels on her 1928 death record. Elizabeth is P9605 (currently a lead person; see Q1600, which proposes raising her to supported). Lead only until P9605 is raised (Q1600)."
+R16308,P10503,P10504,spouse,supported,S3901|S3903,Married 16 Apr 1874.
+R16309,P10504,P10505,parent,supported,S3901,
+R16310,P10503,P10505,parent,supported,S3901,
+R16311,P10504,P10506,parent,supported,S3901,
+R16312,P10503,P10506,parent,supported,S3901,
+R16313,P1853,P10507,parent,lead,S3905,"In Arthur's 1860 household, aged 1; no relationship stated."
+R16314,P1854,P10507,parent,lead,S3905,In the 1860 household with Armilda; no relationship stated.
+R16315,P9606,P10508,parent,supported,S3901,
+R16316,P9607,P10508,parent,supported,S3901,"Almorinda (Garrison), wife of John Ingram since 1857 (S3901)."
+R16317,P9606,P10509,parent,supported,S3901,
+R16318,P9607,P10509,parent,supported,S3901,
+R16319,P9606,P10510,parent,supported,S3901,
+R16320,P9607,P10510,parent,supported,S3901,
+R16321,P9606,P10511,parent,supported,S3901,
+R16322,P9607,P10511,parent,supported,S3901,
+R16323,P9606,P10512,parent,supported,S3901,
+R16324,P9607,P10512,parent,supported,S3901,
+R16325,P9606,P10513,parent,supported,S3901,
+R16326,P9607,P10513,parent,supported,S3901,
+R16327,P10514,P10515,spouse,supported,S3909|S3910,Together in 1850 and named together as parents of two children (S3910).
+R16328,P10514,P1854,parent,lead,S3909,"Armilda, 15, in John Conneley's 1850 household two doors from Arthur Ingram, whom she married in 1857 (S3906). 1850 states no relationships; no record names Armilda's parents."
+R16329,P10515,P1854,parent,lead,S3909,As R16328.
+R16330,P10514,P10516,parent,supported,S3910|S3909,
+R16331,P10515,P10516,parent,supported,S3910|S3909,
+R16332,P10514,P10517,parent,supported,S3910|S3909,
+R16333,P10515,P10517,parent,supported,S3910|S3909,
+R16334,P10514,P10518,parent,supported,S3901|S3909,"'A daughter of John Conley, of Hutton Tp.' (S3901). Her mother is not named; Elizabeth, 18, was in John and Jane's 1850 household."
+R16335,P10518,P10519,spouse,supported,S3901,Married 28 Dec 1850.
+R16336,P10514,P10520,parent,lead,S3909,1850 household; no relationship stated.
+R16337,P10515,P10520,parent,lead,S3909,1850 household; no relationship stated.
+R16338,P10514,P10521,parent,lead,S3909,1850 household; no relationship stated.
+R16339,P10515,P10521,parent,lead,S3909,1850 household; no relationship stated.
+R16340,P10514,P10522,parent,lead,S3909,1850 household; no relationship stated.
+R16341,P10515,P10522,parent,lead,S3909,1850 household; no relationship stated.
+R16342,P10514,P10523,parent,lead,S3909,1850 household; no relationship stated.
+R16343,P10515,P10523,parent,lead,S3909,1850 household; no relationship stated.
+R16344,P10514,P10524,parent,lead,S3909,1850 household; no relationship stated.
+R16345,P10515,P10524,parent,lead,S3909,1850 household; no relationship stated.
+R16346,P10514,P10525,parent,lead,S3909,1850 household; no relationship stated.
+R16347,P10515,P10525,parent,lead,S3909,1850 household; no relationship stated.
+R16348,P10526,P10514,parent,lead,S3900,Joel was the North Carolina-born patriarch of the Hutton Conleys; John was born in North Carolina about 1808. No source names John as Joel's son.
+R16349,P10527,P10515,parent,lead,S3901|S3910,The elder John Rennels's widow died at the house of her son-in-law John Connely (S3901); John Conley's wife was Jane Rennels (S3910). Jane is not named in the history.
+R16350,P10527,P9605,parent,lead,S3901|S3903,"Name, Madison County, Kentucky birthplace (S3903) and Hutton neighbourhood only. Elizabeth's parents are not named anywhere seen."
+R16351,P10527,P10529,parent,lead,S3900,"'William Rennels, another son' (S3900). John Rennels is a lead person (identity from the county history only)."
+R16352,P10528,P10529,spouse,supported,S3902|S3911,"William and Susan (Ingrum) Rennels, married in Indiana (S3902)."
+R16355,P10534,P1850,parent,supported,S3912|S3901,"Per the 1887 album, Albricht and Elizabeth were the parents of Gottlieb and his brother George 'now a resident of Hutton Township'; George's own 1879 sketch says his parents died in Germany (S3901)."
+R16356,P10535,P1850,parent,supported,S3912|S3901,As R16355.
+R16357,P10534,P10535,spouse,supported,S3912,
+R16358,P10534,P10536,parent,supported,S3912,
+R16359,P10535,P10536,parent,supported,S3912,
+R16360,P10534,P10538,parent,supported,S3912,
+R16361,P10535,P10538,parent,supported,S3912,
+R16362,P10534,P10540,parent,supported,S3912,
+R16363,P10535,P10540,parent,supported,S3912,
+R16364,P1850,P10536,sibling,supported,S3912,Brothers who emigrated together in 1852.
+R16365,P10536,P10537,spouse,supported,S3912,Married 30 Oct 1856.
+R16366,P10538,P10539,spouse,supported,S3912,
+R16367,P10540,P10541,spouse,supported,S3912,
+R16368,P10536,P10542,parent,supported,S3912,
+R16369,P10537,P10542,parent,supported,S3912,
+R16370,P10536,P10543,parent,supported,S3912,
+R16371,P10537,P10543,parent,supported,S3912,
+R16372,P10536,P10544,parent,supported,S3912,
+R16373,P10537,P10544,parent,supported,S3912,
+R16374,P10536,P10545,parent,supported,S3912,
+R16375,P10537,P10545,parent,supported,S3912,
+R16376,P10536,P10546,parent,supported,S3912,
+R16377,P10537,P10546,parent,supported,S3912,
+R16378,P10536,P10547,parent,supported,S3912,
+R16379,P10537,P10547,parent,supported,S3912,
+R16380,P10536,P10548,parent,supported,S3912,
+R16381,P10537,P10548,parent,supported,S3912,
+R16382,P10536,P10549,parent,supported,S3912,
+R16383,P10537,P10549,parent,supported,S3912,
+R16384,P10536,P10550,parent,supported,S3912,
+R16385,P10537,P10550,parent,supported,S3912,
+R16386,P10536,P10551,parent,supported,S3912,
+R16387,P10537,P10551,parent,supported,S3912,
+R16388,P10544,P10552,spouse,supported,S3912,Married 6 Mar 1883.
+R16389,P10530,P1851,parent,lead,S3913|S3901|S3915,"Christiana, 16, in Richard Airey's 1850 household at Hutton; she was 'of Perry Co., Ohio' (S3901) and Richard was taxed in Perry County in 1831 (S3915). 1850 states no relationships."
+R16390,P10531,P1851,parent,lead,S3913,As R16389.
+R16391,P10530,P10531,spouse,lead,S3913,Head and woman of suitable age in the 1850 household; relationship not stated.
+R16392,P10530,P10532,parent,lead,S3913,1850 household; no relationship stated.
+R16393,P10531,P10532,parent,lead,S3913,1850 household; no relationship stated.
+R16394,P10532,P10533,spouse,supported,S3914,Married 28 Mar 1852.
+R16396,P2902,P10556,spouse,supported,S3917|S3920,"Licence 4 Sept 1850, Ohio County."
+R16397,P10553,P1836,parent,lead,S3919|S3918,Same cemetery; Mary Ann born 1828 lived in 1850 with a Scottish-born Margaret Boyle who is probably James's widow. No record names her parents.
+R16398,P10554,P1836,parent,lead,S3918|S3919,1850 household; no relationship stated.
+R16399,P10553,P10554,spouse,lead,S3919,Same cemetery only.
+R16400,P10553,P10555,spouse,lead,S3919,Same cemetery only.
+R16401,P10553,P10556,parent,lead,S3918|S3919,As R16397.
+R16402,P10554,P10556,parent,lead,S3918,1850 household; no relationship stated.
+R16403,P10553,P10557,parent,lead,S3918|S3919,As R16397.
+R16404,P10554,P10557,parent,lead,S3918,1850 household; no relationship stated.
+R16405,P1835,P2902,sibling,lead,S3917|S1406|S1400,"George and Dr. William Gillespie married the Boyle sisters (probably) on licences of the same day (S3917); George lived in 1850 with the widow Margaret, whose household matches Dr. Robert's family (S1406, S1400). No record calls them brothers (Q701)."
+R16406,P1836,P10556,sibling,lead,S3918|S3917,Together in the 1850 Boyle household; married Gillespie men the same day. Not stated.
+R16407,P2910,P10558,parent,supported,S3921,1880 census (son) and 1882 marriage licence.
+R16408,P2911,P10558,parent,supported,S3921,"1880 census (son, mother Elizabeth); 1882 licence names Eliz Crowley."
+R16409,P10558,P10559,spouse,supported,S3921,Licence 26 Mar 1882.
+R16410,P2910,P10560,parent,supported,S3921,"Father Nathan Van Osdol on his 1930 death record; born at New Hope, Nathan's church community."
+R16411,P2911,P10560,parent,lead,S3921,The 1930 index does not name the mother; Elizabeth was Nathan's wife in 1850 and 1880.
+R16412,P10561,P2910,parent,lead,S3922,Same cemetery only.
+R16413,P10562,P2910,parent,lead,S3922,Same cemetery only.
+R16414,P10561,P10562,spouse,lead,S3922,Same cemetery and surname only.
+R16415,P10561,P10563,parent,lead,S3922,Same cemetery only.
+R16416,P10562,P10563,parent,lead,S3922,Same cemetery only.
+R16417,P2910,P10563,sibling,lead,S1400|S3924,"Nathan and John Vanosdol, both born Pennsylvania (1806, 1813), coopers together about 1836 and charter members of New Hope church in 1839. No record calls them brothers."
+R16418,P10563,P10564,spouse,supported,S1400|S3924,"'John Vanosdol and wife, Nancy' (1839 church list); together in 1860."
+R16419,P2912,P10565,spouse,lead,S3924|S3922,"Malisa Richmond, 43 in 1880, wife of Peter, fits Malissa Vanosdol (13 in 1850) and the grave of Melissa Van Osdol Richmond; she is a lead person here."
+R16420,P10566,P1842,parent,lead,S3923,"Rachel, 9, in John Jenkins's 1850 household; the only Rachel Jenkins of her age indexed in Ohio County. 1850 states no relationships."
+R16421,P10567,P1842,parent,lead,S3923,As R16420.
+R16422,P10566,P10567,spouse,lead,S3923,Head and woman of suitable age; relationship not stated.
+R16423,P10566,P10568,parent,lead,S3923,1850 household; no relationship stated.
+R16424,P10567,P10568,parent,lead,S3923,1850 household; no relationship stated.
+R16425,P10566,P10569,parent,lead,S3923,1850 household; no relationship stated.
+R16426,P10567,P10569,parent,lead,S3923,1850 household; no relationship stated.
+R16427,P10566,P10570,parent,lead,S3923,1850 household; no relationship stated.
+R16428,P10567,P10570,parent,lead,S3923,1850 household; no relationship stated.
+R16429,P10566,P10571,parent,lead,S3923,1850 household; no relationship stated.
+R16430,P10567,P10571,parent,lead,S3923,1850 household; no relationship stated.
+R16431,P10566,P10572,parent,lead,S3923,1850 household; no relationship stated.
+R16432,P10567,P10572,parent,lead,S3923,1850 household; no relationship stated.
+R16433,P10566,P10573,parent,lead,S3923,1850 household; no relationship stated.
+R16434,P10567,P10573,parent,lead,S3923,1850 household; no relationship stated.
+R16435,P10566,P10574,parent,lead,S3923,1850 household; no relationship stated.
+R16436,P10567,P10574,parent,lead,S3923,1850 household; no relationship stated.
+R16437,P2905,P10575,spouse,lead,S3925,"Licence 11 Sept 1857 names Robert B. Gillespie, who fits Robert B., 19 in 1850 (P2905, a lead person)."
