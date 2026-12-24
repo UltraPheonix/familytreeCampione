@@ -436,10 +436,10 @@ R1017,P707,P711,sibling,supported,S410|S411|S412,"Joseph P.'s widow Joan was sis
 R356,P224,P044,parent,supported,S107|S125,
 R357,P225,P044,parent,supported,S107|S125,
 R358,P224,P225,spouse,supported,S107,
-R359,P043,P226,parent,supported,S106,
-R360,P044,P226,parent,supported,S106,
-R361,P043,P227,parent,supported,S106,
-R362,P044,P227,parent,supported,S106,
+R359,P043,P226,parent,supported,S106|S3665,
+R360,P044,P226,parent,supported,S106|S3665,
+R361,P043,P227,parent,supported,S106|S3665,
+R362,P044,P227,parent,supported,S106|S3665,
 R363,P228,P201,parent,supported,S110|S111,
 R364,P229,P201,parent,supported,S110|S111,
 R365,P228,P229,spouse,supported,S111,
@@ -2220,7 +2220,7 @@ R14011,P9009,P8045,parent,supported,S3466,Named as father in the 1908 marriage (
 R14012,P9010,P8045,parent,supported,S3466,Named as mother in the 1908 marriage (S3466).
 R15050,P043,P9620,parent,supported,S3660|S3662,"Named as a son, William Kevin, in his father's 1977 obituary (S3662)."
 R15051,P044,P9620,parent,supported,S3660|S3662,"Named as a son, William Kevin, in his father's 1977 obituary (S3662)."
-R15052,P9620,P9621,spouse,family,S3660,From the family account.
+R15052,P9620,P9621,spouse,supported,S3660|S3663,Kentucky marriage index (S3663).
 R14500,P5701,P9304,parent,supported,S3554,"Death index of Salvatore, Villarosa 1876: son of Carmelus Carluccio and Carmela Favetta, the couple named as Michela's parents in the 1884 Villarosa marriage (S2402)."
 R14501,P5702,P9304,parent,supported,S3554,As R14500.
 R14502,P5701,P9305,parent,supported,S3554,"Marriage index of Giacomo (Jacobo), Villarosa: son of Carmelo and Carmela 'Faritta' (= Favetta)."
@@ -3163,3 +3163,11 @@ R19310,P5118,P12172,parent,supported,S2212,Death certificate index names both pa
 R19311,P5117,P12173,parent,lead,S4208,"Father indexed as G. S. Caldwell of Boyle County; mother 'Easther' does not fit P5118, so no mother link entered."
 R15120,P043,P9670,parent,supported,S3662,Named as a daughter in her father's 1977 obituary (S3662).
 R15121,P044,P9670,parent,supported,S3662,Named as a daughter in her father's 1977 obituary (S3662).
+R15130,P9620,P9671,parent,supported,S3664,
+R15131,P9621,P9671,parent,supported,S3664,
+R15132,P9620,P9672,parent,supported,S3664,
+R15133,P9621,P9672,parent,supported,S3664,
+R15134,P9620,P9673,parent,supported,S3664,
+R15135,P9621,P9673,parent,supported,S3664,
+R15136,P227,P9674,spouse,supported,S3665,
+R15137,P226,P9675,spouse,family,S3662,"The 1977 obituary lists a married daughter as Mrs. Thomas Hale; Edith K. married Lawrence P. Beer (S3665), so Mrs. Hale is Margaret E."

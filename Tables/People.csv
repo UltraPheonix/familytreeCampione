@@ -268,8 +268,8 @@ P710,Charles Russolesi,,deceased,supported,S411,Husband of Frances T. Campione; 
 P711,Joseph P. Campione,,deceased,supported,S412|S410|S411,"Rochester. Husband of Joan Madelyn Laemlein (1932-2020, not entered: born after 1925); died on 11 July 1994. Brother of Thomas J. Sr. and Frances: his widow was sister-in-law to both, and aunt to Thomas's daughters."
 P224,William J. Fitzpatrick,William Joseph Fitzpatrick Sr.,deceased,supported,S107|S1901|S1903,"Father of Mary Margaret Fitzpatrick (S107). Born 21 March 1892 at Bridgeport (S1903), son of Thomas Fitzpatrick and Abigail Segerson (1900 census, S1901)."
 P225,Edith O'Hara,,deceased,supported,S107,Mother of Mary Margaret Fitzpatrick (S107).
-P226,Margaret E. Smith,,unknown,supported,S106,Daughter of James U. Smith Jr. and Margaret; sister of James III (S106). May be living: name only.
-P227,Edith K. Smith,,unknown,supported,S106,Daughter of James U. Smith Jr. and Margaret; sister of James III (S106). May be living: name only.
+P226,Margaret E. Smith,,unknown,supported,S106|S3665,Daughter of James U. Smith Jr. and Margaret; sister of James III (S106). May be living: name only.
+P227,Edith K. Smith,,unknown,supported,S106|S3665,Daughter of James U. Smith Jr. and Margaret; sister of James III (S106). May be living: name only.
 P228,William Caldwell,,deceased,supported,S110|S111,Eileen's father. Born in Connecticut about 1890; living in Bridgeport in 1935 and 1940 (S111).
 P229,Ella Burke,Ella Burke Caldwell|Ellen Caldwell,deceased,supported,S110|S111,Eileen's mother. Born in New York State about 1892 (S111).
 P230,William Gerard Caldwell,William Caldwell,deceased,supported,S110|S111|S1216|S1907,"Eileen's brother. Born 4 March 1917 at Waterbury; registered for the draft at Bridgeport in 1940. Died 8 April 1978 at Dallas, Texas; buried at Dallas (S1907)."
@@ -1327,8 +1327,8 @@ P9007,Annie Dougherty (born about 1858),Annie Doherty,deceased,lead,S3461,"Daugh
 P9008,Eddie Fitzpatrick (born 1883),Edward Fitzpatrick,deceased,supported,S3462,"Son of Thos. Fitzpatrick and Abbie Sergerson (Segerson), born 13 May 1883 at Bridgeport (S3462); a brother of William J. Fitzpatrick (P224). Not in the 1900 household (S1901); probably died young, but no death record seen. Born 1883, so deceased."
 P9009,Luigi DiFazio,Luigi Difazio,deceased,supported,S3466,"Father of Peter DeFazio (P8045), named in Peter's 1908 Cambria County marriage record (S3466). Nothing else known; born before about 1860, so deceased."
 P9010,Francesca M. DiFazio,Francesca M Difazio,deceased,supported,S3466,"Mother of Peter DeFazio (P8045), named in Peter's 1908 Cambria County marriage record as Francesca M. Difazio (S3466); maiden name not given. Deceased."
-P9620,Kevin Smith,W. Kevin Smith|William Kevin Smith,living,supported,S3660|S3661|S3662,Living: name only.
-P9621,Sue Smith,,living,family,S3660,Living: name only.
+P9620,Kevin Smith,W. Kevin Smith|William Kevin Smith,living,supported,S3660|S3661|S3662|S3665,Living: name only.
+P9621,Susan L. Barry,Sue Smith|Susan Smith,living,supported,S3660|S3663|S3664,Living: name only.
 P9300,Concetta Lauria (born 1844),Concepta Lauria,deceased,supported,S3552,"Baptised 21 Nov 1844 at Valguarnera, born the day before, daughter of Giuseppe Lauria and Agata Trovato (S3552, index). Probably a sister of Angelo Lauria (P019) if he is the Angelo baptised in 1847 (S3551)."
 P9301,Cornelio Lauria,Cornelius Lauria,deceased,supported,S3552,"Born about 1847 at Valguarnera, son of Giuseppe Lauria and Agata Trovato; aged 56 when he married Angela Alefondos at Valguarnera on 23 Feb 1903 (S3552, index). Probably a brother of Angelo (P019). Listed as deceased: born about 1847."
 P9302,Angela Alefondos,Angela Alefondo|Angela Alfonso(?),deceased,supported,S3552,"Born about 1881 at Valguarnera, daughter of Vincenzo Alefondos and Maria Pavone; married Cornelio Lauria there 23 Feb 1903 (S3552, index; surname spelling as indexed). Listed as deceased: born about 1881."
@@ -1886,3 +1886,8 @@ P12171,Wm. C. Grinstead,William C. Grinstead,deceased,lead,S4207,"Husband of Tin
 P12172,Aurelia C. Caldwell,Mrs. Aurelia C. Smith|Aurelia C. Smith,deceased,supported,S2212,Mrs. Aurelia C. Smith: a Kentucky death certificate index line (N9J9-TNG) names her parents as Gabriel Caldwell and Lucinda Moss (noted under S2212). So a daughter of the Perryville couple and a probable sister of James F. Caldwell. Death date and husband not recorded here; open the index entry N9J9-TNG. Not to be confused with the Smith family of the main line without evidence.
 P12173,Alice Caldwell (born 1854),,deceased,lead,S4208,"Born 17 Apr 1854 in Boyle County, Ky.; parents indexed as G. S. Caldwell and 'Easther' (S4208). Possibly a daughter of Gabriel S. Caldwell (P5117), but the mother's name does not fit Lucinda Moss, who was living until 1892. Lead."
 P9670,Gail Maureen Smith,,living,supported,S3662,Living: name only.
+P9671,William Kevin Smith Jr.,,living,supported,S3664,Living: name only.
+P9672,John Barry Smith,,living,supported,S3664,Living: name only.
+P9673,Kathleen Fitzpatrick Smith,,living,supported,S3664,Living: name only.
+P9674,Lawrence P. Beer,,living,supported,S3665,Living: name only.
+P9675,Thomas Hale,,living,family,S3662,Living: name only.
