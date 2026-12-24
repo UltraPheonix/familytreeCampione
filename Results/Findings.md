@@ -178,3 +178,9 @@ An independent check of the tables found no cycles and no duplicates. All living
 - **James E. Kevil's father is proved.** Thomas Kevil's will (1855, recorded 1867) names "my son James E. Kevil" as executor.
 - **Russell.** The 1850 census image shows Edward Russell, 20, lawyer, in Andrew Russell's household, and the 1823 marriage of Andrew Russell and Elizabeth Echols is recorded. W. E. Russell's father link is now supported; his mother is still a lead.
 - **Caldwell.** In the 1860 census, Lucinda, aged 1, is in J. F. Caldwell's Perryville household with M. A., Lizzie and Gabey. This supports a birth about 1859.
+
+## Update: the Mineo family came from Villarosa, Sicily (helper V)
+
+- **Francesco Mineo married Michelina Carluccio at Villarosa, Sicily, on 20 July 1884.** The Latin entry names his parents, Giuseppe Mineo and Rosa Sciandr[a], and hers, Carmelo Carluccio and Carmela Favetta(?). Their son Paul was baptised at Villarosa in 1894 and Rosario in 1896. By 1899 the family lived at San Nicola dell'Alto in Calabria, where Francesco was a sulphur miner. That is where Giacinto (1899) and Rose (1901) were born.
+- **Paul Mineo and Minnie Barrett's 1919 Cambria County licence** names Paul's parents Frank Mineo and Micelina Carlucci, and Minnie's parents James Barrett and Catherine Perody. They married at Barnesboro on 28 Dec 1919.
+- **Still to find:** Alfred Interlicchia and Rose Mineo's 1919 application, which would name Alfred's father, and Frank Mineo's 1924 probate file.

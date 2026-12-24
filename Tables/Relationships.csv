@@ -1192,12 +1192,12 @@ R5006,P3201,P3203,parent,supported,S1501|S2105,"'Magalina Kalucki Mineo, decease
 R5007,P3203,P3204,spouse,lead,S1501,"Married 12 Feb 1916, Cambria County (S1501)."
 R5008,P3200,P3205,parent,supported,S1502|S2105,Tree only.
 R5009,P3201,P3205,parent,supported,S1502|S2105,Tree only.
-R5010,P3200,P3206,parent,supported,S1502|S2105,Tree only.
-R5011,P3201,P3206,parent,supported,S1502|S2105,Tree only.
+R5010,P3200,P3206,parent,supported,S1502|S2105|S2400,Tree only.
+R5011,P3201,P3206,parent,supported,S1502|S2105|S2400,Tree only.
 R5012,P3200,P3207,parent,supported,S1502|S2100|S2101|S2105,Tree only.
 R5013,P3201,P3207,parent,supported,S1502|S2101|S2105,Tree only.
-R5014,P3208,P3200,parent,lead,S1502,Tree only; see Q752.
-R5015,P3209,P3200,parent,lead,S1502,Tree only; see Q752.
+R5014,P3208,P3200,parent,supported,S1502|S2402,Tree only; see Q752.
+R5015,P3209,P3200,parent,supported,S1502|S2402,Tree only; see Q752.
 R5016,P3208,P3209,spouse,lead,S1502,Married 26 May 1844 at Bagheria per the tree.
 R5017,P193,P3210,spouse,supported,S1506|S1507|S003,Rosalie's husband (S1506); she is P193 by birth date and residence (S1507).
 R5018,P193,P3211,parent,supported,S1506,
@@ -1232,12 +1232,12 @@ R7106,P4500,P4505,parent,supported,S2000,
 R7107,P4500,P4506,parent,supported,S2000,
 R7110,P3225,P4510,parent,lead,S2004|S2006,Julia is Mary (Barretta) Interlicchio's sister per her obituary (S2006); that she shares Mary's parents James Barrett and Catherine is from the Find a Grave links (S2004).
 R7111,P3226,P4510,parent,lead,S2004|S2006,As R7110.
-R7112,P3225,P4511,parent,lead,S2004|S2006|S2008,Sister of Julia and Mary per S2006; parents from the Find a Grave links.
-R7113,P3226,P4511,parent,lead,S2004|S2006|S2008,As R7112.
+R7112,P3225,P4511,parent,supported,S2004|S2006|S2008|S2400,Sister of Julia and Mary per S2006; parents from the Find a Grave links.
+R7113,P3226,P4511,parent,supported,S2004|S2006|S2008|S2400,As R7112.
 R7114,P3225,P4512,parent,lead,S2004|S2006,Brother of Julia per S2006; parents from the Find a Grave links.
 R7115,P3226,P4512,parent,lead,S2004|S2006,As R7114.
 R7116,P3207,P4510,spouse,supported,S2007|S1502|S2100|S2102,"Find a Grave links Julia to Charles Mineo (3 Oct 1899 - 19 Apr 1977, Citrus Co., Fla.). The FamilySearch tree's Giacinto Mineo (P3207), son of Frank Mineo, has the same years 1899-1977; that they are one man is unproved (Q954)."
-R7117,P3206,P4511,spouse,supported,S2008|S1502|S2104,"Find a Grave links Minnie to a Paul Mineo (died 1970); the tree's Paolo Francesco 'Paul' Mineo (P3206) is 1894-1977, so the death year conflicts (Q954)."
+R7117,P3206,P4511,spouse,supported,S2008|S1502|S2104|S2400,"Find a Grave links Minnie to a Paul Mineo (died 1970); the tree's Paolo Francesco 'Paul' Mineo (P3206) is 1894-1977, so the death year conflicts (Q954)."
 R7118,P4510,P4513,parent,supported,S2006,Named as her son in her 1992 obituary.
 R7119,P4510,P4514,parent,supported,S2006,Named as her son in her 1992 obituary.
 R7120,P4510,P4515,parent,supported,S2006,Named as her daughter in her 1992 obituary.
@@ -1331,3 +1331,8 @@ R8604,P056,P5403,parent,lead,S2302,"Legacy in trust for Aley H. Hayes and her ch
 R8605,P5404,P5123,spouse,lead,S2301,Groves Howard's will names 'my daughter Leah Barnett' and 'my son in law John Barnett' (S2301). Lead until P5123 is upgraded (Q1080).
 R8606,P051,P5405,parent,supported,S2306,Birth index names father Benj. Smith (S2306).
 R8607,P052,P5405,parent,supported,S2306,Birth index names mother Lois (S2306).
+R9100,P5701,P3201,parent,supported,S2402,"Bride's father in the 1884 Villarosa marriage of Franciscus Mineo and Michaela Carluccio (S2402). The same couple's children were baptised at Villarosa in 1894 and 1896 (S2403, S2404), and Paul names his mother Micelina Carlucci (S2400)."
+R9101,P5702,P3201,parent,supported,S2402,Bride's mother in the 1884 Villarosa marriage (S2402).
+R9102,P5701,P5702,spouse,supported,S2402,Named together as the bride's parents in 1884 (S2402); no marriage record seen.
+R9103,P3200,P5700,parent,supported,S2403,Father 'Franciscus Mineo' in the 1896 baptism index (S2403).
+R9104,P3201,P5700,parent,supported,S2403,Mother 'Michaela Carluccio' in the 1896 baptism index (S2403).
