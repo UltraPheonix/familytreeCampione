@@ -1,6 +1,6 @@
 # Campione family tree
 
-Nine generations on the Campione side, back to **Valguarnera Caropepe in central Sicily, about 1729**. The maternal Smith line runs back to **Benjamin Smith of Bethel, Vermont, born 1753**. The youngest generations come from the family and from obituaries. The older ones rest on records, except where marked.
+Nine generations on the Campione side, back to **Valguarnera Caropepe in central Sicily, about 1729**. On the maternal Smith side, the Chase branch reaches **Newbury, Massachusetts in the 1640s**, and compiled genealogies carry it back to **Chesham, Buckinghamshire in the 1450s**. The youngest generations come from the family and from obituaries. The older ones rest on records, except where marked.
 
 **Start here:** [The line](Results/The%20line.html) &mdash; the story in one page. Download the repository and open it in a browser.
 
@@ -10,7 +10,7 @@ Nine generations on the Campione side, back to **Valguarnera Caropepe in central
 | [Interactive tree](Results/Family%20tree.html) | Click any person: parents, children, events, sources |
 | [Findings](Results/Findings.md) | What was discovered, and what is still uncertain |
 | [Search log](Research/Search%20log.md) | Every search run, including the ones that failed |
-| [Tables](Tables) | 60 people, 83 links, 63 events, 53 sources as CSV |
+| [Tables](Tables) | 101 people, 142 links, 107 events, 64 sources as CSV |
 
 ## The Campione line
 
@@ -89,6 +89,54 @@ flowchart TD
 
 **Solid boxes** rest on records, memorials or family knowledge. **Dashed boxes and dashed arrows** are probable but not proved: the Kevil generations come from a compiled genealogy, and the link from James Urey Smith Jr. to his son still needs one document naming them together.
 
+## Back beyond 1600
+
+Only the New England side reaches the sixteenth century, and the oldest stretch of it is disputed. Everything dashed below rests on compiled genealogies rather than records seen here.
+
+```mermaid
+flowchart TD
+  classDef rec fill:#EDEBE2,stroke:#8A8976,color:#15180F
+  classDef lead fill:#EDEBE2,stroke:#A87B22,stroke-dasharray:4 4,color:#4A4E3F
+  classDef grp fill:#F5F3EC,stroke:#C3C0B2,color:#4A4E3F
+
+  subgraph CHESHAM["Chase of Chesham, Buckinghamshire — disputed"]
+    direction TB
+    C81["John Chase<br/>born c.1455"]:::lead --> C79["Matthew Chase<br/>born 1486"]:::lead
+    C79 --> C77["Thomas Chase<br/>born 1520"]:::lead
+    C77 --> C75["Richard Chase<br/>1542–1611"]:::lead
+    C75 --> C73["Aquila Chase<br/>born 1580"]:::lead
+  end
+  subgraph ENG["Other English origins"]
+    direction TB
+    W86["Thomas Wheeler<br/>Cranfield, Beds."]:::lead --> W84["George Wheeler<br/>bapt. 1606 Cranfield<br/>died 1687 Concord"]:::rec
+    R94["John Rogers<br/>shoemaker of Moulsham<br/>died 1601"]:::lead --> R93["Rev. John Rogers<br/>c.1570–1636, Dedham"]:::lead
+    R93 --> R91["Rev. Nathaniel Rogers<br/>1598–1655<br/>sailed 1636"]:::lead
+    H71["John Wheeler<br/>Salisbury, Wilts."]:::lead --> H70["Ann Wheeler<br/>bapt. 1621 Salisbury"]:::lead
+  end
+
+  C73 -.disputed.-> C69["<b>Aquila Chase</b><br/>land grant Hampton NH 1640<br/>died 1670 Newbury"]:::rec
+  H70 --> C67
+  C69 --> C67["Moses Chase<br/>born 1663 Newbury"]:::rec
+  C67 --> C65["Daniel Chase<br/>born 1685"]:::rec
+  C65 --> C63["Samuel Chase<br/>1707–1800"]:::rec
+  W84 --> D83["Sarah Wheeler<br/>died 1713 Concord"]:::rec
+  D82["Francis Dudley<br/>born c.1640 Concord<br/>parents unknown"]:::rec --> D87
+  D83 --> D87["Samuel Dudley<br/>born 1682 Concord"]:::rec
+  R91 --> R89["Samuel Rogers"]:::lead
+  R89 --> D88["Abigail Rogers<br/>or Abigail King"]:::lead
+  D87 -.-> D64["Mary Dudley<br/>born 1711"]:::lead
+  D88 -.-> D64
+  C63 --> C61["Dudley Chase<br/>1730–1814<br/>Sutton MA, then Cornish NH"]:::rec
+  D64 -.-> C61
+  CB96["Daniel Corbett<br/>1694–1753 Milford MA"]:::rec --> C62["Alice Corbett<br/>born 1733"]:::rec
+  C62 --> C52
+  C61 --> C52["<b>Lois Chase</b><br/>born 1756 Sutton"]:::rec
+  class CHESHAM,ENG grp
+  C52 --> SM["Her son <b>Ransford Smith</b><br/>1793–1868<br/>left Vermont for Kentucky"]:::rec
+```
+
+**The one that would change things.** A published Dudley account names Samuel Dudley's wife as Abigail **King**; other compiled trees call her Abigail **Rogers**. If it was King, the whole Rogers branch above drops away. The Concord marriage entry of 1 November 1704 settles it.
+
 ## Where the family came from
 
 | Place | Who | What is there |
@@ -98,12 +146,16 @@ flowchart TD
 | Rochester, New York | Campione | Where Giuseppe and Caterina settled, with a large Valguarnera community |
 | Princeton and Louisville, Kentucky | Smith, Russell, Kevil | The Smith house in Princeton is now the Adsmore museum |
 | Bethel, Vermont | Smith, Chase | Where Ransford Smith left for Kentucky after the War of 1812 |
+| Newbury and Concord, Massachusetts | Chase, Dudley, Wheeler, Rogers, Corbett | Where these families settled in the 1630s and 1640s |
+| Chesham, Buckinghamshire | Chase | The disputed English origin, back to about 1455 |
+| Cranfield, Bedfordshire | Wheeler | George Wheeler's baptism, before March 1606 |
 
 ## Still open
 
-1. **Giuseppe Campione's parents, before 1729.** No indexed baptism. The Valguarnera books would have to be read page by page for 1727&ndash;1731.
+1. **Giuseppe Campione's parents, before 1729.** No indexed baptism. The Valguarnera books would have to be read page by page for 1727&ndash;1731. Campiones were being baptised in the town as early as 1600, but nothing yet links those families to this one.
 2. **The Louisville Smith link.** The *Courier-Journal* for 19 May 1977 may carry an obituary that names father and son.
-3. **The crossing.** No passenger list yet. Caterina was in Valguarnera in December 1912, and the couple was in Rochester by 1917&ndash;18.
+3. **Abigail King or Abigail Rogers?** The Concord marriage entry of 1 November 1704. It decides whether the Rogers line belongs in this tree at all.
+4. **The crossing.** No passenger list yet. Caterina was in Valguarnera in December 1912, and the couple was in Rochester by 1917&ndash;18.
 
 ## Working on this
 
