@@ -276,3 +276,4 @@ This is Kevin Norris's mother's side (Rosemary Sims's ancestry), from FamilySear
 ## Update: Chase siblings from the 1869 memoir (24 Dec 2026)
 - **The nine other children of Daniel Chase and Sarah March of Newbury** (married 1706), brothers and sisters of Samuel Chase of Cornish: Daniel (born 1709), Anne, Joshua, Judith, Nehemiah, Sarah, Caleb, Moody and Moses.
 - **The nine other children of Richard Chase and Joan Bishop of Chesham**, baptised 1565-1591, brothers and sisters of Aquila Chase of Chesham: Robert, Henry, Lydia, Ezekiel, Dorcas, Jason, Thomas, Abigail and Mordecai. They are leads, like the Chesham line itself.
+- **Rogers:** the other children of Rev. Nathaniel Rogers and Margaret Crane: Mary (wife of Rev. William Hubbard), John (President of Harvard), Nathaniel, Timothy and Ezekiel. Leads, like their parents.
