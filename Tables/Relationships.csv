@@ -434,8 +434,8 @@ R1014,P707,P708,spouse,supported,S410|S414,Married by 1945.
 R1015,P709,P710,spouse,supported,S411,
 R1016,P707,P709,sibling,supported,S410|S411,"Frances Russolesi, born Campione, was sister-in-law of Thomas's widow."
 R1017,P707,P711,sibling,supported,S410|S411|S412,"Joseph P.'s widow Joan was sister-in-law to Katherine and to Frances, and aunt to Thomas's daughters Frances and Donna."
-R356,P224,P044,parent,supported,S107,
-R357,P225,P044,parent,supported,S107,
+R356,P224,P044,parent,supported,S107|S125,
+R357,P225,P044,parent,supported,S107|S125,
 R358,P224,P225,spouse,supported,S107,
 R359,P043,P226,parent,supported,S106,
 R360,P044,P226,parent,supported,S106,
@@ -505,3 +505,19 @@ R423,P251,P263,parent,supported,S122,
 R424,P253,P264,parent,supported,S123,
 R425,P253,P265,parent,supported,S123,
 R426,P253,P266,parent,supported,S123,
+R1300,P202,P900,parent,supported,S502,"1915 manifest: Armando listed directly under 'son Interlicchia Alfredo' with ditto marks, travelling with his mother Rosalia Pecoraro, widow."
+R1301,P024,P900,sibling,supported,S502|S505,Both sons of Rosalia Pecoraro on the same 1915 manifest; both born at Strongoli; both registered for the draft in Brooklyn on 15 February 1942.
+R1302,P901,P202,sibling,supported,S502,"'Her brother Antonio Pecoraro, Strongoli' is Rosalia's nearest relative in the 1915 manifest. Which parents they shared is not stated."
+R1303,P902,P024,parent,lead,S507,Family Tree claim only.
+R1304,P902,P202,spouse,lead,S507,"Family Tree gives the marriage as 21 August 1897, Strongoli. Not seen in a record."
+R1305,P902,P900,parent,lead,S507,Family Tree claim only.
+R427,P224,P267,parent,supported,S125,
+R428,P225,P267,parent,supported,S125,
+R429,P224,P268,parent,supported,S125,
+R430,P225,P268,parent,supported,S125,
+R431,P224,P269,parent,supported,S125,
+R432,P225,P269,parent,supported,S125,
+R433,P224,P270,parent,supported,S125,
+R434,P225,P270,parent,supported,S125,
+R435,P224,P271,parent,supported,S125,
+R436,P225,P271,parent,supported,S125,

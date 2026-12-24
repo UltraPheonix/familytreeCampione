@@ -271,3 +271,13 @@ E177,P237,Death,14 December 1989,1989,,supported,S118,
 E178,P248,Birth,13 March 1889,1889,"Humboldt Township, Coles County, Illinois",supported,S120,
 E179,P249,Birth,January 1894,1894,Illinois,supported,S123,
 E180,P249,Burial,1983,1983,"Scottsville, Monroe County, New York",supported,S124,
+E900,P202|P024|P900,Arrival,3 February 1915,1915,"Ellis Island, New York",supported,S502|S503,"SS Patria from Naples. Rosalia Pecoraro, 39, widow, last residence Strongoli, with sons Alfredo (17, labourer) and Armando (14); bound for Pennsylvania (town uncertain). Alfred's 1927 petition gives the arrival as 4 February 1915 and his departure from Naples as about 21 January."
+E901,P202,Widowed,before February 1915,1915,,supported,S502,"Marked W (widowed) on the 1915 manifest. So Alfred's father, whose name is still unknown, had died before 1915."
+E902,P024,Naturalization,1 September 1927,1927,"Brooklyn, New York (U.S. District Court, Eastern District)",supported,S503,"Petition read: of 806 Bedford Ave., factory worker; declared intention 19 May 1922 (Kings County Supreme Court). Gives his birth as 1 January 1898 at Strongoli."
+E903,P900,Birth,6 November 1901,1901,"Strongoli, Calabria",lead,S505|S504,"Date from his own draft and naturalization indexes. Lead because the Strongoli birth register for 1901 does not show him among acts 118-123 (31 October-9 November 1901, images 655-656 of DGS 7417100). The date or the registration place may be different."
+E904,P193,Birth,8 March 1921,1921,New York,supported,S503,Named Rosalia in her father's 1927 naturalization petition.
+E905,P194,Birth,16 July 1925,1925,New York,supported,S503,"Typed 'Hermela' in the 1927 petition. Taken to be Carmela, the third child in the 1940 census (S033), because she is the only child born between Michelina (1922) and Palma (about 1930)."
+E906,P902|P202,Marriage,21 August 1897,1897,"Strongoli, Calabria",lead,S507|S504,Unsourced Family Tree claim. The 1897 marriage and banns registers are missing from the Strongoli film.
+E907,P024|P025,Marriage,3 April 1920,1920,"Barnesboro, Cambria County, Pennsylvania",lead,S507,Unsourced Family Tree claim. It fits a Pennsylvania destination in 1915 (S502) and a first child born in March 1921 (S503). A Cambria County marriage license would settle it.
+E908,P024,Death,22 December 1976,1976,"Danbury, Fairfield County, Connecticut",lead,S507,"Family Tree claim, with burial 24 December 1976. Agrees with the SSDI snippet (1976, last residence Fairfield County, Connecticut; E717)."
+E181,P044|P224|P225,Census,1930 and 1940,1930,"Fairfield, Connecticut",supported,S125,
