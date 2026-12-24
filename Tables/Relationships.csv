@@ -1168,8 +1168,8 @@ R4056,P2628,P2629,spouse,lead,S1303,
 R4561,P1557,P1556,parent,family,S807,
 R5500,P3500,P3502,parent,lead,S1600,Kate is John's daughter in the 1880 census; lead only because her identity with P1801 is unproved.
 R5501,P3500,P3501,parent,lead,S1600,1880 census.
-R5502,P3503,P2096,spouse,lead,S1603|S1601,Married 10 Jan 1953 per the tree; her NUMIDENT alias Dibble agrees.
-R5503,P3504,P255,spouse,lead,S1602|S1607|S1605,"Inferred from her married name Carapezza, the shared county of death, and his sponsorship of her brother Arthur's WWII Registry entry. A second marriage, to a Martindale, is implied by her NUMIDENT; no husband named."
+R5502,P3503,P2096,spouse,supported,S1603|S1601|S2012|S2013,"Corrine is buried at Maplewood, Henrietta, as ""wf. of Claude""; Claude Elmer Dibble Jr. (1933-1997) is in the same cemetery."
+R5503,P3504,P255,spouse,supported,S1602|S1607|S1605|S2000,Glen R. Martindale's 2005 obituary names his mother Mary Carapezza and Charles Carapezza.
 R6500,P4100,P4101,spouse,lead,S1800|S1803,
 R6501,P4100,P1819,parent,lead,S1800|S1803,
 R6502,P4100,P4102,parent,lead,S1803,
@@ -1223,3 +1223,26 @@ R5036,P3223,P3224,spouse,supported,S1510,
 R5037,P3225,P2010,parent,supported,S1511,From Mary's Social Security application index (S1511).
 R5038,P3226,P2010,parent,supported,S1511,
 R5039,P3225,P3226,spouse,supported,S1511,Named together as Mary's parents.
+R7100,P255,P4500,parent,supported,S2000,"His obituary names his mother Mary Carapezza; matched to P255 by the Martindale and Carapezza surnames, Florida residence and his Rochester birth about 1947."
+R7101,P255,P4501,parent,supported,S2000,Indexed with parents Charles and Mary Carapezza as Glen's brother.
+R7102,P255,P4502,parent,supported,S2000,Indexed with parents Charles and Mary Carapezza.
+R7103,P255,P4503,parent,supported,S2000,Indexed as Mary Carapezza's daughter.
+R7104,P3504,P4502,parent,lead,S2000,The index gives Charles Carapezza as William's father; P3504 is still a lead person (see Q955).
+R7105,P4500,P4504,parent,supported,S2000,
+R7106,P4500,P4505,parent,supported,S2000,
+R7107,P4500,P4506,parent,supported,S2000,
+R7110,P3225,P4510,parent,lead,S2004|S2006,Julia is Mary (Barretta) Interlicchio's sister per her obituary (S2006); that she shares Mary's parents James Barrett and Catherine is from the Find a Grave links (S2004).
+R7111,P3226,P4510,parent,lead,S2004|S2006,As R7110.
+R7112,P3225,P4511,parent,lead,S2004|S2006|S2008,Sister of Julia and Mary per S2006; parents from the Find a Grave links.
+R7113,P3226,P4511,parent,lead,S2004|S2006|S2008,As R7112.
+R7114,P3225,P4512,parent,lead,S2004|S2006,Brother of Julia per S2006; parents from the Find a Grave links.
+R7115,P3226,P4512,parent,lead,S2004|S2006,As R7114.
+R7116,P3207,P4510,spouse,lead,S2007|S1502,"Find a Grave links Julia to Charles Mineo (3 Oct 1899 - 19 Apr 1977, Citrus Co., Fla.). The FamilySearch tree's Giacinto Mineo (P3207), son of Frank Mineo, has the same years 1899-1977; that they are one man is unproved (Q954)."
+R7117,P3206,P4511,spouse,lead,S2008|S1502,"Find a Grave links Minnie to a Paul Mineo (died 1970); the tree's Paolo Francesco 'Paul' Mineo (P3206) is 1894-1977, so the death year conflicts (Q954)."
+R7118,P4510,P4513,parent,supported,S2006,Named as her son in her 1992 obituary.
+R7119,P4510,P4514,parent,supported,S2006,Named as her son in her 1992 obituary.
+R7120,P4510,P4515,parent,supported,S2006,Named as her daughter in her 1992 obituary.
+R7121,P4510,P4516,parent,supported,S2006,Named as her daughter in her 1992 obituary.
+R7122,P3207,P4514,parent,lead,S2007,Find a Grave links Frank Charles Mineo to Charles Mineo; Charles's identity with P3207 is unproved.
+R7123,P3207,P4515,parent,lead,S2007,As R7122.
+R7124,P3207,P4516,parent,lead,S2007,As R7122.

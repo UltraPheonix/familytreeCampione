@@ -530,10 +530,10 @@ P2020,James Interlicchio Jr.,,living,supported,S1101,Living: name only.
 P2021,Rosalie Palmer,,living,supported,S1101,Living: name only.
 P2022,Libby Biernat,,living,supported,S1101,Living: name only.
 P2023,Catherine Interlicchio (daughter of James Sr.),,living,supported,S1101,Living: name only.
-P2024,Alfred Interlicchio (son of Armando),,living,supported,S1101|S1102,Living: name only.
-P2025,Frank Interlicchio (son of Armando),,living,supported,S1101|S1102,Living: name only.
+P2024,Alfred Interlicchio (son of Armando),,deceased,supported,S1101|S1102|S2001,"Probably Alfred F. Interlicchio, 22 Jul 1931 - 2 Mar 2018, Sgt., U.S. Army, Korea, buried at Calverton National Cemetery (Find a Grave; identification a lead, E4300-E4303)."
+P2025,Frank Interlicchio (son of Armando),,deceased,supported,S1101|S1102|S1512|S2002,"Probably Frank Joseph Interlicchio, 17 Dec 1932 - 22 Dec 2016, PFC, U.S. Army, Korea, buried at Cape Canaveral National Cemetery (Find a Grave; identification a lead, E4304-E4307)."
 P2026,Joseph Interlicchio (son of Armando),,living,supported,S1101|S1102,Living: name only.
-P2027,Catherine Interlicchio (daughter of Armando),,living,supported,S1101|S1102,Living: name only.
+P2027,Catherine Interlicchio (daughter of Armando),,deceased,supported,S1101|S1102|S2009,"Probably the Catherine Interlicchio of the Social Security Death Index, 7 Jan 1939 - 19 Jul 2012 (identification a lead, E4308-E4309)."
 P2028,Anthony Interlicchio (son of Armando),,living,supported,S1101,Living: name only.
 P2029,Barbara Ferrantino,Barbara Interlicchio,living,supported,S1107|S1108,Living: name only.
 P2030,Catherine Rose Interlicchio Drago,Catherine Interlicchio Drago,deceased,supported,S1107,"Daughter of Joseph Interlicchio and Barbara Ferrantino. Born 1 Sep 1959 in Brooklyn; died 2 July 1985 at New Barbadoes Township (Hackensack), New Jersey, aged about 25; wife of Joseph (Drago) (S1107). Her father may be Armando's son Joseph (lead, Q554)."
@@ -700,8 +700,8 @@ P1557,Rosemary Sims Norris,,living,family,S807,Living: name only.
 P3500,John Denley (born about 1820),,deceased,lead,S1600,"Head of the 1880 household at Great Neck; aged 60, born Ireland (S1600). Father of Kate Denley (P3502). Possibly Catherine F. Denley Gunther's father if Q800 holds; not proved."
 P3501,Annie Denley (born about 1865),,deceased,lead,S1600,"Daughter of John Denley, 15, born New York, at Great Neck in 1880 (S1600)."
 P3502,Kate Denley (born about 1869),Catherine Denley,deceased,lead,S1600,"Daughter of John Denley, 11, born New York, at Great Neck in 1880 (S1600). Possibly the same woman as Catherine F. Denley Gunther (P1801, born April 1868 in New York; her son Carl was born at Great Neck in 1906). Kept separate until a record joins them (Q800)."
-P3503,Claude Elmer Dibble Jr.,,deceased,lead,S1603,"Husband of Corrine Shirley Gillespie (P2096) per the FamilySearch tree, which gives 1933-1997 and a marriage at Wheatland, Monroe County, 10 Jan 1953 (S1603). Her NUMIDENT confirms the married name Dibble but not his given name (S1601)."
-P3504,Charles Anthony Carapezza,Charles A. Carapezza,deceased,lead,S1607|S1605,"Born 23 June 1926; died 8 March 2009, Manatee County, Florida; buried Mansion Memorial Park, Ellenton (S1607). Probably the husband of Mary Louise Gillespie (P255), who died as Mary L. Carapezza in the same county in 2006 (S1602); a Charles A. Carapezza sponsored the WWII Registry entry for Arthur Gillespie of Scottsville (S1605). No marriage record seen."
+P3503,Claude Elmer Dibble Jr.,,deceased,supported,S1603|S2012|S2013,"Husband of Corrine Shirley Gillespie (P2096) per the FamilySearch tree, which gives 1933-1997 and a marriage at Wheatland, Monroe County, 10 Jan 1953 (S1603). Her NUMIDENT confirms the married name Dibble but not his given name (S1601)."
+P3504,Charles Anthony Carapezza,Charles A. Carapezza,deceased,supported,S1607|S1605|S2000,"Born 23 June 1926; died 8 March 2009, Manatee County, Florida; buried Mansion Memorial Park, Ellenton (S1607). Probably the husband of Mary Louise Gillespie (P255), who died as Mary L. Carapezza in the same county in 2006 (S1602); a Charles A. Carapezza sponsored the WWII Registry entry for Arthur Gillespie of Scottsville (S1605). No marriage record seen."
 P4100,John Neagle,John Nagle,deceased,lead,S1800|S1803,"Probably Julia Neagle Burke's father. Born Ireland about 1830-1835; laborer at Seymour, Conn., in 1880 (S1800); the shared tree gives 1830-1887 (S1803)."
 P4101,Maria Ellen Mulcahy,Ellen Neagle|Ellen Nagle,deceased,lead,S1800|S1803,"Probably Julia Neagle Burke's mother. Ellen Neagle, 60, born Ireland, at Seymour in 1880 (S1800); the shared tree names her Maria Ellen Mulcahy, 1830-1885 (S1803)."
 P4102,Ellen H. Nagle,,deceased,lead,S1803,"Sister of Julia Nagle Burke per the shared tree, 1857-1920 (S1803)."
@@ -736,3 +736,17 @@ P3223,Carmine Cataldo,,deceased,supported,S1510,Father of Gladys Cataldo Interli
 P3224,Florence Stickney,Florence Stickney Cataldo,deceased,supported,S1510,Mother of Gladys Cataldo Interlicchio (S1510). Listed as deceased: mother of a woman born in 1936.
 P3225,James Barrett,,deceased,supported,S1511,"Father of Mary (Maria Barretta) Interlicchio, born 1906 at Barnesboro, Pa., per her Social Security record (S1511)."
 P3226,Catherine E. Prodie,,deceased,supported,S1511,Mother of Mary (Maria Barretta) Interlicchio per her Social Security record (S1511). Surname as indexed.
+P4500,Glen R. Martindale,,deceased,supported,S2000,"Son of Mary Carapezza (Mary Louise Gillespie, P255), per his obituary (S2000). Born about 1947 at Rochester, N.Y.; heavy-equipment operator; died 25 May 2005 at San Diego, aged 58. A first cousin of Margret (Papa) Campione."
+P4501,Gene Martindale,,living,supported,S2000,Living: name only.
+P4502,William Carapezza,,living,supported,S2000,Living: name only.
+P4503,"Diana, daughter of Mary Carapezza",,living,supported,S2000,Living: name only.
+P4504,Julie Martindale,,living,supported,S2000,Living: name only.
+P4505,Craig Martindale,,living,supported,S2000,Living: name only.
+P4506,Cory Martindale,,living,supported,S2000,Living: name only.
+P4510,Julia Barrett,Julia Mineo|Julia Barrett Mineo,deceased,supported,S2006|S2007,"Sister of Mary (Barretta) Interlicchio (P2010): her 1992 obituary names 'Mary Interlicchio, Rosedale' among her sisters (S2006). Born 6 Oct 1904 at Barnesboro (Barnsboro), Pa.; lived at Rosedale, Queens, then New Port Richey, Fla.; died 16 Feb 1992. Wife of a Charles Mineo (1899-1977) per Find a Grave (S2007, lead), possibly Rose Mineo's brother (Q954)."
+P4511,Minerva Barrett,Minnie Baretta Mineo|Minerva Mineo,deceased,supported,S2006|S2008,"Sister of Julia and of Mary (Barretta) Interlicchio: 'Minerva Mineo, New York' in Julia's 1992 obituary (S2006). Born 20 Aug 1903, Susquehanna County, Pa.; interred June 1994 (died about 6 Jun 1994, Harris, Sullivan County, N.Y.) (S2008). Wife of a Paul Mineo (died 1970) per Find a Grave (lead; Q954)."
+P4512,John James Barrett,Jake Barrett|John Barrett,deceased,supported,S2006|S2004,"Brother of Julia (P4510) and so of Mary (Barretta) Interlicchio: 'a brother, John Barrett, Barnsboro' in 1992 (S2006). 1910-1994 per the Find a Grave links (S2004, lead)."
+P4513,James Mineo (son of Julia),,living,supported,S2006,Living: name only.
+P4514,Frank Charles Mineo,Frank Mineo,deceased,supported,S2006|S2007,"Son of Julia (Barrett) Mineo; of Glens Falls, N.Y., in 1992 (S2006). 1924-2007 per the Find a Grave links (S2007, lead)."
+P4515,Madeline Mineo,Madeline Bevilacqua|Madeline Bevilacque,deceased,supported,S2006|S2007,"Daughter of Julia (Barrett) Mineo; Mrs. Bevilacqua (Bevilacque in the obituary), of North Port, Fla., in 1992 (S2006). 1921-1994 per the Find a Grave links (S2007, lead)."
+P4516,Catherine Mineo,Catherine Esposito|Catherine Mineo Esposito,deceased,supported,S2006|S2007,"Daughter of Julia (Barrett) Mineo; Mrs. Esposito, of Rosedale, N.Y., in 1992 (S2006). 1923-2010 per the Find a Grave links (S2007, lead)."

@@ -637,3 +637,41 @@ E3013,P2019,Birth,4 March 1936,1936,"Brooklyn, Kings County, New York",supported
 E3014,P2019,Death,24 April 2025,2025,"Albany area, New York (obituary in the Times Union)",supported,S1510,
 E3015,P2010,Birth,28 February 1906,1906,"Barnesboro, Cambria County, Pennsylvania",supported,S1511,"NUMIDENT (S1511). The 1940 census says born New York, aged 36 (S1102)."
 E3016,P2010,Death,25 November 2001,2001,"Nassau County, New York",supported,S1511,SSDI (S1511).
+E4300,P2024,Birth,22 July 1931,1931,,lead,S2001,"Alfred F. Interlicchio's memorial; identity with Armando's son Alfred (8 in 1940, S1102) rests on name, age and the contributor's family links."
+E4301,P2024,Death,2 March 2018,2018,,lead,S2001,As E4300.
+E4302,P2024,Burial,2018,2018,"Calverton National Cemetery, Calverton, Suffolk County, New York (section 52A, site 2529)",lead,S2001,As E4300.
+E4303,P2024,Military service,Korean War era,1951,US Army,lead,S2001,National-cemetery text: SGT US ARMY KOREA.
+E4304,P2025,Birth,17 December 1932,1932,,lead,S2002|S1512,"Frank Joseph Interlicchio's memorial; identity with Armando's son Frank (7 in 1940, S1102) rests on name, age and the contributor's links."
+E4305,P2025,Death,22 December 2016,2016,,lead,S2002,As E4304.
+E4306,P2025,Burial,2016 or 2017,2016,"Cape Canaveral National Cemetery, Mims, Brevard County, Florida (section 9, site 5)",lead,S2002,As E4304.
+E4307,P2025,Military service,Korean War era,1952,US Army,lead,S2002,Inscription PFC US ARMY KOREA.
+E4308,P2027,Birth,7 January 1939,1939,,lead,S2009,SSDI; Armando's daughter Catherine was 1 in April 1940 (S1102). The entry names no relatives.
+E4309,P2027,Death,19 July 2012,2012,,lead,S2009,As E4308.
+E4310,P900,Death,August 1949,1949,New York,lead,S2003,"Find a Grave contributor, 'data gleaned from family histories'. Needs the NYC death index for 1949."
+E4311,P900|P2010,Burial,1949 (Armando); 2001 (Mary),1949,"Saint John Cemetery and Mausoleum, Middle Village, Queens, New York (Sec 48, Range E, grave 81)",lead,S2003|S2004,Same grave for both per Find a Grave.
+E4312,P900|P2010,Marriage,1922,1922,,lead,S2003|S2004,"Year only, from the Find a Grave contributor."
+E4313,P2010,Residence,February 1992,1992,"Rosedale, Queens, New York",supported,S2006,"'Mary Interlicchio, Rosedale' among the sisters in Julia Mineo's obituary."
+E4314,P4510,Birth,6 October 1904,1904,"Barnesboro, Cambria County, Pennsylvania",supported,S2006,"Place from the obituary, date from the SSDI as quoted on the memorial."
+E4315,P4510,Death,16 February 1992,1992,"HCA New Port Richey Hospital, New Port Richey, Pasco County, Florida",supported,S2006,
+E4316,P4510,Burial,1992,1992,"Oak Ridge Cemetery, Inverness, Citrus County, Florida",supported,S2006,Memorial location.
+E4317,P4510,Residence,about 1977,1977,"Rosedale, Queens, New York",supported,S2006,Came to New Port Richey from Rosedale about 15 years before 1992.
+E4318,P4511,Birth,20 August 1903,1903,"Susquehanna County, Pennsylvania",supported,S2008,Memorial.
+E4319,P4511,Burial,June 1994,1994,"Saint John Cemetery and Mausoleum, Middle Village, Queens, New York",supported,S2008,"The memorial's date 6 Jun 1994 is the interment date per the contributor; place of death given as Harris, Sullivan County, N.Y."
+E4320,P4512,Residence,February 1992,1992,"Barnesboro, Cambria County, Pennsylvania",supported,S2006,
+E4321,P4514,Residence,February 1992,1992,"Glens Falls, New York",supported,S2006,
+E4322,P4515,Residence,February 1992,1992,"North Port, Florida",supported,S2006,
+E4323,P4516,Residence,February 1992,1992,"Rosedale, Queens, New York",supported,S2006,
+E4324,P014,Birth,11 June 1895,1895,"Sicily, Italy",lead,S2011,"Find a Grave memorial of Phillip Campione, buried in the same lot as Thomas J. (P707). Fits E092 (about 1895)."
+E4325,P014,Death,28 March 1957,1957,New York,lead,S2011,As E4324.
+E4326,P014,Burial,1957,1957,"Holy Sepulchre Cemetery, Rochester, New York (Section 22, Lot 528)",lead,S2011,As E4324.
+E4327,P040,Birth,27 June 1899,1899,,lead,S2011,"Frances L. Campione, Holy Sepulchre; fits her age 19 at the 1919 marriage (S030)."
+E4328,P040,Death,11 April 1981,1981,,lead,S2011,As E4327.
+E4329,P256,Death,26 October 1966,1966,,supported,S2013,Memorial date; refines E3307 (year only).
+E4330,P255,Burial,2006,2006,"Mansion Memorial Park, Ellenton, Manatee County, Florida",supported,S2013,Shared marker 'Together forever'.
+E4331,P2096,Burial,1998,1998,"Maplewood Cemetery, Henrietta, Monroe County, New York",supported,S2013,Gravesite note 'wf. of Claude'.
+E4332,P3503,Birth,11 May 1933,1933,,lead,S2013,Find a Grave index; P3503 is a lead person until Q956 is applied.
+E4333,P3503,Death,20 February 1997,1997,,lead,S2013,As E4332.
+E4334,P3503,Burial,1997,1997,"Maplewood Cemetery, Henrietta, Monroe County, New York",lead,S2013,Same cemetery as Corrine.
+E4335,P4500,Death,25 May 2005,2005,"San Diego, California",supported,S2000,
+E4336,P4500,Birth,about 1947,1947,"Rochester, New York",supported,S2000,Age 58 at death; estimated year.
+E4337,P4500,Occupation,2005,2005,,supported,S2000,Heavy-equipment operator.

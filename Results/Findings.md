@@ -130,3 +130,10 @@ Grandmother Catherine was born Gunther, daughter of Carl H. Gunther and Eileen C
 ## Update: Julia Nagle Burke (mother's side)
 
 - Julia Amelia Nagle Burke, Eileen Caldwell Gunther's grandmother, was born 29 Jan 1865 and died 19 Aug 1950, and is buried at St. Joseph's, Waterbury. Probably she was the Julia Neagle at Seymour, Conn., in 1880, daughter of John Neagle and Ellen (Mulcahy per the shared tree), with sisters Ellen, Bridget, Hannah and Mary. Her husband was probably Michael J. Burke (died 1911), and their children were Sarah, John Francis, Phillip and Ella. These are leads (Q900).
+
+## Update: father's-side cousins (helper Q)
+
+- **Gillespie.** Mary Louise Gillespie Carapezza's son Glen R. Martindale (about 1947–2005) has an obituary naming his mother, his stepfather Charles Carapezza and his siblings. Corrine Gillespie's husband was Claude Elmer Dibble Jr. (1933–1997); both are buried at Maplewood, Henrietta. Donald B. Gillespie died 26 Oct 1966.
+- **Interlicchio.** Armando's sons Alfred F. (1931–2018) and Frank J. (1932–2016) were probably both Korean War-era soldiers buried in national cemeteries. His daughter Catherine probably died in 2012. All three identifications are leads.
+- **Barrett and Mineo.** Julia Barrett Mineo's 1992 obituary names her sister Mary Interlicchio. Two Barrett sisters seem to have married sons of Frank Mineo (Q954), which would make their children Mineo-side cousins.
+- **Campione.** Phillip (1895–1957) and Frances L. (1899–1981) are in the Campione lot at Holy Sepulchre (leads). Thomas J. Campione Sr., born in 1922, cannot be Angelo's brother Tom (Q958).
