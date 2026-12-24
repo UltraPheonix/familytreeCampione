@@ -1267,3 +1267,58 @@ R6618,P4204,P4211,parent,lead,S1920,Child in Michael O'Hara's Bridgeport househo
 R6619,P4205,P4211,parent,lead,S1920,Child in Michael O'Hara's Bridgeport household (1860/1870 index; relationships not stated in those years).
 R6620,P4204,P4212,parent,lead,S1920,Child in Michael O'Hara's Bridgeport household (1860/1870 index; relationships not stated in those years).
 R6621,P4205,P4212,parent,lead,S1920,Child in Michael O'Hara's Bridgeport household (1860/1870 index; relationships not stated in those years).
+R8100,P5100,P321,parent,lead,S2202|S2200|S2206,"Susan A. Elder, 16, in Sylvester Elder's 1850 household; she is tied to Susan (Elder) Russell by the Abells in both 1850 and 1880. No record seen states the relationship. Her son Sylvester A. Russell bears his name."
+R8101,P5101,P321,parent,lead,S2202|S2206,"As R8100: Elizabeth Elder, 42, in the same 1850 household."
+R8102,P5100,P5101,spouse,supported,S2204,"Married 18 Nov 1823, Washington County, Kentucky (index)."
+R8103,P5100,P5102,parent,lead,S2202|S2206,Marietta Abell in the 1850 household; tree only for the relationship.
+R8104,P5101,P5102,parent,lead,S2202|S2206,As above.
+R8105,P5103,P5102,spouse,lead,S2202,"Austin and Marietta Abell, apparently a couple with two small children, 1850."
+R8106,P5104,P5100,parent,lead,S2206,FamilySearch tree only.
+R8107,P5105,P5100,parent,lead,S2206,FamilySearch tree only.
+R8108,P5104,P5105,spouse,lead,S2206,"FamilySearch tree only: married about 1785, Maryland."
+R8109,P320,P5106,parent,lead,S2201|S2206,"Marietta, 2, in the 1860 household; no relationship stated."
+R8110,P321,P5106,parent,lead,S2201|S2206,As above.
+R8111,P320,P5107,parent,supported,S2200,"Child of the head, William Russell, in the 1880 Lebanon census."
+R8112,P321,P5107,parent,supported,S2200,"Child in the household of William Russell and his wife Susan, 1880; Susan, 44, was of child-bearing age for all."
+R8113,P320,P5108,parent,supported,S2200,"Child of the head, William Russell, in the 1880 Lebanon census."
+R8114,P321,P5108,parent,supported,S2200,"Child in the household of William Russell and his wife Susan, 1880; Susan, 44, was of child-bearing age for all."
+R8115,P320,P5109,parent,supported,S2200,"Child of the head, William Russell, in the 1880 Lebanon census."
+R8116,P321,P5109,parent,supported,S2200,"Child in the household of William Russell and his wife Susan, 1880; Susan, 44, was of child-bearing age for all."
+R8117,P320,P5110,parent,supported,S2200,"Child of the head, William Russell, in the 1880 Lebanon census."
+R8118,P321,P5110,parent,supported,S2200,"Child in the household of William Russell and his wife Susan, 1880; Susan, 44, was of child-bearing age for all."
+R8119,P5111,P054,parent,lead,S2208|S2207|S2209|S2213,"Probable: Lulie, 10, in J. F. Caldwell's 1870 Bardstown household (no relationships stated), where she married in 1878 (S1038); her mother Martha Caldwell (S2207) was J. F.'s wife (S2209, S2210); she named a son Gabriel, as was her brother. No record seen names her father."
+R8120,P5112,P054,parent,supported,S2207,"1880 census: Martha Caldwell, 49, mother of Lucinda (wife of the head). Identification of this Martha with Martha Ann (Crow), wife of James F. Caldwell, rests on age, the 1870 household and S2209."
+R8121,P5111,P5112,spouse,supported,S2210|S2209,"Married 9 Dec 1850, Boyle County."
+R8122,P5111,P5113,parent,supported,S2209,Gabriel's 1887 marriage names his parents James F. Caldwell and Martha Crow.
+R8123,P5112,P5113,parent,supported,S2209,As above.
+R8124,P5113,P5114,spouse,supported,S2209,"Married 11 Feb 1887, New York County."
+R8125,P5111,P5115,parent,lead,S2213,FamilySearch tree only.
+R8126,P5112,P5115,parent,lead,S2213,FamilySearch tree only.
+R8127,P5111,P5116,parent,lead,S2213,FamilySearch tree only.
+R8128,P5112,P5116,parent,lead,S2213,FamilySearch tree only.
+R8129,P5117,P5111,parent,lead,S2211,"James, 19, in Gabriel S. Caldwell's 1850 Boyle County household; no relationship stated."
+R8130,P5118,P5111,parent,lead,S2211,As above.
+R8131,P5117,P5118,spouse,lead,S2211|S2212,Both in the 1850 household and buried at Perryville; marriage record not seen.
+R8132,P5119,P050,parent,lead,S2214|S2215,"Find a Grave contributors: daughter Catharine, named 'Catherine Howard Smith' in the summary of his will. Will itself (S2216) not read."
+R8133,P5120,P050,parent,lead,S2214|S2215,As above.
+R8134,P5119,P5120,spouse,lead,S2215,"Married 12 Feb 1792, Granville County, N.C., per contributor."
+R8135,P5119,P5121,parent,lead,S2215,Named in the contributor's summary of Groves Howard's will.
+R8136,P5120,P5121,parent,lead,S2215,Contributor's family links.
+R8137,P5119,P5122,parent,lead,S2215,Named in the contributor's summary of Groves Howard's will.
+R8138,P5120,P5122,parent,lead,S2215,Contributor's family links.
+R8139,P5119,P5123,parent,lead,S2215,Named in the contributor's summary of Groves Howard's will.
+R8140,P5120,P5123,parent,lead,S2215,Contributor's family links.
+R8141,P5119,P5124,parent,lead,S2215,Named in the contributor's summary of Groves Howard's will.
+R8142,P5120,P5124,parent,lead,S2215,Contributor's family links.
+R8143,P5119,P5125,parent,lead,S2215,Named in the contributor's summary of Groves Howard's will.
+R8144,P5120,P5125,parent,lead,S2215,Contributor's family links.
+R8145,P5119,P5126,parent,lead,S2215,Named in the contributor's summary of Groves Howard's will.
+R8146,P5120,P5126,parent,lead,S2215,Contributor's family links.
+R8147,P5119,P5127,parent,lead,S2215,Named in the contributor's summary of Groves Howard's will.
+R8148,P5120,P5127,parent,lead,S2215,Contributor's family links.
+R8149,P5119,P5128,parent,lead,S2215,Named in the contributor's summary of Groves Howard's will.
+R8150,P5120,P5128,parent,lead,S2215,Contributor's family links.
+R8151,P056,P5129,parent,lead,S2217,In Thomas Kevil's 1850 household; no relationship stated.
+R8152,P311,P5129,parent,lead,S2217,"In the household of Thomas and Sarah Kevil, 1850; Sarah, 46, was of child-bearing age for both."
+R8153,P056,P5130,parent,lead,S2217,In Thomas Kevil's 1850 household; no relationship stated.
+R8154,P311,P5130,parent,lead,S2217,"In the household of Thomas and Sarah Kevil, 1850; Sarah, 46, was of child-bearing age for both."

@@ -62,7 +62,7 @@ E060,P061,Death,13 April 1814,1814,"Cornish, New Hampshire",supported,S057,
 E061,P104,Death,1817,1817,,supported,S070,
 E062,P051,Death,12 September 1822,1822,"Bethel, Vermont",supported,S049,
 E063,P055,Birth,28 November 1822,1822,,lead,S051,
-E064,P049|P050,Marriage,27 August 1829,1829,"Caldwell County, Kentucky",supported,S042,
+E064,P049|P050,Marriage,27 August 1829,1829,"Caldwell County, Kentucky",supported,S042|S2221,Indexes give 20 and 22 Aug 1829 (S2221); 27 Aug is from S041/S042.
 E065,P027,Birth,19 August 1830,1830,"Valguarnera Caropepe, Sicily",supported,S028,
 E066,P052,Death,4 January 1832,1832,"Bethel, Vermont",supported,S042|S300,
 E067,P047,Birth,18 March 1836,1836,"Lamasco, Kentucky",supported,S041,
@@ -291,10 +291,9 @@ E312,P056|P311,Marriage,7 December 1821,1821,"Hopkins County, Kentucky",lead,S20
 E313,P311,Birth,18 August 1803,1803,,lead,S203,
 E314,P311,Death,12 April 1872,1872,,lead,S203,
 E315,P312|P313,Marriage,20 October 1798,1798,"Bertie County, North Carolina",lead,S203,
-E316,P053,Birth,1856,1856,"Columbia, Adair County, Kentucky",supported,S206|S208,S208 says he was born in Columbia; S206 says Lebanon. Age 67 at death in Jan 1923 (S207).
 E317,P053,Death,January 1923,1923,"St. Joseph's Infirmary, Louisville, Kentucky",supported,S207|S206,"Of nephritis, per the Harrodsburg Herald of 26 Jan 1923 as transcribed (S207)."
 E318,P053|P054,Marriage,17 July 1878,1878,,supported,S206,Place not given.
-E319,P054,Birth,1853,1853,,supported,S206,
+E319,P054,Birth,about 1859-1860,1859,,supported,S206|S2207|S2208,"1870 and 1880 censuses (S2208, S2207); 1853 in S206."
 E320,P054,Death,1895,1895,,supported,S206,"Before the 1900 census, where the wife is Alice."
 E321,P320,Birth,1830,1830,,supported,S206,
 E322,P320,Death,1900,1900,,supported,S206,He was 'the late' Judge W. E. Russell by 1918 (S208).
@@ -463,7 +462,7 @@ E1675,P253|P1853|P1854|P1855|P1856|P1857,Census,1880,1880,"Hutton, Coles County,
 E1676,P253,Death,3 July 1934,1934,"Ashmore, Coles County, Illinois",supported,S1029,Housewife; aged 71.
 E1677,P253,Burial,5 July 1934,1934,"Hutton Township, Coles County, Illinois",supported,S1029,
 E1678,P1853,Birth,about 1814,1814,Kentucky,supported,S1032|S1029,
-E1679,P053,Birth,10 January 1856 (computed),1856,,supported,S1037,Aged 67 years 11 days at death; S208 says born at Columbia.
+E1679,P053,Birth,9 January 1856,1856,"Adair County, Kentucky",supported,S1037|S2203,Kentucky birth and christening index naming his parents William E. Russell and Susan A. Elder (S2203); aged 67 years 11 days at death; S208 says born at Columbia.
 E1680,P053,Death,21 January 1923,1923,"Louisville, Kentucky",supported,S1037,
 E1681,P053|P054,Marriage,17 July 1878,1878,"Bardstown, Nelson County, Kentucky",supported,S1038,Indexed as Lulie A. Caldwell.
 E1682,P1859,Death,1 April 1914,1914,"Columbia, Adair County, Kentucky",lead,S1033,
@@ -704,3 +703,30 @@ E4026,P4204|P4205|P1828|P4211,Census,1880,1880,"Bridgeport, Fairfield, Connectic
 E4027,P4204,Death,29 October 1883,1883,,lead,S1921,"Find a Grave index (born 1820, buried Stratford); burial record 29 Oct 1883 Bridgeport."
 E4028,P4205,Death,28 January 1899,1899,,lead,S1921,"Find a Grave index Mary Gilligan O'Hara, born 1819; buried Stratford."
 E4029,P1823,Birth,February 1854,1854,Ireland,supported,S1901,1900 census; England in 1910 (S1021).
+E4900,P5100,Marriage,25 December 1809,1809,"Washington County, Kentucky",supported,S2204,"First marriage, to Susannah Scanland (index)."
+E4901,P5100|P5101,Marriage,18 November 1823,1823,"Washington County, Kentucky",supported,S2204,Index; other indexings give 20 and 29 Nov 1823.
+E4902,P5100,Birth,about 1786,1786,Maryland,supported,S2202,"Age 64 in 1850. The tree says Emmitsburg, Frederick County (S2206, lead)."
+E4903,P5100,Death and burial,30 May 1850 (indexed),1850,"Calvary, Marion County, Kentucky",supported,S2205,Find a Grave index. Conflicts with his listing in the 1850 census (S2202).
+E4904,P5100|P5101,Census,1850,1850,"Marion County, Kentucky",supported,S2202,"Austin Abell's household (no. 207), with Austin and Marietta Abell (P5103, P5102) and Susan A. Elder (P321)."
+E4905,P321,Census,1850,1850,"Marion County, Kentucky",supported,S2202,"Susan A. Elder, 16, in Austin Abell's household with Sylvester and Elizabeth Elder."
+E4906,P321,Birth,about 1834,1834,Kentucky,supported,S2202|S2201|S2200,"Ages 16 (1850), 24 (1860), 44 (1880); the Find a Grave index gives 1833 (S2220); the tree gives 24 Apr 1835, Marion County (S2206, lead)."
+E4907,P321,Burial,1918,1918,"Saint Augustine Church Cemetery, Lebanon, Marion County, Kentucky",supported,S2220,"Find a Grave index, 1833-1918."
+E4908,P320|P321,Marriage,14 November 1854,1854,"Marion County, Kentucky",lead,S2206,FamilySearch tree only; Sylvester was born 9 Jan 1856.
+E4909,P320|P321|P053,Census,1860,1860,"Columbia Division 2, Adair County, Kentucky",supported,S2201,"Household 598, with Marietta, 2."
+E4910,P320|P321|P5107|P5108|P5109|P5110,Census,1880,1880,"Lebanon, Marion County, Kentucky",supported,S2200,Household 13635325; also Marretta and Emma Abell.
+E4911,P053|P054|P5112,Census,1880,1880,"Lebanon, Marion County, Kentucky",supported,S2207,"Household 13635324, next to his father's."
+E4912,P5111|P5112|P054|P5113,Census,1870,1870,"Bardstown, Nelson County, Kentucky",supported,S2208,"Household 46: J. F. 39, Mary [Martha] 39, Gabie 13, Lulie 10."
+E4913,P054,Birth,about 1859-1860,1859,Kentucky,supported,S2208|S2207,"Ages 10 (1870) and 21 (1880); the tree gives 7 Apr 1859 (S2213, lead). Conflicts with E319 (1853)."
+E4914,P5111|P5112,Marriage,9 December 1850,1850,"Boyle County, Kentucky",supported,S2210,Index.
+E4915,P5113,Birth,1856,1856,"Perryville, Boyle County, Kentucky",supported,S2209,From his 1887 marriage record.
+E4916,P5113|P5114,Marriage,11 February 1887,1887,"New York County, New York",supported,S2209,Index.
+E4917,P5117|P5118|P5111,Census,1850,1850,"Boyle County, Kentucky",lead,S2211,"Household 448; James, 19."
+E4918,P5117,Death and burial,11 May 1885,1885,"Perryville Cemetery, Boyle County, Kentucky",lead,S2212,Find a Grave index; born 26 Jan 1811.
+E4919,P5118,Death and burial,4 February 1892,1892,"Perryville Cemetery, Boyle County, Kentucky",lead,S2212,Find a Grave index; born 19 Dec 1812.
+E4920,P5119,Birth,25 April 1769,1769,"Caswell County, North Carolina",lead,S2215,Contributor.
+E4921,P5119|P5120,Marriage,12 February 1792,1792,"Granville County, North Carolina",lead,S2215,Contributor.
+E4922,P5119,Death,25 November 1848,1848,"near Confederate, Caldwell (now Lyon) County, Kentucky",lead,S2215,Contributor; buried on his farm.
+E4923,P5119,Will,recorded in Will Book B,1848,"Caldwell County, Kentucky",lead,S2216,Index entry only; not read.
+E4924,P056|P311|P317|P5129|P5130,Census,1850,1850,"Caldwell County, Kentucky",lead,S2217,"Dwelling 847: Thomas 66 (S.C.), Sarah 46 (N.C.), Franklin R. 21, Martha 18, Mary A. 16."
+E4925,P055|P300|P301|P302,Census,1850,1850,"Caldwell County, Kentucky",supported,S2218,"Dwelling 854: James E. 27, Nancy 23 (Ireland), Joseph B. 6, Robert H. 5, a girl 2, Noah C. 0 (P308, a lead, not linked here)."
+E4926,P322|P1858,Marriage,28 April 1823,1823,Kentucky (probably Adair County),lead,S2219,Index: Andrew Russell and Elizab. Echols. The tree places it in Adair County (S2206).

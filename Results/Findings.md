@@ -158,3 +158,10 @@ An independent check of the tables found no cycles and no duplicates. All living
   - Armilda as mother of Sarah E. Ingram.
 - **Strengthened:** the Chase line from Aquila to Dudley now cites the 1878 Chase memoir and the Newbury and Hampton records. Lois Chase's parentage cites Child's *History of Cornish* (1911).
 - **Still to confirm with Joseph:** Teddy and Bobby Wesley-Smith's parent (Q1072).
+
+## Update: Kentucky Smith side (helper T)
+
+- **Elder.** Susan A. Elder, wife of Judge W. E. Russell, was 16 in 1850 in the Marion County household of Sylvester Elder (born Maryland about 1786) and Elizabeth Dicken, who married in 1823. That makes them her probable parents (a lead).
+- **Russell.** Sylvester A. Russell was born 9 Jan 1856 in Adair County to William E. Russell and Susan A. Elder (birth index). Andrew Russell married Elizabeth (Betsy) Echols in 1823, and W. E. Russell named a son Echols.
+- **Caldwell.** Lucinda ("Lulie") Caldwell's mother was Martha (Crow) Caldwell, named in her 1880 household. Her father was probably James F. Caldwell, and the family was at Bardstown in 1870. One more generation back, as leads: Gabriel Slaughter Caldwell and Lucinda Moss of Perryville.
+- **Howard.** Catharine Graves Howard's probable parents were Groves Lea Howard Sr. and Catherine Graves of Caswell County, N.C. (leads). His will in Caldwell County Will Book B is the record to read.
