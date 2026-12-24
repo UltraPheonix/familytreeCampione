@@ -858,3 +858,6 @@ R2822,P055,P305,parent,supported,S1041|S1047,Upgrades R1316.
 R2823,P300,P305,parent,supported,S1041|S1047,Upgrades R1317.
 R2824,P055,P303,parent,supported,S1047,Manson in the 1880 household; upgrades R1314.
 R2825,P300,P303,parent,supported,S1047,Upgrades R1315.
+R2826,P1556,P1521,spouse,family,S807,
+R2827,P1556,P1550,parent,family,S807,
+R2828,P1556,P1551,parent,family,S807,
