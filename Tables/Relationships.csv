@@ -2218,8 +2218,8 @@ R14009,P1822,P9008,parent,supported,S3462,Birth record names father Thos. Fitzpa
 R14010,P1823,P9008,parent,supported,S3462,Birth record names mother Abbie Sergerson (S3462).
 R14011,P9009,P8045,parent,supported,S3466,Named as father in the 1908 marriage (S3466).
 R14012,P9010,P8045,parent,supported,S3466,Named as mother in the 1908 marriage (S3466).
-R15050,P043,P9620,parent,family,S3660,From the family account.
-R15051,P044,P9620,parent,family,S3660,From the family account.
+R15050,P043,P9620,parent,supported,S3660|S3662,"Named as a son, William Kevin, in his father's 1977 obituary (S3662)."
+R15051,P044,P9620,parent,supported,S3660|S3662,"Named as a son, William Kevin, in his father's 1977 obituary (S3662)."
 R15052,P9620,P9621,spouse,family,S3660,From the family account.
 R14500,P5701,P9304,parent,supported,S3554,"Death index of Salvatore, Villarosa 1876: son of Carmelus Carluccio and Carmela Favetta, the couple named as Michela's parents in the 1884 Villarosa marriage (S2402)."
 R14501,P5702,P9304,parent,supported,S3554,As R14500.
@@ -3161,3 +3161,5 @@ R19308,P12171,P12170,spouse,lead,S4207,
 R19309,P5117,P12172,parent,supported,S2212,Death certificate index names both parents (S2212 notes). Would be supported if P5117/P5118 become supported.
 R19310,P5118,P12172,parent,supported,S2212,Death certificate index names both parents (S2212 notes). Would be supported if P5117/P5118 become supported.
 R19311,P5117,P12173,parent,lead,S4208,"Father indexed as G. S. Caldwell of Boyle County; mother 'Easther' does not fit P5118, so no mother link entered."
+R15120,P043,P9670,parent,supported,S3662,Named as a daughter in her father's 1977 obituary (S3662).
+R15121,P044,P9670,parent,supported,S3662,Named as a daughter in her father's 1977 obituary (S3662).

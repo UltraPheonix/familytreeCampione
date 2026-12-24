@@ -325,3 +325,11 @@ This is Kevin Norris's mother's side (Rosemary Sims's ancestry), from FamilySear
   - Probably the source of the name James Early Kevil: James Early may have been Sarah Salenia's half-brother.
 - **Elder:** Joseph Elder's parents were Guy Elder (1732-1805) and Eleanor Ogle of Maryland, with twelve siblings (leads, from one website).
 - **Caldwell:** Gabriel S. Caldwell and Lucinda Moss are now proved, because their daughters' death records name them. Added their children Tinnie Grinstead and Aurelia Smith.
+
+## Update: James U. Smith Jr.'s 1977 obituary and his children (24 Dec 2026)
+- **The obituary** (The Courier-Journal, 19 May 1977, p. 47) describes him and his wife, the former Margaret Fitzpatrick, as art collectors whose collection was shown at museums across the United States. He was a member of the Pendennis, Jefferson and Filson clubs, sat on the Louisville Orchestra board, and lectured at the University of Louisville law school from 1946 to 1948.
+- **His children:**
+  - The obituary names his sons as **William Kevin** and James U. Smith III. Kevin's link to his parents is now proved.
+  - It names three daughters, including **Gail Maureen Smith**, who is new to the tree. The two married daughters are Margaret E. and Edith K.; which is which is Q1960.
+  - It also mentions six grandchildren as of 1977.
+- All of them are living, so the tree shows names only.
