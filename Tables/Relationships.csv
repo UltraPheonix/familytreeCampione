@@ -416,7 +416,7 @@ R352,P032,P222,parent,supported,S105,
 R353,P033,P222,parent,supported,S105,
 R354,P032,P223,parent,supported,S105,
 R355,P033,P223,parent,supported,S105,
-R1000,P004,P700,spouse,supported,S002|S003,Named as Joseph's wife in both obituaries. See Q200.
+R1000,P004,P700,spouse,supported,S002|S003,
 R1001,P006,P701,parent,supported,S002|S003,
 R1002,P007,P701,parent,supported,S002|S003,
 R1003,P701,P702,spouse,supported,S002|S003,

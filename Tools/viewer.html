@@ -184,7 +184,7 @@ function header(){
   document.title=$('#title').textContent
   const gens=depth(main[0].id)+1,yrs=evs.filter(e=>e.status!=='lead'&&e.sort_year).map(e=>+e.sort_year),places=new Set(evs.filter(e=>e.status!=='lead'&&e.place).map(e=>e.place))
   $('#lede').textContent=`${main.length} people across ${gens} generations, from records in ${places.size} places. The earliest documented event is from ${Math.min(...yrs)}. Connections that aren’t proven yet are kept apart under Leads.`
-  $('#foot').textContent=`${D.Sources.length} sources. Living people are shown only with public information. Built from the project tables with Tools/build.py.`
+  $('#foot').textContent=`${D.Sources.length} sources. Living people are shown by name only. Built from the project tables with Tools/build.py.`
 }
 
 // ---- search ----
@@ -200,20 +200,21 @@ document.addEventListener('click',e=>{if(!e.target.closest('.find'))hits.hidden=
 function focusPerson(id,recenter){
   const p=P.get(id);if(p.status==='lead'&&!st.leads)st.leads=true
   st.sel=id;if(recenter&&st.root!==id){st.history.push(st.root);st.root=id}
-  if(!/Fan|Pedigree/.test(st.tab))st.tab='Fan chart'
+  if(!/Fan|Pedigree|Whole/.test(st.tab))st.tab='Fan chart'
   render()
 }
 
 // ---- tabs ----
-const TABS=['Fan chart','Pedigree','Timeline','Places','Sources','Leads','Questions']
+const TABS=['Fan chart','Pedigree','Whole family','Timeline','Places','Sources','Leads','Questions']
 function tabs(){const n=$('nav.tabs');n.replaceChildren();for(const t of TABS)n.append(el('button',{role:'tab','aria-selected':String(t===st.tab),onclick:()=>{st.tab=t;st.srcFocus=null;render()}},t))}
 
 function render(){
   tabs();const v=$('#view'),stage=$('#stage');v.replaceChildren()
-  const chart=/Fan|Pedigree/.test(st.tab);stage.classList.toggle('full',!chart);$('#profile').hidden=!chart
+  const chart=/Fan|Pedigree|Whole/.test(st.tab);stage.classList.toggle('full',!chart);$('#profile').hidden=!chart
   if(!main.length){v.append(el('p',{class:'empty'},'No people yet. Add your first relative to Tables/People.csv and rebuild.'));return}
   if(st.tab==='Fan chart')fan(v)
   if(st.tab==='Pedigree')pedigree(v)
+  if(st.tab==='Whole family')whole(v)
   if(st.tab==='Timeline')timeline(v)
   if(st.tab==='Places')places(v)
   if(st.tab==='Sources')sources(v)
@@ -345,6 +346,87 @@ function pedigree(v){
   const z=el('span',{class:'zoom'},el('button',{'aria-label':'Zoom in',onclick:()=>zoomBy(1/1.25)},'+'),el('button',{'aria-label':'Zoom out',onclick:()=>zoomBy(1.25)},'−'),el('button',{onclick:fit},'Fit'))
   v.append(box);chrome(v,used,z);requestAnimationFrame(()=>{const r=box.getBoundingClientRect(),ar=r.width/r.height,w=Math.min(maxX+40,(NARROWP?2.3:4.2)*GX),h=w/ar;vb={x:-20,y:nodes[0].y+H/2-h/2,w,h};set()})
   v.append(el('p',{class:'intro',style:'margin-top:10px'},'Drag to move, scroll or use the buttons to zoom. Select a card to read about that person; double-click to start the chart from them.'))
+}
+
+
+// ---- whole family: every connected person, one row per generation ----
+function panzoom(box,svg,W0,H0,focus){
+  let vb={x:0,y:0,w:W0,h:H0};const set=()=>svg.setAttribute('viewBox',`${vb.x} ${vb.y} ${vb.w} ${vb.h}`)
+  const zoomBy=(f,cx=.5,cy=.5)=>{const nx=vb.x+vb.w*cx,ny=vb.y+vb.h*cy;vb.w*=f;vb.h*=f;vb.x=nx-vb.w*cx;vb.y=ny-vb.h*cy;set()}
+  const drag={on:false,moved:false}
+  box.onpointerdown=e=>{drag.on=true;drag.moved=false;drag.x=e.clientX;drag.y=e.clientY;drag.vx=vb.x;drag.vy=vb.y;box.setPointerCapture(e.pointerId)}
+  box.onpointermove=e=>{if(!drag.on)return;const r=box.getBoundingClientRect(),k=vb.w/r.width,dx=e.clientX-drag.x,dy=e.clientY-drag.y;if(Math.abs(dx)+Math.abs(dy)>4){drag.moved=true;box.classList.add('drag')}vb.x=drag.vx-dx*k;vb.y=drag.vy-dy*k;set()}
+  box.onpointerup=()=>{drag.on=false;box.classList.remove('drag');setTimeout(()=>drag.moved=false,0)}
+  box.onwheel=e=>{e.preventDefault();const r=box.getBoundingClientRect();zoomBy(e.deltaY>0?1.12:1/1.12,(e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height)}
+  const fit=()=>{const r=box.getBoundingClientRect(),ar=r.width/r.height;let w=W0+80,h=H0+80;if(w/h>ar)h=w/ar;else w=h*ar;vb={x:-40-(w-W0-80)/2,y:-40-(h-H0-80)/2,w,h};set()}
+  const home=()=>{const r=box.getBoundingClientRect(),ar=r.width/r.height,w=Math.min(W0+80,innerWidth<640?700:1700),h=w/ar;vb={x:focus.x-w/2,y:focus.y-h/2,w,h};set()}
+  requestAnimationFrame(home)
+  return {drag,zoom:el('span',{class:'zoom'},el('button',{'aria-label':'Zoom in',onclick:()=>zoomBy(1/1.25)},'+'),el('button',{'aria-label':'Zoom out',onclick:()=>zoomBy(1.25)},'−'),el('button',{onclick:fit},'Whole tree'),el('button',{onclick:home},'Back to '+P.get(st.root).name.split(' ')[0]))}
+}
+function whole(v){
+  const W=168,H=46,GX=22,ROW=120
+  const ok=id=>P.has(id)&&visible(P.get(id))
+  const g=new Map([[st.root,0]]),order=[st.root]
+  for(let i=0;i<order.length;i++){const id=order[i],gi=g.get(id)
+    const nb=[...parentsOf(id).map(r=>[r.from_id,gi-1]),...childrenOf(id).map(c=>[c,gi+1]),...spousesOf(id).map(s=>[s,gi]),...siblingsOf(id).map(s=>[s,gi])]
+    for(const[n,gn]of nb){if(ok(n)&&!g.has(n)){g.set(n,gn);order.push(n)}}}
+  const gens=[...new Set(g.values())].sort((a,b)=>a-b),rows=new Map(gens.map(x=>[x,[]]))
+  order.forEach(id=>rows.get(g.get(id)).push(id))
+  const sp=id=>spousesOf(id).filter(x=>g.get(x)===g.get(id))
+  const glue=r=>{const out=[],seen=new Set();for(const id of r){if(seen.has(id))continue;out.push(id);seen.add(id);for(const x of sp(id))if(!seen.has(x)&&r.includes(x)){out.push(x);seen.add(x)}}return out}
+  // position key: like the fan chart, each direct ancestor owns a slice of [0,1]; relatives sit beside their kin
+  const key=new Map([[st.root,.5]]),span=new Map([[st.root,[0,1]]])
+  ;(function up(id,seen){const [lo,hi]=span.get(id),ps=parentsOf(id).map(r=>r.from_id).filter(ok).slice(0,2)
+    ps.forEach((pp,i)=>{if(seen.has(pp)||span.has(pp))return;const l=ps.length===2?lo+(hi-lo)*i/2:lo,h=ps.length===2?l+(hi-lo)/2:hi;span.set(pp,[l,h]);key.set(pp,(l+h)/2);up(pp,new Set([...seen,pp]))})})(st.root,new Set([st.root]))
+  for(let pass=0;pass<12;pass++){let changed=false
+    for(const id of order){if(key.has(id))continue
+      const ps=parentsOf(id).map(r=>r.from_id).filter(n=>key.has(n)),sp2=spousesOf(id).filter(n=>key.has(n)),cs=childrenOf(id).filter(n=>key.has(n)),sb=siblingsOf(id).filter(n=>key.has(n))
+      const by=birth(id),yrk=by&&by.sort_year?(+by.sort_year%100)/1e6:0
+      let k=null
+      if(sp2.length)k=key.get(sp2[0])+1e-7
+      else if(ps.length)k=ps.reduce((a,n)=>a+key.get(n),0)/ps.length+1e-4+yrk
+      else if(sb.length)k=key.get(sb[0])+2e-4+yrk
+      else if(cs.length)k=cs.reduce((a,n)=>a+key.get(n),0)/cs.length-1e-5
+      if(k!=null){key.set(id,k);changed=true}}
+    if(!changed)break}
+  order.forEach(id=>{if(!key.has(id))key.set(id,1.01)})
+  rows.forEach((r,gi)=>{r.sort((a,b)=>key.get(a)-key.get(b));rows.set(gi,glue(r))})
+  const pos=new Map();rows.forEach(r=>r.forEach((id,i)=>pos.set(id,i)))
+  const widest=Math.max(...[...rows.values()].map(r=>r.length)),SPAN=Math.max(1,widest)*(W+GX)
+  const X=new Map()
+  rows.forEach(r=>{let x=-1e12;r.forEach(id=>{x=Math.max(key.get(id)*SPAN,x+W+GX);X.set(id,x)})})
+  for(let it=0;it<14;it++){for(const gi of (it%2?[...gens].reverse():gens)){const r=rows.get(gi)
+      const want=r.map(id=>{const ns=[...parentsOf(id).map(x=>x.from_id),...childrenOf(id),...sp(id)].filter(n=>X.has(n)&&n!==id);return ns.length?(X.get(id)+ns.reduce((a,n)=>a+X.get(n),0))/(ns.length+1):X.get(id)})
+      const xs=[];let x=-1e12;want.forEach(w=>{x=Math.max(w,x+W+GX);xs.push(x)})
+      for(let i=xs.length-2;i>=0;i--)xs[i]=Math.min(Math.max(want[i],xs[i]),xs[i+1]-W-GX)
+      r.forEach((id,i)=>X.set(id,xs[i]))}}
+  const minX=Math.min(...X.values()),Y=id=>(g.get(id)-gens[0])*ROW
+  X.forEach((x,id)=>X.set(id,x-minX))
+  const maxX=Math.max(...X.values())+W,maxY=(gens.length-1)*ROW+H
+  const box=el('div',{class:'ped'}),svg=sv('svg',{role:'img','aria-label':'Whole family tree'}),gl=sv('g'),gn=sv('g');svg.append(gl,gn)
+  const used=new Set()
+  // generation labels
+  for(const gi of gens){const ys=rows.get(gi).map(id=>yr(birth(id))).map(x=>parseInt((x||'').replace(/\D/g,''))).filter(Boolean);if(!ys.length)continue;const t=sv('text',{x:-30,y:(gi-gens[0])*ROW+H/2+4,'text-anchor':'end','font-size':13,fill:'#8b949b'});t.textContent='c. '+Math.round(ys.sort((a,b)=>a-b)[Math.floor(ys.length/2)]/10)*10;gn.append(t)}
+  // lines
+  const drawn=new Set()
+  for(const id of order){const ps=parentsOf(id).map(r=>r.from_id).filter(n=>X.has(n));if(!ps.length)continue
+    const cx=X.get(id)+W/2,cy=Y(id);let px,py
+    if(ps.length===2&&Math.abs(pos.get(ps[0])-pos.get(ps[1]))===1&&g.get(ps[0])===g.get(ps[1])){px=(X.get(ps[0])+X.get(ps[1]))/2+W/2;py=Y(ps[0])+H/2}else{px=X.get(ps[0])+W/2;py=Y(ps[0])+H}
+    const mid=cy-26;gl.append(sv('path',{class:'link',d:`M${px} ${py}V${mid}H${cx}V${cy}`}))
+    if(ps.length===2&&!(Math.abs(pos.get(ps[0])-pos.get(ps[1]))===1)){const qx=X.get(ps[1])+W/2;gl.append(sv('path',{class:'link',d:`M${qx} ${Y(ps[1])+H}V${mid}H${cx}`}))}}
+  for(const id of order)for(const s of sp(id)){const k=[id,s].sort().join();if(drawn.has(k)||!X.has(s))continue;drawn.add(k);const a=X.get(id)<X.get(s)?id:s,b=a===id?s:id;gl.append(sv('path',{class:'link',d:`M${X.get(a)+W} ${Y(a)+H/2}H${X.get(b)}`}))}
+  let pz
+  for(const id of order){const p=P.get(id),reg=region(id);used.add(reg.k)
+    const gg=sv('g',{class:'card'+(id===st.sel?' sel':'')+(p.status==='lead'?' lead':''),transform:`translate(${X.get(id)} ${Y(id)})`,tabindex:0,role:'button','aria-label':p.name,'data-id':id,'data-reg':reg.k})
+    gg.append(sv('rect',{class:'bg',width:W,height:H,rx:3}),sv('rect',{width:5,height:H,rx:2,fill:reg.fill}))
+    const t=sv('text',{x:13,y:19,class:'nm','font-size':14,fill:'#1c2630'});t.textContent=short(p.name,21)
+    const t2=sv('text',{x:13,y:36,'font-size':11.5,fill:'#56616b'});t2.textContent=years(id)||(p.privacy==='living'?'living':'');gg.append(t,t2)
+    gg.onclick=()=>{if(pz&&pz.drag.moved)return;pick(id)};gg.onkeydown=e=>{if(e.key==='Enter')pick(id)}
+    gn.append(gg)}
+  box.append(svg);v.append(box)
+  pz=panzoom(box,svg,maxX,maxY,{x:X.get(st.root)+W/2,y:Y(st.root)})
+  chrome(v,used,pz.zoom)
+  v.append(el('p',{class:'intro',style:'margin-top:10px'},`${order.length} people, ${gens.length} generations, oldest at the top. Drag to move and scroll to zoom; select anyone to read about them. Brothers, sisters, cousins and their families are all here, not only direct ancestors.`))
 }
 
 // ---- profile ----
