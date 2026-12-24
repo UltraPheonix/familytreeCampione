@@ -96,8 +96,8 @@ P094,John Rogers of Moulsham,,deceased,lead,S064,"A shoemaker of Moulsham, Essex
 P095,"Mary, wife of John Rogers",,deceased,lead,S064,Died 1579. Only her first name is recorded.
 P096,Daniel Corbett,,deceased,supported,S062,"Elder, of Mendon and Milford, Massachusetts, 1694 to 1753."
 P097,Sarah Jones,,deceased,supported,S062,Married Daniel Corbett in 1717.
-P098,Robert Corbett,,deceased,lead,S062,A soldier in King Philip's War.
-P099,Priscilla Rockwood,,deceased,lead,S062,Married Robert Corbett at Mendon in 1682.
+P098,Robert Corbett,,deceased,supported,S062|S315|S316,"A soldier in King Philip's War (S062). Mendon records him with wife Priscilla as parent of John (1683) and Joseph (1685) (S316); Woodstock records him as father of Daniel, born 29 Dec 1693, with wife Abiel (S315). Upgraded from lead on 24 Dec 2026 on these town records."
+P099,Priscilla Rockwood,,deceased,supported,S062|S316,Married Robert Corbett at Mendon in 1682 (S062). Mendon records name a Priscilla as mother of John (1683) and Joseph (1685) (S316). Whether she was Daniel's mother is in doubt (Q152).
 P100,John Rockwood,,deceased,lead,S062,"Of Mendon, Massachusetts."
 P101,Daniel Jones,,deceased,lead,S062,"Elder, of Milford, Massachusetts."
 P102,Mercy Chase,,deceased,supported,S056|S066,"One of the fourteen children of Dudley Chase and Alice Corbett, and so a brother or sister of Lois."
@@ -149,8 +149,8 @@ P147,Bridget Corbett,,deceased,supported,S062,Married Aaron Morse.
 P148,Lois Corbett,,deceased,supported,S062,"A child of Elder Daniel Corbett and Sarah Jones, and so a brother or sister of Alice."
 P149,Eunice Corbett,,deceased,supported,S062,Married Samuel Warren.
 P150,Priscilla Corbett,,deceased,supported,S062,"A child of Elder Daniel Corbett and Sarah Jones, and so a brother or sister of Alice."
-P151,John Corbett,,deceased,lead,S062,A son of Robert Corbett and Priscilla Rockwood.
-P152,Joseph Corbett,,deceased,lead,S062,A son of Robert Corbett and Priscilla Rockwood.
+P151,John Corbett,,deceased,supported,S062|S316,"John, born at Mendon 7 Dec 1683, son of Robert and Priscilla Corbett (Mendon vital records, S316)."
+P152,Joseph Corbett,,deceased,supported,S062|S316,"Joseph, born at Mendon 20 April 1685, son of Robert and Priscilla Corbett (Mendon vital records, S316)."
 P153,Asa Smith,,deceased,supported,S042|S073,1780-1859
 P154,Narcissa Smith,,deceased,supported,S042|S073,1782-1846. Married a Lee.
 P155,Addison Smith,,deceased,supported,S042|S073,"1784-1846. Went to Kentucky with his brother Ransford; the two married sisters, Nancy and Sallie Hicks."
@@ -195,3 +195,40 @@ P193,Rosalie Interlicchio,,deceased,supported,S003|S033,"Married name Onorato. A
 P194,Carmela Interlicchio,,deceased,supported,S003|S033," A brother or sister of Michaelina, from the 1940 census and her obituary."
 P195,Palma Interlicchio,,deceased,supported,S003|S033," A brother or sister of Michaelina, from the 1940 census and her obituary."
 P196,Salvatore Interlicchio,,deceased,supported,S003|S033," A brother or sister of Michaelina, from the 1940 census and her obituary."
+P500,Benjamin Smith of Pomfret,,deceased,lead,S302|S304,"Of Pomfret, Connecticut; gravestone in Sabin Cemetery says died 26 June 1796 aged 70 (S302). Corporal in the Pomfret militia (S304). Proposed father of Benjamin Smith of Bethel (P051): a lead until the Pomfret birth record of 6 Dec 1753 is seen. Not the Benjamin Smith (1723-1792) of New Haven."
+P501,Abigail Sprague,Abigail Smith,deceased,lead,S302|S304|S305,"Born 23 Nov 1729 at Lebanon, Conn., daughter of Benjamin Sprague (S305); married Benjamin Smith 19 Sept 1751 (S305). Died 14 Oct 1802 aged 72, buried beside him at Pomfret (S302). SAR gives the wife's name as Abigail Sprague (S304)."
+P502,Asa Smith of Pomfret,,deceased,lead,S302,"Born 9 May 1752, eldest child of Benjamin and Abigail Smith of Pomfret (S302). Benjamin of Bethel named his own first son Asa. An Asa Smith of Woodstock marched in the Lexington Alarm (S307); not proved to be him."
+P503,Abigail Smith of Pomfret,,deceased,lead,S302,"Born 3 July 1755, child of Benjamin and Abigail Smith of Pomfret (S302)."
+P504,Esther Smith of Pomfret,,deceased,lead,S302,"Born 23 Jan 1757, child of Benjamin and Abigail Smith of Pomfret (S302)."
+P505,Elizabeth Smith of Pomfret,,deceased,lead,S302,"Born 1 April 1758, child of Benjamin and Abigail Smith of Pomfret (S302)."
+P506,Matthew Smith of Pomfret,,deceased,lead,S302,"Born 17 Jan 1760, child of Benjamin and Abigail Smith of Pomfret (S302)."
+P507,Mary Smith of Pomfret,,deceased,lead,S302,"Born 13 May 1761, child of Benjamin and Abigail Smith of Pomfret (S302)."
+P508,Elijah Smith of Pomfret,,deceased,lead,S302,"Born 8 April 1763, child of Benjamin and Abigail Smith of Pomfret (S302)."
+P509,Sarah Smith of Pomfret,,deceased,lead,S302,"Born 2 Aug 1765, child of Benjamin and Abigail Smith of Pomfret (S302)."
+P510,Ransford Smith of Pomfret,,deceased,lead,S302,"Born 4 May 1767, child of Benjamin and Abigail Smith of Pomfret (S302). Benjamin of Bethel's son Ransford (P049, b. 1793) would share this uncommon name. Not the Ransford Smith of Tisbury (1722-1811) or his son of Readfield, Maine."
+P511,Samuel Smith of Pomfret,,deceased,lead,S302,"Born 6 May 1769, child of Benjamin and Abigail Smith of Pomfret (S302)."
+P512,Patte Smith of Pomfret,Patty; Martha,deceased,lead,S302,"Born 6 March 1771, child of Benjamin and Abigail Smith of Pomfret (S302). Online trees call her Martha (Patty) Davis; unverified."
+P513,Hannah Smith of Pomfret,,deceased,lead,S302,"Born 8 Oct 1772, child of Benjamin and Abigail Smith of Pomfret (S302)."
+P514,Benjamin Sprague of Lebanon,,deceased,lead,S305,"Born 15 July 1686 at Duxbury, Mass.; moved to Lebanon, Conn., about 1703; will probated 1754 (S305). Father of Abigail (P501) by his third wife."
+P515,"Abigail, wife of Benjamin Sprague",Abigail Hodge; Abigail Tisdale,deceased,lead,S305,"Third wife of Benjamin Sprague; said to be the widow of Elkanah Tisdale and born Hodge, but WikiTree notes the Hodges genealogy does not name her (S305)."
+P516,Thomas Smith of Tisbury,,deceased,lead,S306,"Married Elizabeth Bassett at Chilmark 9 Nov 1721; died at Tisbury, Martha's Vineyard, 13 April 1765; will names a son Benjamin and a son Ransford (S306). Only a hypothesis for the father of Benjamin of Pomfret (P500)."
+P517,Elizabeth Bassett,Elizabeth Smith,deceased,lead,S306,"Wife of Thomas Smith of Tisbury, married 1721 (S306)."
+P518,George March of Newbury,Capt. George March,deceased,lead,S311|S312|S319,Of Newbury; children recorded there 1674-1683 and 1698 (S311). Named by the 1928 Chase genealogy as Sarah March's father (S312). No Newbury birth record names a daughter Sarah.
+P519,Mary Folsom,Mary March,deceased,lead,S312|S319,"Wife of George March of Newbury, per the 1928 Chase genealogy and Pane-Joyce (S312, S319)."
+P520,Thomas Follansbee,Thomas Follansby,deceased,supported,S313|S314,"Joiner, of Portsmouth, New Hampshire, then Newbury about 1667 (S314). Crapo (1912) names him as Ann's father (S313). His English origin is not established."
+P521,Rebecca Follansbee,Rebecca Chase,deceased,lead,S314,"Daughter of Thomas Follansbee; married Thomas Chase (P131), Moses Chase's brother, per Savage as quoted (S314). So two Chase brothers married two Follansbee sisters."
+P522,"Abiel, wife of Robert Corbett",Abiel Corbit; Abigail Corbit,deceased,supported,S315,"Named as the mother of Daniel Corbitt, born at Woodstock 29 Dec 1693 (S315). Robert's wife in 1683 and 1685 was Priscilla (S316), so Abiel was probably a second wife, though the spellings could hide a misreading. An Abigail Corbit married John Bugbee at Woodstock 10 July 1696, ten months after Robert died (S315); probably the widow, not proved."
+P523,Damaris Corbett,Damorous Corbitt,deceased,supported,S315,"Daughter of Robert Corbitt, born at Woodstock (S315); her mother is not named in the summary seen."
+P524,John Bugbee,,deceased,lead,S315,Married Abigail Corbit at Woodstock 10 July 1696 (S315).
+P525,Richard King of Boston,,deceased,lead,S317,"Married Mrs Abigail Rogers of Concord on 18 April 1699 (S317). If his widow was the Abigail King of Concord who married Samuel Dudley in 1704, this explains why Samuel's wife is called both King and Rogers. His death has not been found."
+P526,Samuel Dudley the younger,,deceased,supported,S317,"Born at Concord 28 July 1705, son of Samuel and Abigail Dudley (S317)."
+P527,"Francis Dudley, son of Samuel",,deceased,supported,S317,"Born at Concord 10 Dec 1706, son of Samuel and Abigail Dudley (S317)."
+P528,David Dudley,,deceased,supported,S317,"One of three children of Samuel and Abigail Dudley born at one birth at Concord, 4 Nov 1709 (S317)."
+P529,Abigail Dudley,,deceased,supported,S317,"One of three children of Samuel and Abigail Dudley born at one birth at Concord, 4 Nov 1709 (S317)."
+P530,Jonathan Dudley,,deceased,supported,S317,"One of three children of Samuel and Abigail Dudley born at one birth at Concord, 4 Nov 1709 (S317)."
+P531,"Mary Dudley, daughter of Francis",,deceased,supported,S317,"Born at Concord 7 Feb 1666, daughter of Francis and Sarah Dudley (S317). Not the Mary Dudley of 1711 (P064)."
+P532,John Dudley of Concord,,deceased,supported,S317,"Born at Concord 10 March 1674/5, son of Francis and Sarah Dudley (S317). A John Dudly of Concord married Hannah Poulter of Medford 19 May 1697, probably him but not proved."
+P533,"Sarah Dudley, daughter of Francis",,deceased,supported,S317,Daughter of Francis and Sarah Dudley; died at Concord 4 Aug 1701 (S317).
+P534,Benjamin Dudley,,deceased,supported,S317,Son of Francis Dudley; his death is in the county register copy for Concord (S317). Date not captured.
+P535,March Chase,,deceased,supported,S318,"Born at Sutton 21 June 1738, son of Samuel and Mary Chase (S318). Named for his grandmother Sarah March. Missing from the 1869 memoir's list."
+P536,Daniel Mussiloway,Daniel Missilloway,deceased,supported,S310|S313,"Married Anne Chase senior, widow of Aquila, at Newbury 14 June 1672 (S310, S313)."

@@ -27,8 +27,8 @@ E025,P098|P099,Marriage,1682,1682,"Mendon, Massachusetts",lead,S062,
 E026,P087,Birth,27 June 1682,1682,"Concord, Massachusetts",supported,S060|S061,
 E027,P067|P068,Marriage,10 November 1684,1684,"Newbury, Massachusetts",supported,S054,
 E028,P065,Birth,1685,1685,"Newbury, Massachusetts",supported,S056,
-E029,P096,Birth,1694,1694,"Mendon, Massachusetts",supported,S062,
-E030,P087|P088,Marriage,1 November 1701 or 1704,1704,"Concord, Massachusetts",supported,S060,The transcribed Concord entry says 1701 and Abigail King. The compiled page says 1704 and Rogers.
+E029,P096,Birth,29 December 1693,1693,"Woodstock, Connecticut",supported,S062|S315,Woodstock vital records (S315). The Corbett genealogy gives 1694 at Mendon (S062).
+E030,P087|P088,Marriage,1 November 1704,1704,"Concord, Massachusetts",supported,S060|S317,"Concord records: ""Sam Dudly & Abigail King both of Concord"", 1 Nov 1704 (S317). An earlier transcription read 1701. She was probably Abigail Rogers, widow of Richard King, married 1699 (S317, Q009)."
 E031,P065|P066,Marriage,1706,1706,"Newbury, Massachusetts",supported,S056,
 E032,P063,Birth,28 September 1707,1707,"Newbury, Massachusetts",supported,S056,
 E033,P064,Birth,24 August 1711,1711,"Littleton, Massachusetts",supported,S060,
@@ -64,7 +64,7 @@ E062,P051,Death,12 September 1822,1822,"Bethel, Vermont",supported,S049,
 E063,P055,Birth,28 November 1822,1822,,lead,S051,
 E064,P049|P050,Marriage,27 August 1829,1829,"Caldwell County, Kentucky",supported,S042,
 E065,P027,Birth,19 August 1830,1830,"Valguarnera Caropepe, Sicily",supported,S028,
-E066,P052,Death,1832,1832,,supported,S042,
+E066,P052,Death,4 January 1832,1832,"Bethel, Vermont",supported,S042|S300,
 E067,P047,Birth,18 March 1836,1836,"Lamasco, Kentucky",supported,S041,
 E068,P028,Death,10 November 1841,1841,"Valguarnera Caropepe, Sicily",supported,S027,
 E069,P115,Death,23 February 1846,1846,"Randolph, Vermont",supported,S068,
@@ -119,3 +119,67 @@ E117,P046,Death,21 November 1976,1976,,supported,S048,
 E118,P043,Death,17 May 1977,1977,"Pulaski County, Kentucky",supported,S039,
 E119,P007,Death,4 August 2013,2013,Florida,supported,S003,
 E120,P006,Death,17 October 2020,2020,Florida,supported,S002,
+E500,P051,Birth,6 December 1753,1753,"Pomfret, Windham County, Connecticut",lead,S302,"The date matches his gravestone (S049, E042). Place from the Pomfret record as reported on Find a Grave; not yet seen."
+E501,P051,"Militia service, Lexington Alarm",April 1775,1775,"from Woodstock, Connecticut",lead,S307|S303,A Benjamin Smith of Woodstock served 18 days. Find a Grave says Benjamin enlisted at Pomfret in April 1775; identity not proved.
+E502,P051,Continental service,1775-1776; discharged 1 January 1777,1776,"Connecticut regiments (Col. Durkee); Bunker Hill, Harlem, Trenton",lead,S303|S308,As claimed by the Find a Grave biography; the surviving printed rolls checked do not show his name.
+E503,P051|P061,Named in town charter,1778,1778,"Bethel, Vermont",supported,S301,Benjamin Smith and Dudley Chase among the charter associates.
+E504,P051,Settlement,autumn 1779,1779,"Bethel, Vermont",supported,S301,First settler of record.
+E505,P153,Birth,6 September 1780,1780,"Bethel, Vermont",supported,S301,The first child born in Bethel.
+E506,P052,Death,4 January 1832,1832,"Bethel, Vermont",supported,S300,Refines E066 (year only).
+E507,P051|P052,Marriage,9 December 1779,1779,"Cornish, New Hampshire",supported,S300|S303,Child gives the date and calls him Benjamin Smith of Bethel; place Cornish from S303 (lead). Adds a source to E050.
+E508,P500|P501,Marriage,19 September 1751,1751,,lead,S305,
+E509,P500,Birth,10 April 1726,1726,"Pomfret, Connecticut (per SAR) or Edgartown, Martha's Vineyard (baptism, per a Find a Grave contributor)",lead,S304,Conflicting claims; neither record seen.
+E510,P500,Death,"26 June 1796, aged 70",1796,"Pomfret, Connecticut",lead,S302|S304,
+E511,P501,Birth,23 November 1729,1729,"Lebanon, Connecticut",lead,S305,
+E512,P501,Death,"14 October 1802, aged 72",1802,"Pomfret, Connecticut",lead,S302,
+E513,P502,Birth,9 May 1752,1752,"Pomfret, Connecticut",lead,S302,
+E514,P503,Birth,3 July 1755,1755,"Pomfret, Connecticut",lead,S302,
+E515,P504,Birth,23 January 1757,1757,"Pomfret, Connecticut",lead,S302,
+E516,P505,Birth,1 April 1758,1758,"Pomfret, Connecticut",lead,S302,
+E517,P506,Birth,17 January 1760,1760,"Pomfret, Connecticut",lead,S302,
+E518,P507,Birth,13 May 1761,1761,"Pomfret, Connecticut",lead,S302,
+E519,P508,Birth,8 April 1763,1763,"Pomfret, Connecticut",lead,S302,
+E520,P509,Birth,2 August 1765,1765,"Pomfret, Connecticut",lead,S302,
+E521,P510,Birth,4 May 1767,1767,"Pomfret, Connecticut",lead,S302,
+E522,P511,Birth,6 May 1769,1769,"Pomfret, Connecticut",lead,S302,
+E523,P512,Birth,6 March 1771,1771,"Pomfret, Connecticut",lead,S302,
+E524,P513,Birth,8 October 1772,1772,"Pomfret, Connecticut",lead,S302,
+E525,P514,Birth,15 July 1686,1686,"Duxbury, Massachusetts",lead,S305,
+E526,P516|P517,Marriage,9 November 1721,1721,"Chilmark, Martha's Vineyard, Massachusetts",lead,S306,
+E527,P516,Death,13 April 1765,1765,"Tisbury, Martha's Vineyard, Massachusetts",lead,S306,
+E528,P065,Birth,20 September 1685 (a twin),1685,"Newbury, Massachusetts",supported,S312|S309,Refines E028. His twin brother Moses died young.
+E529,P065|P066,Marriage,2 January 1706/7,1707,"Newbury, Massachusetts",supported,S310|S312,"Refines E031. The Newbury book prints 'Jan. 2, 1706' and notes an intention."
+E530,P065,Removal,13 April 1726,1726,"Newbury to Littleton, Massachusetts, later Sutton",supported,S312,Sold his farm; per the 1928 genealogy.
+E531,P065,Death,"28 March or 28 May 1769, aged 84",1769,"Sutton (now Millbury), Massachusetts",supported,S312,The 1928 genealogy gives March; Sutton VR p. 407 gives May.
+E532,P066,Death,7 December 1770,1770,"Sutton, Massachusetts",supported,S312,
+E533,P070|P536,Marriage,14 June 1672,1672,"Newbury, Massachusetts",supported,S310|S313,Her second marriage.
+E534,P067|P068,Marriage,10 November 1684,1684,"Newbury, Massachusetts",supported,S313,Adds a source to E027.
+E535,P151,Birth,7 December 1683,1683,"Mendon, Massachusetts",supported,S316,"John, son of Robert and Priscilla."
+E536,P152,Birth,20 April 1685,1685,"Mendon, Massachusetts",supported,S316,"Joseph, son of Robert and Priscilla; year from OCR '1C85'."
+E537,P096,Birth,29 December 1693,1693,"Woodstock (then Massachusetts, now Connecticut)",supported,S315,"Daniel son of Robert and Abiel. Conflicts with E029 (1694, Mendon)."
+E538,P098,Death,18 September 1695,1695,Woodstock,supported,S315,
+E539,P522|P524,Marriage,10 July 1696,1696,Woodstock,lead,S315,Abigail Corbit and John Bugbee.
+E540,P096|P097,Marriage,4 December 1717,1717,"Mendon, Massachusetts",supported,S316,Refines E035.
+E541,P061|P062,Marriage,23 August 1753,1753,"Mendon, Massachusetts",supported,S316,'Dudley of Sutton and Allice Corbitt'. Adds a record source to E044.
+E542,P082|P083,Marriage,26 October 1665,1665,"Concord, Massachusetts",supported,S317,Adds the town record to E023.
+E543,P525|P088,Marriage,18 April 1699,1699,"Concord, Massachusetts",lead,S317,Richard King of Boston and Mrs Abigail Rogers of Concord; that this Abigail is P088 is not proved.
+E544,P087|P088,Marriage,1 November 1704,1704,"Concord, Massachusetts",supported,S317,"Sam Dudly and Abigail King, both of Concord, by Justice Minott. Corrects E030 (1701 or 1704): the town record says 1704."
+E545,P531,Birth,7 February 1666,1666,"Concord, Massachusetts",supported,S317,
+E546,P532,Birth,10 March 1674/5,1675,"Concord, Massachusetts",supported,S317,
+E547,P533,Death,4 August 1701,1701,"Concord, Massachusetts",supported,S317,
+E548,P526,Birth,28 July 1705,1705,"Concord, Massachusetts",supported,S317,
+E549,P527,Birth,10 December 1706,1706,"Concord, Massachusetts",supported,S317,
+E550,P528|P529|P530,Birth,4 November 1709 (three at one birth),1709,"Concord, Massachusetts",supported,S317,
+E551,P063|P064,Marriage,16 May 1728,1728,,supported,S312,Year confirmed by the family's move to Littleton in 1726 and first child Nov 1728; place not confirmed as Newbury (E036).
+E552,P120,Birth,28 November 1728,1728,"Sutton, Massachusetts",supported,S318,"Samuel, son of Samuel and Mary."
+E553,P119,Birth,6 December 1732,1732,"Sutton, Massachusetts",supported,S318,
+E554,P122,Birth,23 November 1735,1735,"Sutton, Massachusetts",supported,S318,
+E555,P535,Birth,21 June 1738,1738,"Sutton, Massachusetts",supported,S318,
+E556,P121,Birth,2 July 1740 (a twin of Mary),1740,"Sutton, Massachusetts",supported,S318,
+E557,P061,Birth,29 August 1730,1730,"Sutton, Massachusetts",supported,S318,Town record for E038.
+E558,P102,Birth,6 April 1755,1755,"Sutton, Massachusetts",supported,S318,
+E559,P111,Birth,14 June 1758,1758,"Sutton, Massachusetts",supported,S318,
+E560,P103,Birth,9 November 1759,1759,"Sutton, Massachusetts",supported,S318,
+E561,P113,Birth,14 July 1761,1761,"Sutton, Massachusetts",supported,S318,
+E562,P104,Baptism,27 September 1762,1762,"Sutton, Massachusetts",supported,S318,"'Ithamer, s. Dudley'."
+E563,P105,Baptism,April 1764,1764,"Sutton, Massachusetts",supported,S318,"'Barak, s. Dudley'."

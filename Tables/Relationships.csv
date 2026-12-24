@@ -116,9 +116,9 @@ R114,P081,P079,parent,lead,S054,
 R115,P096,P062,parent,supported,S062,
 R116,P097,P062,parent,supported,S062,
 R117,P096,P097,spouse,supported,S062,
-R118,P098,P096,parent,lead,S062,
-R119,P099,P096,parent,lead,S062,
-R120,P098,P099,spouse,lead,S062,
+R118,P098,P096,parent,supported,S062|S315,"Woodstock birth record: Daniel son of Robert Corbit, born 29 Dec 1693 (S315)."
+R119,P099,P096,parent,lead,S062,"Rests on the Corbett genealogy (S062) only. The Woodstock birth record names Daniel's mother as Abiel (S315, R739). Kept as a lead until Q152 is settled."
+R120,P098,P099,spouse,supported,S062|S316,Mendon births of 1683 and 1685 name Robert and Priscilla as the parents (S316).
 R121,P100,P099,parent,lead,S062,
 R122,P101,P097,parent,lead,S062,
 R123,P082,P087,parent,supported,S060|S061,
@@ -230,10 +230,10 @@ R228,P096,P149,parent,supported,S062,
 R229,P097,P149,parent,supported,S062,
 R230,P096,P150,parent,supported,S062,
 R231,P097,P150,parent,supported,S062,
-R232,P098,P151,parent,lead,S062,
-R233,P099,P151,parent,lead,S062,
-R234,P098,P152,parent,lead,S062,
-R235,P099,P152,parent,lead,S062,
+R232,P098,P151,parent,supported,S062|S316,
+R233,P099,P151,parent,supported,S062|S316,
+R234,P098,P152,parent,supported,S062|S316,
+R235,P099,P152,parent,supported,S062|S316,
 R236,P051,P153,parent,supported,S042|S073,
 R237,P052,P153,parent,supported,S042|S073,
 R238,P051,P154,parent,supported,S042|S073,
@@ -315,3 +315,67 @@ R313,P024,P195,parent,supported,S003|S033,
 R314,P025,P195,parent,supported,S003|S033,
 R315,P024,P196,parent,supported,S003|S033,
 R316,P025,P196,parent,supported,S003|S033,
+R700,P500,P051,parent,lead,S302|S049|S303,"The Pomfret birth of Benjamin son of Benjamin and Abigail on 6 Dec 1753 matches Benjamin of Bethel's gravestone birth date exactly (S049), and the Pomfret family's names Asa and Ransford recur among his own children. But the Pomfret entry has been seen only as reported on Find a Grave."
+R701,P501,P051,parent,lead,S302|S305,As for R700.
+R702,P500,P501,spouse,lead,S305|S302,Married 19 Sept 1751 per the Sprague genealogy as cited on WikiTree.
+R703,P500,P502,parent,lead,S302,
+R704,P501,P502,parent,lead,S302,
+R705,P500,P503,parent,lead,S302,
+R706,P501,P503,parent,lead,S302,
+R707,P500,P504,parent,lead,S302,
+R708,P501,P504,parent,lead,S302,
+R709,P500,P505,parent,lead,S302,
+R710,P501,P505,parent,lead,S302,
+R711,P500,P506,parent,lead,S302,
+R712,P501,P506,parent,lead,S302,
+R713,P500,P507,parent,lead,S302,
+R714,P501,P507,parent,lead,S302,
+R715,P500,P508,parent,lead,S302,
+R716,P501,P508,parent,lead,S302,
+R717,P500,P509,parent,lead,S302,
+R718,P501,P509,parent,lead,S302,
+R719,P500,P510,parent,lead,S302,
+R720,P501,P510,parent,lead,S302,
+R721,P500,P511,parent,lead,S302,
+R722,P501,P511,parent,lead,S302,
+R723,P500,P512,parent,lead,S302,
+R724,P501,P512,parent,lead,S302,
+R725,P500,P513,parent,lead,S302,
+R726,P501,P513,parent,lead,S302,
+R727,P514,P501,parent,lead,S305,
+R728,P515,P501,parent,lead,S305,
+R729,P514,P515,spouse,lead,S305,
+R730,P516,P500,parent,lead,S306,"Hypothesis only. The 1765 will names a son Benjamin with no residence; the link rests on shared names (Ransford, Matthew) and an unsourced DNA claim. SAR gives Benjamin of Pomfret a Pomfret birth, which would rule this out."
+R731,P517,P500,parent,lead,S306,As for the previous row.
+R732,P516,P517,spouse,lead,S306,
+R733,P518,P066,parent,lead,S312|S319,Named by the 1928 Chase genealogy; no Newbury birth record of Sarah found (S311). Alternative in online trees: Hugh March jr. and Sarah Moody. See Q012.
+R734,P519,P066,parent,lead,S312|S319,As for the previous row.
+R735,P518,P519,spouse,lead,S312|S319,
+R736,P520,P068,parent,supported,S313,"Per Crapo, Certain Comeoverers (1912), p. 526, which calls Ann the daughter of Thomas Follansbee, a joiner. Her gravestone age (40 in April 1708) fits a birth about 1667-68 when he was at Portsmouth."
+R737,P520,P521,parent,lead,S314,
+R738,P131,P521,spouse,lead,S314,Married 22 Nov 1677 per Savage as quoted.
+R739,P522,P096,parent,supported,S315,"Woodstock record: Daniel son of Robert Corbit and Abiel his wife, born 29 Dec 1693. Matches Elder Daniel Corbett, son of Robert, born 1694, whose father 'was interested in the settlement of Woodstock' (S062). Conflicts with R119 (Priscilla Rockwood as Daniel's mother), which should be reviewed."
+R740,P098,P522,spouse,supported,S315,"Woodstock birth record of 1693 names them as husband and wife. Mendon and Woodstock records now back Robert Corbett (P098), who is a lead in the master table: suggest upgrading him."
+R741,P098,P523,parent,supported,S315,Woodstock record: Damorous daughter of Robert Corbitt.
+R742,P522,P524,spouse,lead,S315,"Abigail Corbit married John Bugbee 10 July 1696; assumed to be Robert's widow, not proved."
+R743,P525,P088,spouse,lead,S317,"Richard King of Boston married Mrs Abigail Rogers of Concord 18 Apr 1699; Abigail King of Concord married Samuel Dudley 1 Nov 1704. That she was the same woman, widowed, is likely but not yet proved."
+R744,P087,P526,parent,supported,S317,
+R745,P088,P526,parent,supported,S317,
+R746,P087,P527,parent,supported,S317,
+R747,P088,P527,parent,supported,S317,
+R748,P087,P528,parent,supported,S317,
+R749,P088,P528,parent,supported,S317,
+R750,P087,P529,parent,supported,S317,
+R751,P088,P529,parent,supported,S317,
+R752,P087,P530,parent,supported,S317,
+R753,P088,P530,parent,supported,S317,
+R754,P082,P531,parent,supported,S317,
+R755,P083,P531,parent,supported,S317,
+R756,P082,P532,parent,supported,S317,
+R757,P083,P532,parent,supported,S317,
+R758,P082,P533,parent,supported,S317,
+R759,P083,P533,parent,supported,S317,
+R760,P082,P534,parent,supported,S317,The record names only the father.
+R761,P063,P535,parent,supported,S318,
+R762,P064,P535,parent,supported,S318,
+R763,P070,P536,spouse,supported,S310|S313,"'Anne, sr.' Chase married Daniel Missilloway at Newbury in 1672, two years after Aquila's death; Crapo states it was Aquila's widow."
