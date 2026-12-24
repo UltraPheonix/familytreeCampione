@@ -248,12 +248,9 @@ E155,P043,Census,7 April 1950,1950,"Richlawn, Jefferson County, Kentucky",suppor
 E156,P043,Death,17 May 1977,1977,"Pulaski County, Kentucky",supported,S108,
 E157,P044,Birth,1 October 1921,1921,"Bridgeport, Connecticut",supported,S107,
 E158,P044,Death,7 December 2002,2002,,supported,S107,
-E160,P201,Birth,about 1920,1920,"Waterbury, Connecticut",supported,S110|S111,Born in Waterbury (S110); aged 20 in April 1940 (S111).
 E161,P201|P228|P229|P230|P231|P232,Census,1940,1940,"Bridgeport, Connecticut",supported,S111,
 E162,P201,Death,24 October 2009,2009,"Trumbull, Connecticut",supported,S110,
 E163,P201,Burial,October 2009,2009,"St. Michael's Cemetery, Stratford, Connecticut",supported,S110,
-E164,P228,Birth,about 1890,1890,Connecticut,supported,S111,
-E165,P229,Birth,about 1892,1892,New York,supported,S111,
 E166,P230,Birth,about 1917,1917,Connecticut,supported,S111,
 E167,P231,Birth,about 1923,1923,Connecticut,supported,S111,
 E168,P232,Birth,about 1927,1927,Connecticut,supported,S111,
@@ -388,3 +385,99 @@ E1460,P514,Birth,15 July 1686,1686,"Duxbury, Massachusetts",lead,S917,Son of Joh
 E1461,P1644,Death,6 March 1727/8,1728,"Lebanon, Connecticut",lead,S918,
 E1462,P1645,Death,18 July 1725,1725,"Lebanon, Connecticut",lead,S918,
 E1463,P1646,Death,26 March 1676,1676,Pawtucket (King Philip's War),lead,S918,
+E1600,P200,Birth,10 August 1906,1906,"Great Neck, New York",supported,S1001|S1002|S1000,The 2002 obituary index gives 'about 1907' (age 95).
+E1601,P200,Military draft registration,16 October 1940,1940,"Bridgeport, Connecticut",supported,S1001,Employer Frank T. Hackett.
+E1602,P200,Death,20 January 2002,2002,"Trumbull, Connecticut",supported,S1000|S1002,"Corrects the existing note 'died in or before 2009'. Obituary in the Connecticut Post, 21-22 Jan 2002."
+E1603,P200,Burial,January 2002,2002,"Saint Michael's Cemetery, Stratford, Connecticut",supported,S1000|S1002,
+E1604,P200,Occupation,by 2002,2002,,supported,S1000,Home builder.
+E1605,P200|P1800|P1801|P1804|P1805|P1806,Census,1910,1910,"Bridgeport, Connecticut",lead,S1003,
+E1606,P200|P1800|P1801|P1804|P1805,Census,1920 and 1930,1920,"Bridgeport, Fairfield County, Connecticut",supported,S1004,
+E1607,P200|P1800|P1801|P1805,Census,1940,1940,"Bridgeport, Connecticut (voting district 8)",supported,S1004,Same district as William and Ellen Caldwell's household in 1940 (S111).
+E1608,P1800,Birth,1 July 1877,1877,Connecticut (probably Bridgeport),supported,S1008|S1007|S1005,
+E1609,P1800,Military draft registration,1942,1942,"Bridgeport, Connecticut",supported,S1007,Fourth registration ('old man's draft').
+E1610,P1800,Death,1 June 1957,1957,"Bridgeport, Connecticut",supported,S1007|S1008,
+E1611,P1800|P1801,Burial,1957,1957,"Saint Michael's Cemetery, Stratford, Connecticut",supported,S1008,
+E1612,P1801,Birth,April 1868,1868,New York,supported,S1008|S1003,Grave; census ages imply 1873-1875.
+E1613,P1801,Death,21 May 1957,1957,"Bridgeport, Connecticut",supported,S1007|S1008,
+E1614,P1802,Birth,March 1834,1834,Germany (Prussia),supported,S1005,
+E1615,P1802,Immigration,1866,1866,United States,supported,S1005,
+E1616,P1802|P1803,Marriage,about 1872,1872,,supported,S1005,28 years married in 1900.
+E1617,P1802|P1803|P1800|P1807|P1808,Census,1880,1880,"Bridgeport, Connecticut",supported,S1005,
+E1618,P1802|P1803|P1800|P1807|P1808|P1809|P1810|P1811,Census,1900,1900,"Bridgeport, Connecticut",supported,S1005,
+E1619,P1803,Birth,about 1855,1855,New Jersey,supported,S1005,
+E1620,P1807,Birth,8 September 1872,1872,"Bridgeport, Connecticut",supported,S1006,
+E1621,P1808,Marriage,21 April 1901,1901,"Bridgeport, Connecticut",supported,S1006,To William H. Mitchell.
+E1622,P1809,Marriage,22 June 1904,1904,"Bridgeport, Connecticut",supported,S1006,To George E. Peate.
+E1623,P228,Birth,6 March 1888,1888,"Waterbury, Connecticut",supported,S1009|S1010|S1013|S111,"Replaces 'about 1890' (E164). The 1900 census says March 1887. Replaces the census estimate ""about 1890"" (S111)."
+E1624,P228,Military draft registration,1917-1918,1917,"Waterbury, Connecticut",supported,S1009,
+E1625,P228|P1812|P1813|P1814|P1815|P1816|P1817,Census,1900,1900,"Waterbury, Connecticut",supported,S1012,
+E1626,P228|P229|P230|P201|P1819,Census,1920,1920,"Waterbury (Ward 3), Connecticut",supported,S1011,"Eileen indexed as 'Helen', 11 months."
+E1627,P201,Birth,about February 1919,1919,"Waterbury, Connecticut",supported,S1011|S110|S111,"Aged 11 months in January 1920; 20 in 1940. Refines 'about 1920'. Replaces the census estimate ""about 1920"" (S110, S111)."
+E1628,P228|P229,Census,1950,1950,"Bridgeport, Connecticut",supported,S1048,"William J., born about 1885 Conn., and Ellen, born about 1889 New York; Ellen's mother Julia in the household (index lines)."
+E1629,P228,Death,30 June 1972,1972,"Bridgeport, Connecticut",supported,S1010,
+E1630,P228|P229,Burial,1957 and 1972,1957,"Saint Michael's Cemetery, Stratford, Connecticut",supported,S1010,
+E1631,P229,Birth,20 April or 20 November 1889,1889,"New Rochelle, New York",supported,S1010|S1015|S1016|S111,"Grave: 20 Apr 1889; NUMIDENT: 20 Nov 1889, New Rochelle; 1900 census: Nov 1888, New York. Replaces 'about 1892' (E165). See Q503. Replaces the census estimate ""about 1892"" (S111)."
+E1632,P229,Death,17 May 1957,1957,"Bridgeport, Connecticut",supported,S1010,
+E1633,P1812,Birth,December 1862,1862,Massachusetts,supported,S1012|S1017,
+E1634,P1812,Residence,1917,1917,"Waterbury, Connecticut",supported,S1017,
+E1635,P1812|P1813,Marriage,about 1887,1887,,supported,S1012,
+E1636,P1813,Birth,about 1865,1865,Ireland,supported,S1012,
+E1637,P1817,Birth,21 October 1895,1895,"Waterbury, Connecticut",supported,S1014,
+E1638,P1818,Birth,September 1858,1858,Ireland,supported,S1016,
+E1639,P1818,Immigration,1874,1874,United States,supported,S1016,
+E1640,P1818|P1819,Marriage,about 1883,1883,,supported,S1016,
+E1641,P1818|P1819|P229|P1820|P1821,Census,1900,1900,"Waterbury (Ward 3), Connecticut",supported,S1016,
+E1642,P1819,Birth,about 1864,1864,Connecticut,supported,S1016|S1011,
+E1643,P224|P225,Marriage,21 June 1919,1919,"Bridgeport, Connecticut",supported,S1018,"Notices in the Bridgeport Standard Telegram, June 1919."
+E1644,P225,Birth,September 1894,1894,"Bridgeport, Connecticut",supported,S1020|S1019,
+E1645,P225|P1828|P1829|P1830|P1831|P1832|P1833|P1834,Census,1900,1900,"Bridgeport, Connecticut",supported,S1020,
+E1646,P225,Death,April 1952 (19 April per grave index),1952,"Bridgeport Hospital, Bridgeport, Connecticut",supported,S1019,"Indexes disagree on the day (8, 19 or 21 April)."
+E1647,P225,Burial,April 1952,1952,"Stratford, Connecticut (per Find a Grave index)",lead,S1019,Another indexing mentions a tower crypt at a Bridgeport cemetery.
+E1648,P224,Birth,about 1892,1892,Connecticut,supported,S125|S1021|S1022,1930 and 1940 censuses say about 1892; the 1968 death index says 1893.
+E1649,P224,Death,17 January 1968,1968,"Bridgeport, Connecticut",supported,S1022,"Death index: born 1893, spouse Regina."
+E1650,P224|P1822|P1823|P1824|P1825|P1826,Census,1910,1910,"Bridgeport, Connecticut",lead,S1021,Lead for William J. only (identification); supported for the household itself.
+E1651,P1828,Birth,December 1858,1858,Connecticut,supported,S1020,
+E1652,P1828|P1829,Marriage,about 1883,1883,,supported,S1020,
+E1653,P1829,Birth,about 1862,1862,Canada,supported,S1020,
+E1654,P1822,Birth,about 1850,1850,England,lead,S1021,
+E1655,P1822,Immigration,1867,1867,United States,lead,S1021,
+E1656,P250,Birth,12 January 1860,1860,"Rising Sun, Ohio County, Indiana",supported,S1023,Replaces '1860' from the shared tree.
+E1657,P250|P1835|P1836|P1837|P1838|P1839|P1840,Census,1880,1880,"Humboldt, Coles County, Illinois",supported,S1024,
+E1658,P250|P251,Marriage,licence 30 March 1885,1885,"Vevay, Switzerland County, Indiana",supported,S1025,
+E1659,P250|P251|P1849,Census,1920,1920,"Cumberland County, Illinois",supported,S1043,
+E1660,P250,Death,11 April 1938,1938,"Casey, Clark County, Illinois",supported,S1023,Farmer; aged 78.
+E1661,P250,Burial,20 April 1938,1938,"Hurricane Cemetery, Hutton Township, Coles County, Illinois",supported,S1023,
+E1662,P251,Birth,24 October 1863,1863,Indiana (Ohio per the 1885 licence),supported,S1026|S1027|S1025,
+E1663,P251,Death,3 August 1949,1949,,supported,S1026,Place not captured.
+E1664,P251,Burial,1949,1949,"Hurricane Cemetery, Hutton Township, Coles County, Illinois",supported,S1026,
+E1665,P1835,Birth,about 1823,1823,"Rising Sun, Indiana",supported,S1023|S1024,
+E1666,P1841|P1842,Marriage,licence 23 April 1859,1859,"Rising Sun, Ohio County, Indiana",supported,S1028,
+E1667,P1841|P1842|P251|P1843|P1844|P1845|P1846|P1847|P1848,Census,1880,1880,"Cass Township, Ohio County, Indiana",supported,S1027,
+E1668,P1841,Birth,about 1840,1840,Indiana,supported,S1027,
+E1669,P252|P253,Marriage,11 February 1883,1883,"Hutton Township, Coles County, Illinois",supported,S1030,
+E1670,P252,Birth,22 April 1857,1857,Illinois,supported,S1031|S1030,Grave index; the 1883 marriage gives 1858.
+E1671,P252,Death,27 September 1893,1893,,supported,S1031,Four months before Hazel's birth (January 1894).
+E1672,P252,Burial,1893,1893,"Hutton Township, Coles County, Illinois",supported,S1031,
+E1673,P252|P1850|P1851|P1852,Census,1880,1880,"Hutton, Coles County, Illinois",supported,S1031,
+E1674,P253,Birth,2 October 1862,1862,"Hutton Township, Coles County, Illinois",supported,S1029,
+E1675,P253|P1853|P1854|P1855|P1856|P1857,Census,1880,1880,"Hutton, Coles County, Illinois",supported,S1032,
+E1676,P253,Death,3 July 1934,1934,"Ashmore, Coles County, Illinois",supported,S1029,Housewife; aged 71.
+E1677,P253,Burial,5 July 1934,1934,"Hutton Township, Coles County, Illinois",supported,S1029,
+E1678,P1853,Birth,about 1814,1814,Kentucky,supported,S1032|S1029,
+E1679,P053,Birth,10 January 1856 (computed),1856,,supported,S1037,Aged 67 years 11 days at death; S208 says born at Columbia.
+E1680,P053,Death,21 January 1923,1923,"Louisville, Kentucky",supported,S1037,
+E1681,P053|P054,Marriage,17 July 1878,1878,"Bardstown, Nelson County, Kentucky",supported,S1038,Indexed as Lulie A. Caldwell.
+E1682,P1859,Death,1 April 1914,1914,"Columbia, Adair County, Kentucky",lead,S1033,
+E1683,P1862,Birth,20 January 1866,1866,"Adair County, Kentucky",supported,S1035,
+E1684,P1862,Death,28 October 1944,1944,"Nashville, Tennessee",supported,S1035,
+E1685,P1862,Burial,31 October 1944,1944,"Lebanon, Kentucky",supported,S1035,
+E1686,P1863,Death,1 April 1946,1946,"Oakville, Shelby County, Tennessee",lead,S1036,
+E1687,P322|P1858|P1859|P1860|P1861,Census,1850,1850,"Adair County, Kentucky",lead,S1034,"Andrew J. Russell, 50, and Elizabeth, 52, with Edward 20, Frances A. 18, Andrew K. 13, Elizabeth 11."
+E1688,P320,Birth,about 1830,1830,"Adair County, Kentucky",supported,S1035|S206,Birthplace from his daughter's 1944 certificate.
+E1689,P055|P300,Marriage,13 March 1843,1843,"Caldwell County, Kentucky",supported,S1040,Indexed James E. Kivell and Nancy Bell. Confirms the year in E302 (Bassett).
+E1690,P1864,Birth,10 January 1854,1854,"Caldwell County, Kentucky",supported,S1041,
+E1691,P309,Birth,22 September 1855,1855,"Caldwell County, Kentucky",lead,S1041,"Register child 'T. R. B. Kevil', parents James E. Kevil and Nancy Bell; probably Bassett's Thomas Kearney Kevil (initials differ)."
+E1692,P310,Birth,22 August 1857,1857,"Caldwell County, Kentucky",supported,S1041|S1042,"Registered as Selina Kevil, parents James E. Kevil and Nancy Bell. Supports Bassett's Selenia Eleanor (P310) by record."
+E1693,P310,Marriage,28 February 1878,1878,"Massac County, Illinois",supported,S1042,Salena E. Kivil to Charles E. McLin.
+E1694,P305,Birth,1 July 1859,1859,"Caldwell County, Kentucky",supported,S1041,"Registered as Dodolphus C. Kevil, parents James E. Kevil and Nancy Bell (Bassett: Adolphus B.)."
+E1695,P055|P300|P305|P303,Census,1880,1880,"Princeton, Caldwell County, Kentucky",supported,S1047,"James E., born about 1823, and Nancy B. Kevil with Adolphus, Manson and James E. (index line)."

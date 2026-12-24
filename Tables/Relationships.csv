@@ -482,7 +482,6 @@ R400,P252,P249,parent,lead,S117,
 R401,P253,P249,parent,supported,S117|S123,
 R402,P248,P249,spouse,supported,S117|S118,
 R403,P250,P251,spouse,supported,S117|S122,
-R404,P252,P253,spouse,lead,S117,
 R405,P254,P239,spouse,supported,S112|S117,
 R406,P248,P255,parent,supported,S119,
 R407,P249,P255,parent,supported,S119,
@@ -529,10 +528,6 @@ R1310,P055,P302,parent,supported,S200,Named as son of James E. Kevil and Nancy B
 R1311,P300,P302,parent,supported,S200,Named as son of James E. Kevil and Nancy Bell (S200).
 R1312,P055,P304,parent,supported,S201|S200,"Brother of J. Bell and R. U. Kevil (S201), whose parents are named in S200."
 R1313,P300,P304,parent,supported,S201|S200,"Brother of J. Bell and R. U. Kevil (S201), whose parents are named in S200."
-R1314,P055,P303,parent,lead,S201|S203,Child named by Bassett (S203); OCR or compiled only.
-R1315,P300,P303,parent,lead,S201|S203,Child named by Bassett (S203); OCR or compiled only.
-R1316,P055,P305,parent,lead,S201|S203,Child named by Bassett (S203); OCR or compiled only.
-R1317,P300,P305,parent,lead,S201|S203,Child named by Bassett (S203); OCR or compiled only.
 R1318,P055,P306,parent,lead,S203,Child named by Bassett (S203); OCR or compiled only.
 R1319,P300,P306,parent,lead,S203,Child named by Bassett (S203); OCR or compiled only.
 R1320,P055,P307,parent,lead,S203,Child named by Bassett (S203); OCR or compiled only.
@@ -541,8 +536,6 @@ R1322,P055,P308,parent,lead,S203,Child named by Bassett (S203); OCR or compiled 
 R1323,P300,P308,parent,lead,S203,Child named by Bassett (S203); OCR or compiled only.
 R1324,P055,P309,parent,lead,S203,Child named by Bassett (S203); OCR or compiled only.
 R1325,P300,P309,parent,lead,S203,Child named by Bassett (S203); OCR or compiled only.
-R1326,P055,P310,parent,lead,S203,Child named by Bassett (S203); OCR or compiled only.
-R1327,P300,P310,parent,lead,S203,Child named by Bassett (S203); OCR or compiled only.
 R1328,P056,P311,spouse,lead,S203|S205,Married 7 Dec 1821 in Hopkins County (S203). The 1885 history names a couple 'Thomas and Sarah Kevil of Caldwell County' (S205); that this Thomas is P056 rests on Bassett.
 R1329,P311,P055,parent,lead,S203,"Bassett makes Sarah Nichols the mother of James Early Kevil, born 28 Nov 1822, after the Dec 1821 marriage. Conflicts with R081 (Lucretia Mitchusson, S050). See Q100."
 R1330,P056,P316,parent,lead,S205|S203,Daughter of Thomas Kevil per the 1885 history (S205); identified with P056 by Bassett (S203).
@@ -563,7 +556,6 @@ R438,P320,P321,spouse,supported,S206|S208,She is called the widow of Judge W. E.
 R439,P322,P320,parent,supported,S209,"'Mr Andrew Russell, the father of the late Judge W. E. Russell' (S209)."
 R440,P054,P185,parent,supported,S206,"The finding aid names W. Edwin Russell (1882-1932) as a child of Sylvester and Lula (Lucinda) Caldwell, so he is a full brother of Elizabeth, not a half-brother."
 R441,P054,P187,parent,supported,S206,The finding aid's list of the four children of Sylvester and Lula Caldwell continues 'Sylvester A. Ru...' (cut off in the extract).
-R442,P054,P186,parent,lead,S207,"Find a Grave contributor: Sylvester and Lucinda were the parents of Gabriel C. Russell, 1890-1962 (S207). The 1900 census index reads Gabriel S."
 R443,P323,P174,spouse,supported,S205,"James M. Early married second 'Miss Fannie E. Smith, a daughter of Ransford Smith' (S205). Matches P174 (Frances Elizabeth Smith, 1848-1933, married James Madison Early) by name, father and place."
 R444,P324,P050,spouse,lead,S211,"Married 24 Jan 1822 (Find a Grave contributor, S211)."
 R445,P324,P325,parent,lead,S211,Find a Grave contributor (S211).
@@ -740,3 +732,129 @@ R2478,P1647,P1644,parent,lead,S918,
 R2479,P1646,P1647,spouse,lead,S918,
 R2480,P1648,P1646,parent,lead,S918,
 R2481,P1649,P1647,parent,lead,S918,
+R2700,P1800,P200,parent,supported,S1001|S1003|S1004,"Carl is Fred's son in the 1910, 1920 and 1930 households; Carl named Fred Gunther as his contact in 1940."
+R2701,P1801,P200,parent,supported,S1003|S1004,Carl is Catherine's son in the 1910-1930 households.
+R2702,P1800,P1801,spouse,supported,S1003|S1004|S1007,Married after 1900 (Fred single in 1900) and by about 1903.
+R2703,P1802,P1800,parent,supported,S1005,"Frederick H., son, 1900; birth July 1877 and mother's New Jersey birthplace match S1003, S1004, S1008."
+R2704,P1803,P1800,parent,supported,S1005,As above.
+R2705,P1802,P1803,spouse,supported,S1005|S1006,Married about 1872 (1900 census).
+R2706,P1800,P1804,parent,supported,S1003|S1004,
+R2707,P1801,P1804,parent,supported,S1003|S1004,
+R2708,P1800,P1805,parent,supported,S1003|S1004,
+R2709,P1801,P1805,parent,supported,S1003|S1004,
+R2710,P1801,P1806,parent,lead,S1003,Listed in the household; parentage not stated in the index.
+R2711,P1802,P1807,parent,supported,S1005|S1006,
+R2712,P1803,P1807,parent,supported,S1005|S1006,
+R2713,P1802,P1808,parent,supported,S1005|S1006,
+R2714,P1803,P1808,parent,supported,S1005|S1006,
+R2715,P1802,P1809,parent,supported,S1005|S1006,
+R2716,P1803,P1809,parent,supported,S1005|S1006,
+R2717,P1802,P1810,parent,supported,S1005,
+R2718,P1803,P1810,parent,supported,S1005,
+R2719,P1802,P1811,parent,supported,S1005,
+R2720,P1803,P1811,parent,supported,S1005,
+R2721,P1812,P228,parent,supported,S1012|S1013|S1009,"William J. Caldwell, born 6 Mar 1888 at Waterbury (S1009), is the son born at Waterbury to Mr. James Caldwell noticed 8 Mar 1888 (S1013) and the William J., son of James S., born March 1887 [sic] in the 1900 Waterbury household (S1012). Three agreeing records, not one that names both; a Waterbury birth record would close it (Q502)."
+R2722,P1813,P228,parent,supported,S1012,As above; mother in the 1900 household.
+R2723,P1812,P1813,spouse,supported,S1012|S1014,Married about 1887.
+R2724,P1812,P1814,parent,supported,S1012,
+R2725,P1813,P1814,parent,supported,S1012,
+R2726,P1812,P1815,parent,supported,S1012,
+R2727,P1813,P1815,parent,supported,S1012,
+R2728,P1812,P1816,parent,supported,S1012,
+R2729,P1813,P1816,parent,supported,S1012,
+R2730,P1812,P1817,parent,supported,S1012|S1014,
+R2731,P1813,P1817,parent,supported,S1012|S1014,
+R2732,P1818,P229,parent,supported,S1015|S1016,"Her NUMIDENT names Michael Burke and Julia Neagle; she is Ellen, 12, born Nov 1888 New York, in their 1900 Waterbury household."
+R2733,P1819,P229,parent,supported,S1015|S1016|S1011,As above; Julia Burke was William Caldwell's mother-in-law in 1920.
+R2734,P1818,P1819,spouse,supported,S1016|S1015,Married about 1883.
+R2735,P1818,P1820,parent,supported,S1016,
+R2736,P1819,P1820,parent,supported,S1016,
+R2737,P1818,P1821,parent,supported,S1016,
+R2738,P1819,P1821,parent,supported,S1016,
+R2739,P1822,P224,parent,lead,S1021|S1018|S1022,"Same town, age and given names (brother John at the 1919 wedding; sister Abbe M. in the 1968 notice); not proved by a record naming his parents."
+R2740,P1823,P224,parent,lead,S1021,As above.
+R2741,P1822,P1823,spouse,lead,S1021,Husband and wife in 1910 (index).
+R2742,P1822,P1824,parent,lead,S1021,Child in the 1910 household (index).
+R2743,P1823,P1824,parent,lead,S1021,Child in the 1910 household (index).
+R2744,P1822,P1825,parent,lead,S1021,Child in the 1910 household (index).
+R2745,P1823,P1825,parent,lead,S1021,Child in the 1910 household (index).
+R2746,P1822,P1826,parent,lead,S1021,Child in the 1910 household (index).
+R2747,P1823,P1826,parent,lead,S1021,Child in the 1910 household (index).
+R2748,P224,P1827,spouse,lead,S1022,"Second marriage, after 1952; read the 1968 notice image."
+R2749,P1828,P225,parent,supported,S1020|S1018,
+R2750,P1829,P225,parent,supported,S1020,
+R2751,P1828,P1829,spouse,supported,S1020,Married about 1883.
+R2752,P1828,P1830,parent,supported,S1020,
+R2753,P1829,P1830,parent,supported,S1020,
+R2754,P1828,P1831,parent,supported,S1020,
+R2755,P1829,P1831,parent,supported,S1020,
+R2756,P1828,P1832,parent,supported,S1020,
+R2757,P1829,P1832,parent,supported,S1020,
+R2758,P1828,P1833,parent,supported,S1020,
+R2759,P1829,P1833,parent,supported,S1020,
+R2760,P1828,P1834,parent,supported,S1020,
+R2761,P1829,P1834,parent,supported,S1020,
+R2762,P1835,P250,parent,supported,S1023|S1024,
+R2763,P1836,P250,parent,supported,S1023|S1024,
+R2764,P1835,P1836,spouse,supported,S1023|S1024,
+R2765,P1835,P1837,parent,supported,S1024,
+R2766,P1836,P1837,parent,supported,S1024,
+R2767,P1835,P1838,parent,supported,S1024,
+R2768,P1836,P1838,parent,supported,S1024,
+R2769,P1835,P1839,parent,supported,S1024,
+R2770,P1836,P1839,parent,supported,S1024,
+R2771,P1835,P1840,parent,supported,S1024,
+R2772,P1836,P1840,parent,supported,S1024,
+R2773,P1841,P251,parent,supported,S1025|S1027,
+R2774,P1842,P251,parent,supported,S1025|S1027,
+R2775,P1841,P1842,spouse,supported,S1028|S1027,"Licence 23 Apr 1859, Ohio County, Indiana."
+R2776,P1841,P1843,parent,supported,S1027|S1028,
+R2777,P1842,P1843,parent,supported,S1027|S1028,
+R2778,P1841,P1844,parent,supported,S1027,
+R2779,P1842,P1844,parent,supported,S1027,
+R2780,P1841,P1845,parent,supported,S1027|S1028,
+R2781,P1842,P1845,parent,supported,S1027|S1028,
+R2782,P1841,P1846,parent,supported,S1027,
+R2783,P1842,P1846,parent,supported,S1027,
+R2784,P1841,P1847,parent,supported,S1027|S1028,
+R2785,P1842,P1847,parent,supported,S1027|S1028,
+R2786,P1841,P1848,parent,supported,S1027|S1028,
+R2787,P1842,P1848,parent,supported,S1027|S1028,
+R2788,P250,P1849,parent,supported,S1043,
+R2789,P251,P1849,parent,supported,S1043,
+R2790,P1850,P252,parent,lead,S1030|S1031,
+R2791,P1851,P252,parent,lead,S1030|S1031,
+R2792,P1850,P1851,spouse,supported,S1030|S1031,
+R2793,P1850,P1852,parent,supported,S1031,
+R2794,P1851,P1852,parent,supported,S1031,
+R2795,P252,P253,spouse,supported,S1030|S1029,Married 11 Feb 1883 at Hutton; supersedes the shared-tree lead R404.
+R2796,P252,P264,parent,supported,S1031,Harry Bidle's NUMIDENT names Henry Bidle and Sarah E. Ingram.
+R2797,P252,P265,parent,supported,S1031,Carolyn Bidle's marriage names Henry Bidle and Sarah E. Ingram.
+R2798,P1853,P253,parent,supported,S1029|S1032,
+R2799,P1854,P253,parent,supported,S1032|S1029,Armilda in the 1880 household; the certificate's mother entry is only 'Couley'.
+R2800,P1853,P1854,spouse,supported,S1032,
+R2801,P1853,P1855,parent,supported,S1032,
+R2802,P1853,P1856,parent,supported,S1032,
+R2803,P1854,P1856,parent,supported,S1032,
+R2804,P1853,P1857,parent,supported,S1032,
+R2805,P1854,P1857,parent,supported,S1032,
+R2806,P1858,P1859,parent,lead,S1033|S1034,Death notice index names parents Andrew and Elizabeth.
+R2807,P322,P1859,parent,lead,S1033|S1034,Andrew Russell of Columbia: same name and town as P322 (S209); not proved to be the same man.
+R2808,P322,P1858,spouse,lead,S1034|S1033,"1850 household of Andrew J. Russell, Adair County; identification with P322 probable, not proved."
+R2809,P322,P1860,parent,lead,S1034,1850 household; relationships not stated in 1850.
+R2810,P1858,P1860,parent,lead,S1034,1850 household; relationships not stated in 1850.
+R2811,P322,P1861,parent,lead,S1034,1850 household; relationships not stated in 1850.
+R2812,P1858,P1861,parent,lead,S1034,1850 household; relationships not stated in 1850.
+R2813,P320,P1862,parent,supported,S1035,
+R2814,P321,P1862,parent,supported,S1035,
+R2815,P320,P1863,parent,lead,S1036,"Certificate names them, but Susan's age makes this doubtful."
+R2816,P321,P1863,parent,lead,S1036,As above.
+R2817,P054,P186,parent,supported,S1039,Gabriel Caldwell Russell's Kentucky death record names Lucinda Caldwell as his mother; supersedes the Find a Grave lead R442.
+R2818,P055,P1864,parent,supported,S1041,
+R2819,P300,P1864,parent,supported,S1041,
+R2820,P055,P310,parent,supported,S1041|S1042,Upgrades the Bassett-only lead R1326 (P310) by record.
+R2821,P300,P310,parent,supported,S1041|S1042,Upgrades R1327.
+R2822,P055,P305,parent,supported,S1041|S1047,Upgrades R1316.
+R2823,P300,P305,parent,supported,S1041|S1047,Upgrades R1317.
+R2824,P055,P303,parent,supported,S1047,Manson in the 1880 household; upgrades R1314.
+R2825,P300,P303,parent,supported,S1047,Upgrades R1315.

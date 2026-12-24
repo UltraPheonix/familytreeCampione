@@ -80,3 +80,12 @@ Grandmother Catherine was born Gunther, daughter of Carl H. Gunther and Eileen C
 - **Benjamin Smith of Bethel** was born 6 December 1753 at Pomfret, Connecticut, son of Benjamin Smith and Abigail Sprague (S900-S902). The link rests on the exact birth date and on family names (Q456).
 - **Aquila Chase's English origin is now disputed.** A 2021 NEHGS Register article (S910) places his baptism at Woolverstone, Suffolk, in 1619/20, not Chesham, so the Chesham ancestors are kept under Leads (Q450).
 - **Jones of Mendon:** Elder John Jones's will (1749) names his daughter Sarah, wife of Daniel Corbett (S916). The "Daniel Jones" father (P101) is probably an error (Q452).
+
+## Update, 24 December 2026: the American lines
+
+- **Gunther:** Carl Henry Gunther was born 10 August 1906 at Great Neck, New York, and died 20 January 2002 at Trumbull. His parents were Frederick Henry Gunther Sr. and Catherine Denley; his grandfather Carl Gunther came from Germany in 1866.
+- **Caldwell and Burke:** William Joseph Caldwell (Waterbury 1888 to Bridgeport 1972) was a son of James Stephen Caldwell and Ellen Quigley (Q502); Ellen Irene Burke (New Rochelle 1889 to 1957) was a daughter of Michael N. Burke, from Ireland, and Julia Neagle.
+- **Fitzpatrick and O'Hara:** William and Edith married at Bridgeport on 21 June 1919; Edith's parents were Henry O'Hara and Catherine. William's parents are probably Thomas and Abbie Fitzpatrick, from England (lead, Q504).
+- **Gillespie and VanOsdol of Indiana and Illinois:** George Robertson Gillespie (Rising Sun, Indiana, 1860 to Casey, 1938) was a son of George Gillespie and Mary Ann Boyle, per his death certificate; Margaret VanOsdol was a daughter of Boston W. VanOsdol and Rachel Jenkins.
+- **Bidle and Ingram:** Henry Bidle (1857 to 1893) and Sarah E. Ingram married at Hutton in 1883; Sarah's father was Arthur Ingram, born in Kentucky about 1814.
+- **Kevil:** Kentucky birth registers confirm several of Bassett's Kevil children.
