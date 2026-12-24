@@ -272,7 +272,7 @@ E903,P900,Birth,6 November 1901,1901,"Strongoli, Calabria",lead,S505|S504,"Date 
 E904,P193,Birth,8 March 1921,1921,New York,supported,S503,Named Rosalia in her father's 1927 naturalization petition.
 E905,P194,Birth,16 July 1925,1925,New York,supported,S503,"Typed 'Hermela' in the 1927 petition. Taken to be Carmela, the third child in the 1940 census (S033), because she is the only child born between Michelina (1922) and Palma (about 1930)."
 E906,P902|P202,Marriage,21 August 1897,1897,"Strongoli, Calabria",lead,S507|S504,Unsourced Family Tree claim. The 1897 marriage and banns registers are missing from the Strongoli film.
-E907,P024|P025,Marriage,3 April 1920,1920,"Barnesboro, Cambria County, Pennsylvania",lead,S507,Unsourced Family Tree claim. It fits a Pennsylvania destination in 1915 (S502) and a first child born in March 1921 (S503). A Cambria County marriage license would settle it.
+E907,P024|P025,Marriage,25 April 1920,1920,"Barnesboro, Cambria County, Pennsylvania",supported,S507|S2700,Married by Rev. Benjamin Caporale; licence no. 17709 applied for 29 Dec 1919 (S2700).
 E908,P024,Death,22 December 1976,1976,"Danbury, Fairfield County, Connecticut",lead,S507,"Family Tree claim, with burial 24 December 1976. Agrees with the SSDI snippet (1976, last residence Fairfield County, Connecticut; E717)."
 E181,P044|P224|P225,Census,1930 and 1940,1930,"Fairfield, Connecticut",supported,S125,
 E300,P048,Death,Tuesday 23 May 1916 (Tuesday before 25 May),1916,"Princeton, Caldwell County, Kentucky",supported,S202,Refines E104 (1916). The day is worked out from the date of the issue.
@@ -620,10 +620,10 @@ E3903,P1818,Death,29 March 1911,1911,"Waterbury, Connecticut",lead,S1802|S1803,"
 E3904,P4100|P4101,Census,1880,1880,"Seymour, New Haven County, Connecticut",lead,S1800,"John, 45, laborer; Ellen, 60; daughters Julia, Bridget, Anna, Mary."
 E3000,P025,Birth,27 December 1901,1901,"San Nicola dell'Alto, Catanzaro (now Crotone), Calabria",supported,S1513|S1503,"Birth act no. 81 of 1901 (S1513, image read): born at 1:05 p.m. on 27 Dec 1901, registered 31 Dec. The SSDI and NUMIDENT give the same day (S1503). Conflicts with 25 December 1902 at San Nicola dell'Alto on her naturalization (S034); the FamilySearch tree's 31 December 1901 (S1502) is the registration date."
 E3001,P025,Death,11 September 2000,2000,"Lebanon, Pennsylvania (last residence)",supported,S1503,"SSDI: last residence Lebanon, Pennsylvania (S1503). The tree gives 4 September 2000 in Cambria County (S1502). Replaces the lead 'died 1990' of S409, which belongs to another Rose (S1505)."
-E3002,P025|P3200|P3202,Residence,1920,1920,"Barnesboro, Cambria County, Pennsylvania",supported,S1500|S1513,Rose (17) with her father Frank and brother Charles (S1500).
-E3003,P3200,Death,1924,1924,"Barnesboro area, Cambria County, Pennsylvania",lead,S1504|S1502,"Find a Grave index 1862-1924, burial Mount Carmel Cemetery, Northern Cambria (S1504); 14 October 1924 at Barnesboro per the tree, which cites a death certificate (S1502)."
+E3002,P025|P3200|P3207,Residence,1920,1920,"Barnesboro, Cambria County, Pennsylvania",supported,S1500|S1513,Rose (17) with her father Frank and brother Charles (S1500).
+E3003,P3200,Death,14 October 1924,1924,"Barnesboro area, Cambria County, Pennsylvania",supported,S1504|S1502|S2701,"Find a Grave index 1862-1924, burial Mount Carmel Cemetery, Northern Cambria (S1504); 14 October 1924 at Barnesboro per the tree, which cites a death certificate (S1502)."
 E3004,P3200,Birth,17 December 1862,1862,"Villarosa, Enna, Sicily (per tree)",lead,S1502|S1500,Tree only (S1502). The 1920 age of 57 fits a birth about 1862-1863 (S1500). Place doubtful (Q752).
-E3005,P3200|P025|P3202,Immigration,1904,1904,United States,supported,S1500,"Year of arrival given in the 1920 census for Frank, Rose and Charles (S1500). The tree gives Frank 1905 from an Ellis Island manifest (S1502)."
+E3005,P3200|P025|P3207,Immigration,1904,1904,United States,supported,S1500,"Year of arrival given in the 1920 census for Frank, Rose and Charles (S1500). The tree gives Frank 1905 from an Ellis Island manifest (S1502)."
 E3006,P3203|P3204,Marriage,12 February 1916,1916,"Cambria County, Pennsylvania",lead,S1501,Index (S1501).
 E3007,P193,Death,1 November 2016,2016,Pennsylvania,supported,S1506|S1507,Died in Pennsylvania (S1506); Find a Grave gives the same date (S1507).
 E3008,P193,Burial,4 November 2016,2016,"Cemetery of the Holy Rood, Westbury, Nassau County, New York",supported,S1506|S1507,Graveside service and interment in section 5 (S1506).
@@ -794,3 +794,10 @@ E6727,P7012,burial,January 1965,1965,"St. Ann's Cemetery, Howardstown, Nelson Co
 E6728,P7013,birth,3 January 1900,1900,"New Haven, Nelson County, Kentucky",lead,S2911,
 E6729,P7013,death,27 January 1973,1973,"Louisville, Jefferson County, Kentucky",lead,S2911,
 E6730,P7013,burial,January 1973,1973,"Saint Ann Cemetery, Nelson County, Kentucky",lead,S2911,
+E6300,P024|P025,Marriage licence,29 December 1919 (sworn); filed 30 December 1919,1919,"Barnesboro and Ebensburg, Cambria County, Pennsylvania",supported,S2700,"Licence no. 17709 (Third Series). Alfred 22, miner; Rose 18, at home; both of Barnesboro, born Italy. Rose's father Frank Mineo gave written consent the same day (S2700, images read)."
+E6301,P3200,Will,6 October 1924,1924,"Barnesboro, Cambria County, Pennsylvania",supported,S2701,"Will leaves two houses on Chestnut Street to his wife Rosalia Mineo (one outright, one for life), then $1 each to sons Guiseppi, Carl and Paul and the rest to Charlie Mineo and Rosie Interlicchia; wife executrix (S2701, image read)."
+E6302,P3200,Probate,25 October 1924,1924,"Ebensburg, Cambria County, Pennsylvania",supported,S2701,Will proved by the witnesses and filed; letters petitioned by the widow Rosalia Mineo (S2701). Will Book vol. 13 p. 522. A further petition by Rose Mineo Interlicchio was decided in May 1944.
+E6303,P025,Residence,October 1924,1924,"Brooklyn, New York",supported,S2701,"'Rosie Interluchia, daughter, Brooklyn, N.Y.' among Frank Mineo's heirs (S2701)."
+E6304,P3205,Residence,October 1924,1924,"Spangler, Cambria County, Pennsylvania",supported,S2701,"'Joseph (Guiseppi) Mineo, son, Spangler, Pa.' among Frank Mineo's heirs (S2701)."
+E6305,P6600|P6601,Marriage,4 January 1903,1903,"San Nicola dell'Alto, Catanzaro (now Crotone), Calabria",supported,S2702,"Civil marriage act no. 4 (S2702, image read). Groom 23, zolfaro, born Strongoli; bride 20, filatrice, born Villarosa; both living at San Nicola dell'Alto."
+E6306,P6602,Death,before 4 January 1903,1902,,supported,S2702,Called 'the late' (fu) in his son's marriage act (S2702).

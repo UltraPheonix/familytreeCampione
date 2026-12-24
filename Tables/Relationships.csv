@@ -506,8 +506,8 @@ R426,P253,P266,parent,supported,S123,
 R1300,P202,P900,parent,supported,S502,"1915 manifest: Armando listed directly under 'son Interlicchia Alfredo' with ditto marks, travelling with his mother Rosalia Pecoraro, widow."
 R1301,P024,P900,sibling,supported,S502|S505,Both sons of Rosalia Pecoraro on the same 1915 manifest; both born at Strongoli; both registered for the draft in Brooklyn on 15 February 1942.
 R1302,P901,P202,sibling,supported,S502,"'Her brother Antonio Pecoraro, Strongoli' is Rosalia's nearest relative in the 1915 manifest. Which parents they shared is not stated."
-R1303,P902,P024,parent,lead,S507,Family Tree claim only.
-R1304,P902,P202,spouse,lead,S507,"Family Tree gives the marriage as 21 August 1897, Strongoli. Not seen in a record."
+R1303,P902,P024,parent,supported,S507|S2700,"Family Tree claim only. Alfred's 1919 licence application names his late father Sam Interlicchia and his mother Rosie, born Pecoraro (S2700)."
+R1304,P902,P202,spouse,supported,S507|S2700,"Family Tree gives the marriage as 21 August 1897, Strongoli. Not seen in a record. Alfred's 1919 licence application names his late father Sam Interlicchia and his mother Rosie, born Pecoraro (S2700)."
 R1305,P902,P900,parent,lead,S507,Family Tree claim only.
 R427,P224,P267,parent,supported,S125,
 R428,P225,P267,parent,supported,S125,
@@ -1182,19 +1182,18 @@ R6509,P4101,P4104,parent,lead,S1800|S1803,
 R6510,P4101,P4105,parent,lead,S1800|S1803,
 R6513,P1818,P4108,parent,lead,S1803,
 R6516,P1819,P4108,parent,lead,S1803,
-R5000,P3200,P025,parent,supported,S1513|S1500|S1503,"Rose's birth act (S1513, image read) names her father Francesco Mineo, 40, miner, of San Nicola dell'Alto, and gives her birth as 27 Dec 1901, the date in her Social Security record (S1503). The Frank Mineo of Barnesboro, 57 and a coal miner in 1920 with a daughter Rose, 17 (S1500), is the same man by age, trade and family. Earlier reasoning: A Rose Mineo, 17, daughter, arrived 1904, lived with Frank Mineo at Barnesboro in 1920 (S1500), the town where the tree places Rose's marriage to Alfred that year. Frank's wife then was 'Rosaline', 45, arrived 1915: very probably Alfred's widowed mother Rosalia Pecoraro, who landed in February 1915 aged 39 bound for a 'cousin Francesco Mi[...]' at a Pennsylvania town read 'Calvera/Culver' (S502), evidently Colver, Cambria County. "
+R5000,P3200,P025,parent,supported,S1513|S1500|S1503|S2701,"Rose's birth act (S1513, image read) names her father Francesco Mineo, 40, miner, of San Nicola dell'Alto, and gives her birth as 27 Dec 1901, the date in her Social Security record (S1503). The Frank Mineo of Barnesboro, 57 and a coal miner in 1920 with a daughter Rose, 17 (S1500), is the same man by age, trade and family. Earlier reasoning: A Rose Mineo, 17, daughter, arrived 1904, lived with Frank Mineo at Barnesboro in 1920 (S1500), the town where the tree places Rose's marriage to Alfred that year. Frank's wife then was 'Rosaline', 45, arrived 1915: very probably Alfred's widowed mother Rosalia Pecoraro, who landed in February 1915 aged 39 bound for a 'cousin Francesco Mi[...]' at a Pennsylvania town read 'Calvera/Culver' (S502), evidently Colver, Cambria County. "
 R5001,P3201,P025,parent,supported,S1513,"Mother 'Carlucci Michelina, his wife, contadina' in Rose's birth act (S1513, image read)."
 R5002,P3200,P3201,spouse,supported,S1513|S1501,Michelina Carlucci is 'his wife' in the 1901 birth act (S1513). Carl Mineo's 1916 marriage names his parents Frank Mineo and the late Magalina Kalucki (S1501).
-R5003,P3200,P3202,parent,supported,S1500,"Son in the 1920 household (S1500, image read)."
-R5004,P3200,P202,spouse,lead,S1500|S502|S1502,"Frank's wife 'Rosaline', 45, immigrated 1915, in 1920 (S1500) fits Rosalia Pecoraro (39, widowed, landed February 1915, going to a cousin Francesco Mi[...] in Pennsylvania, S502); the tree also makes Rosalia his second wife (S1502). No marriage record seen. If right, Alfred and Rose were step-brother and step-sister before they married."
-R5005,P3200,P3203,parent,supported,S1501|S2105,"Carl's 1916 marriage names his father Frank Mineo (S1501); same county as Rose's father, but not proved the same man."
+R5004,P3200,P202,spouse,supported,S1500|S502|S1502|S2700|S2701,"Frank's wife 'Rosaline', 45, immigrated 1915, in 1920 (S1500) fits Rosalia Pecoraro (39, widowed, landed February 1915, going to a cousin Francesco Mi[...] in Pennsylvania, S502); the tree also makes Rosalia his second wife (S1502). No marriage record seen. If right, Alfred and Rose were step-brother and step-sister before they married. Frank Mineo's 1924 will names ""my wife Rosalia Mineo""; Alfred's Dec 1919 licence calls his mother Rosie Interlicchia (born Pecoraro), so the Mineo marriage came after 30 Dec 1919."
+R5005,P3200,P3203,parent,supported,S1501|S2105|S2701,"Carl's 1916 marriage names his father Frank Mineo (S1501); same county as Rose's father, but not proved the same man."
 R5006,P3201,P3203,parent,supported,S1501|S2105,"'Magalina Kalucki Mineo, deceased' (S1501)."
 R5007,P3203,P3204,spouse,lead,S1501,"Married 12 Feb 1916, Cambria County (S1501)."
-R5008,P3200,P3205,parent,supported,S1502|S2105,Tree only.
+R5008,P3200,P3205,parent,supported,S1502|S2105|S2701,Tree only.
 R5009,P3201,P3205,parent,supported,S1502|S2105,Tree only.
-R5010,P3200,P3206,parent,supported,S1502|S2105|S2400,Tree only.
+R5010,P3200,P3206,parent,supported,S1502|S2105|S2400|S2701,Tree only.
 R5011,P3201,P3206,parent,supported,S1502|S2105|S2400,Tree only.
-R5012,P3200,P3207,parent,supported,S1502|S2100|S2101|S2105,Tree only.
+R5012,P3200,P3207,parent,supported,S1502|S2100|S2101|S2105|S2701,Tree only.
 R5013,P3201,P3207,parent,supported,S1502|S2101|S2105,Tree only.
 R5014,P3208,P3200,parent,supported,S1502|S2402,Tree only; see Q752.
 R5015,P3209,P3200,parent,supported,S1502|S2402,Tree only; see Q752.
@@ -1334,7 +1333,7 @@ R8607,P052,P5405,parent,supported,S2306,Birth index names mother Lois (S2306).
 R9100,P5701,P3201,parent,supported,S2402,"Bride's father in the 1884 Villarosa marriage of Franciscus Mineo and Michaela Carluccio (S2402). The same couple's children were baptised at Villarosa in 1894 and 1896 (S2403, S2404), and Paul names his mother Micelina Carlucci (S2400)."
 R9101,P5702,P3201,parent,supported,S2402,Bride's mother in the 1884 Villarosa marriage (S2402).
 R9102,P5701,P5702,spouse,supported,S2402,Named together as the bride's parents in 1884 (S2402); no marriage record seen.
-R9103,P3200,P5700,parent,supported,S2403,Father 'Franciscus Mineo' in the 1896 baptism index (S2403).
+R9103,P3200,P5700,parent,supported,S2403|S2701,Father 'Franciscus Mineo' in the 1896 baptism index (S2403).
 R9104,P3201,P5700,parent,supported,S2403,Mother 'Michaela Carluccio' in the 1896 baptism index (S2403).
 R9600,P2600,P6002,parent,lead,S2501|S2502,"Gasparo's father Pietro, living 1655; same couple identified by mother's full name and Assoro origin."
 R9601,P2601,P6002,parent,lead,S2501|S2502,'q[uonda]m Mariae de Vita' in 1675.
@@ -1393,3 +1392,10 @@ R11132,P7012,P7019,parent,supported,S2908|S2921,
 R11133,P7013,P7019,parent,supported,S2908|S2921,
 R11134,P1557,P7020,spouse,supported,S2902,The 2007 obituary lists daughter Rosie Norris with husband Mike. Whether Mike is Kevin's father is not stated (Q1293).
 R11135,P7020,P1556,parent,family,S807|S2902,Confirmed by Joseph; Mike Norris is named as Rosemary's husband in the 2007 obituary (S2902).
+R10500,P6600,P6601,spouse,supported,S2702,"Married 4 Jan 1903, San Nicola dell'Alto, act 4 (S2702)."
+R10501,P6602,P6600,parent,supported,S2702,'figlio del fu Francesco' (S2702).
+R10502,P6603,P6600,parent,supported,S2702,"Mother Pilittera Concetta, of Strongoli (S2702)."
+R10503,P6604,P6601,parent,supported,S2702,'figlia di Salvatore' (S2702).
+R10504,P6605,P6601,parent,supported,S2702,"Mother Ferraro Clementina, of Villarosa (S2702)."
+R10505,P6602,P6603,spouse,supported,S2702,Named as Giuseppe's father and mother in S2702; their marriage itself not seen.
+R10506,P6604,P6605,spouse,supported,S2702,Named as Rosa's father and mother in S2702; their marriage itself not seen.
