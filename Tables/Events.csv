@@ -217,3 +217,33 @@ E151,P221,Christening,1 January 1790,1790,"Valguarnera Caropepe, Sicily",support
 E152,P221,Death,5 February 1790,1790,"Valguarnera Caropepe, Sicily",supported,S105,
 E153,P222,Christening,20 March 1791,1791,"Valguarnera Caropepe, Sicily",supported,S105,
 E154,P223,Baptism,14 January 1796,1796,"Valguarnera Caropepe, Sicily",supported,S105,
+E700,P008|P009,Residence,"1932, 1936 and 1940",1932,"311 First Street, Rochester, New York",supported,S400|S401|S402|S404,Joseph listed as a laborer in 1932 and 1936. Angelo (P006) listed there as a student in 1940.
+E701,P006,Residence,1940,1940,"311 First Street, Rochester, New York",supported,S402,"Student, living with his parents."
+E702,P014|P040,Residence,1932,1932,"183 First Street, Rochester, New York",supported,S400,Same street as his brother Joseph at no. 311.
+E703,P014|P040,Residence,1936,1936,"73 Sander Street, Rochester, New York",supported,S401,
+E704,P014|P040,Residence,1940,1940,"62 Aurora Street, Rochester, New York",supported,S402,A Jennie Campione (tailoress) and Thos (student) lived at the same address; see Q203.
+E705,P014,Occupation,1932-1940,1932,"Rochester, New York",supported,S400|S401|S402,Shoe worker.
+E706,P038|P039,Residence,1939-1940,1939,"311 First Street, Rochester, New York",supported,S403|S404,Andrew Scibona and Jennie lived in the same house as her parents.
+E707,P039,Occupation,1940,1940,"Rochester, New York",supported,S403,Tailor.
+E708,P195|P703,Marriage,1954,1954,"Brooklyn, New York",supported,S405,License index.
+E709,P196|P704,Marriage,1955,1955,"Brooklyn, New York",supported,S406,License index.
+E710,P194|P705,Marriage,date not seen,,New York City,lead,S407,
+E711,P706,Birth,21 April 1927,1927,"Bronx, New York",supported,S408,
+E712,P706,Military service,Second World War,1944,,supported,S408,U.S. Army; inurned with military honors.
+E713,P194|P706,Marriage,about 1981,1981,,lead,S408,'Wife of 32 years' in May 2013. Lead because the bride's identity is inferred.
+E714,P706,Residence,"until 1988, then 1988-2013",1988,"New Milford, Connecticut; then Port Charlotte, Florida",supported,S408,
+E715,P706,Death,16 May 2013,2013,"Port Charlotte, Florida",supported,S408,"At home, aged 86."
+E716,P706,Burial,May 2013,2013,"Restlawn Memorial Gardens, Port Charlotte, Florida",supported,S408,"Inurnment; memorial Mass at San Antonio Catholic Church, 23 May 2013."
+E717,P024,Death,1976,1976,"last residence Fairfield, Connecticut",lead,S409,SSDI snippet for 'Alfred Interlicchia'; birth date not seen.
+E718,P025,Death,1990,1990,,lead,S409,SSDI snippet for 'Rose Interlicchia'; birth date not seen.
+E719,P708,Birth,25 March 1921,1921,,supported,S410,"The notice is headed Rochester, her residence; it does not clearly state a birthplace."
+E720,P707|P708,Marriage,before 1945,1944,,supported,S414,Their son Thomas Jr. was born 22 January 1945.
+E721,P707,Residence,1940,1940,"62 Aurora Street, Rochester, New York",lead,S402,"'Thos, student' at Philip Campione's house; that this is the same Thomas is inferred."
+E722,P707,Death,before 6 December 2011,2011,,supported,S410,Predeceased his wife.
+E723,P708,Death,6 December 2011,2011,"Rochester, New York",supported,S410,No calling hours; memorial Mass planned for spring 2012.
+E724,P708,Burial,December 2011,2011,"Holy Sepulchre Cemetery, Rochester, New York",supported,S410,Private interment.
+E725,P709,Birth,about 1925-1926,1925,,supported,S411,Aged 89 at death in February 2015.
+E726,P709,Death,4 February 2015,2015,"Rochester, New York",supported,S411,Cared for at St. Ann's Home.
+E727,P709,Burial,February 2015,2015,"Holy Sepulchre Cemetery, Rochester, New York",supported,S411,"Funeral Mass 11 February 2015, St. Ann's Home chapel, 1500 Portland Avenue."
+E728,P710,Death,before February 2015,2014,,supported,S411,
+E729,P711,Death,before 27 July 2020,2020,,supported,S412,

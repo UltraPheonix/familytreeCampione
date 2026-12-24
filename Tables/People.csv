@@ -21,7 +21,6 @@ P019,Angelo Lauria,Angelus Lauria,deceased,supported,S007,Father of Caterina.
 P020,Giuseppa Scibona,Josepha Scibona|Josepha Libona|Giuseppa Libona|Josepha Laibona,deceased,supported,S007|S088|S089|S091|S092,"Mother of Caterina. Caterina's 1906 marriage index reads Libona, but the marriages and baptisms of five of her children read Scibona (S088, S089, S091, S092; Laibona in S090), so Scibona is very probably right."
 P021,Angelo Campione (born 1912),Angelus Campione,unknown,supported,S016,"Elder child of the same couple. The name was used again in 1922, which suggests he died young, but no death record has been found."
 P022,Tom Campione,,deceased,supported,S002,Predeceased his brother Angelo.
-P023,Jenny Campione,,deceased,supported,S002,"Predeceased her brother Angelo. Possibly the Vincenza who married in 1927, since Jenny was a common American form of that name."
 P024,Alfred Interlicchio,Alfredo,deceased,supported,S003|S032|S033|S079,"Born at Strongoli, a hill town above the Ionian coast, and settled in Brooklyn. He registered for the draft there in 1942, aged 43."
 P025,Rose Mineo,Rosina; Rose Interlicchio,deceased,supported,S003|S033|S034|S077|S078,"Born at San Nicola dell'Alto, an Arbereshe village founded by Albanian settlers in the 1500s, where the Arbereshe language is still spoken. Mineo is one of the village's surnames."
 P026,Giuseppe Campione (about 1803-1855),,deceased,supported,S023|S024|S025,"Married at 45 to a bride of 19, and died five years later, when his son Gaetano was three."
@@ -36,8 +35,8 @@ P034,Luigi Sottile,Aloysius Sottile,deceased,supported,S024|S028|S103|S104,"Died
 P035,Sebastiana di Sano,Sebastiana Di Sano,deceased,supported,S024|S028|S103|S104,
 P036,Ambrogio Mugavero,,deceased,supported,S021|S083|S084|S085|S086|S087,"Father of Vincenza, Filippo Giuseppe, Filippo and Giuseppa (S083-S087). The 1873 marriage index gives his surname as Borgese, but every baptism of his children names him Ambrogio Mugavero, so Borgese is an indexing error."
 P037,Caterina Gianforte,,deceased,supported,S021|S083|S084|S086|S087,
-P038,Vincenza Campione,,deceased,supported,S031,Seventeen when she married in 1927.
-P039,Andrew Seibona,,unknown,supported,S031,Spelling as indexed.
+P038,"Vincenza ""Jenny"" Campione",Jenny Campione|Jennie Scibona,deceased,supported,S002|S031|S403|S404,"Seventeen when she married Andrew Scibona in 1927 (S031). The 1939-1940 Rochester directories list 'Scibona Andrew (Jennie)' at 311 First Street, her parents' house (S403, S404), so she is the sister Jenny named in Angelo's obituary (S002). Predeceased Angelo. Merged on 24 Dec 2026 with the former P023 (Jenny)."
+P039,Andrew Scibona,Andrew Seibona,unknown,supported,S031|S403|S404,"Tailor, of 311 First Street, Rochester, in 1940 (S403). The 1927 marriage index reads 'Seibona'."
 P040,Francesca Lamartina,,unknown,supported,S030,Nineteen when she married in 1919.
 P041,James Urey Smith III,,unknown,supported,S001|S035,"A Louisville lawyer. Identified by his uncommon full name, city and profession."
 P042,Catherine Elizabeth Smith,Catherine Elizabeth Gunther,unknown,family,S001|S081,"Born Catherine Elizabeth Gunther, daughter of Carl Gunther and Eileen Caldwell (S081)."
@@ -256,3 +255,15 @@ P220,Maria Anna Sottile,,deceased,supported,S104,Brother or sister of Concetta; 
 P221,Francesco Ferrera,,deceased,supported,S105,Brother or sister of Gaetana; child of Vittorio Ferrera and Apollonia Franchino. Christened 1 January 1790; died 5 February 1790.
 P222,Paolo Ferrera,,deceased,supported,S105,Brother or sister of Gaetana; child of Vittorio Ferrera and Apollonia Franchino. Christened 20 March 1791.
 P223,Gaetano Rosario Ferrera,,deceased,supported,S105,"Brother or sister of Gaetana; child of Vittorio Ferrera and Apollonia Franchino. Born and baptised 14 January 1796. Indexed as a boy, Cajetanus Rosarius. Gaetana herself (born about 1798 by her death age) has not been found; if the sex were misread, this could be her."
+P700,Krista Campione,,living,supported,S002|S003,Named as the wife of Joseph (P004) in his parents' obituaries of 2013 and 2020. Living: name only.
+P701,Kathleen Campione,Kathy; Kathleen DelVecchio,living,supported,S002|S003,"Daughter of Angelo and Michaelina, named in both their obituaries. Living: name only."
+P702,Anthony DelVecchio,,living,supported,S002|S003,"Husband of Kathleen (P701), named in both obituaries. Living: name only."
+P703,Vincent Briganti,,unknown,supported,S405,Married Palma Interlicchio in Brooklyn in 1954 (index).
+P704,Josephine Bartolillo,Josephine Interlicchio,unknown,supported,S406,Married Salvatore Interlicchio in Brooklyn in 1955 (index).
+P705,Alfonse A. Rivoli,,unknown,lead,S407,"Only from a paywalled marriage-index snippet naming Carmela S. Interlicchio. Probably the father of James and Alfred Rivoli named in S408. Possible matches with dates (an Alfonse Rivoli 1924-2008, an Alfonso Rivoli 1921-1989) are unproven."
+P706,Frank J. D'Alimonte,,deceased,supported,S408,"Born in the Bronx; WWII Army veteran; employee representative, Large Division, Pitney Bowes. Lived in New Milford, Conn., then Port Charlotte, Florida, from 1988. Very probably the husband of Connie (Carmela) Interlicchio: see R1007."
+P707,Thomas J. Campione Sr.,Thos Campione,deceased,supported,S410|S414|S411|S412,"Rochester. Husband of Katherine Mallo; brother of Frances T. Russolesi and Joseph P. Campione. Died before December 2011. Probably a son of Filippo and Francesca (lead, R1008): a 'Thos, student' lived at Philip and Frances Campione's house in 1940, and he named sons Philip and Angelo. He is probably NOT Angelo's brother Tom (P022): his sister Frances is not among Angelo's siblings in S002."
+P708,Katherine Isabel Mallo,Katherine Campione,deceased,supported,S410|S414,"Wife of Thomas J. Campione Sr.; mother of five. Cared for at The Friendly Home, Rochester, before her death."
+P709,Frances T. Campione,Frances Russolesi,deceased,supported,S411|S410,Born Campione; wife of Charles Russolesi; sister of Thomas J. Sr. and Joseph P. Probably a daughter of Filippo and Francesca (lead): her name matches her presumed mother's.
+P710,Charles Russolesi,,deceased,supported,S411,Husband of Frances T. Campione; died before her (before 2015). Their son Jack Charles Russolesi (1947-2018) is not entered.
+P711,Joseph P. Campione,,deceased,supported,S412|S410|S411,"Rochester. Husband of Joan Madelyn Laemlein (1932-2020, not entered: born after 1925); died before July 2020. Brother of Thomas J. Sr. and Frances: his widow was sister-in-law to both, and aunt to Thomas's daughters."

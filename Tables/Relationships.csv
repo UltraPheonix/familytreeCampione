@@ -13,8 +13,6 @@ R011,P008,P021,parent,supported,S016,
 R012,P009,P021,parent,supported,S016,
 R013,P008,P022,parent,supported,S002,
 R014,P009,P022,parent,supported,S002,
-R015,P008,P023,parent,supported,S002,
-R016,P009,P023,parent,supported,S002,
 R017,P024,P007,parent,supported,S003|S033,
 R018,P025,P007,parent,supported,S003|S033,
 R019,P019,P009,parent,supported,S007,
@@ -49,8 +47,8 @@ R047,P034,P027,parent,supported,S024|S028,
 R048,P035,P027,parent,supported,S024|S028,
 R049,P036,P011,parent,supported,S021,
 R050,P037,P011,parent,supported,S021,
-R051,P008,P038,parent,supported,S031,
-R052,P009,P038,parent,supported,S031,
+R051,P008,P038,parent,supported,S002|S031,
+R052,P009,P038,parent,supported,S002|S031,
 R053,P038,P039,spouse,supported,S031,
 R054,P014,P040,spouse,supported,S030,
 R055,P002,P003,spouse,supported,S002,
@@ -418,3 +416,21 @@ R352,P032,P222,parent,supported,S105,
 R353,P033,P222,parent,supported,S105,
 R354,P032,P223,parent,supported,S105,
 R355,P033,P223,parent,supported,S105,
+R1000,P004,P700,spouse,supported,S002|S003,Named as Joseph's wife in both obituaries. See Q200.
+R1001,P006,P701,parent,supported,S002|S003,
+R1002,P007,P701,parent,supported,S002|S003,
+R1003,P701,P702,spouse,supported,S002|S003,
+R1004,P195,P703,spouse,supported,S405,Index only. Her later surname Balsam (S003) implies a second marriage; see Q208.
+R1005,P196,P704,spouse,supported,S406,Index only.
+R1006,P194,P705,spouse,lead,S407,Paywalled index snippet; date and place not seen.
+R1007,P194,P706,spouse,lead,S003|S408|S407,"Michaelina's sister was 'Connie (D'Alimonte)' in 2013, when Michaelina lived in Florida. Frank D'Alimonte of Port Charlotte, Florida, died 2013, married 32 years to Connie, and his children include James and Alfred Rivoli; Carmela S. Interlicchio married an Alfonse A. Rivoli, and her father was Alfred. Strong but circumstantial: no record names her as Frank's wife."
+R1008,P014,P707,parent,lead,S402|S410,"1940: 'Thos, student' living at Phillip and Frances Campione's house, 62 Aurora. Thomas named sons Philip and Angelo. Nothing names his parents."
+R1009,P040,P707,parent,lead,S402|S410,As R1008.
+R1010,P014,P709,parent,lead,S411|S410,Sister of Thomas (R1016); named Frances like Filippo's wife Francesca. No record names her parents.
+R1011,P040,P709,parent,lead,S411|S410,As R1010.
+R1012,P014,P711,parent,lead,S412,Brother of Thomas and Frances (R1017). No record names his parents.
+R1013,P040,P711,parent,lead,S412,As R1012.
+R1014,P707,P708,spouse,supported,S410|S414,Married by 1945.
+R1015,P709,P710,spouse,supported,S411,
+R1016,P707,P709,sibling,supported,S410|S411,"Frances Russolesi, born Campione, was sister-in-law of Thomas's widow."
+R1017,P707,P711,sibling,supported,S410|S411|S412,"Joseph P.'s widow Joan was sister-in-law to Katherine and to Frances, and aunt to Thomas's daughters Frances and Donna."
