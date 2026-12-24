@@ -438,7 +438,7 @@ E1650,P224|P1822|P1823|P1824|P1825|P1826,Census,1910,1910,"Bridgeport, Connectic
 E1651,P1828,Birth,December 1858,1858,Connecticut,supported,S1020,
 E1652,P1828|P1829,Marriage,29 April 1883,1883,"Bridgeport, Fairfield County, Connecticut",supported,S1020|S1917,
 E1653,P1829,Birth,about 1862,1862,Canada,supported,S1020,
-E1654,P1822,Birth,about 1850,1850,England,lead,S1021,
+E1654,P1822,Birth,February 1845 (1900 census; about 1850 in 1910),1845,Ireland (England in 1910),supported,S1901|S1021,
 E1655,P1822,Immigration,1867,1867,United States,lead,S1021,
 E1656,P250,Birth,12 January 1860,1860,"Rising Sun, Ohio County, Indiana",supported,S1023,Replaces '1860' from the shared tree.
 E1657,P250|P1835|P1836|P1837|P1838|P1839|P1840,Census,1880,1880,"Humboldt, Coles County, Illinois",supported,S1024,
@@ -674,8 +674,8 @@ E4334,P3503,Burial,1997,1997,"Maplewood Cemetery, Henrietta, Monroe County, New 
 E4335,P4500,Death,25 May 2005,2005,"San Diego, California",supported,S2000,
 E4336,P4500,Birth,about 1947,1947,"Rochester, New York",supported,S2000,Age 58 at death; estimated year.
 E4337,P4500,Occupation,2005,2005,,supported,S2000,Heavy-equipment operator.
-E4000,P1822|P1823,Marriage,22 June 1882,1882,"Bridgeport, Fairfield, Connecticut",lead,S1900,"Thos Fitzpatrick (about 39) and Abigail Segerson (29). Same couple as the 1900/1910 household only by name, age and town."
-E4001,P1822|P1823|P224|P1824|P1825|P1826|P4200,Census,1900,1900,"Bridgeport, Fairfield, Connecticut",lead,S1901,"Thomas (Feb 1845 Ireland), Abbie (Feb 1854 Ireland, immigrated 1872), Thomas, John J., Mary, William (Mar 1892), Abbie (Jan 1896)."
+E4000,P1822|P1823,Marriage,22 June 1882,1882,"Bridgeport, Fairfield, Connecticut",supported,S1900,"Thos Fitzpatrick (about 39) and Abigail Segerson (29). Same couple as the 1900/1910 household only by name, age and town."
+E4001,P1822|P1823|P224|P1824|P1825|P1826|P4200,Census,1900,1900,"Bridgeport, Fairfield, Connecticut",supported,S1901,"Thomas (Feb 1845 Ireland), Abbie (Feb 1854 Ireland, immigrated 1872), Thomas, John J., Mary, William (Mar 1892), Abbie (Jan 1896)."
 E4002,P1822,Death,1915,1915,,lead,S1902,"Find a Grave index: Thomas Fitzpatrick 1844-1915, buried Stratford."
 E4003,P1823,Death,12 July 1913,1913,,lead,S1902,"Find a Grave index: Abigail Segerson Fitzpatrick, 1854 - 12 Jul 1913, buried Stratford."
 E4004,P224,Burial,1968,1968,"Stratford, Fairfield, Connecticut",supported,S1903,"Find a Grave index: William Joseph Fitzpatrick Sr., 21 Mar 1892 - 17 Jan 1968."
@@ -703,3 +703,4 @@ E4025,P4204|P4205|P1828|P4206|P4207|P4208|P4209|P4210|P4211|P4212,Census,1860,18
 E4026,P4204|P4205|P1828|P4211,Census,1880,1880,"Bridgeport, Fairfield, Connecticut",lead,S1920,"Henry stated as son; also 1870 (Mary, Rosa, Emily, Michael, Henry)."
 E4027,P4204,Death,29 October 1883,1883,,lead,S1921,"Find a Grave index (born 1820, buried Stratford); burial record 29 Oct 1883 Bridgeport."
 E4028,P4205,Death,28 January 1899,1899,,lead,S1921,"Find a Grave index Mary Gilligan O'Hara, born 1819; buried Stratford."
+E4029,P1823,Birth,February 1854,1854,Ireland,supported,S1901,1900 census; England in 1910 (S1021).
