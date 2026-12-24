@@ -111,6 +111,13 @@ def main():
     template = (ROOT / "Tools" / "viewer.html").read_text(encoding="utf-8")
     check(template.count("__TABLES__") == 1, "Missing template marker")
     counts = {t: len(rows) for t, rows in data.items()}
+    try:
+        from layout import whole_family_layout
+        lay = whole_family_layout(data)
+    except Exception:
+        lay = None
+    if lay:
+        data = dict(data, Layout=lay)
     raw = json.dumps(data, ensure_ascii=True).replace("<",r"\u003c").replace(">",r"\u003e").replace("&",r"\u0026")
     out = ROOT / "Results" / "Family tree.html"
     out.parent.mkdir(exist_ok=True)

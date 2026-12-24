@@ -389,6 +389,12 @@ body[data-view="family"] #treeView{right:0;bottom:0;background:var(--bg)}
   .prow{padding:11px 14px;gap:11px}.prow .mono{width:36px;height:36px;font-size:14px}.prow .nm{font-size:16px}
   .prow .rl{display:none}
 }
+body[data-view="all"] .whopill,body[data-view="all"] .orow:nth-child(2),body[data-view="all"] .orow.dnpill{display:none}
+.circ{padding:18px 18px 12px;display:flex;flex-direction:column;align-items:center}
+.circ svg{width:100%;max-width:520px;height:auto}
+.circkey{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:center;font-size:13px;color:var(--muted);margin-top:10px}
+.circkey i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.circkey i.e{background:#E1E6ED}
 /* tree chrome */
 .optbtn{border:1px solid var(--rule);background:var(--sheet);border-radius:10px;height:40px;padding:0 14px;font-weight:500;cursor:pointer;box-shadow:0 2px 8px rgba(28,43,74,.08)}
 .optbtn:hover,.optbtn[aria-expanded="true"]{border-color:var(--ink)}
@@ -497,7 +503,7 @@ body.pages #pageView{display:block}
     <button class="tb-back" id="back" aria-label="Go back">&#8592;</button>
     <div class="tb-title"><b id="tname"></b><span id="tkin"></span></div>
     <div class="seg vseg" role="radiogroup" aria-label="Chart style">
-      <button data-v="family" role="radio">Family</button><button data-v="tree" role="radio">Tree</button><button data-v="fan" role="radio">Ancestors fan</button><button data-v="life" role="radio">Timeline</button>
+      <button data-v="family" role="radio">Family</button><button data-v="tree" role="radio">Tree</button><button data-v="all" role="radio">Everyone</button><button data-v="fan" role="radio">Ancestors fan</button><button data-v="life" role="radio">Timeline</button>
     </div>
   </div>
   <div class="notes"><div class="tip" id="tip" hidden>Click anyone to put them in the centre. Drag to move around, and scroll or pinch to zoom. <button id="tipx" aria-label="Dismiss">Got it</button></div><div class="hint" id="hint" hidden></div><div class="hint pick" id="pickbar" hidden></div></div>
@@ -715,6 +721,59 @@ function layout(fid){
   return {N,E,U,RH,CW,CH,VG,pf,cf,sf,sibf,inBlood:!JB||JB.has(fid)};
 }
 
+/* everyone: a layered layout of the whole tree */
+function layoutAll(){
+  const {CW,CH,HG,VG}=dims();const U=CW+HG,RH=CH+VG;const L=st.leads;
+  if(!L&&D.Layout&&D.Layout.nodes[st.focus]){ // precomputed whole-family layout (Tools/layout.py), proven links only
+    const Ly=D.Layout,sx=U/(Ly.w+22),sy=RH/118,f=Ly.nodes[st.focus];const N=new Map(),E=[];
+    for(const id in Ly.nodes){if(!P.has(id))continue;const [x,y]=Ly.nodes[id];N.set(id,{key:id,id,x:(x-f[0])*sx,y:Math.round((y-f[1])/118)*RH,role:id===st.focus?'focus':'all',dup:false})}
+    const lead=(a,b)=>{const r=relBetween(a,b);return (r&&r.status==='lead')||isLeadP(a)||isLeadP(b)};const seen=new Set();
+    for(const n of N.values())for(const sp of spouses(n.id,false)){const m=N.get(sp);if(m&&m.y===n.y&&Math.abs(m.x-n.x)<=U*1.25){const k=[n.id,sp].sort().join('+');if(!seen.has(k)){seen.add(k);E.push({t:'mar',a:n.x<m.x?n.id:sp,b:n.x<m.x?sp:n.id,lead:lead(n.id,sp)})}}}
+    const grp=new Map();
+    for(const n of N.values()){const ps=parents(n.id,false).filter(y=>N.has(y)&&N.get(y).y===n.y-RH);if(!ps.length)continue;const k=ps.slice().sort().join('+');if(!grp.has(k))grp.set(k,{ps,kids:[]});grp.get(k).kids.push(n.id)}
+    for(const {ps,kids} of grp.values()){const par=ps.length>1&&Math.abs(N.get(ps[0]).x-N.get(ps[1]).x)<=U*1.25?ps:[ps[0]];E.push({t:'fam',par,kids,lead:false})}
+    const fg=0;return {N,E,U,RH,CW,CH,VG,pf:id=>parents(id,false),cf:id=>children(id,false),sf:id=>spouses(id,false),sibf:id=>siblings(id,false),inBlood:true,genOffset:(()=>{const k=kin(st.focus);return ((k.b||0)-(k.a||0))})()};
+  }
+  const ok=id=>P.has(id)&&(L||!isLeadP(id));
+  const gen=new Map([[ME,0]]);const q=[ME];
+  while(q.length){const x=q.shift();const g=gen.get(x);
+    for(const y of parents(x,L)) if(ok(y)&&!gen.has(y)){gen.set(y,g-1);q.push(y)}
+    for(const y of spouses(x,L)) if(ok(y)&&!gen.has(y)){gen.set(y,g);q.push(y)}
+    for(const y of children(x,L)) if(ok(y)&&!gen.has(y)){gen.set(y,g+1);q.push(y)}
+    for(const y of siblings(x,L)) if(ok(y)&&!gen.has(y)){gen.set(y,g);q.push(y)}}
+  if(!gen.has(st.focus)&&P.has(st.focus))gen.set(st.focus,0);
+  const rows=new Map();for(const [id,g] of gen){if(!rows.has(g))rows.set(g,[]);rows.get(g).push(id)}
+  const gs=[...rows.keys()].sort((a,b)=>a-b);
+  const unitsBy=new Map();
+  for(const g of gs){const ids=rows.get(g).sort((a,b)=>(line(a)+surname(P.get(a).name)).localeCompare(line(b)+surname(P.get(b).name))||(by(a)||0)-(by(b)||0));
+    const us=[],used=new Set();
+    for(const id of ids){if(used.has(id))continue;const u=[id];used.add(id);
+      const sp=spouses(id,L).find(x=>gen.get(x)===g&&!used.has(x));if(sp){u.push(sp);used.add(sp);u.sort((a,b)=>(sex(a)==='F')-(sex(b)==='F'))}
+      us.push(u)}
+    unitsBy.set(g,us)}
+  const X=new Map();const avg=a=>a.length?a.reduce((s,v)=>s+v,0)/a.length:null;
+  const place=(g,keyFn)=>{const us=unitsBy.get(g);const k=us.map((u,i)=>({u,v:keyFn?keyFn(u):null,i}));
+    for(const o of k){o.d=o.v!=null;if(o.v==null)o.v=avg(o.u.filter(m=>X.has(m)).map(m=>X.get(m)))??o.i*U}
+    k.sort((a,b)=>a.v-b.v);let cur=-Infinity;let sd=0,sa=0,n=0;
+    for(const o of k){const w=o.u.length*U;let left=o.v-(w-U)/2;if(left<cur)left=cur;o.u.forEach((m,j)=>X.set(m,left+j*U));cur=left+w+HG;if(o.d){sd+=o.v;sa+=left+(w-U)/2;n++}}
+    if(n){const dx=(sd-sa)/n;for(const o of k)o.u.forEach(m=>X.set(m,X.get(m)+dx))}
+    unitsBy.set(g,k.map(o=>o.u))};
+  const parX=u=>avg(u.flatMap(m=>parents(m,L).filter(y=>X.has(y)).map(y=>X.get(y))));
+  const kidX=u=>avg(u.flatMap(m=>children(m,L).filter(y=>X.has(y)).map(y=>X.get(y))));
+  for(const g of gs)place(g,null);
+  for(let it=0;it<5;it++){for(const g of gs)place(g,parX);for(const g of [...gs].reverse())place(g,kidX)}
+  for(const g of gs)place(g,parX);
+  const fx=X.get(st.focus)||0,fg=gen.get(st.focus)||0;
+  const N=new Map(),E=[];
+  for(const [id,x] of X)N.set(id,{key:id,id,x:x-fx,y:(gen.get(id)-fg)*RH,role:id===st.focus?'focus':'all',dup:false});
+  const lead=(a,b)=>{const r=relBetween(a,b);return (r&&r.status==='lead')||isLeadP(a)||isLeadP(b)};
+  for(const us of unitsBy.values())for(const u of us)if(u.length===2)E.push({t:'mar',a:u[0],b:u[1],lead:lead(u[0],u[1])});
+  const grp=new Map();
+  for(const id of N.keys()){const ps=parents(id,L).filter(y=>N.has(y)&&gen.get(y)===gen.get(id)-1);if(!ps.length)continue;const k=ps.slice().sort().join('+');if(!grp.has(k))grp.set(k,{ps,kids:[]});grp.get(k).kids.push(id)}
+  for(const {ps,kids} of grp.values()){const par=ps.length>1&&Math.abs(N.get(ps[0]).x-N.get(ps[1]).x)<=U+1?ps:[ps[0]];E.push({t:'fam',par,kids,lead:kids.some(c=>ps.some(p0=>lead(p0,c)))})}
+  return {N,E,U,RH,CW,CH,VG,pf:id=>parents(id,L),cf:id=>children(id,L),sf:id=>spouses(id,L),sibf:id=>siblings(id,L),inBlood:true,genOffset:fg};
+}
+
 /* hidden-relative counts */
 function hiddenCount(id,shown,Lx){
   let n=0;const all=new Set([...Lx.pf(id),...Lx.cf(id),...Lx.sf(id)]);for(const x of all) if(!shown.has(x)) n++;return n;
@@ -725,7 +784,7 @@ const world=$('#world'),nodesEl=$('#nodes'),linksEl=$('#links'),tv=$('#treeView'
 const live=new Map(); // key -> element
 let lastPos=new Map();
 function renderTree(prevFocus){
-  const Lx=layout(st.focus);const {N,E,CW,CH,VG,RH}=Lx;
+  const Lx=st.view==='all'?layoutAll():layout(st.focus);const {N,E,CW,CH,VG,RH}=Lx;
   const shown=new Set([...N.values()].map(n=>n.id));const L=st.leads||isLeadP(st.focus);
   const origin=lastPos.get(st.focus)||{x:0,y:0};
   const seen=new Set();
@@ -743,6 +802,7 @@ function renderTree(prevFocus){
     else if(n.role==='sib')k=words(1,1,n.id);
     else if(n.role==='spouse')k=W(n.id,'husband','wife','spouse');
     else if(n.role==='desc')k=words(0,g,n.id);
+    else if(n.role==='all')k=shortKin(n.id);
     else if(n.role==='inlaw')k=g===1?W(n.id,'son-in-law','daughter-in-law','child’s spouse'):'grandchild’s spouse';
     else k='';
     k=k?k.charAt(0).toUpperCase()+k.slice(1):'';
@@ -771,7 +831,7 @@ function renderTree(prevFocus){
   // row labels
   const ys=[...new Set([...N.values()].map(n=>n.y))].sort((a,b)=>a-b);
   const glab=g=>g===-1?'Parents':g===-2?'Grandparents':g===-3?'Great-grandparents':g<-3?(-g-2)+'× great-grandparents':g===1?'Children':g===2?'Grandchildren':g===3?'Great-grandchildren':g>3?(g-2)+'× great-grandchildren':'';
-  st.rows=ys.map(y=>({y,t:y===0?'':glab(Math.round(y/RH))})).filter(r=>r.t);
+  const go0=Lx.genOffset||0;st.rows=ys.map(y=>{const g=Math.round(y/RH)+go0;return {y,t:st.view==='all'?(g===0?'Joseph’s generation':glab(g)):(y===0?'':glab(Math.round(y/RH)))}}).filter(r=>r.t);
   const minX=y=>Math.min(...[...N.values()].filter(n=>n.y===y).map(n=>n.x));
   $('#wlabs').innerHTML=st.rows.map(r=>`<div class="wl" style="left:${minX(r.y)-CW/2-14}px;top:${r.y}px">${r.t}</div>`).join('');
   lastPos=new Map();for(const n of N.values()) if(!n.dup) lastPos.set(n.id,{x:n.x,y:n.y});
@@ -794,14 +854,16 @@ function camera(prevFocus){
 }
 function fit(anim){
   const r=tv.getBoundingClientRect();const b=st.bbox;if(!b)return;const pad=isMobile()?30:70;
-  const bw=b.x1-b.x0,bh=b.y1-b.y0;let k=Math.min((r.width-pad)/bw,(r.height-pad-120)/bh,1.05);k=Math.max(k,isMobile()?0.6:0.85);st.k=k;
+  const bw=b.x1-b.x0,bh=b.y1-b.y0;
+  if(st.view==='all'){const k=Math.max(0.12,Math.min(0.9,(r.height-170)/bh));st.k=k;st.tx=r.width/2;st.ty=54+(r.height-54-60)/2-(b.y0+b.y1)/2*k;applyCam(anim);return}
+  let k=Math.min((r.width-pad)/bw,(r.height-pad-120)/bh,1.05);k=Math.max(k,st.view==='all'?0.04:(isMobile()?0.6:0.85));st.k=k;
   const cx=(b.x0+b.x1)/2,cy=(b.y0+b.y1)/2;
   st.tx=r.width/2-cx*k;st.ty=54+(r.height-54-60)/2-cy*k;
   // if fitting pushed the focus off screen, centre on focus instead
   const fx=st.tx,fy=st.ty;if(fx<0||fx>r.width||fy<0||fy>r.height){st.tx=r.width/2;st.ty=r.height/2}
   applyCam(anim);store.set('k',st.k);
 }
-function zoomAt(f,cx,cy,anim){const k2=Math.min(2.2,Math.max(0.2,st.k*f));const r=tv.getBoundingClientRect();cx=cx==null?r.width/2:cx;cy=cy==null?r.height/2:cy;
+function zoomAt(f,cx,cy,anim){const k2=Math.min(2.2,Math.max(st.view==='all'?0.04:0.2,st.k*f));const r=tv.getBoundingClientRect();cx=cx==null?r.width/2:cx;cy=cy==null?r.height/2:cy;
   st.tx=cx-(cx-st.tx)*(k2/st.k);st.ty=cy-(cy-st.ty)*(k2/st.k);st.k=k2;applyCam(anim);store.set('k',st.k)}
 
 /* pan, zoom, click */
@@ -811,7 +873,7 @@ function zoomAt(f,cx,cy,anim){const k2=Math.min(2.2,Math.max(0.2,st.k*f));const 
     if(pts.size===1){start={x:e.clientX,y:e.clientY,tx:st.tx,ty:st.ty,card:e.target.closest('.card')};moved=false}
     else if(pts.size===2){const [a,b]=[...pts.values()];pinch={d:Math.hypot(a.x-b.x,a.y-b.y),k:st.k,tx:st.tx,ty:st.ty,cx:(a.x+b.x)/2,cy:(a.y+b.y)/2};moved=true}});
   tv.addEventListener('pointermove',e=>{if(!pts.has(e.pointerId))return;pts.set(e.pointerId,{x:e.clientX,y:e.clientY});const r=tv.getBoundingClientRect();
-    if(pinch&&pts.size===2){const [a,b]=[...pts.values()];const d=Math.hypot(a.x-b.x,a.y-b.y);const k2=Math.min(2.2,Math.max(0.2,pinch.k*d/pinch.d));const cx=pinch.cx-r.left,cy=pinch.cy-r.top;
+    if(pinch&&pts.size===2){const [a,b]=[...pts.values()];const d=Math.hypot(a.x-b.x,a.y-b.y);const k2=Math.min(2.2,Math.max(st.view==='all'?0.04:0.2,pinch.k*d/pinch.d));const cx=pinch.cx-r.left,cy=pinch.cy-r.top;
       st.tx=cx-(cx-pinch.tx)*(k2/pinch.k);st.ty=cy-(cy-pinch.ty)*(k2/pinch.k);st.k=k2;applyCam(false);return}
     if(!start)return;const dx=e.clientX-start.x,dy=e.clientY-start.y;if(!moved&&Math.hypot(dx,dy)>5){moved=true;tv.classList.add('drag')}
     if(moved){st.tx=start.tx+dx;st.ty=start.ty+dy;applyCam(false)}});
@@ -841,7 +903,7 @@ $('#optbtn').onclick=e=>{e.stopPropagation();const o=$('#opts');o.hidden=!o.hidd
 document.addEventListener('pointerdown',e=>{if(!e.target.closest('.hud.bl')){$('#opts').hidden=true;$('#optbtn').setAttribute('aria-expanded',false)}});
 $('#back').onclick=()=>{if(history.length>1)history.back();else go(ME)};
 $('#tipx').onclick=()=>{store.set('tip',1);$('#tip').hidden=true};if(!store.get('tip',0))$('#tip').hidden=false;
-document.querySelectorAll('.vseg button').forEach(b=>b.onclick=()=>{st.view=b.dataset.v;store.set('view2',st.view);syncControls();renderView()});
+document.querySelectorAll('.vseg button').forEach(b=>b.onclick=()=>{if(b.dataset.v==='all'&&st.view!=='all'){st.k=Math.min(st.k,0.6)}st.view=b.dataset.v;store.set('view2',st.view);syncControls();renderView()});
 $('#grab').onclick=()=>document.body.classList.toggle('open');
 
 /* ---------- monograms ---------- */
@@ -881,7 +943,7 @@ function renderFamily(){
   const allSrc=new Set(split(p.source_ids));for(const e of ev) split(e.source_ids).forEach(x=>allSrc.add(x));for(const r of RELS.get(id)||[]) if(relOk(r,L)) split(r.source_ids).forEach(x=>allSrc.add(x));
   const srcs=[...allSrc].filter(x=>S.has(x)).sort((a,b)=>+a.slice(1)-+b.slice(1));
   const qs=(QS.get(id)||[]).filter(q=>q.status==='open'&&!/helper|proposed update/i.test(q.question+' '+q.next_search));
-  const tabs=`<nav class="tabs" style="--line:${lineVar(id)}" aria-label="Views"><button class="on" data-v="family">Family</button><button data-v="tree">Tree</button><button data-v="fan">Ancestors fan</button><button data-v="life">Timeline</button><span class="sp"></span></nav>`;
+  const tabs=`<nav class="tabs" style="--line:${lineVar(id)}" aria-label="Views"><button class="on" data-v="family">Family</button><button data-v="tree">Tree</button><button data-v="all">Everyone</button><button data-v="fan">Ancestors fan</button><button data-v="life">Timeline</button><span class="sp"></span></nav>`;
   $('#alt').innerHTML=`<div class="pp" style="--line:${lineVar(id)}">
    <header class="hero">${mono(id)}<div><h1>${esc(p.name)}</h1>${datesLine?`<p class="dates">${datesLine}</p>`:''}${placeLine?`<p class="places">${esc(placeLine)}</p>`:''}<p class="rel">${esc(id===ME?'This is you':kinLabel(id,true))}</p>${p.aliases?`<p class="aka">Also recorded as ${esc(split(p.aliases.replace(/;/g,'|')).slice(0,4).join(', '))}</p>`:''}</div></header>
    ${tabs}
@@ -889,6 +951,7 @@ function renderFamily(){
      ${living?`<div class="livebox">${esc(first)} is living, so only the name is kept here, for privacy.</div>`:''}
      <section class="blk"><h2>Parents</h2>${parHTML}</section>
      ${(sps.length||kids.length)?'':'<!--'}<section class="blk"><h2>${sps.length>1?'Marriages and children':'Spouse and children'}${kids.length?`<small>${kids.length} ${kids.length===1?'child':'children'}</small>`:''}</h2>${famHTML}</section>${(sps.length||kids.length)?'':'-->'}
+     ${parents(id,L).length?`<section class="blk"><h2>Ancestors<small>four generations; click any name</small></h2><div class="reg circ">${fanSVG(id,4,true)}<div class="circkey">${Object.entries(LINENAME).filter(([k,v])=>v).map(([k,v])=>`<span><i style="background:var(--l-${k})"></i>${esc(v.replace(' line',''))}</span>`).join('')}<span><i class="e"></i>Not yet found</span></div></div></section>`:''}
      ${sibHTML?`<section class="blk"><h2>Brothers and sisters<small>${sibs.length}</small></h2>${sibHTML}</section>`:''}
      ${!living&&p.notes?`<section class="blk"><h2>About ${esc(first)}</h2><div class="reg"><p class="notes2">${linkify(p.notes)}</p></div></section>`:''}
      ${tl?`<section class="blk"><h2>Life events<small>${evs.length}</small></h2>${tl}</section>`:''}
@@ -900,7 +963,8 @@ function renderFamily(){
      <div class="card2"><h3>Explore</h3><div class="acts2"><button data-v="tree">${icon.tree}See ${esc(first)} on the tree</button>${id!==ME?`<a href="#/path/${ME}/${id}">${icon.path}Path between you</a>`:''}<button id="ftrace">${icon.path}Trace a path to someone else</button><a href="#/sheet/${id}">${icon.print}Printable family sheet</a></div></div>
      <div class="card2"><div class="status"><i class="${stInfo[0]}"></i><div>${stInfo[1]}${LINENAME[line(id)]?` On the ${LINENAME[line(id)]}.`:''}</div></div></div>
    </aside></div></div>`;
-  $('#alt').querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{st.view=b.dataset.v;store.set('view2',st.view);syncControls();renderView()});
+  $('#alt').querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{if(b.dataset.v==='all')st.k=Math.min(st.k,0.6);st.view=b.dataset.v;store.set('view2',st.view);syncControls();renderView()});
+  $('#alt').querySelectorAll('.circ path[data-id]').forEach(q=>q.addEventListener('click',()=>go(q.dataset.id)));
   $('#ftrace').onclick=()=>{setPick(id);st.view='tree';store.set('view2','tree');syncControls();renderView()};
   $('#alt').scrollTop=0;
 }
@@ -910,46 +974,45 @@ function shortPlace2(pl){const parts=(pl||'').split(',').map(x=>x.trim()).filter
 function ahnen(id,gens,L){const A=new Map([[1,id]]);for(let n=1;n<2**gens;n++){const x=A.get(n);if(!x)continue;const ps=parents(x,L).slice(0,2).sort((a,b)=>(sex(a)==='F')-(sex(b)==='F'));
   if(ps.length===2){A.set(2*n,ps[0]);A.set(2*n+1,ps[1])}else if(ps.length===1){A.set(sex(ps[0])==='F'?2*n+1:2*n,ps[0])}}return A}
 function renderView(prev){
-  syncControls();const fp=P.get(st.focus);$('#tname').textContent=st.view==='family'?fp.name:st.view==='tree'?'Family of '+fp.name:st.view==='fan'?'Ancestors of '+fp.name:'Lifetimes of '+fp.name+'’s ancestors';$('#tkin').textContent=st.focus===ME?'This is you':kinLabel(st.focus);$('.tbar').style.setProperty('--line',lineVar(st.focus));
-  if(st.view==='tree'){renderTree(prev);return}
+  syncControls();const fp=P.get(st.focus);$('#tname').textContent=st.view==='all'?'Everyone in the tree':st.view==='family'?fp.name:st.view==='tree'?'Family of '+fp.name:st.view==='fan'?'Ancestors of '+fp.name:'Lifetimes of '+fp.name+'’s ancestors';$('#tkin').textContent=st.focus===ME?'This is you':kinLabel(st.focus);$('.tbar').style.setProperty('--line',lineVar(st.focus));
+  if(st.view==='tree'||st.view==='all'){renderTree(prev);return}
   $('#hint').hidden=true;
   if(st.view==='family')renderFamily();else if(st.view==='fan')renderFan();else renderLife();
 }
 const LINEHEX={campione:['#A8412F','#C25B47','#D1786A','#DC958A','#E5AEA6','#ECC4BE','#F1D5D1','#F5E2DF'],papa:['#A9761A','#BE8C2F','#CC9F4D','#D8B26B','#E2C48C','#EAD4AA','#F0E1C3','#F5EBD7'],smith:['#2F6690','#447BA4','#5F92B6','#7DA8C6','#9BBDD4','#B6CFE0','#CCDEEA','#DEE9F2'],gunther:['#4C7A47','#5F8F59','#77A26F','#91B48A','#AAC6A3','#C1D6BB','#D4E3CF','#E4EDE1'],none:['#5B6780','#6E7A92','#8590A6','#9DA6B9','#B4BCCB','#C9CFDA','#D9DEE6','#E6E9EE']};
-function renderFan(){
-  const L=st.leads||isLeadP(st.focus);const G=Math.max(2,Math.min(7,st.up+1));const A=ahnen(st.focus,G,L);
-  const r0=74,rw=g=>g<=3?78:g<=5?68:58;const R=[r0];for(let g=1;g<=G;g++)R.push(R[g-1]+rw(g));
-  const a0=-Math.PI*1.12,a1=Math.PI*0.12; // fan spans about 225 degrees, opening upward
+function fanSVG(fid,G,full){
+  const L=st.leads||isLeadP(fid);const A=ahnen(fid,G,L);
+  const r0=full?62:74,rw=g=>full?(g<=2?66:g<=3?58:50):(g<=3?78:g<=5?68:58);const R=[r0];for(let g=1;g<=G;g++)R.push(R[g-1]+rw(g));
+  const a0=full?-Math.PI:-Math.PI*1.12,a1=full?Math.PI:Math.PI*0.12;
   const pt=(r,a)=>[r*Math.cos(a),r*Math.sin(a)];
   const arc=(ri,ro,s,e)=>{const [x1,y1]=pt(ro,s),[x2,y2]=pt(ro,e),[x3,y3]=pt(ri,e),[x4,y4]=pt(ri,s);const lg=(e-s)>Math.PI?1:0;
     return `M${x1},${y1}A${ro},${ro} 0 ${lg} 1 ${x2},${y2}L${x3},${y3}A${ri},${ri} 0 ${lg} 0 ${x4},${y4}Z`};
-  let out='';let defs='';
+  let out='',defs='';const pre=(full?'fc':'fa')+fid;
   for(let g=1;g<=G;g++){const n0=2**g;const span=(a1-a0)/n0;
     for(let i=0;i<n0;i++){const num=n0+i;const id=A.get(num);const s=a0+i*span,e=s+span;const ri=R[g-1],ro=R[g];
       if(!id){out+=`<path class="empty" d="${arc(ri,ro,s,e)}"/>`;continue}
-      const ln=line(id);const col=(LINEHEX[ln]||LINEHEX.none)[Math.min(g-1,7)];
-      const nm=P.get(id).name;const yr=years(id);
+      const col=(LINEHEX[line(id)]||LINEHEX.none)[Math.min(g-1,7)];const nm=P.get(id).name;const yr=years(id);
       out+=`<path data-id="${id}" class="${isLeadP(id)?'lead':''}" d="${arc(ri,ro,s,e)}" fill="${col}"><title>${esc(nm+(yr?', '+yr:'')+', '+shortKin(id))}</title></path>`;
-      const mid=(s+e)/2,rm=(ri+ro)/2;const arcLen=rm*span;const dark=g>=5;
-      const fill=g>=6?'#33415C':'#fff';
-      if(g<=3){ // text along the arc
-        const pid='fa'+num;const flip=Math.sin(mid)>0.2;const rr=rm+(g===1?6:4);
-        const [sx,sy]=pt(rr,flip?e:s),[ex,ey]=pt(rr,flip?s:e);
-        defs+=`<path id="${pid}" d="M${sx},${sy}A${rr},${rr} 0 0 ${flip?0:1} ${ex},${ey}"/>`;
+      const mid=(s+e)/2,rm=(ri+ro)/2;const arcLen=rm*span;const fill=g>=6?'#33415C':'#fff';
+      if(g<=(full?2:3)){const pid=pre+'_'+num;const flip=Math.sin(mid)>0.2;const rr=rm+(g===1?6:4);
+        const [sx,sy]=pt(rr,flip?e:s),[ex,ey]=pt(rr,flip?s:e);const big=(e-s)>Math.PI?1:0;
+        defs+=`<path id="${pid}" d="M${sx},${sy}A${rr},${rr} 0 ${big} ${flip?0:1} ${ex},${ey}"/>`;
         const fs=g===1?15:g===2?13.5:12;const maxc=Math.floor(arcLen/(fs*0.52));const t=nm.length>maxc?surname(nm):nm;
         out+=`<text font-size="${fs}" style="fill:${fill}" dy="${flip?fs*0.35:0}"><textPath href="#${pid}" startOffset="50%" text-anchor="middle">${esc(t.length>maxc?t.slice(0,maxc-1)+'…':t)}</textPath></text>`;
-        if(yr&&arcLen>60){const [sx2,sy2]=pt(rr-fs*1.25,flip?e:s),[ex2,ey2]=pt(rr-fs*1.25,flip?s:e);defs+=`<path id="${pid}y" d="M${sx2},${sy2}A${rr-fs*1.25},${rr-fs*1.25} 0 0 ${flip?0:1} ${ex2},${ey2}"/>`;
-          out+=`<text class="sm" font-size="11" style="fill:${g>=6?'#5A6680':'rgba(255,255,255,.85)'}" dy="${flip?14:-2}"><textPath href="#${pid}y" startOffset="50%" text-anchor="middle">${esc(yr)}</textPath></text>`}
-      }else{ // radial text
-        const deg=mid*180/Math.PI;const left=Math.cos(mid)<0;const rot=left?deg+180:deg;const fs=g<=5?11.5:10;
+        if(yr&&arcLen>60){const r2=flip?rr+fs*1.2:rr-fs*1.25;const [sx2,sy2]=pt(r2,flip?e:s),[ex2,ey2]=pt(r2,flip?s:e);defs+=`<path id="${pid}y" d="M${sx2},${sy2}A${r2},${r2} 0 ${big} ${flip?0:1} ${ex2},${ey2}"/>`;
+          out+=`<text class="sm" font-size="11" style="fill:rgba(255,255,255,.85)" dy="${flip?4:-2}"><textPath href="#${pid}y" startOffset="50%" text-anchor="middle">${esc(yr)}</textPath></text>`}
+      }else{const deg=mid*180/Math.PI;const left=Math.cos(mid)<0;const rot=left?deg+180:deg;const fs=g<=5?11.5:10;
         const maxc=Math.floor((ro-ri-10)/(fs*0.5));let t=arcLen<fs*1.2?'':(nm.length>maxc?surname(nm):nm);if(t.length>maxc)t=t.slice(0,maxc-1)+'…';
-        const [tx,ty]=pt(rm,mid);if(t)out+=`<text font-size="${fs}" style="fill:${fill}" transform="translate(${tx},${ty}) rotate(${rot})" text-anchor="middle" dy="${fs*0.35}">${esc(t)}</text>`;
-      }
+        const [tx,ty]=pt(rm,mid);if(t)out+=`<text font-size="${fs}" style="fill:${fill}" transform="translate(${tx},${ty}) rotate(${rot})" text-anchor="middle" dy="${fs*0.35}">${esc(t)}</text>`}
     }}
-  const f=P.get(st.focus);
-  out+=`<circle class="ctr" r="${r0-4}"/><text font-size="15" text-anchor="middle" dy="-4">${esc(f.name.length>18?surname(f.name):f.name.split(' ')[0])}</text><text class="sm" font-size="11.5" text-anchor="middle" dy="13">${esc(years(st.focus)||'')}</text>`;
-  const Rm=R[G];const vb=`${-Rm-6} ${-Rm-6} ${2*Rm+12} ${Rm*(1+Math.sin(0.12*Math.PI))+Rm*0.05+r0+20}`;
-  $('#alt').innerHTML=`<div class="fanwrap"><svg class="fan" viewBox="${vb}" role="img" aria-label="Fan chart of ${esc(f.name)}'s ancestors"><defs>${defs}</defs>${out}</svg></div>`;
+  const f=P.get(fid);
+  out+=`<circle class="ctr" r="${r0-4}"/><text font-size="15" text-anchor="middle" dy="-4">${esc(f.name.length>18?surname(f.name):f.name.split(' ')[0])}</text><text class="sm" font-size="11.5" text-anchor="middle" dy="13">${esc(years(fid)||'')}</text>`;
+  const Rm=R[G];const vb=full?`${-Rm-4} ${-Rm-4} ${2*Rm+8} ${2*Rm+8}`:`${-Rm-6} ${-Rm-6} ${2*Rm+12} ${Rm*(1+Math.sin(0.12*Math.PI))+Rm*0.05+r0+20}`;
+  return `<svg class="fan" viewBox="${vb}" role="img" aria-label="Ancestor chart of ${esc(f.name)}"><defs>${defs}</defs>${out}</svg>`;
+}
+function renderFan(){
+  const G=Math.max(2,Math.min(7,st.up+1));
+  $('#alt').innerHTML=`<div class="fanwrap">${fanSVG(st.focus,G,false)}</div>`;
   $('#alt').querySelectorAll('path[data-id]').forEach(p=>p.addEventListener('click',()=>go(p.dataset.id)));
 }
 const HISTORY=[[1775,1783,'American Revolution'],[1846,1852,'Irish famine'],[1861,1865,'U.S. Civil War, Italy unified'],[1880,1924,'Great Italian emigration'],[1914,1918,'First World War'],[1939,1945,'Second World War']];
