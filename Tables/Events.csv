@@ -308,3 +308,19 @@ E325,P173,Birth,21 June 1845,1845,"near Hillman's Rolling Mill, Kentucky",suppor
 E326,P323,Birth,30 July 1838,1838,"Caldwell (now Lyon) County, Kentucky",supported,S205,
 E327,P050|P324,Marriage,24 January 1822,1822,,lead,S211,Find a Grave contributor.
 E328,P302,Marriage,19 July 1865,1865,,supported,S200,"To Laura Holloway, daughter of Robert and Catherine (Boyd) Holloway of Lyon County."
+E909,P238,Birth,12 March 1941,1941,,supported,S805,
+E910,P238,Death,7 December 2009,2009,"Omaha, Douglas County, Nebraska",supported,S805,
+E911,P236|P237|P239|P238,Census,15 April 1950,1950,"Greece, Monroe County, New York",supported,S804,The household also includes the living Margaret and Jeanette.
+E912,P239,Death,29 March 2011,2011,"New Milford, Pennsylvania",supported,S802,"Obituary in The Times-Tribune, Scranton, 31 March 2011."
+E913,P1540,Birth,about 1961,1961,"Rochester, New York",supported,S803,
+E914,P1540,Death,11 August 2010,2010,"Mercy Hospice; residence Throop, Pennsylvania",supported,S803,"Obituary in The Times-Tribune, Scranton, 13 August 2010."
+E915,P254,Birth,7 January 1937,1937,,supported,S806,
+E1300,P030|P031,Marriage,1 September 1767,1767,"Valguarnera Caropepe, Sicily",supported,S701,Church of San Cristoforo; image read.
+E1301,P1304,Baptism,1 October 1772,1772,"Valguarnera Caropepe, Sicily",supported,S700,Born the same day.
+E1302,P028,Baptism,5 February 1779,1779,"Valguarnera Caropepe, Sicily",supported,S703,"Baptised Vincentius et Caetanus, born the same day. Image read."
+E1303,P028|P029,Marriage,8 February 1803,1803,"Valguarnera Caropepe, Sicily",supported,S704,Church marriage at San Cristoforo; image read.
+E1304,P031|P1305,Marriage,17 September 1786,1786,"Valguarnera Caropepe, Sicily",supported,S702,"Her second marriage, as widow of Giuseppe Campione."
+E1305,P028,Birth,5 February 1779,1779,"Valguarnera Caropepe, Sicily",supported,S703,
+E1306,P1300,Death,before 1 September 1767,1767,"Valguarnera Caropepe, Sicily",supported,S701,"Called ""quondam"" (the late) at his son's marriage."
+E1307,P1302,Death,before 1 September 1767,1767,"Valguarnera Caropepe, Sicily",supported,S701,"Called ""quondam"" at his daughter's marriage."
+E1308,P1300|P1301,Marriage,May 1714 (probably 12 May),1714,"Valguarnera Caropepe, Sicily",supported,S705,"Banns 1, 3 and 6 May 1714. Image read."

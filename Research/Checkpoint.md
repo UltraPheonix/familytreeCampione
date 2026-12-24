@@ -6,7 +6,7 @@ Last updated: 24 December 2026, about 14:40 (Lisbon); session started 13:07. Res
 Joseph Campione (P001). Both parent lines: Campione (Sicily) with the Interlicchio and Mineo lines (Calabria), and Smith (Kentucky) with the New England lines above it. Living people: only the details Joseph gave (P001-P003).
 
 ## Branches covered
-- Campione: last supported person Giuseppe Campione, about 1729-1784 (P030), strongest source S027 with S029. Next link: his baptism about 1727-1731, or his marriage to Maria Brunitto, in the Santo Cristoforo registers (S065).
+- Campione: last supported person Antonino Campione (P1306), father of Pietro (married 1714, S705). Next link: Antonino's marriage to Filippa about 1680-1695, or Pietro's baptism, in the Santo Cristoforo registers (S065).
 - Lauria (Caterina's family): Angelo Lauria and Giuseppa Libona (P019, P020) from S007. Next: Caterina's birth about 1883 and her parents' marriage, Valguarnera civil records.
 - Mugavero / Gianforte: Ambrogio Mugavero and Caterina Gianforte (P036, P037) from S021. Next: Vincenza's birth about 1855 and their marriage.
 - Sottile / di Sano and Ferrera / Facchino: from S024, S026, S028. Next: their marriages, 1810s-1830s.
@@ -29,7 +29,7 @@ Inbox is empty. No photos, documents or interviews have been supplied yet.
 - Open-web searches for Interlicchio, Mugavero, Lauria and Libona in Calabria and Sicily return nothing useful (24 Dec 2026).
 
 ## Next three actions
-1. P028, P030 Campione: the Valguarnera parish registers on FamilySearch, signed in (films 004096150, 004096343 and neighbours). Gaetano's baptism (1765-1780), Giuseppe and Maria Brunitto's marriage (1750-1774), and Giuseppe's baptism (1728-1730). Helper F is reading them.
+1. P028, P030 Campione: the Valguarnera parish registers on FamilySearch, signed in (films 004096150, 004096343 and neighbours). Gaetano's baptism (1765-1780), Giuseppe and Maria Brunitto's marriage (1750-1774), and Giuseppe's baptism (1728-1730). Helper F read the 1714, 1767, 1772, 1779, 1786 and 1803 acts (S700-S705) before it was stopped; merged.
 2. P024, P025: Alfred Interlicchio and Rosina Mineo's 1920 marriage at Barnesboro, Cambria County, Pennsylvania. A PA application names both sets of parents. Helper E is searching.
 3. P236 (Q033): Samuel Papa's arrival in New York (about 1919-1925) or naturalization, to prove Filippo Papa as his father. Helper E is searching.
 

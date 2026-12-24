@@ -609,3 +609,41 @@ R2235,P233,P1524,parent,supported,S800,Grandchild of Eileen Gunther with the Gun
 R2236,P1510,P1524,parent,supported,S800,Grandchild of Eileen Gunther with the Gunther surname; Frederick is her only son.
 R2237,P233,P1525,parent,supported,S800,Grandchild of Eileen Gunther with the Gunther surname; Frederick is her only son.
 R2238,P1510,P1525,parent,supported,S800,Grandchild of Eileen Gunther with the Gunther surname; Frederick is her only son.
+R2239,P002,P1530,parent,family,S801,
+R2240,P003,P1530,parent,family,S801,
+R2241,P001,P1530,sibling,family,S801,
+R2242,P002,P1531,parent,family,S801,
+R2243,P003,P1531,parent,family,S801,
+R2244,P001,P1531,sibling,family,S801,
+R2245,P002,P1532,parent,family,S801,
+R2246,P003,P1532,parent,family,S801,
+R2247,P001,P1532,sibling,family,S801,
+R2260,P239,P1540,parent,supported,S803|S802,
+R2261,P254,P1540,parent,supported,S803|S802,
+R2262,P239,P1541,parent,supported,S802,
+R2263,P254,P1541,parent,supported,S802,
+R2264,P239,P1542,parent,supported,S802,
+R2265,P254,P1542,parent,supported,S802,
+R2266,P239,P1543,parent,supported,S802,
+R2267,P254,P1543,parent,supported,S802,
+R2268,P239,P1544,parent,lead,S802,The 2011 index calls her a daughter; the 2010 index lists her as a grandchild or another relative (Q403).
+R2269,P254,P1544,parent,lead,S802,The 2011 index calls her a daughter; the 2010 index lists her as a grandchild or another relative (Q403).
+R2270,P239,P1545,parent,lead,S802,The 2011 index calls her a daughter; the 2010 index lists her as a grandchild or another relative (Q403).
+R2271,P254,P1545,parent,lead,S802,The 2011 index calls her a daughter; the 2010 index lists her as a grandchild or another relative (Q403).
+R2272,P239,P1546,parent,lead,S802,The 2011 index calls her a daughter; the 2010 index lists her as a grandchild or another relative (Q403).
+R2273,P254,P1546,parent,lead,S802,The 2011 index calls her a daughter; the 2010 index lists her as a grandchild or another relative (Q403).
+R1900,P1300,P030,parent,supported,S701,Named as father in the groom's line of the 1767 marriage.
+R1901,P1301,P030,parent,supported,S701,Named as mother in the 1767 marriage.
+R1902,P1300,P1301,spouse,supported,S701,"""jugalium"" in the 1767 marriage."
+R1903,P1302,P031,parent,supported,S701|S702,
+R1904,P1303,P031,parent,supported,S701|S702,
+R1905,P1302,P1303,spouse,supported,S701|S702,
+R1906,P030,P1304,parent,supported,S700,
+R1907,P031,P1304,parent,supported,S700,"Mother written ""Maria Burnito""."
+R1908,P031,P1305,spouse,supported,S702,Married 1786 as widow of Giuseppe Campione.
+R1909,P1306,P1300,parent,supported,S705,
+R1910,P1307,P1300,parent,supported,S705,Her surname is uncertain.
+R1911,P1306,P1307,spouse,supported,S705,
+R1912,P1308,P1301,parent,supported,S705,
+R1913,P1309,P1301,parent,supported,S705,
+R1914,P1308,P1309,spouse,supported,S705,

@@ -17,7 +17,9 @@ Joseph (P001), then Christopher (P002), then Joseph Angelo (P004). Then Angelo C
 | 6 | Gaetano Campione (1851-1923) and Vincenza Mugavero, baptised 23 Feb 1855 | S021-S023, S083 |
 | 7 | Giuseppe Campione (died 1855) and Concetta Sottile, baptised 19 Aug 1830, who married again in 1860 | S024, S025, S100-S102 |
 | 8 | Gaetano Campione (died 1841) and Gaetana Ferrera (died 1847); children baptised 1814, 1818, 1828 | S026, S027, S096-S098 |
-| 9 | Giuseppe Campione (about 1729-1784) and Maria Brunitto | S027, S029 |
+| 9 | Giuseppe Campione (about 1729-1784) and Maria Brunitto, married 1 September 1767 | S027, S029, S701, S702 |
+| 10 | Pietro Campione (died by 1767) and Francesca Gravina, married May 1714 | S701, S705 |
+| 11 | Antonino Campione and Filippa Mardena(?), named at their son's 1714 marriage | S705 |
 
 The wives' families are now traced too:
 - Lauria: Angelo Lauria and Giuseppa Scibona (S088-S094).
@@ -60,7 +62,7 @@ Grandmother Catherine was born Gunther, daughter of Carl H. Gunther and Eileen C
 
 ## What we still cannot say
 
-- Who Giuseppe Campione's parents were. His baptism (about 1729) and marriage are not indexed; the parish books from 1630 survive and are filmed (S065).
+- Antonino Campione's own baptism and marriage (about 1660-1690) are not yet found; the parish books from 1630 survive and are filmed (S065). Filippa's surname is hard to read in the 1714 act.
 - Which of the two 1875 baby Giuseppes is ours (S013), and how old Gaetana Ferrera really was (Q006).
 - Whether Benjamin Smith of Bethel was the son of Benjamin and Abigail (Sprague) Smith of Pomfret, Connecticut. It is very likely, but it is still a lead (Q150).
 - Whether the emigrant Aquila Chase was the son of the Chesham family. The memoir's descent back to about 1455 is disputed (Q010, Q014).
@@ -68,6 +70,6 @@ Grandmother Catherine was born Gunther, daughter of Carl H. Gunther and Eileen C
 
 ## Three next searches
 
-1. **The 1727-1731 baptism books of Santo Cristoforo, Valguarnera** (FamilySearch, signed in): look for Giuseppe Campione, or his marriage to Maria Brunitto about 1765-1773. Either one names his parents.
+1. **The 1680-1695 marriage books of Santo Cristoforo, Valguarnera** (FamilySearch, signed in): look for Antonino Campione and Filippa; their marriage would name the next generation. Pietro's baptism (about 1688-1694) is the other way in.
 2. **Alfred Interlicchio's birth act**, Strongoli, 1 January 1899 (FamilySearch catalogue 728392). It names his father and Rosalie's maiden name.
 3. **The Pomfret, Connecticut town births** (Barbour index): Benjamin, son of Benjamin and Abigail, born 6 December 1753. A match would carry the Smith line into the Sprague family of Duxbury.

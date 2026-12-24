@@ -25,10 +25,10 @@ P024,Alfred Interlicchio,Alfredo,deceased,supported,S003|S032|S033|S079,"Born at
 P025,Rose Mineo,Rosina; Rose Interlicchio,deceased,supported,S003|S033|S034|S077|S078,"Born at San Nicola dell'Alto, an Arbereshe village founded by Albanian settlers in the 1500s, where the Arbereshe language is still spoken. Mineo is one of the village's surnames."
 P026,Giuseppe Campione (about 1803-1855),,deceased,supported,S023|S024|S025,"Married at 45 to a bride of 19, and died five years later, when his son Gaetano was three."
 P027,Concetta Sottile,,deceased,supported,S021|S023|S024|S028|S100|S101|S102,"Widowed at 24 with a small son. She very probably married again, to Francesco Costanzo, at Valguarnera on 3 November 1860 (S102)."
-P028,Gaetano Campione (died 1841),,deceased,supported,S024|S026|S027,
-P029,Gaetana Ferrera,,deceased,supported,S024|S026,"Her death act says 49, which would make her too young to be the mother of a son born about 1803. One of the ages must be wrong."
-P030,Giuseppe Campione (about 1729-1784),Joseph Campione,deceased,supported,S027|S029,"The earliest proven ancestor. His name comes from his son's death act. The 1784 burial, with a wife Maria 'Bruniro', is very probably his."
-P031,Maria Brunitto,Maria Bruniro,deceased,supported,S027|S029,
+P028,Gaetano Campione (died 1841),,deceased,supported,S024|S026|S027|S703|S704,Baptised Vincenzo Gaetano on 5 February 1779 (S703); son of Giuseppe Campione and Maria Brunitto; married Gaetana Ferrera on 8 February 1803 (S704).
+P029,Gaetana Ferrera,,deceased,supported,S024|S026|S704,"Daughter of Vittorio Ferrera and Apollonia Franchino; married Gaetano Campione on 8 February 1803 (S704). Her death act says 49, which is too young for a bride of 1803; one of the ages must be wrong."
+P030,Giuseppe Campione (about 1729-1784),Joseph Campione,deceased,supported,S027|S029|S701|S702|S704,Son of the late Pietro Campione and Francesca Gravina; married Maria Brunitto on 1 September 1767 (S701). The 1784 burial with a wife Maria fits: Maria was his widow by 1786 (S702).
+P031,Maria Brunitto,Maria Bruniro,deceased,supported,S027|S029|S700|S701|S702|S703|S704,"Daughter of the late Antonino Brunitto and Rosa Rizzo; married Giuseppe Campione 1767 (S701) and, as his widow, Felice Oliveri on 17 September 1786 (S702)."
 P032,Vittorio Ferrera,,deceased,supported,S026|S105,Father of Gaetana and of children baptised 1790-1796 (S105).
 P033,Apollonia Franchino,Appolonia Facchino|Apollonia Franchina,deceased,supported,S026|S105,Mother of Gaetana. Her children's baptisms of 1790-1796 index her surname as Franchino (S105); Gaetana's death act reads Facchino (S026).
 P034,Luigi Sottile,Aloysius Sottile,deceased,supported,S024|S028|S103|S104,"Died 23 September 1849, aged about 48 (S103). Father of at least six children born 1829-1840 (S104)."
@@ -281,9 +281,9 @@ P234,Carleen Kunkel,,unknown,supported,S110,"Catherine's brother or sister, name
 P235,Gwen Summ,,unknown,supported,S110,"Catherine's brother or sister, named in their mother Eileen's obituary (S110). Name only."
 P236,"Salvatore ""Samuel"" J. Papa",Samuel J. Papa|Salvatore Papa|Sam Papa,deceased,supported,S112|S113|S117,"Margret's father. Born in Italy on 29 February or 3 March 1916 (S117, S112); in rural Monroe County in 1935 and in Syracuse in 1940 with his wife Margaret and baby Diana (S113); lived in Greece, New York, by 1949. US Army. Married Margaret Gillespie for 51 years. Died at Greece on 27 November 2017, aged 101 (S112)."
 P237,Margaret Gillespie,Margaret Gillespie Papa,deceased,supported,S112|S113|S117|S118|S119,"Born 22 September 1917 at St. Charles, Illinois, daughter of Harrison V. Gillespie and Hazel Bidle (S118); with her family at Ecorse, Michigan, in 1930 (S119); wife of Samuel Papa for 51 years (S112); died 14 December 1989 (S118)."
-P238,Richard Papa,,deceased,supported,S112,"Son of Samuel and Margaret; died before his father, in 2009 per the shared tree (S112, S117)."
-P239,Diana Lee Papa,Diana Janes,deceased,supported,S112|S113|S117,"Born 1939-1940 (aged under 1 in April 1940, S113); married Robert Janes; died before her father, in 2011 per the shared tree (S112, S117)."
-P240,Jeanette P. Papa,Jeanette P. Yeager,unknown,supported,S112,"Daughter of Samuel and Margaret, married name Yeager (S112). Name only."
+P238,Richard Harrison Papa,,deceased,supported,S112|S804|S805,"Son of Samuel and Margaret; born 12 March 1941; died 7 December 2009 at Omaha, Nebraska, before his father (S804, S805, S112)."
+P239,Diana Lee Papa,Diana Janes,deceased,supported,S112|S113|S117|S802|S803|S804,"Born about 1940 at Syracuse, New York; married Robert W. Janes; lived at Harford and New Milford, Pennsylvania, worked as a book packer; died 29 March 2011, before her father (S802, S803, S112)."
+P240,Jeanette P. Papa,Jeanette P. Yeager,living,supported,S112,Living: name only.
 P241,Peter Embrey,,living,supported,S112,Living: name only.
 P242,"Filippo ""Philip Francis"" Papa",Philip Papa|Philip Francis Papa,deceased,supported,S114|S115|S117,"Born 9 March 1887 at Castiglione di Sicilia, son of Antonino Papa and Isabella Laviano (S114). In Rochester by 1942 (S115). Probably Samuel's father (see R link and S116). Died about June 1972 in Italy per the shared tree (S117)."
 P243,Antonino Papa,,deceased,supported,S114|S117,"Father of Filippo (S114). Born about 1839; married Isabella Laviano on 29 April 1872, per the shared tree (S117)."
@@ -297,7 +297,7 @@ P250,George R. Gillespie,George Robertson Gillespie,deceased,supported,S117|S120
 P251,Margaret VanOsdal,Margaret Valaria VanOsdol|Minnie V. Gillespie,deceased,supported,S117|S120|S122,"""Minnie V."" in the 1900 census (S122). 1863-1949 per the shared tree (S117)."
 P252,Henry Bidle,,deceased,lead,S117,"1857-1893, per the shared tree."
 P253,Sarah E. Ingram,Sarah E. Bidle|Sarah Elizabeth Ingram,deceased,supported,S117|S123,"Hazel's mother, a widow at Casey, Illinois, in 1900 and 1910 (S123). Maiden name Ingram and dates 1862-1934 from the shared tree (S117)."
-P254,Robert William Janes,,deceased,supported,S112|S117,Husband of Diana Papa; 1937-2014 per the shared tree; died before his father-in-law (S112).
+P254,Robert William Janes,,deceased,supported,S112|S117|S802|S803|S806,"Husband of Diana Papa; born 7 January 1937; lived at Harford, Pennsylvania; 1937-2014 per the shared tree; died before his father-in-law (S806, S112)."
 P255,Mary Gillespie,,unknown,supported,S119,"Margaret Gillespie's brother or sister, in the 1930 household at Ecorse, Michigan (S119). Name only."
 P256,Donald Gillespie,,unknown,supported,S119,"Margaret Gillespie's brother or sister, in the 1930 household at Ecorse, Michigan (S119). Name only."
 P257,Arthur Gillespie,,unknown,supported,S119,"Margaret Gillespie's brother or sister, in the 1930 household at Ecorse, Michigan (S119). Name only."
@@ -367,3 +367,23 @@ P1522,Troy Gunther,,living,supported,S800,Living: name only.
 P1523,Brooke Gunther,,living,supported,S800,Living: name only.
 P1524,Sophia Gunther,,living,supported,S800,Living: name only.
 P1525,Deanna Gunther,,living,supported,S800,Living: name only.
+P1530,James Campione,,living,family,S801,Living: name only.
+P1531,Maggie Campione,Margaret,living,family,S801|S003,Living: name only.
+P1532,Catherine Elizabeth Campione,,living,family,S801,Living: name only.
+P1540,Russell W. Janes,,deceased,supported,S803|S802,"Son of Robert W. and Diana (Papa) Janes; born about 1961 at Rochester, New York; electrician; lived at Throop, Pennsylvania; died 11 August 2010 at Mercy Hospice (S803)."
+P1541,Diana Dick,,living,supported,S802|S803,Living: name only.
+P1542,Richard Janes,,living,supported,S802|S803,Living: name only.
+P1543,Robert Janes,,living,supported,S802,Living: name only.
+P1544,Kerry Cubiotti,Kerry Ann Cubiotti,living,lead,S802|S803,Living: name only.
+P1545,Candace Janes,,living,lead,S802|S803,Living: name only.
+P1546,Lauren Dick,,living,lead,S802|S803,Living: name only.
+P1300,Pietro Campione,Petrus Campione,deceased,supported,S701,"Father of Giuseppe (P030). Dead by 1 Sep 1767, when his son married (S701: ""q[uonda]m Petri""). A FamilySearch Family Tree profile (L1ZC-HYP, a lead) gives him a birth about 1690 and a marriage to Francesca Gravina in 1714; not checked."
+P1301,Francesca Gravina,Francisca Gravina,deceased,supported,S701,"Mother of Giuseppe (P030); living on 1 Sep 1767 (S701: ""viventis Franciscae Gravina""). Wife of Pietro Campione."
+P1302,Antonino Brunitto,Antoninus Brunitto,deceased,supported,S701|S702,Father of Maria Brunitto (P031). Dead by 1767 (S701) and named again in 1786 (S702).
+P1303,Rosa Rizzo,Rosa Rizzo Brunitto,deceased,supported,S701|S702,Mother of Maria Brunitto (P031). Living in 1767 (S701). Named Rosa clearly in 1786 (S702); the 1767 act is faint at her first name.
+P1304,Rosario Salvatore Campione,Rosarius Salvator Campione,deceased,supported,S700,"Brother of Gaetano (P028); son of Giuseppe Campione and Maria Brunitto, born and baptised 1 Oct 1772 (S700). A FamilySearch Family Tree profile (GGXN-CCB, a lead) says he married Angela Maria Trovato on 30 Aug 1798 and died about 1808; not checked."
+P1305,Felice Oliveri,Felix Oliveri,deceased,supported,S702,"Second husband of Maria Brunitto, widow of Giuseppe Campione; married 17 Sep 1786 (S702). His parents' names are hard to read."
+P1306,Antonino Campione (father of Pietro),Antoninus Campione,deceased,supported,S705,"Father of Pietro Campione (P1300), named at Pietro's marriage in 1714 (S705). Not to be confused with the other Antonino Campiones of Valguarnera (one married Giuseppa Gagliano in 1691, index XQ5X-H9W9, not linked)."
+P1307,Filippa Mardena(?),Philippa Mazzarena|Filippa Mardena,deceased,supported,S705,Mother of Pietro Campione (P1300). Her first name is clear in the 1714 marriage; her surname is not (read Mardena or Mazzarena).
+P1308,Carmelo Gravina,Carmelus Gravina,deceased,supported,S705,"Father of Francesca Gravina (P1301), named at her marriage in 1714."
+P1309,Giovanna Arena(?),Joanna Arena,deceased,supported,S705,Mother of Francesca Gravina (P1301). The surname is probably Arena.
