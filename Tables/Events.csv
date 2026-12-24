@@ -93,7 +93,7 @@ E091,P016,Birth,20 March 1892,1892,"Valguarnera Caropepe, Sicily",supported,S017
 E092,P014,Birth,about 1895,1895,"Valguarnera Caropepe, Sicily",supported,S030,
 E093,P055,Death,2 March 1898,1898,"Princeton, Kentucky",lead,S051,
 E094,P024,Birth,1 January 1899,1899,"Strongoli, Calabria",supported,S032,
-E095,P025,Birth,25 December 1902,1902,"San Nicola dell'Alto, Calabria",supported,S034,
+E095,P025,Birth,25 December 1902,1902,"San Nicola dell'Alto, Calabria",lead,S034,"The 1902 naturalization date (S034) is contradicted by her birth act, which gives 27 Dec 1901 (E3000, S1513)."
 E096,P008|P009,Marriage,21 February 1906,1906,"Valguarnera Caropepe, Sicily",supported,S007,
 E097,P060|P181,Marriage,2 November 1907,1907,,supported,S071,
 E098,P013|P017,Marriage,27 August 1909,1909,"Valguarnera Caropepe, Sicily",supported,S015,
@@ -232,7 +232,6 @@ E714,P706,Residence,"until 1988, then 1988-2013",1988,"New Milford, Connecticut;
 E715,P706,Death,16 May 2013,2013,"Port Charlotte, Florida",supported,S408,"At home, aged 86."
 E716,P706,Burial,May 2013,2013,"Restlawn Memorial Gardens, Port Charlotte, Florida",supported,S408,"Inurnment; memorial Mass at San Antonio Catholic Church, 23 May 2013."
 E717,P024,Death,1976,1976,"last residence Fairfield, Connecticut",lead,S409,SSDI snippet for 'Alfred Interlicchia'; birth date not seen.
-E718,P025,Death,1990,1990,,lead,S409,SSDI snippet for 'Rose Interlicchia'; birth date not seen.
 E719,P708,Birth,25 March 1921,1921,,supported,S410,"The notice is headed Rochester, her residence; it does not clearly state a birthplace."
 E720,P707|P708,Marriage,before 1945,1944,,supported,S414,Their son Thomas Jr. was born 22 January 1945.
 E721,P707,Residence,1940,1940,"62 Aurora Street, Rochester, New York",lead,S402,"'Thos, student' at Philip Campione's house; that this is the same Thomas is inferred."

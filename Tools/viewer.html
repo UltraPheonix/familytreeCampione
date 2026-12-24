@@ -548,7 +548,7 @@ function renderPanel(){
   $('#panel').style.setProperty('--line',lineVar(id));
   const st_=p.status==='lead'?'<span class="badge lead">Unproven lead</span>':p.status==='family'?'<span class="badge fam">Family account</span>':'<span class="badge ok">Supported by records</span>';
   const ln=LINENAME[line(id)]?`<span class="badge">${LINENAME[line(id)]}</span>`:'';
-  const ev=EV.get(id)||[];const findE=re=>ev.find(e=>re.test(e.event||''));
+  const ev=EV.get(id)||[];const exactD=e=>/\b\d{1,2}\s+[A-Za-z]+\s+\d{4}\b/.test(e.date_text||'');const findE=re=>{const c=ev.filter(e=>re.test(e.event||''));return c.find(e=>e.status!=='lead'&&exactD(e))||c.find(e=>e.status!=='lead')||c[0]};
   const born=findE(/^(birth|baptism|christening)/i),died=findE(/^death/i),bur=findE(/^burial/i);
   const fact=(l,e)=>e?`<dt>${l}</dt><dd>${esc(e.date_text||e.sort_year||'')}${e.place?`<br><span style="color:var(--muted)">${esc(e.place)}</span>`:''}</dd>`:'';
   const pars=parents(id,L),sps=spouses(id,L),kids=children(id,L),sibs=siblings(id,L);
