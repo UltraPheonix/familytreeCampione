@@ -352,3 +352,4 @@ This is Kevin Norris's mother's side (Rosemary Sims's ancestry), from FamilySear
   - Abigail (Segerson) Fitzpatrick died on 12 July 1913 at 806 Broad Street, Bridgeport, aged 59 (Bridgeport Evening Farmer).
   - Her notice names a daughter Catherine who was new to the tree.
   - It also says John J. Fitzpatrick had managed the Park theatre.
+- **Gail Maureen Smith** was born to Margaret Fitzpatrick (Kentucky birth index). A Gail M. Smith of the same year and county married William B. Bardenwerper; two Bardenwerper children are recorded to her. These are leads, since the identification rests on name, year and county. Living: names only.

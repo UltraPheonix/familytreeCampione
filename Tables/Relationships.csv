@@ -3211,3 +3211,8 @@ R21402,P261,P13501,parent,supported,S4501|S4502|S4504,"Daughter in the household
 R21403,P263,P13502,spouse,supported,S4505|S4506,Marriage index naming her parents; her death record names him as spouse.
 R19800,P1823,P12500,parent,supported,S4300,Abigail's 1913 death notice names Catherine among her three surviving daughters (S4300).
 R19801,P1822,P12500,parent,lead,S4300,"Probable: the 1913 notice names Catherine as a daughter of Abigail, wife of Thomas, but does not say Thomas was her father (Abigail married Thomas in 1882, S1900)."
+R15150,P9670,P9676,spouse,lead,S3667,Gail M. Smith of the right birth year and county; identity with Gail Maureen rests on that match.
+R15151,P9670,P9677,parent,lead,S3667,Gail M. Smith of the right birth year and county; identity with Gail Maureen rests on that match.
+R15152,P9676,P9677,parent,lead,S3667,Gail M. Smith of the right birth year and county; identity with Gail Maureen rests on that match.
+R15153,P9670,P9678,parent,lead,S3667,Gail M. Smith of the right birth year and county; identity with Gail Maureen rests on that match.
+R15154,P9676,P9678,parent,lead,S3667,Gail M. Smith of the right birth year and county; identity with Gail Maureen rests on that match.
