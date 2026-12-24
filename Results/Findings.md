@@ -108,3 +108,9 @@ Grandmother Catherine was born Gunther, daughter of Carl H. Gunther and Eileen C
 - **Wheeler of Salisbury:** John Wheeler was baptised at Salisbury on 4 November 1591, son of Dominick Wheeler, who married Mercy Jelly there in 1588 and died in 1615/16 (S1409, S1410, S907). This is now the earliest proven generation on the Smith side.
 - **Gillespie:** George Gillespie Sr. married Mary Ann Boyle in Ohio County, Indiana, in 1850 (S1404). His father is probably Dr. Robert Gillespie of Leith, Scotland (1793-1846), but that is still a lead (Q701, Q702).
 - **Folsom, Gilman and Smith alias Foulsham of Norfolk** go back to the 1530s in wills (S1408), but only as leads: the 1938 Folsom genealogy says the Sarah March born 1685 married someone else, so the step from Daniel Chase's wife Sarah March to this family is in doubt (Q700, Q451).
+
+## Update, 24 December 2026: the Campione line to the 1630s
+
+- **Pietro Campione** was baptised Petrus Laurentius on 10 April 1687, son of Antonino and Filippa (S1300).
+- **Antonino Campione and Filippa Mordenca** married at Valguarnera on 5 August 1668 (S1301, image read). The act names his parents, Pietro Campione (living) and the late Maria de Vi[ta], and hers, the late Filippo Mordenca and Domenica Commendo(?).
+- A 1640 baptism of Josepha, daughter of Pietro and Maria Campione "terrae Asori", points to **Assoro** as the family's earlier home (S1302, lead; Q652). Valguarnera was founded only in 1628 and its baptisms start in 1630, so the next step is the Assoro registers.
