@@ -1,0 +1,30 @@
+id,name,aliases,privacy,status,source_ids,notes
+P001,J. C. (living),,living,family,S001,Starting person. Initials only.
+P002,C. C. (living),,living,family,S001,Initials only.
+P003,M. S. C. (living),,living,family,S001,Maternal Smith line. Initials only.
+P004,J. A. C.,,unknown,family,S001,Shown by initials because not confirmed deceased.
+P005,M. C. C.,,unknown,family,S001,Caldwell line. Shown by initials because not confirmed deceased.
+P006,Angelo Campione,Angelo F. Campione,deceased,supported,S001|S002|S004|S008,Identified by the family; the obituary's household matches.
+P007,Michaelina Interlicchio,Mickey; Michaelina P. Campione,deceased,supported,S002|S003,
+P008,Giuseppe Angelo Campione,Joseph Campione; Josephum Campione,deceased,supported,S001|S002|S005|S007|S008|S009|S010|S011,"The immigrant. The middle name Angelo is from family memory. His wife, son, birth year and parents agree across records."
+P009,Caterina Lauria,Catherine Campione; Catherinam Lauria,deceased,supported,S002|S004|S007|S008|S012,Records imply births from about 1883 to 1885.
+P010,Gaetano Campione,Cajetano Campione,deceased,supported,S005|S007|S014|S015|S017|S018|S019,"Father of Giuseppe. Life dates come from a shared tree and are leads. Do not confuse with Gaetano Campione (1870-1956) of Rochester, husband of Maria Lombardo."
+P011,Vincenza Mugavero,Vincentia Mugavero; Vincenza Mocanara,deceased,supported,S005|S006|S007|S017|S018,Surname badly garbled in some indexes. Named in full in the 1906 marriage and the 1890 and 1892 baptisms.
+P012,Ambrogio Campione,Ambrosio,deceased,supported,S004|S014,Named by his nephew Angelo; the marriage gives the same parents' first names.
+P013,Concetta Campione,,deceased,supported,S004|S015,Named by her nephew Angelo; the marriage gives the same parents' first names.
+P014,Filippo Campione,Phillip,deceased,supported,S004|S019,"Named by his nephew Angelo. The shared tree gives 1895-1957, which would fit a Phillip Campione buried in Rochester; not yet proved."
+P015,Josepha Campione,Giuseppa,unknown,supported,S018,
+P016,Rosa Campione,,unknown,supported,S017,
+P017,Francesco Spitalieri,,unknown,supported,S015,Born about 1878; son of Salvatore and Giovanna Miraglia.
+P018,Gentile Bonetto,,unknown,supported,S014,Born about 1894; daughter of Cristoforo and Carmela Cali. Spelling as indexed.
+P019,Angelo Lauria,Angelus Lauria,deceased,supported,S007,Father of Caterina.
+P020,Josepha Libona,Giuseppa Libona,deceased,supported,S007,Mother of Caterina. Surname as indexed; the page image needs checking.
+P021,Angelo Campione (born 1912),Angelus Campione,unknown,supported,S016,"Elder child of the same couple. The name was used again in 1922, which suggests he died young, but no death record has been found."
+P022,Tom Campione,,deceased,supported,S002,Predeceased his brother Angelo.
+P023,Jenny Campione,,deceased,supported,S002,Predeceased her brother Angelo. Married name unknown.
+P024,Alfred Interlicchio,,unknown,supported,S003,
+P025,Rose Interlicchio,,unknown,supported,S003,Maiden name unknown.
+P026,Giuseppe Campione (born about 1815),,deceased,lead,S020,"Farmer, according to the shared tree."
+P027,Concetta Sottile,,deceased,lead,S020,Born about 1830 according to the shared tree.
+P028,Gaetano Campione (died 1841),,deceased,lead,S020,
+P029,Gaetana Ferrera,,deceased,lead,S020,1798-1847 according to the shared tree.

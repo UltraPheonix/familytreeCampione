@@ -1,0 +1,13 @@
+# Private inputs stay off GitHub. The tables and results here are a reviewed edition: living people are initials only.
+/Family notes.txt
+/Inbox/
+/Research/Public records/
+/Research/Working copies/
+*.ged
+*.gedcom
+*.zip
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.env*

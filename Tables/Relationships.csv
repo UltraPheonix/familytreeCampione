@@ -1,0 +1,41 @@
+id,from_id,to_id,type,status,source_ids,notes
+R001,P002,P001,parent,family,S001,
+R002,P003,P001,parent,family,S001,
+R003,P004,P002,parent,family,S001,
+R004,P005,P002,parent,family,S001,
+R005,P006,P004,parent,supported,S001|S002,
+R006,P007,P004,parent,supported,S001|S003,
+R007,P006,P007,spouse,supported,S002|S003,
+R008,P008,P006,parent,supported,S002|S004|S008,
+R009,P009,P006,parent,supported,S002|S004|S008,
+R010,P008,P009,spouse,supported,S007|S008|S012,
+R011,P008,P021,parent,supported,S016,
+R012,P009,P021,parent,supported,S016,
+R013,P008,P022,parent,supported,S002,
+R014,P009,P022,parent,supported,S002,
+R015,P008,P023,parent,supported,S002,
+R016,P009,P023,parent,supported,S002,
+R017,P024,P007,parent,supported,S003,
+R018,P025,P007,parent,supported,S003,
+R019,P019,P009,parent,supported,S007,
+R020,P020,P009,parent,supported,S007,
+R021,P010,P008,parent,supported,S005|S007,Two different kinds of record agree: his 1906 marriage and his 1937 Social Security application.
+R022,P011,P008,parent,supported,S005|S007,Two different kinds of record agree.
+R023,P010,P011,spouse,supported,S007|S018|S019,Couple proved by their children's records. The 1873 marriage date is a lead.
+R024,P010,P012,parent,supported,S004|S014,
+R025,P011,P012,parent,supported,S004|S014,
+R026,P010,P013,parent,supported,S004|S015,
+R027,P011,P013,parent,supported,S004|S015,
+R028,P010,P014,parent,supported,S004|S019,
+R029,P011,P014,parent,supported,S004|S019,
+R030,P010,P015,parent,supported,S018,
+R031,P011,P015,parent,supported,S018,
+R032,P010,P016,parent,supported,S017,
+R033,P011,P016,parent,supported,S017,
+R034,P013,P017,spouse,supported,S015,
+R035,P012,P018,spouse,supported,S014,
+R036,P026,P010,parent,lead,S019|S020,Shared tree only.
+R037,P027,P010,parent,lead,S019|S020,Shared tree only.
+R038,P026,P027,spouse,lead,S020,
+R039,P028,P026,parent,lead,S020,Shared tree only.
+R040,P029,P026,parent,lead,S020,Shared tree only. She would have been about 17.

@@ -1,0 +1,9 @@
+id,person_ids,question,status,next_search,source_ids,notes
+Q001,P010|P026|P027,Were Gaetano's parents Giuseppe Campione and Concetta Sottile?,open,"Open the 1873 marriage and 1923 death acts in Italy, Enna, Civil Registration (State Archive), 1866-1944.",S019|S020,
+Q002,P026|P028|P029,Was that Giuseppe the son of Gaetano Campione and Gaetana Ferrera?,open,Open the May 1850 marriage act in the Valguarnera marriage registers on Antenati.,S020,
+Q003,P008,"Which 1875 birth act is Giuseppe's, 97 or 430?",open,Read both acts in the 1875 Valguarnera birth register on FamilySearch.,S013,
+Q004,P008|P009,When did Giuseppe and Caterina sail?,open,"Search New York arrivals, 1906-1917, for Campione and Lauria from Valguarnera. Caterina was there in December 1912.",S009|S016,
+Q005,P019|P020,Who were the parents of Angelo Lauria and Josepha Libona?,open,"Find their marriage in Valguarnera, about 1870-1885. Check the spelling of Libona on the 1906 page image.",S007,
+Q006,P024|P025,Where in Italy did the Interlicchio family come from? Is this the Francavilla connection?,open,Search Brooklyn census and naturalization records for Alfred Interlicchio.,S003,
+Q007,P003,How far back does the Smith line go?,open,"Needs birth years and places for the maternal grandparents, supplied privately.",S001,
+Q008,P005,How far back does the Caldwell line go?,open,"Needs a birth year and place, supplied privately.",S001,

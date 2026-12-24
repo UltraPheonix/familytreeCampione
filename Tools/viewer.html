@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><title>Family tree · Private archive</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:36px 5% 70px;max-width:1190px;background:#faf8f1;color:#243f39;font:16px/1.55 system-ui;overflow-wrap:anywhere}
+h1,h2,h3{font:normal 44px/1.1 Georgia,serif;margin:.45em 0}h2{font-size:31px}h3{font-size:22px}p{margin:.55em 0}a{color:#196258}
+nav,.row{display:flex;gap:7px;flex-wrap:wrap;align-items:center}nav{padding:16px 0;border-block:1px solid #c4d3c9;margin:22px 0}
+small,b{font:600 12px/1.6 system-ui;letter-spacing:.08em;text-transform:uppercase;color:#825130}button,input{background:white;border:1px solid #c8d5cc;padding:9px 13px;border-radius:9px;font:inherit;color:inherit;max-width:100%;text-align:left;cursor:pointer}input{width:100%;cursor:text}
+button:hover,button:focus-visible{border-color:#125547;background:#e4efe7}button.on{color:white;background:#155349}article,aside{background:#fffefa;border:1px solid #dadfd6;border-radius:15px;padding:20px;margin:14px 0;min-width:0}aside{background:#edf2eb}.grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;align-items:start}
+.branch{border-left:1px solid #82a39a;margin-left:12px;padding:6px 0 0 20px}.branch>button{position:relative}.branch>button:before{content:"";position:absolute;width:20px;top:50%;left:-21px;border-top:1px solid #82a39a}.branch .branch{margin-top:2px}
+.row{margin:10px 0}.row button{padding:5px 9px;font-size:14px}hr{border:none;border-top:1px solid #cbd9ce;margin:18px 0}#hits{max-height:240px;overflow:auto}#hits:empty{margin:0}
+@media(max-width:730px){.grid{display:block}body{padding:24px 4%}h1{font-size:37px}article,aside{padding:14px}.branch{margin-left:5px;padding-left:11px}.branch>button:before{width:11px;left:-12px}button{font-size:14px}}
+</style>
+<small>Family history &nbsp; / &nbsp; Private archive</small><h1>Our family tree</h1>
+<div id="info"></div><nav aria-label="Views"></nav><main></main>
+<script type="application/json" id="data">__TABLES__</script>
+<script>
+const D=JSON.parse(document.querySelector('#data').textContent),main=document.querySelector('main'),nav=document.querySelector('nav')
+const all=D.People, ppl=all.filter(x=>x.status!=='lead'), rel=D.Relationships.filter(x=>x.status!=='lead'), events=D.Events.filter(x=>x.status!=='lead').sort((a,b)=>(a.sort_year?+a.sort_year:Infinity)-(b.sort_year?+b.sort_year:Infinity))
+const name=id=>all.find(x=>x.id===id).name, parent=r=>r.type.endsWith('parent'), family=id=>rel.filter(r=>r.person_ids.includes(id))
+function el(box,tag,txt='',cls=''){let x=document.createElement(tag);x.className=cls;x.textContent=txt;box.append(x);return x}
+function btn(box,txt,fn,cls=''){let b=el(box,'button',txt,cls);b.onclick=fn;return b}
+function join(...v){return v.filter(Boolean).join(' · ')}
+function link(box,title,url){if(url){let a=el(box,'a',title);a.href=url;a.target='_blank';a.rel='noopener noreferrer'}}
+function source(box,s){let a=el(box,'article');el(a,'small',join(s.id,s.kind));el(a,'h3',s.title);el(a,'p',join(s.citation,s.locator,s.accessed));el(a,'p',s.notes);let row=el(a,'div','','row');link(row,'Open local file',s.file_link);link(row,'Public record ↗',s.url)}
+function refs(box,x){if(!x.source_ids.length)return;let row=el(box,'div','','row');for(let id of x.source_ids){let s=D.Sources.find(v=>v.id===id);btn(row,id+' · '+s.title,()=>show('Sources',id))}}
+function eventCard(box,e){let a=el(box,'article');el(a,'small',join(e.date_text||e.sort_year,e.place,e.status));el(a,'h3',e.event);el(a,'p',e.person_ids.map(name).join(', '));el(a,'p',e.notes);refs(a,e)}
+let root=ppl[0]?.id,prev=[]
+function person(box,id,extra='',cls=''){btn(box,name(id)+extra,()=>{if(id!==root){prev.push(root);root=id}show('Tree')},cls)}
+function tree(){
+if(!root){let a=el(main,'article');el(a,'small','Getting started');el(a,'h2','Your first branch starts here');el(a,'p','Add a name, a place and a rough decade to Family notes.txt. Put any records in Inbox. Ask Codex to use the four-hour prompt and rebuild this page.');link(a,'Open the starter guide','../START%20HERE.html');return}
+let x=ppl.find(p=>p.id===root),q=el(main,'input');q.type='search';q.placeholder='Find someone by name or alias';q.setAttribute('aria-label',q.placeholder)
+let hits=el(main,'div','','row');q.oninput=()=>{hits.replaceChildren();let s=q.value.trim().toLowerCase();if(!s)return;for(let p of ppl.filter(p=>join(p.name,p.aliases,p.id).toLowerCase().includes(s)))person(hits,p.id,' · '+p.id);if(!hits.children.length)hits.textContent='No match in the main tree.'}
+let g=el(main,'div','','grid'),a=el(g,'article'),b=el(g,'aside');el(a,'small','Ancestors · Select a name to refocus')
+let controls=el(a,'div','','row');if(prev.length)btn(controls,'← Back',()=>{root=prev.pop();show('Tree')});if(root!==ppl[0].id)btn(controls,'Start over',()=>{prev=[];root=ppl[0].id;show('Tree')})
+person(a,root,'','on')
+function draw(box,id,d){let rows=family(id).filter(r=>r.to_id===id&&parent(r));if(d===5){if(rows.length)el(box,'p','Select this name to see earlier generations.');return}
+for(let r of rows){let c=el(box,'div','','branch');person(c,r.from_id);el(c,'div',join(r.type.replaceAll('_',' '),r.status));draw(c,r.from_id,d+1)}}
+draw(a,root,0)
+el(b,'small',join(x.id,x.status,x.privacy));el(b,'h2',x.name);el(b,'p',x.aliases);el(b,'p',x.notes);refs(b,x)
+let shared=new Set()
+for(let r of family(root)){let direct=r.from_id===root,other=direct?r.to_id:r.from_id,kind=r.type.replaceAll('_',' ')
+if(parent(r)&&!direct)for(let t of family(other))if(parent(t)&&t.from_id===other&&t.to_id!==root)shared.add(t.to_id)
+if(parent(r)&&direct)kind=kind.replace('parent','child')
+el(b,'hr');el(b,'small',join(kind,r.status));person(el(b,'div','','row'),other);el(b,'p',r.notes);refs(b,r)}
+if(shared.size){el(b,'hr');el(b,'small','Also linked to a parent figure');let row=el(b,'div','','row');for(let id of shared)person(row,id)}
+for(let e of events.filter(e=>e.person_ids.includes(root)))eventCard(b,e)}
+function show(tab,focus){
+nav.replaceChildren();main.replaceChildren()
+for(let t of ['Tree','Timeline','Places','Sources','Leads','Questions'])btn(nav,t,()=>show(t),t===tab?'on':'')
+if(tab==='Tree')tree()
+if(tab==='Timeline')events.forEach(e=>eventCard(main,e))
+if(tab==='Places')for(let place of [...new Set(events.map(e=>e.place).filter(Boolean))].sort()){el(main,'h2',place);events.filter(e=>e.place===place).forEach(e=>eventCard(main,e))}
+if(tab==='Sources'){if(focus)btn(main,'← All sources',()=>show('Sources'));D.Sources.filter(s=>!focus||s.id===focus).forEach(s=>source(main,s))}
+if(tab==='Leads'){for(let x of [...all,...D.Relationships,...D.Events].filter(x=>x.status==='lead')){if(x.event){eventCard(main,x);continue}let a=el(main,'article');el(a,'small','Unverified · '+x.id);el(a,'h3',x.name||name(x.from_id)+' · '+x.type.replaceAll('_',' ')+' · '+name(x.to_id));el(a,'p',x.notes);refs(a,x)}}
+if(tab==='Questions')for(let x of D.Questions){let a=el(main,'article');el(a,'small',join(x.status,x.person_ids.map(name).join(', ')));el(a,'h3',x.question);el(a,'p',x.next_search);el(a,'p',x.notes);refs(a,x)}
+if(!main.children.length)el(main,'p','No entries in this view yet.');window.scrollTo(0,0)}
+document.getElementById('info').textContent=ppl.length+' in the working tree · '+D.Sources.length+' sources · Unverified links appear under Leads.'
+show('Tree')
+</script></html>

@@ -1,0 +1,26 @@
+id,person_ids,event,date_text,sort_year,place,status,source_ids,notes
+E001,P028,Death,1841,1841,"Valguarnera Caropepe, Sicily",lead,S020,
+E002,P026|P027,Marriage,13 May 1850,1850,"Valguarnera Caropepe, Sicily",lead,S020,
+E003,P010,Birth,September 1851,1851,"Valguarnera Caropepe, Sicily",lead,S019,
+E004,P011,Birth,about 1855,1855,"Valguarnera Caropepe, Sicily",lead,S019,
+E005,P010|P011,Marriage,31 January 1873,1873,"Valguarnera Caropepe, Sicily",lead,S019,
+E006,P008,Birth,4 March 1875,1875,"Valguarnera Caropepe, Sicily",supported,S005|S006|S009|S013,The draft card says 1 March. Two Giuseppe Campiones were registered that year; act 97 falls earlier in the year and is the likelier one.
+E007,P012,Birth,about 1879,1879,"Valguarnera Caropepe, Sicily",supported,S014,
+E008,P009,Birth,about 1883-1885,1884,"Valguarnera Caropepe, Sicily",supported,S007|S008|S012,A Catharina Lauria baptised 21 October 1886 is too young for the age given at marriage and is not assumed to be her.
+E009,P013,Birth,about 1886,1886,"Valguarnera Caropepe, Sicily",supported,S015,
+E010,P015,Birth,16 February 1890,1890,"Valguarnera Caropepe, Sicily",supported,S018,
+E011,P016,Birth,20 March 1892,1892,"Valguarnera Caropepe, Sicily",supported,S017,
+E012,P008|P009,Marriage,21 February 1906,1906,"Valguarnera Caropepe, Sicily",supported,S007,
+E013,P013|P017,Marriage,27 August 1909,1909,"Valguarnera Caropepe, Sicily",supported,S015,
+E014,P012|P018,Marriage,27 July 1912,1912,"Valguarnera Caropepe, Sicily",supported,S014,
+E015,P021,Birth,18 December 1912,1912,"Valguarnera Caropepe, Sicily",supported,S016,Caterina was therefore still in Valguarnera at the end of 1912.
+E016,P008,Draft registration,1917-1918,1918,"Rochester, New York",supported,S009,Already settled in Rochester with Catherine.
+E017,P006,Birth,21 May 1922,1922,"Rochester, New York",supported,S002,
+E018,P007,Birth,29 October 1922,1922,"Brooklyn, New York",supported,S003,
+E019,P010,Death,7 July 1923,1923,"Valguarnera Caropepe, Sicily",lead,S019,
+E020,P008|P009|P006,Census,1940,1940,"Rochester, New York",supported,S008,
+E021,P008,Death,16 April 1945,1945,"Rochester, New York",supported,S010|S011,
+E022,P006|P007,Marriage,30 June 1946,1946,"Brooklyn, New York",supported,S002|S003,
+E023,P009,Death,28 May 1962,1962,"Rochester, New York",supported,S012,
+E024,P007,Death,4 August 2013,2013,Florida,supported,S003,
+E025,P006,Death,17 October 2020,2020,Florida,supported,S002,
