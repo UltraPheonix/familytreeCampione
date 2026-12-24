@@ -214,5 +214,5 @@ An independent check of the tables found no cycles and no duplicates. All living
 - **Arthur Ingram had an earlier wife, Elizabeth Rennels.** Two Coles County death records (1925) name her as the mother of Thomas R. Ingram (1839-1925) and John Ingram (1836-1925), Arthur's sons, so they were Sarah's half-brothers. Kept as a lead until the two Arthurs are shown to be one man.
 - **Henry Bidle's brothers:** Richard A. Bidle (born 1858 at Westfield, married Allice M. Kiser 1878 and Ardell Ashby 1884) and Charles Bidle (1860-1936, died at Robinson, wife Clara).
 - Wives added for Thomas, Charles and Stephen Ingram.
-- **Sylvester Russell Smith** (Joseph's great-great-uncle's line) married Jean Gray Olive at Fern Creek, Kentucky, 26 July 1947.
+- **Sylvester Russell Smith** (brother of Joseph's great-grandfather James Urey Smith Jr.) married Jean Gray Olive at Fern Creek, Kentucky, 26 July 1947.
 - The 1930 Louisville census confirms James Urey Smith Jr. had only one brother, Sylvester ("Russel").
