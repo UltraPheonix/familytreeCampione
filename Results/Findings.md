@@ -1,6 +1,6 @@
 # Findings
 
-[The line, as a story](The%20line.html) and [the interactive tree](Family%20tree.html) open in a browser once downloaded.
+[The family page](The%20line.html) and [the interactive tree](Family%20tree.html) open in a browser once downloaded.
 
 ## The Campione line
 
@@ -46,7 +46,7 @@ Only the New England side reaches the sixteenth century.
 | Dudley | Stops at Francis Dudley of Concord, born about 1640 | His parents are unknown. No descent from Governor Thomas Dudley is shown |
 | Corbett | Robert Corbett, King Philip's War, married 1682 | Medium: S062 |
 | Campione, Valguarnera | Giuseppe, born about 1729 | Campiones appear in the town from 1600, but no link to this family is established |
-| Interlicchio and Mineo, Calabria | 1899 and 1902 | The Strongoli and San Nicola registers are not online |
+| Interlicchio and Mineo, Calabria | 1899 and 1902 | Earlier registers have not been looked for yet |
 
 ## Conflicts
 
@@ -55,7 +55,7 @@ Only the New England side reaches the sixteenth century.
 - Two Giuseppe Campiones were born in Valguarnera in 1875, acts 97 and 430 (S013). Neither act has been opened. The parents are secure from his marriage and Social Security record.
 - The Campiones of Syracuse came from Marsala and show no link to this line.
 - No Francavilla record has been found.
-- Samuel Dudley's wife is called Abigail Rogers by compiled trees and Abigail King by a published Dudley account. The Rogers line depends on which is right.
+- Samuel Dudley's wife is called Abigail Rogers by compiled trees and Abigail King by a published Dudley account. The transcribed Concord entry reads King, so the Rogers line is probably wrong.
 - The emigrant Aquila Chase's English parentage is disputed.
 
 ## Limits

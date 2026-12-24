@@ -29,9 +29,9 @@ No result does not prove that an event never happened.
 | 2026-12-24 | P041 | Newspapers.com | Courier-Journal, 19 May 1977, page 47 | Page could not be opened | Read it at a library |
 | 2026-12-24 | P052, P061-P081 | Published Chase genealogies | Lois Chase upward | S054, S056, S057; back to 1455 as a lead | Check the Chesham parish register |
 | 2026-12-24 | P069 | Miner Descent and others | Aquila Chase's English parentage | S055: disputed | Treat as a lead |
-| 2026-12-24 | P082-P088 | Hudson-Mohawk memoirs, WeRelate | Dudley of Concord | S060, S061. Francis Dudley's parents unknown; wife's surname in conflict | Read the Concord entry of 1704 |
+| 2026-12-24 | P082-P088 | Hudson-Mohawk memoirs, WeRelate | Dudley of Concord | S060, S061. Francis Dudley's parents unknown; wife's surname in conflict | View the original Concord entry; the transcription reads King |
 | 2026-12-24 | P089-P095 | Wikipedia, Rogers of Dedham | Rogers line | S063, S064; back to 1601 as a lead | Confirm Abigail's surname first |
 | 2026-12-24 | P096-P101 | Corbett genealogy | Alice Corbett upward | S062 | None |
-| 2026-12-24 | Interlicchio | FamilySearch | Strongoli and San Nicola dell'Alto records | Nothing before 1899 online | Italian archives directly |
+| 2026-12-24 | Interlicchio | FamilySearch | Strongoli and San Nicola dell'Alto records | Not searched beyond the Brooklyn records | Look for the Strongoli and San Nicola registers on Antenati |
 | 2026-12-24 | P030 | ItalianParishRecords.org | Which Valguarnera registers survive | S065. Santo Cristoforo: baptisms from 1630, marriages from 1666, deaths from 1665, all filmed | Read the images, signed in |
 | 2026-12-24 | P030 | FamilySearch images | Tried to open the 1784 burial image | Could not: no browser reachable | Retry at a computer |

@@ -86,7 +86,7 @@ P084,George Wheeler,,deceased,supported,S059|S061,"Baptised at Cranfield, Bedfor
 P085,Katherine Pin,,deceased,lead,S059,Married George Wheeler at Cranfield in 1630. Her parents are not established.
 P086,Thomas Wheeler,,deceased,lead,S059,"Of Cranfield, Bedfordshire. Named as George's father."
 P087,Samuel Dudley,,deceased,supported,S060|S061,Born at Concord in 1682.
-P088,Abigail Rogers,,deceased,lead,S060|S061,"Named as his wife by several compiled accounts, but the Concord marriage entry calls the bride Abigail King. Until that is settled, everything above her is a lead."
+P088,"Abigail, wife of Samuel Dudley",Abigail King; Abigail Rogers,deceased,supported,S060|S061,"The Concord marriage entry, as transcribed, calls her Abigail King. Several compiled trees call her Abigail Rogers. The Rogers ancestry is a lead only."
 P089,Samuel Rogers,,deceased,lead,S060|S063,"Of Ipswich, Massachusetts."
 P090,Sarah Wade,,deceased,lead,S060,
 P091,Rev. Nathaniel Rogers,,deceased,lead,S063,"Minister of Ipswich, Massachusetts, 1598 to 1655. Sailed from England in 1636."
@@ -114,7 +114,7 @@ P112,"John Chase, child of Dudley Chase",,deceased,supported,S056|S066,"One of t
 P113,Salmon Chase (born 1761),,deceased,supported,S056|S066,"One of the fourteen children of Dudley Chase and Alice Corbett, and so a brother or sister of Lois."
 P114,Philander Chase,,deceased,supported,S056|S066|S067,Lois's youngest brother. Episcopal bishop of Ohio and then Illinois; founded Kenyon College in 1824 and Jubilee College in 1839. Raised his orphaned nephew Salmon.
 P115,"Dudley Chase, the senator",,deceased,supported,S056|S066|S068,"Lois's brother. United States senator for Vermont, 1813-17 and 1825-31, and chief justice of the Vermont supreme court."
-P116,Salmon P. Chase,,deceased,supported,S070,"Lois's nephew, so a first cousin of Joseph's direct ancestors. Governor of Ohio, United States senator, Lincoln's Secretary of the Treasury, and Chief Justice of the United States. His face was on the ten thousand dollar note."
+P116,Salmon P. Chase,,deceased,supported,S070,"Lois Chase's nephew, and a first cousin of her son Ransford Smith. Governor of Ohio, United States senator, Lincoln's Secretary of the Treasury, and Chief Justice of the United States."
 P117,Janet Ralston,,deceased,supported,S066|S070,"Of Keene, New Hampshire. Widowed in 1817 with ten children."
 P118,Kate Chase,,deceased,supported,S070,Born 1840. A famous hostess of Civil War Washington.
 P119,Jonathan Chase,,deceased,supported,S066|S069,Colonel of New Hampshire militia in the Revolution; drew up the articles of surrender for Burgoyne's army at Saratoga.
@@ -153,7 +153,7 @@ P151,John Corbett,,deceased,lead,S062,A son of Robert Corbett and Priscilla Rock
 P152,Joseph Corbett,,deceased,lead,S062,A son of Robert Corbett and Priscilla Rockwood.
 P153,Asa Smith,,deceased,supported,S042|S073,1780-1859
 P154,Narcissa Smith,,deceased,supported,S042|S073,1782-1846. Married a Lee.
-P155,Addison Smith,,deceased,supported,S042|S073,1784-1846. Went to Kentucky with Ransford and married her sister.
+P155,Addison Smith,,deceased,supported,S042|S073,"1784-1846. Went to Kentucky with his brother Ransford; the two married sisters, Nancy and Sallie Hicks."
 P156,Jehosheba Smith,,deceased,supported,S042|S073,1786-1844
 P157,Marcia Smith,,deceased,supported,S042|S073,1787-1846. Married a Pratt.
 P158,Lucia Smith,,deceased,supported,S042|S073,1789-1880. Married a Russell.
@@ -181,11 +181,11 @@ P179,Shell Ransford Smith,,deceased,supported,S040|S041,Born 1877. Married Lilli
 P180,Philadelphia Parker,,deceased,supported,S041,"John Parker Smith's first wife, married in 1856. She died in 1867, with no known children."
 P181,John Eugene Osborne,,deceased,supported,S071,"Governor of Wyoming, then a congressman and assistant secretary of state. Married Selina Smith in 1907."
 P182,Jean Curtis Osborne,,unknown,supported,S071,Born 1908. Wikipedia confuses her name with her mother's.
-P183,Katharine Garrett,,unknown,supported,S072,"Mayme's only child. She lived in the Princeton house for 83 years and on her death in 1984 left it, with money to run it, to the county library. It opened as the Adsmore museum in 1986."
+P183,Katharine Garrett,,unknown,supported,S072|S074,"Mayme's only child. She lived in the Princeton house for 83 years and on her death in 1984 left it, with money to run it, to the county library. It opened as the Adsmore museum in 1986."
 P184,Sylvester Russell Smith,,deceased,supported,S040,1921-1973. James Urey Smith Jr.'s brother.
-P185,Edwin Russell,,deceased,supported,S047,"A brother of Elizabeth Caldwell Russell, from the 1900 and 1910 censuses of Marion County, Kentucky."
-P186,Gabriel S. Russell,,deceased,supported,S047,"A brother of Elizabeth Caldwell Russell, from the 1900 and 1910 censuses of Marion County, Kentucky."
-P187,Sylvester A. Russell the younger,,deceased,supported,S047,"A brother of Elizabeth Caldwell Russell, from the 1900 and 1910 censuses of Marion County, Kentucky."
+P185,Edwin Russell,,deceased,supported,S047,"Listed with Elizabeth in Sylvester Russell's household in the 1900 census. The wife there is Alice, so he may be a half-brother."
+P186,Gabriel S. Russell,,deceased,supported,S047,"Listed with Elizabeth in Sylvester Russell's household in the 1900 census. The wife there is Alice, so he may be a half-brother."
+P187,Sylvester A. Russell the younger,,deceased,supported,S047,"Listed with Elizabeth in Sylvester Russell's household in the 1900 census. The wife there is Alice, so he may be a half-brother."
 P188,Pipino Lauria,,deceased,supported,S004,Named by Angelo Campione in 2001 as one of his mother's brothers and sisters.
 P189,Francesco Lauria,,deceased,supported,S004,Named by Angelo Campione in 2001 as one of his mother's brothers and sisters.
 P190,Agata Lauria,,deceased,supported,S004,Named by Angelo Campione in 2001 as one of his mother's brothers and sisters.

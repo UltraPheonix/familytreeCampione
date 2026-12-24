@@ -2,15 +2,15 @@
 
 Nine generations on the Campione side, back to **Valguarnera Caropepe in central Sicily, about 1729**. On the maternal Smith side, the Chase branch reaches **Newbury, Massachusetts in the 1640s**, and a published memoir carries it back to **Chesham, Buckinghamshire in the 1500s** — though the memoir admits it cannot prove the link. The youngest generations come from the family and from obituaries. The older ones rest on records, except where marked.
 
-**Start here:** [The line](Results/The%20line.html) &mdash; the story in one page. Download the repository and open it in a browser.
+**Start here:** [The family page](Results/The%20line.html). Pick Dad's side or Mom's side and scroll back in time. Download the repository and open it in a browser.
 
 | | |
 | --- | --- |
-| [The line](Results/The%20line.html) | Nine generations, written out, with the record behind each one |
+| [The family page](Results/The%20line.html) | The simple version: one couple per generation, how they're related, and the records |
 | [Interactive tree](Results/Family%20tree.html) | Click any person: parents, children, events, sources |
 | [Findings](Results/Findings.md) | What was discovered, and what is still uncertain |
 | [Search log](Research/Search%20log.md) | Every search run, including the ones that failed |
-| [Tables](Tables) | 196 people, 319 links, 120 events, 73 sources as CSV |
+| [Tables](Tables) | 196 people, 316 links, 120 events, 74 sources as CSV |
 
 ## The Campione line
 
@@ -91,7 +91,7 @@ flowchart TD
 
 ## Relatives worth knowing about
 
-These are not ancestors but siblings and their children, on the Chase branch of the maternal line. They come with the same caveat as that branch: the descent from Lois Chase upward rests on compiled genealogies, not on records read here.
+These are relatives rather than direct ancestors, on the maternal line. The Chase connections rest on published genealogies, not on records read here.
 
 | Person | Who they were | Relation to Lois Chase |
 | --- | --- | --- |
@@ -99,8 +99,8 @@ These are not ancestors but siblings and their children, on the Chase branch of 
 | **Philander Chase** (1775–1852) | Episcopal bishop; founded Kenyon College and Jubilee College | Brother |
 | **Dudley Chase** (1771–1846) | US senator for Vermont; chief justice of the Vermont supreme court | Brother |
 | **Jonathan Chase** (1732–1800) | Militia colonel who drew up the articles for Burgoyne's surrender at Saratoga | Uncle |
-| **John E. Osborne** (1858–1943) | Governor of Wyoming; married Selina Smith in 1907 | Married a great-niece |
-| **Katharine Garrett** (died 1984) | Left the Princeton house and an endowment to the county library; it opened as the Adsmore museum in 1986 | Great-great-niece |
+| **John E. Osborne** (1858–1943) | Governor of Wyoming; married Selina Smith in 1907 | Married her great-granddaughter |
+| **Katharine Garrett** (died 1984) | Left the Princeton house and an endowment to the county library; it opened as the Adsmore museum in 1986 | Great-great-granddaughter |
 
 ## Back beyond 1600
 
@@ -136,11 +136,11 @@ flowchart TD
   D82["Francis Dudley<br/>born c.1640 Concord<br/>parents unknown"]:::rec --> D87
   D83 --> D87["Samuel Dudley<br/>born 1682 Concord"]:::rec
   R91 --> R89["Samuel Rogers"]:::lead
-  R89 --> D88["Abigail Rogers<br/>or Abigail King"]:::lead
-  D87 -.-> D64["Mary Dudley<br/>born 1711"]:::lead
-  D88 -.-> D64
+  R89 -.-> D88["Abigail King<br/>or Abigail Rogers"]:::rec
+  D87 --> D64["Mary Dudley<br/>born 1711"]:::rec
+  D88 --> D64
   C63 --> C61["Dudley Chase<br/>1730–1814<br/>Sutton MA, then Cornish NH"]:::rec
-  D64 -.-> C61
+  D64 --> C61
   CB96["Daniel Corbett<br/>1694–1753 Milford MA"]:::rec --> C62["Alice Corbett<br/>born 1733"]:::rec
   C62 --> C52
   C61 --> C52["<b>Lois Chase</b><br/>born 1756 Sutton"]:::rec
@@ -152,7 +152,7 @@ flowchart TD
 
 The 1869 Chase memoir, which supplies the Chesham descent, says outright that it has **no documentary proof** that the emigrant Aquila belonged to that family. Its only argument is that the name Aquila appears just once in the Chesham register. The memoir as transcribed also starts at Thomas Chase of Hundrich; the further generations back to about 1455 come from a secondary website, not from the memoir, so they are doubly uncertain.
 
-A published Dudley account names Samuel Dudley's wife as Abigail **King**; other compiled trees call her Abigail **Rogers**. If it was King, the whole Rogers branch drops away. The Concord marriage entry of 1 November 1704 settles it.
+A published Dudley account names Samuel Dudley's wife as Abigail **King**; other compiled trees call her Abigail **Rogers**. The Concord marriage entry, as transcribed, reads King, so the Rogers branch is probably wrong.
 
 ## Where the family came from
 
@@ -171,11 +171,11 @@ A published Dudley account names Samuel Dudley's wife as Abigail **King**; other
 
 1. **Giuseppe Campione's parents, before 1729.** No indexed baptism. The Valguarnera books would have to be read page by page for 1727&ndash;1731. Campiones were being baptised in the town as early as 1600, but nothing yet links those families to this one.
 2. **The Louisville Smith link.** The *Courier-Journal* for 19 May 1977 may carry an obituary that names father and son.
-3. **Abigail King or Abigail Rogers?** The Concord marriage entry of 1 November 1704. It decides whether the Rogers line belongs in this tree at all.
+3. **Abigail King or Abigail Rogers?** The Concord marriage entry, as transcribed, reads King, which goes against the Rogers line. The original page still needs checking.
 4. **The crossing.** No passenger list yet. Caterina was in Valguarnera in December 1912, and the couple was in Rochester by 1917&ndash;18.
 
 ## Working on this
 
-The layout follows [family-history-starter](https://github.com/IsaacGemal/family-history-starter). Edit the CSVs in `Tables/`, then run `python3 Tools/build.py` to rebuild the interactive tree. `Results/The line.html` is written by hand.
+The layout follows [family-history-starter](https://github.com/IsaacGemal/family-history-starter). Edit the CSVs in `Tables/`, then run `python3 Tools/build.py` to rebuild the interactive tree. The family page is built by `python3 Tools/page.py`; edit its text there.
 
 This repository is private and holds living people. Do not make it public or share the generated HTML without reviewing it first.
