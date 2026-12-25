@@ -533,3 +533,15 @@ No new people or records. The viewer (`Tools/viewer.html`) was reworked so the d
 - **Phones:** the menu, search box and "View options" panel all work; before this pass "View options" was cut off and could not be used on a phone.
 - **People** has filters, sorting and an A to Z bar. Places, Research, Sources, Notable and Connections were laid out again.
 - **Correction:** Selina Smith and John Osborne were married at Adsmore. An earlier note said "in the parlour", which the source does not say.
+
+## Website interface, second pass (25 December 2026)
+
+No new people or records.
+
+- **Front page** at the site's root: search, the ancestor circle, where each of the four families began, family anniversaries for the day, three stories, and links to the rest. Before this the site opened on Joseph's own page.
+- **Places** has a map. Dots are sized by how many relatives a place has and colored by family line. 273 of 303 places are on it; those known only by state or country are left off. A town is placed by its own coordinates, by the center of its county, or by hand for small villages (`Tools/map_places.json`), so treat the dots as approximate. After adding new places, run `Tools/make_map.mjs` to refresh `Tools/map.json`.
+- **Place names are read better:** streets, cemeteries, hospitals and bracketed notes no longer count as towns or regions.
+- **Connections** shows two branches coming down from the shared ancestor.
+- **Tree** marks the relative who leads toward Joseph, and has a button back to him.
+- **Life events:** a second birth or death record now appears under the first as "Another record says", not as a separate event.
+- **Going back** returns to the same spot in a list. Wording that spoke to Joseph as "you" now names him, since the site is public.

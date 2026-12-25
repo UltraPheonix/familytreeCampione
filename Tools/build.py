@@ -132,6 +132,10 @@ def main():
                     continue
                 notable.append(row)
         data = dict(data, Notable=notable)
+    # Outlines and town positions for the Places map, made by Tools/make_map.mjs.
+    mfile = ROOT / 'Tools' / 'map.json'
+    if mfile.exists():
+        data = dict(data, Map=json.loads(mfile.read_text(encoding='utf-8')))
     raw = json.dumps(data, ensure_ascii=True).replace("<",r"\u003c").replace(">",r"\u003e").replace("&",r"\u0026")
     out = ROOT / "Results" / "Family tree.html"
     out.parent.mkdir(exist_ok=True)
