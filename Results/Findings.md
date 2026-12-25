@@ -545,3 +545,16 @@ No new people or records.
 - **Tree** marks the relative who leads toward Joseph, and has a button back to him.
 - **Life events:** a second birth or death record now appears under the first as "Another record says", not as a separate event.
 - **Going back** returns to the same spot in a list. Wording that spoke to Joseph as "you" now names him, since the site is public.
+
+## Website interface, third pass (25 December 2026)
+
+No new people or records. Every screen was reviewed at phone size and the weak ones rebuilt.
+
+- **Ancestors** (was "Fan chart") is a full circle again. Names follow the curve on two lines and shrink to fit, so almost none are cut short, and the same people are listed by generation underneath.
+- **Timeline** on a phone gives each person a full name and dates above their bar, and explains the shaded years.
+- **Chart controls** (generations, unproven people, back to Joseph) sit at the top of each chart with the person's name, instead of in a floating panel.
+- **Views** are now Profile, Tree, Ancestors, Timeline and Everyone. They stay on screen while a profile scrolls. Opening someone from a list always lands on their profile.
+- **Profiles:** relatives take two lines instead of three, events cite sources by number, and there is a share button.
+- **Sources** is a plain list; each record has its own page with what it says, the full citation and everyone it is used for.
+- **Search** says why a married or alternate name matched, and offers the people looked at last. It no longer stays open over the next page.
+- **Front page** explains the circles, the question mark and the small red numbers.
