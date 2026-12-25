@@ -1980,3 +1980,8 @@ E13929,P14003,Birth,9 September 1923,1923,"Thomaston, Litchfield County, Connect
 E13930,P14003,Death,3 August 2008,2008,,supported,S4616,
 E13931,P14003,Burial,2008,2008,"New Port Richey, Pasco County, Florida",lead,S4616,
 E13932,P14002,Birth,12 February 1900,1900,"Warren, Litchfield County, Connecticut",supported,S4617,1 February 1900 on the WWI draft card.
+E13940,P264,Birth,14 May 1889,1889,"Casey, Clark County, Illinois",supported,S4620,
+E13941,P264,Death,12 July 1944,1944,"Eloise, Wayne County, Michigan",supported,S4620,
+E13942,P264,Burial,1944,1944,"Toledo, Cumberland County, Illinois",supported,S4620,
+E13943,P264,Residence,1930,1930,"Ecorse, Wayne County, Michigan",supported,S4620,The same town where his sister Hazel and her family were living in 1930.
+E13944,P265|P8057,Marriage,15 January 1913,1913,"Decatur, Macon County, Illinois",supported,S4621,

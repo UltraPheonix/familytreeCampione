@@ -392,3 +392,8 @@ Work aimed at the relatives closest to Joseph: everyone within about six steps w
 
 **Papa, in Sicily**
 - Searched for more children of Antonino Papa and Isabella Laviano at Castiglione di Sicilia beyond the four already found. Nothing new: the civil and church indexes turn up only Filippo, Vincenzo, Carmelo and Maria Catena.
+
+**Bidle, Hazel's brothers and sisters**
+- Hazel's parents no longer rest on another researcher's tree: two of their children's records name them both. **Harry T. Bidle**'s Social Security application names Henry Bidle and Sarah E. Ingram, and **Carolyn (Carra) Bidle**'s 1913 marriage record names the same pair.
+- Harry was born 14 May 1889 at Casey. He followed his sister's family to Wayne County, Michigan, and was living at Ecorse in 1930, the same town as the Gillespies. He married **Bessie Smith** and died on 12 July 1944 in Michigan; he was brought back to Cumberland County, Illinois, for burial.
+- Carra's marriage to Louis S. Carter at Decatur on 15 January 1913 is now confirmed by the county record rather than a tree.

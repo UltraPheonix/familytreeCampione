@@ -500,8 +500,8 @@ R420,P250,P262,parent,supported,S122,
 R421,P251,P262,parent,supported,S122,
 R422,P250,P263,parent,supported,S122,
 R423,P251,P263,parent,supported,S122,
-R424,P253,P264,parent,supported,S123,
-R425,P253,P265,parent,supported,S123,
+R424,P253,P264,parent,supported,S123|S4620,
+R425,P253,P265,parent,supported,S123|S4621,
 R426,P253,P266,parent,supported,S123,
 R1300,P202,P900,parent,supported,S502,"1915 manifest: Armando listed directly under 'son Interlicchia Alfredo' with ditto marks, travelling with his mother Rosalia Pecoraro, widow."
 R1301,P024,P900,sibling,supported,S502|S505,Both sons of Rosalia Pecoraro on the same 1915 manifest; both born at Strongoli; both registered for the draft in Brooklyn on 15 February 1942.
@@ -826,8 +826,8 @@ R2792,P1850,P1851,spouse,supported,S1030|S1031|S3914|S3901,"Married 17 Jan 1856,
 R2793,P1850,P1852,parent,supported,S1031,
 R2794,P1851,P1852,parent,supported,S1031,
 R2795,P252,P253,spouse,supported,S1030|S1029,Married 11 Feb 1883 at Hutton; supersedes the shared-tree lead R404.
-R2796,P252,P264,parent,supported,S1031,Harry Bidle's NUMIDENT names Henry Bidle and Sarah E. Ingram.
-R2797,P252,P265,parent,supported,S1031,Carolyn Bidle's marriage names Henry Bidle and Sarah E. Ingram.
+R2796,P252,P264,parent,supported,S1031|S4620,Harry Bidle's NUMIDENT names Henry Bidle and Sarah E. Ingram.
+R2797,P252,P265,parent,supported,S1031|S4621,Carolyn Bidle's marriage names Henry Bidle and Sarah E. Ingram.
 R2798,P1853,P253,parent,supported,S1029|S1032,
 R2799,P1854,P253,parent,supported,S1032|S1029|S3654|S3901|S3906,"Sarah was born 2 Oct 1862, seven years after Elizabeth Rennels died (Feb 1855, S3901) and five years after Arthur married Armelda Connely (S3906); her certificate gives the mother as Couley [Conley] (S1029)."
 R2800,P1853,P1854,spouse,supported,S1032|S3654|S3906,"Married 26 July 1857, Coles County (S3906)."
@@ -1509,7 +1509,7 @@ R12706,P8045,P8055,parent,supported,S3205,
 R12707,P8034,P8055,parent,supported,S3205,
 R12708,P8045,P8056,parent,supported,S3205,
 R12709,P8034,P8056,parent,supported,S3205,
-R12710,P8057,P265,spouse,lead,S3206,"Married 15 Jan 1913 at Decatur, Ill., per the tree."
+R12710,P8057,P265,spouse,supported,S3206|S4621,"Married 15 January 1913 at Decatur, Illinois (S4621)."
 R12711,P8058,P266,spouse,lead,S3207,"Married 16 Apr 1924 at Kingman, Ariz., per the tree."
 R12712,P8058,P8059,parent,lead,S3207,
 R12713,P266,P8059,parent,lead,S3207,
@@ -3278,3 +3278,4 @@ R22520,P14006,P14008,parent,supported,S4613,
 R22521,P1837,P14009,spouse,supported,S4611|S4614,
 R22522,P1837,P14010,parent,supported,S4614,
 R22523,P14009,P14010,parent,supported,S4614,
+R22530,P264,P14011,spouse,supported,S4620,
