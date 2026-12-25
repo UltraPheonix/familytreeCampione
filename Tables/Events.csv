@@ -2003,3 +2003,18 @@ E13981,P706,Death,16 May 2013,2013,"Port Charlotte, Charlotte County, Florida",s
 E13982,P706,Burial,2013,2013,"Restlawn Memorial Gardens, Port Charlotte, Florida",supported,S4636,
 E13983,P706|P14030|P14031|P14032|P14033,Census,1940,1940,"The Bronx, New York City, New York",supported,S4636,
 E13984,P194|P706,Marriage,5 July 1980,1980,"New Milford, Litchfield County, Connecticut",supported,S4635,
+E13990,P14000,Birth,about 1890,1890,Italy,lead,S4604|S4602,Find a Grave gives 1890; the 1950 census implies about 1892.
+E13991,P14001,Birth,12 November 1904,1904,,lead,S4604|S4606,Find a Grave gives 12 November 1904; his enlistment and the 1950 census imply 1906.
+E13992,P14005,Birth,December 1862,1862,Connecticut,lead,S4617,1900 census.
+E13993,P14006,Birth,about 1912,1912,Illinois,lead,S4613,Age in the 1940 census.
+E13994,P14009,Birth,about 1856,1856,Ohio,lead,S4614,Age in the 1910 census.
+E13995,P14010,Birth,about 1898,1898,Illinois,lead,S4614,Age in the 1910 census.
+E13996,P14018,Birth,about 1895,1895,Italy,lead,S4632,Age in the 1940 census.
+E13997,P14019,Birth,about 1898,1898,Italy,lead,S4632,Age in the 1940 census.
+E13998,P14020,Birth,about 1859,1859,Italy,lead,S4632,Aged 81 in the 1940 census.
+E13999,P14021,Birth,about 1919,1919,New York,lead,S4632,Age in the 1940 census.
+E14000,P14023,Birth,about 1912,1912,New York,lead,S4634,Age in the 1950 census.
+E14001,P14024,Birth,about 1914,1914,,lead,S4634,Age in the 1950 census.
+E14002,P14030,Birth,about 1904,1904,,lead,S4636,Age in the 1940 census.
+E14003,P14031,Birth,about 1924,1924,New York,lead,S4636,Age in the 1940 census.
+E14004,P14032,Birth,about 1926,1926,New York,lead,S4636,Age in the 1940 census.
