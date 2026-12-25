@@ -428,3 +428,28 @@ Two of the in-laws married into your grandparents' generation had no parents rec
 **Dibble** — Claude Elmer Dibble Jr., who married Corrine Shirley Gillespie, now rests on his own records rather than a tree: born 11 May 1933 at Holcomb, Ontario County, died 20 February 1997 at Victor, buried at Maplewood Cemetery in Henrietta. His parents were **Claude E. Dibble** and **Raida Schweickhard**. He had a brother Harold and three sisters: Shirley Ann, and Jean and Janet, both aged 7 in 1950 and so apparently twins.
 
 **D'Alimonte** — the marriage that had been only "very probably" is now settled. The Connecticut marriage index has **Frank J. D'Alimonte marrying Carmela T. Rivoli at New Milford on 5 July 1980** — Rivoli being Carmela Interlicchio's name from her first marriage, and the T matching her middle name Theresa. A divorce entry shows Frank's own first marriage, made in 1948, ended that same year. Frank himself was born 21 April 1927 in the Bronx, son of **Sabatino and Clara D'Alimonte**, and grew up in an apartment on East Gun Hill Road with **Carlo, Ida and Vincent**; he died on 16 May 2013 and is buried at Port Charlotte.
+
+## The seven-generation ancestor fan (25 Dec 2026)
+How full each ring of the fan chart is:
+
+| Ring | Who they are | Found | Slots |
+|---|---|---|---|
+| 1 | parents | 2 | 2 |
+| 2 | grandparents | 4 | 4 |
+| 3 | great-grandparents | 8 | 8 |
+| 4 | 2x-great-grandparents | 16 | 16 |
+| 5 | 3x-great-grandparents | 30 | 32 |
+| 6 | 4x-great-grandparents | 31 | 64 |
+| 7 | 5x-great-grandparents | 30 | 128 |
+| **1-7** | **all together** | **121** | **254** |
+
+The first four rings are complete: every parent, grandparent, great-grandparent and 2x-great-grandparent is named. The fan thins out after that, and it thins for a reason that searching cannot fix.
+
+**What blocks the rest.** Thirty-two ancestors inside the first six rings have no parents recorded, and each empty slot behind them stays empty until one of those thirty-two is pushed back. They fall into two groups, and this session established what each group needs.
+
+- **The Connecticut generations** (Carl Gunther and Mary Lackman, James Caldwell and Ellen Quigley, Michael Burke, Thomas Fitzpatrick and Abigail Segerson, Catherine Doherty, Catherine F. Gunther). Their marriages and deaths fall between about 1870 and 1935, and Connecticut vital records of that period are indexed by name and date only, with no parents. Every search run today came back with the right person and nothing about their parents. These need the certificates themselves, or the Bridgeport and Waterbury parish registers.
+- **The Italian generations** (Antonino Papa and Isabella Laviano, Giuseppa Scibona, Giuseppe Lauria and Agata Trovato, Ambrogio Mugavero and Caterina Gianforte, Giuseppe Mineo and Rosa Sciandra, Carmelo Carluccio and Carmela Favetta, Antonino Santoro and Giuseppa Cati). FamilySearch indexes every one of them only as a parent in a child's record, never in a record of their own. Their own marriages, from roughly 1860 to 1880, predate the indexed church registers. These need the Antenati page images, where a marriage file carries the couple's parents and often their grandparents.
+
+Both are now written up as questions with the specific registers to read, so the next session starts from the register rather than from another round of searching.
+
+**One real lead did come out of it.** Every Segerson in Ireland in the 1901 census lives in one small corner of County Kerry: Cahersiveen, Ballinskelligs, Dungeagan and Kinard East, on the Iveragh peninsula. Abigail came over in 1872, so her origin is narrowed from "Ireland" to a few neighbouring parishes. Thomas Segerson (born about 1852) and Edward (1856) were at Windsor, Hartford County, by 1880, a Thomas born December 1854 was at New Haven in 1900, and a Thomas Segerson was buried at Bridgeport in 1877 with a Mary Segerson McCarthy the year after. Any of them could be her brother or sister.
