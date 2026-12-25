@@ -3320,12 +3320,3 @@ R22601,P14040,P10002,parent,lead,S3800,Chronology: Frances A. Conway was 14 when
 R22602,P14040,P10003,parent,lead,S3800,Chronology: Frances A. Conway was 15 when he was born.
 R22603,P14040,P10004,parent,lead,S3800,"Chronology: Frances A. Conway was 17 when she was born, so this one is doubtful rather than impossible."
 R22604,P169,P14040,spouse,lead,S3800,
-R22610,P061,P14050,parent,supported,S4660,
-R22611,P062,P14050,parent,supported,S4660,
-R22612,P14050,P14051,spouse,supported,S4660,
-R22613,P14050,P14052,parent,supported,S4660|S4661,
-R22614,P14051,P14052,parent,supported,S4660|S4661,
-R22615,P061,P14053,parent,supported,S4661,
-R22616,P062,P14053,parent,supported,S4661,
-R22617,P061,P14054,parent,supported,S4660|S4661,
-R22618,P062,P14054,parent,supported,S4660|S4661,
