@@ -2031,3 +2031,12 @@ E14032,P302,Birth,28 August 1845,1845,"Caldwell County, Kentucky",supported,S200
 E14033,P302,Marriage,19 July 1865,1865,Kentucky,supported,S200,To Laura Holloway of Lyon County.
 E14034,P302,Military service,1861-1865,1863,Confederate service as a private under General Forrest,supported,S200,
 E14035,P056,Birth,before about 1800,1799,North Carolina,supported,S200,
+E14040,P047,Birth,1836,1836,"Lyon County, Kentucky",supported,S074,
+E14041,P176,Marriage,1892,1892,"Princeton, Caldwell County, Kentucky",supported,S074,To Robert B. Garrett.
+E14042,P178,Marriage,1894,1894,,supported,S074,To James Hazelwood Williams of St Louis.
+E14043,P178,Death,1910,1910,,supported,S074,Of consumption.
+E14044,P060,Marriage,1907,1907,"Adsmore, Princeton, Kentucky",supported,S074,"To John Eugene Osborne, former governor of Wyoming."
+E14045,P183,Birth,28 March 1901,1901,"Adsmore, Princeton, Kentucky",supported,S074,
+E14046,P7353,Death,1930,1930,,supported,S074,
+E14047,P047|P048,Property purchase,July 1900,1900,"Adsmore, 304 North Jefferson Street, Princeton, Kentucky",supported,S074,The article credits the decision to buy to Nannie; the National Register nomination dates the sale to 1899.
+E14048,P047|P048,Renovation,1900,1900,"Adsmore, Princeton, Kentucky",supported,S074,Redesigned by the Louisville architect Brinton B. Davis.
