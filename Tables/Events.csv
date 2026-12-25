@@ -2018,3 +2018,10 @@ E14001,P14024,Birth,about 1914,1914,,lead,S4634,Age in the 1950 census.
 E14002,P14030,Birth,about 1904,1904,,lead,S4636,Age in the 1940 census.
 E14003,P14031,Birth,about 1924,1924,New York,lead,S4636,Age in the 1940 census.
 E14004,P14032,Birth,about 1926,1926,New York,lead,S4636,Age in the 1940 census.
+E14010,P006,Military service,1941-1945,1942,United States Army Air Corps,supported,S002,
+E14011,P006,Retirement,1981,1981,"Rochester, New York (post office)",supported,S002,
+E14012,P007,Retirement,1981,1981,"Rochester, New York (Lawyers Cooperative Publishing Company)",supported,S003,
+E14013,P006|P007,Residence,2009,2009,"Coconut Creek, Florida",supported,S002|S003,They had lived at Rochester for more than fifty years before this.
+E14014,P007,Burial,August 2013,2013,"Holy Sepulchre Cemetery, Rochester, New York",supported,S003,
+E14020,P047,Property purchase,1899,1899,"Adsmore, 304 North Jefferson Street, Princeton, Caldwell County, Kentucky",supported,S4650,Bought from Colonel James B. Hewitt.
+E14021,P183,Death,September 1984,1984,"Adsmore, Princeton, Kentucky",supported,S4651,The last of the family to live in the house.
