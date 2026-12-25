@@ -494,3 +494,17 @@ The historical society article on the house turned out to hold most of the story
 - **Katharine Garrett** was born in the house on 28 March 1901 and died there in September 1984, having lived in it for 83 years. She had worked since the early 1970s on what should become of it, approached the National Trust first but wanted it to stay in Princeton, and left the house, its contents and an endowment to the county library's trustees on condition the place be restored and kept open.
 
 **The Chase question, narrowed.** Two accounts of the family's link to Chief Justice Salmon P. Chase survive and neither is right. The National Register nomination makes John Parker Smith his second cousin and misnames him Samuel P. Chase; the article makes Lois Chase his sister, which the dates rule out, since Lois was grandmother to a man born in 1836 and Salmon was born in 1808. But the tree already contains the junction: **Lois Chase was a daughter of Deacon Dudley Chase of Cornish, New Hampshire, and a granddaughter of Judge Samuel Chase of Cornish** — and Salmon P. Chase was a grandson of a Samuel Chase of Cornish through his father Ithamar. If it is the same Samuel, Dudley and Ithamar were brothers, Lois and Salmon were first cousins, and John Parker Smith was the Chief Justice's first cousin twice removed. The family kept the name: two of Lois's sons were Dudley Chase Smith and Heber Chase Smith. One step remains, and it is now written down as the thing to check.
+
+## The Chase connection, settled (25 Dec 2026)
+Two versions of this story had come down in the family and neither was right. The National Register nomination for Adsmore says John Parker Smith was a second cousin of Chief Justice Salmon P. Chase, and misnames him Samuel. The Princeton historical society article says Lois Chase was the Chief Justice's sister, which the dates rule out: Lois was grandmother to a man born in 1836, and Salmon was born in 1808.
+
+Albert Bushnell Hart's 1899 life of Chase settles it. Hart traces the Chief Justice's descent as **Aquila Chase of Newbury, then Moses, then Daniel, then Samuel who married Mary Dudley, then their son Dudley, who moved in 1763 from Sutton, Massachusetts, with his wife Alice Corbett and seven children to the upper Connecticut River and helped found Cornish, New Hampshire** — a town the Chases named after the English place their family came from.
+
+That is, line for line and wife for wife, the descent this tree already held for **Lois Chase**. Her father was Deacon Dudley Chase of Sutton and Cornish; her mother was Alice Corbett; her grandparents were Judge Samuel Chase and Mary Dudley. Ithamar, Salmon's father, was one of Dudley's nine sons.
+
+So the kinship is real, and closer than either account said:
+- **Lois Chase was Salmon P. Chase's aunt.**
+- John Parker Smith of Adsmore was his first cousin once removed.
+- **Joseph is his first cousin six times removed.**
+
+Three of Lois's brothers are now in the tree alongside her: **Ithamar**, the farmer and small manufacturer who sat on the governor's council and died in 1817 leaving eleven children; **Dudley**, twice United States senator from Vermont; and **Philander**, the Episcopal bishop of Ohio who founded Kenyon College and took his orphaned nephew Salmon west to be schooled. Salmon himself is recorded too. And the family never let the name go: two of Lois's own sons were Dudley Chase Smith and Heber Chase Smith.
