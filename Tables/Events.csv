@@ -1998,3 +1998,8 @@ E13972,P3503,Death,20 February 1997,1997,"Victor, Ontario County, New York",supp
 E13973,P3503,Burial,1997,1997,"Maplewood Cemetery, Henrietta, Monroe County, New York",supported,S4633,
 E13974,P3503|P14023|P14024|P14025|P14026,Census,1940,1940,"East Bloomfield, Ontario County, New York",supported,S4634,
 E13975,P3503|P14023|P14024|P14025|P14026|P14027|P14028,Census,14 April 1950,1950,"Chili, Monroe County, New York",supported,S4634,
+E13980,P706,Birth,21 April 1927,1927,"The Bronx, New York City, New York",supported,S4636,
+E13981,P706,Death,16 May 2013,2013,"Port Charlotte, Charlotte County, Florida",supported,S4636,
+E13982,P706,Burial,2013,2013,"Restlawn Memorial Gardens, Port Charlotte, Florida",supported,S4636,
+E13983,P706|P14030|P14031|P14032|P14033,Census,1940,1940,"The Bronx, New York City, New York",supported,S4636,
+E13984,P194|P706,Marriage,5 July 1980,1980,"New Milford, Litchfield County, Connecticut",supported,S4635,

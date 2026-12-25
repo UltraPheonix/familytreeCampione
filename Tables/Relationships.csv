@@ -421,8 +421,8 @@ R1002,P007,P701,parent,supported,S002|S003,
 R1003,P701,P702,spouse,supported,S002|S003,
 R1004,P195,P703,spouse,supported,S405,Index entry only.
 R1005,P196,P704,spouse,lead,S406,Index entry only. Two Brooklyn Salvatore Interlicchios took out marriage licences in 1955; which one married Josephine Bartolillo is not settled (Q550).
-R1006,P194,P705,spouse,lead,S407,Paywalled index snippet; date and place not seen.
-R1007,P194,P706,spouse,supported,S003|S408|S407|S1100,"Michaelina's sister was 'Connie (D'Alimonte)' in 2013, when Michaelina lived in Florida. Frank D'Alimonte of Port Charlotte, Florida, died 2013, married 32 years to Connie, and his children include James and Alfred Rivoli; Carmela S. Interlicchio married an Alfonse A. Rivoli, and her father was Alfred. Strong but circumstantial: no record names her as Frank's wife."
+R1006,P194,P705,spouse,lead,S407|S4635,Paywalled index snippet; date and place not seen.
+R1007,P194,P706,spouse,supported,S003|S408|S407|S1100|S4635,"Settled by the Connecticut marriage index: Frank J. D'Alimonte married Carmela T. Rivoli at New Milford on 5 July 1980 (S4635). Michaelina's sister was 'Connie (D'Alimonte)' in 2013, when Michaelina lived in Florida. Frank D'Alimonte of Port Charlotte, Florida, died 2013, married 32 years to Connie, and his children include James and Alfred Rivoli; Carmela S. Interlicchio married an Alfonse A. Rivoli, and her father was Alfred. Strong but circumstantial: no record names her as Frank's wife."
 R1008,P014,P707,parent,supported,S402|S410|S1109,"1940: 'Thos, student' living at Phillip and Frances Campione's house, 62 Aurora. Thomas named sons Philip and Angelo. Nothing names his parents."
 R1009,P040,P707,parent,supported,S402|S410|S1109,As R1008.
 R1010,P014,P709,parent,supported,S411|S410|S1109,Sister of Thomas (R1016); named Frances like Filippo's wife Francesca. No record names her parents.
@@ -3306,3 +3306,12 @@ R22577,P14023,P14027,parent,supported,S4634,
 R22578,P14024,P14027,parent,supported,S4634,
 R22579,P14023,P14028,parent,supported,S4634,
 R22580,P14024,P14028,parent,supported,S4634,
+R22581,P14029,P706,parent,supported,S408,
+R22582,P14030,P706,parent,supported,S408|S4636,
+R22583,P14029,P14030,spouse,supported,S408,
+R22584,P14029,P14031,parent,supported,S4636,Named as Frank's brother or sister in the 1940 household; the father is from the obituary.
+R22585,P14030,P14031,parent,supported,S4636,
+R22586,P14029,P14032,parent,supported,S4636,Named as Frank's brother or sister in the 1940 household; the father is from the obituary.
+R22587,P14030,P14032,parent,supported,S4636,
+R22588,P14029,P14033,parent,supported,S4636,Named as Frank's brother or sister in the 1940 household; the father is from the obituary.
+R22589,P14030,P14033,parent,supported,S4636,
