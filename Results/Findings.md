@@ -353,3 +353,13 @@ This is Kevin Norris's mother's side (Rosemary Sims's ancestry), from FamilySear
   - Her notice names a daughter Catherine who was new to the tree.
   - It also says John J. Fitzpatrick had managed the Park theatre.
 - **Gail Maureen Smith** was born to Margaret Fitzpatrick (Kentucky birth index). A Gail M. Smith of the same year and county married William B. Bardenwerper; two Bardenwerper children are recorded to her. These are leads, since the identification rests on name, year and county. Living: names only.
+
+## Update: Mineo and DeFazio cousins from the 1950 census (25 Dec 2026)
+All of these are leads, because each household is matched to the cousin by name, age, birthplace and the naming of children. Children born after 1925 are shown by name only.
+- **Mineo, Brooklyn:**
+  - Peter Mineo (son of Joseph), wife Julia, children Clara and Joseph.
+  - Frank Mineo (born 1914, Pennsylvania), wife Rose, daughter Claire.
+  - Paul Mineo Jr., wife Frances, son Paul W. Mineo III.
+- **DeFazio, Cambria County:**
+  - Louis J. DeFazio, wife Clara, children Tusa J., Ralph and Louis C.
+  - Joseph DeFazio, wife Grace, children Peter, Jean, Janet and Rose M.

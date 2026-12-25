@@ -3216,3 +3216,30 @@ R15151,P9670,P9677,parent,lead,S3667,Gail M. Smith of the right birth year and c
 R15152,P9676,P9677,parent,lead,S3667,Gail M. Smith of the right birth year and county; identity with Gail Maureen rests on that match.
 R15153,P9670,P9678,parent,lead,S3667,Gail M. Smith of the right birth year and county; identity with Gail Maureen rests on that match.
 R15154,P9676,P9678,parent,lead,S3667,Gail M. Smith of the right birth year and county; identity with Gail Maureen rests on that match.
+R15160,P8007,P9680,spouse,lead,S3668,"1950 Brooklyn census household (S3668); identification with this cousin rests on name, age, birthplace and the naming of children after Joseph and Clara Mineo."
+R15161,P8007,P9681,parent,lead,S3668,"1950 Brooklyn census household (S3668); identification with this cousin rests on name, age, birthplace and the naming of children after Joseph and Clara Mineo."
+R15162,P9680,P9681,parent,lead,S3668,
+R15163,P8007,P9682,parent,lead,S3668,"1950 Brooklyn census household (S3668); identification with this cousin rests on name, age, birthplace and the naming of children after Joseph and Clara Mineo."
+R15164,P9680,P9682,parent,lead,S3668,
+R15165,P8004,P9683,spouse,lead,S3668,"1950 Brooklyn census household of a Frank Mineo born 1914 in Pennsylvania (S3668); identification with Joseph's son Frank rests on name, age and birthplace."
+R15166,P8004,P9684,parent,lead,S3668,"1950 Brooklyn census household of a Frank Mineo born 1914 in Pennsylvania (S3668); identification with Joseph's son Frank rests on name, age and birthplace."
+R15167,P9683,P9684,parent,lead,S3668,
+R15168,P8025,P9685,spouse,lead,S3668,"1950 Brooklyn census household of Paul Mineo Jr. (S3668); identification with Paul Frank Mineo (born 1926) rests on name, the Jr. and age."
+R15169,P8025,P9686,parent,lead,S3668,"1950 Brooklyn census household of Paul Mineo Jr. (S3668); identification with Paul Frank Mineo (born 1926) rests on name, the Jr. and age."
+R15170,P9685,P9686,parent,lead,S3668,
+R15175,P8047,P9687,spouse,lead,S3669,"1950 household of Louis J. De Fazio, born 1910, in Barnesboro, next to the family of Peter and Rose (S3669); identification with Louis Peter DeFazio rests on name, age and place."
+R15176,P8047,P9688,parent,lead,S3669,"1950 household of Louis J. De Fazio, born 1910, in Barnesboro, next to the family of Peter and Rose (S3669); identification with Louis Peter DeFazio rests on name, age and place."
+R15177,P9687,P9688,parent,lead,S3669,
+R15178,P8047,P9689,parent,lead,S3669,"1950 household of Louis J. De Fazio, born 1910, in Barnesboro, next to the family of Peter and Rose (S3669); identification with Louis Peter DeFazio rests on name, age and place."
+R15179,P9687,P9689,parent,lead,S3669,
+R15180,P8047,P9690,parent,lead,S3669,"1950 household of Louis J. De Fazio, born 1910, in Barnesboro, next to the family of Peter and Rose (S3669); identification with Louis Peter DeFazio rests on name, age and place."
+R15181,P9687,P9690,parent,lead,S3669,
+R15182,P8048,P9691,spouse,lead,S3669,"1950 household of Joseph De Fozio [DeFazio], born 1915, in Susquehanna Township, with children named Peter and Rose after Peter and Rose DeFazio (S3669); identification rests on name, age, place and naming."
+R15183,P8048,P9692,parent,lead,S3669,"1950 household of Joseph De Fozio [DeFazio], born 1915, in Susquehanna Township, with children named Peter and Rose after Peter and Rose DeFazio (S3669); identification rests on name, age, place and naming."
+R15184,P9691,P9692,parent,lead,S3669,
+R15185,P8048,P9693,parent,lead,S3669,"1950 household of Joseph De Fozio [DeFazio], born 1915, in Susquehanna Township, with children named Peter and Rose after Peter and Rose DeFazio (S3669); identification rests on name, age, place and naming."
+R15186,P9691,P9693,parent,lead,S3669,
+R15187,P8048,P9694,parent,lead,S3669,"1950 household of Joseph De Fozio [DeFazio], born 1915, in Susquehanna Township, with children named Peter and Rose after Peter and Rose DeFazio (S3669); identification rests on name, age, place and naming."
+R15188,P9691,P9694,parent,lead,S3669,
+R15189,P8048,P9695,parent,lead,S3669,"1950 household of Joseph De Fozio [DeFazio], born 1915, in Susquehanna Township, with children named Peter and Rose after Peter and Rose DeFazio (S3669); identification rests on name, age, place and naming."
+R15190,P9691,P9695,parent,lead,S3669,
