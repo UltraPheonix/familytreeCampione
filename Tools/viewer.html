@@ -272,17 +272,17 @@ body[data-view="fan"] #world,body[data-view="life"] #world,body[data-view="fan"]
 .gn .c{text-align:right;color:var(--muted);font-size:13.5px}
 .walls{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px;margin:0 0 28px}
 .wall{background:var(--sheet);border:1px solid var(--rule);border-left:4px solid var(--line);border-radius:10px;padding:10px 14px;text-decoration:none;color:inherit;display:block}
-.ng{font:700 22px var(--serif);margin:30px 0 6px}
-.notes{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));margin:0 0 10px}
-.note{display:flex;gap:13px;align-items:flex-start;background:var(--sheet);border:1px solid var(--rule);border-left:4px solid var(--line);
+.nfhead{font:700 22px var(--serif);margin:30px 0 6px}
+.nfgrid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));align-items:stretch;margin:0 0 10px}
+.nfcard{display:flex;gap:13px;align-items:flex-start;background:var(--sheet);border:1px solid var(--rule);border-left:4px solid var(--line);
   border-radius:11px;padding:14px 16px;text-decoration:none;color:inherit}
-.note:hover{box-shadow:0 6px 18px rgba(28,43,74,.1)}
-.note .mono{width:40px;height:40px;font-size:14px;margin-top:2px}
-.note .nb{min-width:0}
-.note .hd{font:700 18px var(--serif);line-height:1.2}
-.note .rl{font-size:14px;font-weight:600;color:var(--line);margin:3px 0 1px}
-.note .mt{font-size:13px;color:var(--faint)}
-.note p{margin:7px 0 0;font-size:14.5px;line-height:1.5;color:var(--muted)}
+.nfcard:hover{box-shadow:0 6px 18px rgba(28,43,74,.1)}
+.nfcard .mono{width:40px;height:40px;font-size:14px;margin-top:2px;flex:none}
+.nfcard .nfb{min-width:0}
+.nfcard .nfn{font:700 18px var(--serif);line-height:1.2}
+.nfcard .nfr{font-size:14px;font-weight:600;color:var(--line);margin:3px 0 1px}
+.nfcard .nfm{font-size:13px;color:var(--faint)}
+.nfcard p{margin:7px 0 0;font-size:14.5px;line-height:1.5;color:var(--muted)}
 .wall:hover{border-color:#9AA5B8;border-left-color:var(--line)}
 .wall .nm{font:700 16px var(--serif)}
 .wall .mt{font-size:13.5px;color:var(--muted)}
@@ -518,7 +518,7 @@ body.pages #pageView{display:block}
       <button data-v="family" role="radio">Family</button><button data-v="tree" role="radio">Tree</button><button data-v="all" role="radio">Everyone</button><button data-v="fan" role="radio">Ancestors fan</button><button data-v="life" role="radio">Timeline</button>
     </div>
   </div>
-  <div class="notes"><div class="tip" id="tip" hidden>Click anyone to put them in the centre. Drag to move around, and scroll or pinch to zoom. <button id="tipx" aria-label="Dismiss">Got it</button></div><div class="hint" id="hint" hidden></div><div class="hint pick" id="pickbar" hidden></div></div>
+  <div class="nfgrid"><div class="tip" id="tip" hidden>Click anyone to put them in the centre. Drag to move around, and scroll or pinch to zoom. <button id="tipx" aria-label="Dismiss">Got it</button></div><div class="hint" id="hint" hidden></div><div class="hint pick" id="pickbar" hidden></div></div>
   <div class="hud bl">
     <button class="optbtn" id="optbtn" aria-expanded="false" aria-controls="opts">View options</button>
     <div class="opts" id="opts" hidden>
@@ -598,7 +598,7 @@ function cardMeta(id){const y=years(id);const pl=shortPlace(life(id).bp);return 
 
 /* sex guess, used only for kinship words */
 const FEM=new Set('mary margaret margret catherine catharine katherine kate elizabeth ellen eileen emily anne ann anna annie hannah sarah julia rose rosemary rosina rosalie rosalia susan lucinda nancy abbie abigail edith hazel corrine virginia vincenza michelina filippa maria giuseppa jenny jennie lori meghan maggie mickey grace lois esther ruth martha jane joan joanna alice helen ella nellie bridget frances dorothy patricia barbara linda gladys marie francine lorraine rachel michelle sandy priscilla deborah debbie judith judy joyce carol caroline charlotte clara eliza emma florence harriet isabella louise lucy lydia mabel phoebe rebecca sophia theresa teresa agnes amelia angela antonina carmela concetta grazia lucia nunzia rosaria santa sebastiana serafina tina vita audrey gail kathleen mildred matilda mathilde jemima mercy prudence patience thankful submit dorcas experience desire hepzibah keziah zeruiah'.split(' '));
-const MAS=new Set('andrea luca nicola battista elia joshua mattia'.split(' '));
+const MAS=new Set('andrea luca nicola battista elia joshua mattia aquila asa ira'.split(' '));
 const SEX=new Map();
 function firstName(n){return (n||'').toLowerCase().replace(/["“”'].*?["“”']/g,' ').replace(/\b(dr|sgt|hon|rev|mrs|mr|capt|col|lt|deacon|judge|gov)\.?\s+/g,'').trim().split(/[\s.,]+/)[0]||''}
 function guessName(n){if(/\b(wife|daughter|widow|mother|sister) of\b/i.test(n))return'F';if(/\b(husband|son|father|brother) of\b/i.test(n))return'M';const f=firstName(n);if(!f)return'';if(FEM.has(f))return'F';if(MAS.has(f))return'M';if(/[aeiou]$/.test(f)&&/a$/.test(f))return'F';return'M'}
@@ -1238,14 +1238,14 @@ function notablePage(){
     'The crossings':'The people who left one country for another, and from whom the lines in this tree run.'};
   const groups=order.filter(g=>rows.some(n=>n.group===g)).concat([...new Set(rows.map(n=>n.group))].filter(g=>!order.includes(g)));
   const card=n=>{const y=years(n.id),k=relTo(ME,n.id,false);
-    return `<a class="note" href="#/p/${n.id}" style="--line:${lineVar(n.id)}">${mono(n.id)}
-      <div class="nb"><div class="hd">${esc(P.get(n.id).name)}</div>
-      <div class="rl">${esc(n.headline)}</div>
-      <div class="mt">${y?esc(y)+(k?' &middot; ':''):''}${k?esc(k):''}</div>
+    return `<a class="nfcard" href="#/p/${n.id}" style="--line:${lineVar(n.id)}">${mono(n.id)}
+      <div class="nfb"><div class="nfn">${esc(P.get(n.id).name)}</div>
+      <div class="nfr">${esc(n.headline)}</div>
+      <div class="nfm">${y?esc(y)+(k?' &middot; ':''):''}${k?esc(k):''}</div>
       <p>${esc(n.blurb)}</p></div></a>`};
   v.innerHTML=`<div class="page"><h1>Notable family</h1>
    <p class="sub">A short list, kept by hand, of relatives worth knowing about. Living people are never listed here. Every claim behind these entries is on the person's own page, with its sources.</p>
-   ${groups.map(g=>`<h2 class="ng">${esc(g)}</h2>${lead[g]?`<p class="sub" style="margin:-6px 0 14px">${esc(lead[g])}</p>`:''}<div class="notes">${rows.filter(n=>n.group===g).map(card).join('')}</div>`).join('')}
+   ${groups.map(g=>`<h2 class="nfhead">${esc(g)}</h2>${lead[g]?`<p class="sub" style="margin:-6px 0 14px">${esc(lead[g])}</p>`:''}<div class="notes">${rows.filter(n=>n.group===g).map(card).join('')}</div>`).join('')}
    </div>`;
 }
 
