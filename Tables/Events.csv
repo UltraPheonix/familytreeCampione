@@ -2025,3 +2025,9 @@ E14013,P006|P007,Residence,2009,2009,"Coconut Creek, Florida",supported,S002|S00
 E14014,P007,Burial,August 2013,2013,"Holy Sepulchre Cemetery, Rochester, New York",supported,S003,
 E14020,P047,Property purchase,1899,1899,"Adsmore, 304 North Jefferson Street, Princeton, Caldwell County, Kentucky",supported,S4650,Bought from Colonel James B. Hewitt.
 E14021,P183,Death,September 1984,1984,"Adsmore, Princeton, Kentucky",supported,S4651,The last of the family to live in the house.
+E14030,P055,Birth,about 1822,1822,"Caldwell County, Kentucky",supported,S200,
+E14031,P055,Death,about 1898,1898,"Caldwell County, Kentucky",lead,S200,The 1904 sketch says he died at 76.
+E14032,P302,Birth,28 August 1845,1845,"Caldwell County, Kentucky",supported,S200,
+E14033,P302,Marriage,19 July 1865,1865,Kentucky,supported,S200,To Laura Holloway of Lyon County.
+E14034,P302,Military service,1861-1865,1863,Confederate service as a private under General Forrest,supported,S200,
+E14035,P056,Birth,before about 1800,1799,North Carolina,supported,S200,

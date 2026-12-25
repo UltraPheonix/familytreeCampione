@@ -2254,10 +2254,10 @@ R15503,P169,P10003,parent,supported,S3800,Child of the head in the 1880 Harmony 
 R15504,P169,P10004,parent,supported,S3800,Child of the head in the 1880 Harmony household (S3800).
 R15505,P169,P10005,parent,supported,S3800,Child of the head in the 1880 Harmony household (S3800).
 R15506,P169,P10006,parent,supported,S3800,Child of the head in the 1880 Harmony household (S3800).
-R15507,P10000,P10001,parent,lead,S3800,"In the 1880 household of Tryon and Francis A. Smith, but Francis's indexed birth year (1850) makes her about 12-17 at these births; she may be a stepmother."
-R15508,P10000,P10002,parent,lead,S3800,"In the 1880 household of Tryon and Francis A. Smith, but Francis's indexed birth year (1850) makes her about 12-17 at these births; she may be a stepmother."
-R15509,P10000,P10003,parent,lead,S3800,"In the 1880 household of Tryon and Francis A. Smith, but Francis's indexed birth year (1850) makes her about 12-17 at these births; she may be a stepmother."
-R15510,P10000,P10004,parent,lead,S3800,"In the 1880 household of Tryon and Francis A. Smith, but Francis's indexed birth year (1850) makes her about 12-17 at these births; she may be a stepmother."
+R15507,P10000,P10001,parent,lead,S3800,"Chronologically all but impossible: Frances A. Conway was born in March 1850 and would have been 12. The child is more likely by Tryon's first wife (P14040, Q1976)."
+R15508,P10000,P10002,parent,lead,S3800,"Chronologically all but impossible: Frances A. Conway was born in March 1850 and would have been 14. The child is more likely by Tryon's first wife (P14040, Q1976)."
+R15509,P10000,P10003,parent,lead,S3800,"Chronologically all but impossible: Frances A. Conway was born in March 1850 and would have been 15. The child is more likely by Tryon's first wife (P14040, Q1976)."
+R15510,P10000,P10004,parent,lead,S3800,"Chronologically all but impossible: Frances A. Conway was born in March 1850 and would have been 17. The child is more likely by Tryon's first wife (P14040, Q1976)."
 R15511,P10000,P10005,parent,supported,S3800,"Child of the head, wife Francis A. presumed mother (S3800)."
 R15512,P10000,P10006,parent,supported,S3800,"Child of the head, wife Francis A. presumed mother (S3800)."
 R15513,P169,P10007,parent,supported,S3800|S3802|S3804,Death certificate names Tryon (Y.) Smith as father.
@@ -3315,3 +3315,8 @@ R22586,P14029,P14032,parent,supported,S4636,Named as Frank's brother or sister i
 R22587,P14030,P14032,parent,supported,S4636,
 R22588,P14029,P14033,parent,supported,S4636,Named as Frank's brother or sister in the 1940 household; the father is from the obituary.
 R22589,P14030,P14033,parent,supported,S4636,
+R22600,P14040,P10001,parent,lead,S3800,Chronology: Frances A. Conway was 12 when he was born.
+R22601,P14040,P10002,parent,lead,S3800,Chronology: Frances A. Conway was 14 when he was born.
+R22602,P14040,P10003,parent,lead,S3800,Chronology: Frances A. Conway was 15 when he was born.
+R22603,P14040,P10004,parent,lead,S3800,"Chronology: Frances A. Conway was 17 when she was born, so this one is doubtful rather than impossible."
+R22604,P169,P14040,spouse,lead,S3800,
