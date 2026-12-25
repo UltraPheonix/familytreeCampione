@@ -118,6 +118,20 @@ def main():
         lay = None
     if lay:
         data = dict(data, Layout=lay)
+    # Curated list of notable people, kept outside the tables so it can be
+    # edited without touching the evidence. Anyone living is dropped.
+    nfile = ROOT / 'Tools' / 'notable.csv'
+    if nfile.exists():
+        people = {r['id']: r for r in data['People']}
+        notable = []
+        with nfile.open(encoding='utf-8-sig', newline='') as stream:
+            for row in csv.DictReader(stream, strict=True):
+                person = people.get(row['id'])
+                check(person is not None, f"notable.csv names {row['id']}, who is not in People.csv")
+                if person['privacy'] == 'living':
+                    continue
+                notable.append(row)
+        data = dict(data, Notable=notable)
     raw = json.dumps(data, ensure_ascii=True).replace("<",r"\u003c").replace(">",r"\u003e").replace("&",r"\u0026")
     out = ROOT / "Results" / "Family tree.html"
     out.parent.mkdir(exist_ok=True)

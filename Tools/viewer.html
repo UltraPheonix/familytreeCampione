@@ -272,6 +272,17 @@ body[data-view="fan"] #world,body[data-view="life"] #world,body[data-view="fan"]
 .gn .c{text-align:right;color:var(--muted);font-size:13.5px}
 .walls{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px;margin:0 0 28px}
 .wall{background:var(--sheet);border:1px solid var(--rule);border-left:4px solid var(--line);border-radius:10px;padding:10px 14px;text-decoration:none;color:inherit;display:block}
+.ng{font:700 22px var(--serif);margin:30px 0 6px}
+.notes{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));margin:0 0 10px}
+.note{display:flex;gap:13px;align-items:flex-start;background:var(--sheet);border:1px solid var(--rule);border-left:4px solid var(--line);
+  border-radius:11px;padding:14px 16px;text-decoration:none;color:inherit}
+.note:hover{box-shadow:0 6px 18px rgba(28,43,74,.1)}
+.note .mono{width:40px;height:40px;font-size:14px;margin-top:2px}
+.note .nb{min-width:0}
+.note .hd{font:700 18px var(--serif);line-height:1.2}
+.note .rl{font-size:14px;font-weight:600;color:var(--line);margin:3px 0 1px}
+.note .mt{font-size:13px;color:var(--faint)}
+.note p{margin:7px 0 0;font-size:14.5px;line-height:1.5;color:var(--muted)}
 .wall:hover{border-color:#9AA5B8;border-left-color:var(--line)}
 .wall .nm{font:700 16px var(--serif)}
 .wall .mt{font-size:13.5px;color:var(--muted)}
@@ -488,6 +499,7 @@ body.pages #pageView{display:block}
   <nav class="main">
     <a href="#/p/" data-r="p">Family</a>
     <a href="#/people" data-r="people">People</a>
+    <a href="#/notable" data-r="notable">Notable</a>
     <a href="#/path/" data-r="path">Path</a>
     <a href="#/places" data-r="places">Places</a>
     <a href="#/research" data-r="research">Research</a>
@@ -1217,6 +1229,26 @@ function researchPage(){
    <div>${open.map(q=>`<div class="qs"><div>${linkify(q.question)}</div>${split(q.person_ids).filter(i=>P.has(i)).length?`<div class="st" style="margin-top:3px">${split(q.person_ids).filter(i=>P.has(i)).slice(0,4).map(i=>`<a href="#/p/${i}">${esc(P.get(i).name)}</a>`).join(', ')}</div>`:''}${q.next_search?`<div class="st">Next: ${linkify(q.next_search)}</div>`:''}</div>`).join('')}</div></div>`;
 }
 
+/* ---------- notable people ---------- */
+function notablePage(){
+  const v=$('#pageView');const rows=(D.Notable||[]).filter(n=>P.has(n.id)&&P.get(n.id).privacy!=='living');
+  const order=['Public life','Family landmarks','The crossings'];
+  const lead={'Public life':'Relatives whose names went beyond the family: into government, the church, medicine and the courts.',
+    'Family landmarks':'The ones who built, kept or left behind the places this family is remembered by.',
+    'The crossings':'The people who left one country for another, and from whom the lines in this tree run.'};
+  const groups=order.filter(g=>rows.some(n=>n.group===g)).concat([...new Set(rows.map(n=>n.group))].filter(g=>!order.includes(g)));
+  const card=n=>{const y=years(n.id),k=relTo(ME,n.id,false);
+    return `<a class="note" href="#/p/${n.id}" style="--line:${lineVar(n.id)}">${mono(n.id)}
+      <div class="nb"><div class="hd">${esc(P.get(n.id).name)}</div>
+      <div class="rl">${esc(n.headline)}</div>
+      <div class="mt">${y?esc(y)+(k?' &middot; ':''):''}${k?esc(k):''}</div>
+      <p>${esc(n.blurb)}</p></div></a>`};
+  v.innerHTML=`<div class="page"><h1>Notable family</h1>
+   <p class="sub">A short list, kept by hand, of relatives worth knowing about. Living people are never listed here. Every claim behind these entries is on the person's own page, with its sources.</p>
+   ${groups.map(g=>`<h2 class="ng">${esc(g)}</h2>${lead[g]?`<p class="sub" style="margin:-6px 0 14px">${esc(lead[g])}</p>`:''}<div class="notes">${rows.filter(n=>n.group===g).map(card).join('')}</div>`).join('')}
+   </div>`;
+}
+
 /* ---------- family group sheet ---------- */
 function sheetPage(id){
   if(!P.has(id))id=ME;const p=P.get(id);const L=false;const v=$('#pageView');const used=[];const cite=ids=>{const o=[];for(const s of split(ids)){if(!S.has(s))continue;let i=used.indexOf(s);if(i<0){used.push(s);i=used.length-1}o.push(i+1)}return o.length?`<sup>${o.join(',')}</sup>`:''};
@@ -1300,6 +1332,7 @@ function route(){
   if(sec==='research'){document.body.classList.add('pages');researchPage();$('#pageView').scrollTop=0;return}
   if(sec==='sheet'){document.body.classList.add('pages');sheetPage(arg);$('#pageView').scrollTop=0;return}
   if(sec==='people'){document.body.classList.add('pages');peoplePage();$('#pageView').scrollTop=0;return}
+  if(sec==='notable'){document.body.classList.add('pages');notablePage();$('#pageView').scrollTop=0;return}
   if(sec==='sources'||sec==='s'){document.body.classList.add('pages');sourcesPage(arg);return}
   document.body.classList.remove('pages');
   const id=(sec==='p'&&arg&&P.has(arg))?arg:ME;const prev=st.focus;st.focus=id;
