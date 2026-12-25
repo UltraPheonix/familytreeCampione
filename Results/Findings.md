@@ -397,3 +397,12 @@ Work aimed at the relatives closest to Joseph: everyone within about six steps w
 - Hazel's parents no longer rest on another researcher's tree: two of their children's records name them both. **Harry T. Bidle**'s Social Security application names Henry Bidle and Sarah E. Ingram, and **Carolyn (Carra) Bidle**'s 1913 marriage record names the same pair.
 - Harry was born 14 May 1889 at Casey. He followed his sister's family to Wayne County, Michigan, and was living at Ecorse in 1930, the same town as the Gillespies. He married **Bessie Smith** and died on 12 July 1944 in Michigan; he was brought back to Cumberland County, Illinois, for burial.
 - Carra's marriage to Louis S. Carter at Decatur on 15 January 1913 is now confirmed by the county record rather than a tree.
+
+**Gunther, in Bridgeport**
+- A sixth child turns up in the 1900 household: **George Gunther**, born August 1886, a brother of Frederick H. He had not been recorded before.
+- Mary Mathilde Lackman's maiden name is now on a record rather than on index readings alone: her son Charles's Social Security application names his parents as Carl Gunther and Mary Lackmann.
+
+**Dead ends worth recording, so they aren't searched again**
+- No marriage record for Antonino Papa and Isabella Laviano, and no parents for either, in the Catania civil or Acireale church indexes. They appear only as parents in their children's records.
+- No Bridgeport record names Abigail Segerson's parents. The parish marriage register for 22 June 1882 is still the only route.
+- Two traces of a Robert Janes born 7 January 1937 (one at Harford, Pennsylvania, one as a boy in a Rochester household), with nothing yet linking them. Filed as a question.
