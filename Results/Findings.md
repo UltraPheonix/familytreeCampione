@@ -569,3 +569,14 @@ No new people or records.
 - Tapping a name moves the chart to that person, and people already on screen glide to their new place.
 - The layout is much tighter: smaller cards and gaps, one-line rows for opened branches, at most five brothers and sisters shown beside a person until asked for more. The standard chart fits every screen size without sideways scrolling.
 - Marriage years show on spouses.
+
+## Four new direct ancestors at Valguarnera (25 December 2026)
+
+The 1853 marriage act of Ambrogio Mugavero and Caterina Gianforte was read from the page image (S4662). It names both sets of parents, none of whom were in the tree.
+
+- **Ambrogio Mugavero**, 37, married **Caterina Gianforte**, 19, on 2 July 1853 in the mother church. He was a *borgese*, a small landholder, of Strada San Cristofaro; she lived in Strada Santa Croce.
+- **His parents:** Giuseppe Mugavero, a *borgese*, already dead, and Vincenza Salimeni, 60, who lived with her son.
+- **Her parents:** Giuseppe Gianforte, 56, a *borgese*, and Gaetana Guarrera, about 52 (her age is hard to read).
+- **Correction:** an index of their daughter's 1873 marriage gives Ambrogio's surname as "Borgese". That was his trade, not a surname.
+- **Not certain:** the day of the civil promise in late June reads as 21 or 29.
+- **Not found yet:** the marriages of Luigi Sottile and Sebastiana di Sano, Giuseppe Lauria and Agata Trovato, and Giuseppe Gianforte and Gaetana Guarrera. The years already ruled out and the next ones to read are in Q1980.

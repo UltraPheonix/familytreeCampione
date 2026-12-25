@@ -3320,3 +3320,10 @@ R22601,P14040,P10002,parent,lead,S3800,Chronology: Frances A. Conway was 14 when
 R22602,P14040,P10003,parent,lead,S3800,Chronology: Frances A. Conway was 15 when he was born.
 R22603,P14040,P10004,parent,lead,S3800,"Chronology: Frances A. Conway was 17 when she was born, so this one is doubtful rather than impossible."
 R22604,P169,P14040,spouse,lead,S3800,
+R22605,P14041,P036,parent,supported,S4662,
+R22606,P14042,P036,parent,supported,S4662,
+R22607,P14043,P037,parent,supported,S4662,
+R22608,P14044,P037,parent,supported,S4662,
+R22609,P14041,P14042,spouse,supported,S4662,Named together as the parents of Ambrogio.
+R22610,P14043,P14044,spouse,supported,S4662,Named together as the parents of Caterina.
+R22611,P036,P037,spouse,supported,S4662,Married 2 July 1853 at Valguarnera.

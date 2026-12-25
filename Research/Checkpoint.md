@@ -9,7 +9,7 @@ Joseph Campione (P001). Both parent lines: Campione (Sicily) with the Interlicch
 - Smith (colonial): helper G merged (S900-S919); next are the Woolverstone register for Chase (Q450), John Jones of Mendon's 1753 will (Q452), and Benjamin Smith Sr.'s 1796 Pomfret estate (Q456).
 - Campione: last supported person Antonino Campione (P1306), father of Pietro (married 1714, S705). Next link: Antonino's marriage to Filippa about 1680-1695, or Pietro's baptism, in the Santo Cristoforo registers (S065).
 - Lauria (Caterina's family): Angelo Lauria and Giuseppa Libona (P019, P020) from S007. Next: Caterina's birth about 1883 and her parents' marriage, Valguarnera civil records.
-- Mugavero / Gianforte: Ambrogio Mugavero and Caterina Gianforte (P036, P037) from S021. Next: Vincenza's birth about 1855 and their marriage.
+- Mugavero / Gianforte: extended one generation on 25 Dec 2026 by the 1853 marriage act (S4662): Giuseppe Mugavero, Vincenza Salimeni, Giuseppe Gianforte, Gaetana Guarrera (P14041-P14044). Next: their own marriages (Q1980 lists the registers).
 - Sottile / di Sano and Ferrera / Facchino: from S024, S026, S028. Next: their marriages, 1810s-1830s.
 - Interlicchio: Alfred (P024), born Strongoli 1 January 1899 (S032). Next: his birth act.
 - Mineo: Rose (P025), born San Nicola dell'Alto 25 December 1902 (S034). Next: her birth act (Catanzaro archive).
