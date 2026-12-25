@@ -1992,3 +1992,9 @@ E13962,P14013,Death,11 July 1999,1999,"Webster, Monroe County, New York",support
 E13963,P14013,Burial,1999,1999,"Mount Hope Cemetery, Rochester, New York",supported,S4631,
 E13964,P9704|P14013|P14016|P14017,Census,11 April 1950,1950,"Rochester, Monroe County, New York",supported,S4630,
 E13965,P250,Burial,20 April 1938,1938,"Hurricane Cemetery, Hutton Township, Coles County, Illinois",supported,S4610,The certificate names the cemetery as Hurricane.
+E13970,P3504|P14018|P14019|P14020|P14021|P14022,Census,1940,1940,"Ward 20, Rochester, Monroe County, New York",supported,S4632,
+E13971,P3503,Birth,11 May 1933,1933,"Holcomb, Ontario County, New York",supported,S4633,
+E13972,P3503,Death,20 February 1997,1997,"Victor, Ontario County, New York",supported,S4633,
+E13973,P3503,Burial,1997,1997,"Maplewood Cemetery, Henrietta, Monroe County, New York",supported,S4633,
+E13974,P3503|P14023|P14024|P14025|P14026,Census,1940,1940,"East Bloomfield, Ontario County, New York",supported,S4634,
+E13975,P3503|P14023|P14024|P14025|P14026|P14027|P14028,Census,14 April 1950,1950,"Chili, Monroe County, New York",supported,S4634,
