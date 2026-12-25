@@ -1964,3 +1964,6 @@ E13909,P14001,Death,1 November 1994,1994,,lead,S4604,
 E13910,P14001,Military service,8 February 1943,1943,"Rochester, New York (enlistment)",supported,S4606,
 E13911,P9702|P14001,Residence,1950,1950,"Rochester, Monroe County, New York",supported,S4606,
 E13912,P9702,Burial,2017,2017,"St Mary's Cemetery, Fairport, New York",lead,S4604,
+E13913,P242,Death,June 1972,1972,Abroad (Social Security index gives last residence as Europe),supported,S4607,Exact birth-date match with the birth act and draft card.
+E13914,P245,Death,May 1973,1973,Abroad (Social Security index gives last residence as Europe),lead,S4608,"Matches on name, birth year (about 1887 in 1950) and the same ""Europe"" residence as her husband; no record names him."
+E13915,P245,Birth,6 September 1887,1887,Italy,lead,S4608,

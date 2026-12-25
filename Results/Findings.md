@@ -374,3 +374,5 @@ All of these are leads, because each household is matched to the cousin by name,
   - Isabelle Josephine Papa (11 May 1917 - 21 March 1992) and Virginia Papa (27 October 1918 - September 1979). Both were born at Fairport, and each one's Social Security record names Salvatore and Carmella Papa as parents.
   - Angelina married Dominic Morabito (about 1904-1994). He enlisted in 1943, and in 1950 they were at Rochester with their three sons.
 - Sam Salvatore Papa (born 1921) is still a lead. The Samuel in the 1950 Ferranti household was born about 1924, so he is probably a Ferranti half-brother.
+- **Filippo (Philip Francis) Papa** died in June 1972. His Social Security record has the same 9 March 1887 birth date as his birth act and draft card, and gives his last residence as "Europe". His wife Vincenza (born 6 September 1887) very probably died in May 1973, also with a last residence in Europe. So the couple seem to have gone back to Italy in old age.
+- No husband found yet for Virginia Papa (Glittone), and no birth act yet for Salvatore Papa that names his parents.
