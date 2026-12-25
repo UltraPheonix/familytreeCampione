@@ -376,3 +376,19 @@ All of these are leads, because each household is matched to the cousin by name,
 - Sam Salvatore Papa (born 1921) is still a lead. The Samuel in the 1950 Ferranti household was born about 1924, so he is probably a Ferranti half-brother.
 - **Filippo (Philip Francis) Papa** died in June 1972. His Social Security record has the same 9 March 1887 birth date as his birth act and draft card, and gives his last residence as "Europe". His wife Vincenza (born 6 September 1887) very probably died in May 1973, also with a last residence in Europe. So the couple seem to have gone back to Italy in old age.
 - No husband found yet for Virginia Papa (Glittone), and no birth act yet for Salvatore Papa that names his parents.
+
+## Update: filling in the near circles (25 Dec 2026)
+Work aimed at the relatives closest to Joseph: everyone within about six steps whose spouse, children or dates were missing.
+
+**Gillespie, his great-grandfather's family in Illinois**
+- **George R. Gillespie** now has a record for what was only another researcher's tree: born 12 January 1860 at Rising Sun, Indiana, died 11 April 1938 at Casey, Clark County, buried in Hutton Township. His death record names his parents, George Gillespie and Mary Ann Boyle.
+- **Robert D. Gillespie** is now proved to be George's brother, not just a household member: his own death record names the same parents. He died 18 December 1930 at Casey. His wife **Mary Etta** and daughter **Bonnie** are new.
+- **Chancey B. Gillespie**, Harrison's brother, married **Maxine** and had **Velma** and **James**: the four were at Charleston in 1940.
+- **Josephine Gillespie** was born about 1898, stayed single, and was living with her widowed mother at Casey in 1940, along with her sister Janet Sidwell.
+
+**Caldwell, on the Smith side**
+- **Catherine Loretta Caldwell**'s husband turns out to be **Harold Clinch** of Thomaston (born February 1900, son of Carrie E. Clinch). Her 1985 Connecticut death entry gives her parent's surname as Caldwell and her husband as Harold; her daughter's obituary names both parents.
+- Their daughter **Marion Loretta Clinch** (9 September 1923 - 3 August 2008) carried her mother's name. A sister, Emaline Bishop, is recorded by name only.
+
+**Papa, in Sicily**
+- Searched for more children of Antonino Papa and Isabella Laviano at Castiglione di Sicilia beyond the four already found. Nothing new: the civil and church indexes turn up only Filippo, Vincenzo, Carmelo and Maria Catena.

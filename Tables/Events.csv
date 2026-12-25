@@ -1967,3 +1967,16 @@ E13912,P9702,Burial,2017,2017,"St Mary's Cemetery, Fairport, New York",lead,S460
 E13913,P242,Death,June 1972,1972,Abroad (Social Security index gives last residence as Europe),supported,S4607,Exact birth-date match with the birth act and draft card.
 E13914,P245,Death,May 1973,1973,Abroad (Social Security index gives last residence as Europe),lead,S4608,"Matches on name, birth year (about 1887 in 1950) and the same ""Europe"" residence as her husband; no record names him."
 E13915,P245,Birth,6 September 1887,1887,Italy,lead,S4608,
+E13920,P250,Death,11 April 1938,1938,"Casey, Clark County, Illinois",supported,S4610,
+E13921,P250,Birth,12 January 1860,1860,"Rising Sun, Ohio County, Indiana",supported,S4610,
+E13922,P250,Burial,20 April 1938,1938,"Hutton Township, Coles County, Illinois",supported,S4610,
+E13923,P1837,Death,18 December 1930,1930,"Casey, Clark County, Illinois",supported,S4611,
+E13924,P1837,Birth,25 March 1853,1853,"Rising Sun, Ohio County, Indiana",supported,S4611,
+E13925,P250|P251|P259,Census,1930,1930,"Casey, Clark County, Illinois",supported,S4612,
+E13926,P251|P259|P261,Census,1940,1940,"Casey, Clark County, Illinois",supported,S4612,"Margaret B. Gillespie, widowed, with her daughters Josephine and Janet Sidwell."
+E13927,P260|P14006|P14007|P14008,Census,1940,1940,"Charleston, Coles County, Illinois",supported,S4613,
+E13928,P1837|P14009|P14010,Census,1910,1910,"Casey, Clark County, Illinois",supported,S4614,
+E13929,P14003,Birth,9 September 1923,1923,"Thomaston, Litchfield County, Connecticut",supported,S4616,
+E13930,P14003,Death,3 August 2008,2008,,supported,S4616,
+E13931,P14003,Burial,2008,2008,"New Port Richey, Pasco County, Florida",lead,S4616,
+E13932,P14002,Birth,12 February 1900,1900,"Warren, Litchfield County, Connecticut",supported,S4617,1 February 1900 on the WWI draft card.
