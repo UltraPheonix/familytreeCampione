@@ -1945,3 +1945,22 @@ E13302,P261,Burial,1958 (death year per memorial index),1958,"Macedonia Cemetery
 E13303,P263|P13502,Marriage,23 Dec 1927,1927,"Coles County, Illinois",supported,S4505,County marriage index.
 E13304,P263,Death,1 Mar 1938,1938,"Clear Lake, Sangamon County, Illinois",supported,S4506,"Born 10 Dec 1895 per the death record; buried 3 Mar 1938, Hutton Township, Coles County."
 E13305,P1849,Birth,21 Mar 1901,1901,"Humboldt Township, Coles County, Illinois",supported,S4507,Illinois births index.
+E9400,P9700,Birth,11 December 1886,1886,"Castiglione di Sicilia, Catania, Sicily",supported,S3673,
+E9401,P9700,Immigration,1906,1906,United States,supported,S3672,
+E9402,P9700,Death,1 September 1921,1921,"Monroe County, New York",supported,S3673,
+E9403,P9700,Burial,1921,1921,"Saint Mary's Cemetery, Fairport, Monroe County, New York",supported,S3673,
+E9404,P9700|P9701,Residence,1920,1920,"Perinton, Monroe County, New York",supported,S3672,
+E9405,P9702,Death,1 May 2017,2017,"East Rochester, Monroe County, New York",supported,S3674,
+E13900,P9703,Birth,11 May 1917,1917,"Fairport, Monroe County, New York",supported,S4600,
+E13901,P9703,Death,21 March 1992,1992,,supported,S4600,
+E13902,P9703,Burial,1992,1992,"St Mary's Cemetery, Fairport, New York",lead,S4604,
+E13903,P9704,Birth,27 October 1918,1918,"Fairport, Monroe County, New York",supported,S4601,
+E13904,P9704,Death,September 1979,1979,,supported,S4601,
+E13905,P9701,Birth,27 September 1895,1895,Italy,supported,S4603,
+E13906,P9701,Death,June 1985,1985,"Monroe County, New York",supported,S4603,
+E13907,P9701|P14000,Residence,1950,1950,"Rochester, Monroe County, New York",supported,S4602,
+E13908,P14000,Death,1973,1973,,lead,S4604,
+E13909,P14001,Death,1 November 1994,1994,,lead,S4604,
+E13910,P14001,Military service,8 February 1943,1943,"Rochester, New York (enlistment)",supported,S4606,
+E13911,P9702|P14001,Residence,1950,1950,"Rochester, Monroe County, New York",supported,S4606,
+E13912,P9702,Burial,2017,2017,"St Mary's Cemetery, Fairport, New York",lead,S4604,

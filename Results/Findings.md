@@ -364,3 +364,13 @@ All of these are leads, because each household is matched to the cousin by name,
   - Louis J. DeFazio, wife Clara, children Tusa J., Ralph and Louis C.
   - Joseph DeFazio, wife Grace, children Peter, Jean, Janet and Rose M.
 - **Sims and Norris:** the Kentucky birth index records four children born to Anna Spalding Sims: Mary C., John A., Rosemary and Robert J. Sims. It also records Kevin Michael Norris's sister Kristin Joan Norris, born to Rosemary Sims. All living: names only.
+
+## Update: Salvatore Papa's family, Fairport and Rochester (25 Dec 2026)
+- **Carmela, Salvatore Papa's widow:**
+  - Born 27 September 1895, died June 1985 (Social Security Death Index).
+  - She remarried Nicola (Nicholas) Ferranti (1890-1973). In 1950 they were at Rochester with her daughter Isabelle.
+  - Both are buried at St Mary's, Fairport.
+- **Their daughters:**
+  - Isabelle Josephine Papa (11 May 1917 - 21 March 1992) and Virginia Papa (27 October 1918 - September 1979). Both were born at Fairport, and each one's Social Security record names Salvatore and Carmella Papa as parents.
+  - Angelina married Dominic Morabito (about 1904-1994). He enlisted in 1943, and in 1950 they were at Rochester with their three sons.
+- Sam Salvatore Papa (born 1921) is still a lead. The Samuel in the 1950 Ferranti household was born about 1924, so he is probably a Ferranti half-brother.

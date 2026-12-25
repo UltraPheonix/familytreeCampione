@@ -3251,3 +3251,16 @@ R15195,P6301,P9698,parent,supported,S3670,
 R15196,P6302,P9698,parent,supported,S3670,
 R15197,P1557,P9699,parent,supported,S3671,
 R15198,P7020,P9699,parent,lead,S3671,"Her mother is Rosemary Sims; that Mike Norris is her father as well as Kevin's is assumed, not recorded."
+R15200,P243,P9700,parent,lead,S3672|S3673,"Both Salvatore and Filippo were born at Castiglione di Sicilia to Antonino Papa and Isabella Laviano and settled in Monroe County; the identification rests on that and on the shared tree, so it stays a lead."
+R15201,P244,P9700,parent,lead,S3672|S3673,As above.
+R15202,P9700,P9701,spouse,supported,S3672,Together at Perinton in 1920 (S3672).
+R15203,P9700,P9702,parent,supported,S3672|S4605,
+R15204,P9701,P9702,parent,supported,S3672|S4605,
+R15205,P9700,P9703,parent,supported,S3672|S4600,
+R15206,P9701,P9703,parent,supported,S3672|S4600,
+R15207,P9700,P9704,parent,supported,S3672|S4601,
+R15208,P9701,P9704,parent,supported,S3672|S4601,
+R15209,P9700,P9705,parent,lead,S3674,
+R15210,P9701,P9705,parent,lead,S3674,
+R22500,P9701,P14000,spouse,supported,S4602|S4605,
+R22501,P9702,P14001,spouse,supported,S4605|S4606,
