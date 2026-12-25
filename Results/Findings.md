@@ -559,3 +559,13 @@ No new people or records. Every screen was reviewed at phone size and the weak o
 - **Search** says why a married or alternate name matched, and offers the people looked at last. It no longer stays open over the next page.
 - **Front page** explains the circles, the question mark and the small red numbers.
 - **Living people:** open research questions that mention a living relative were showing on public pages. The build now leaves them out of the site (37 questions). They are still in `Tables/Questions.csv`.
+
+## The Tree view, rebuilt to grow in place (25 December 2026)
+
+No new people or records.
+
+- Every card with children or parents has a button that opens that branch where it is, to any depth, without losing the reader's place. Counters at the top set how many generations show up and down.
+- "Show the line to Joseph" opens every generation from an ancestor down to Joseph and outlines the people on the way.
+- Tapping a name moves the chart to that person, and people already on screen glide to their new place.
+- The layout is much tighter: smaller cards and gaps, one-line rows for opened branches, at most five brothers and sisters shown beside a person until asked for more. The standard chart fits every screen size without sideways scrolling.
+- Marriage years show on spouses.
