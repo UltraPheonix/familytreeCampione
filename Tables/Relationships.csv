@@ -1354,8 +1354,8 @@ R9615,P247,P6010,parent,lead,S2507,Index: mother Giuseppa Cati.
 R10100,P6300,P1554,parent,family,S807,
 R10101,P6300,P1555,parent,family,S807,
 R10102,P6301,P6302,spouse,supported,S807|S2900|S2902,
-R10103,P6301,P1557,parent,supported,S807|S2900|S2902,
-R10104,P6302,P1557,parent,supported,S807|S2900|S2902,
+R10103,P6301,P1557,parent,supported,S807|S2900|S2902|S3670,
+R10104,P6302,P1557,parent,supported,S807|S2900|S2902|S3670,
 R11100,P7000,P7001,spouse,supported,S2913,"Married 26 Jun 1906, Nelson County."
 R11101,P7000,P6301,parent,supported,S2903|S2904,NUMIDENT names parents James T. Sims and Mary L. Settle; the 2007 obituary (S2902) confirms John's birthplace New Hope.
 R11102,P7001,P6301,parent,supported,S2903|S2904,
@@ -3243,3 +3243,11 @@ R15187,P8048,P9694,parent,lead,S3669,"1950 household of Joseph De Fozio [DeFazio
 R15188,P9691,P9694,parent,lead,S3669,
 R15189,P8048,P9695,parent,lead,S3669,"1950 household of Joseph De Fozio [DeFazio], born 1915, in Susquehanna Township, with children named Peter and Rose after Peter and Rose DeFazio (S3669); identification rests on name, age, place and naming."
 R15190,P9691,P9695,parent,lead,S3669,
+R15191,P6301,P9696,parent,supported,S3670,
+R15192,P6302,P9696,parent,supported,S3670,
+R15193,P6301,P9697,parent,supported,S3670,
+R15194,P6302,P9697,parent,supported,S3670,
+R15195,P6301,P9698,parent,supported,S3670,
+R15196,P6302,P9698,parent,supported,S3670,
+R15197,P1557,P9699,parent,supported,S3671,
+R15198,P7020,P9699,parent,lead,S3671,"Her mother is Rosemary Sims; that Mike Norris is her father as well as Kevin's is assumed, not recorded."

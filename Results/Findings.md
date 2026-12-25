@@ -363,3 +363,4 @@ All of these are leads, because each household is matched to the cousin by name,
 - **DeFazio, Cambria County:**
   - Louis J. DeFazio, wife Clara, children Tusa J., Ralph and Louis C.
   - Joseph DeFazio, wife Grace, children Peter, Jean, Janet and Rose M.
+- **Sims and Norris:** the Kentucky birth index records four children born to Anna Spalding Sims: Mary C., John A., Rosemary and Robert J. Sims. It also records Kevin Michael Norris's sister Kristin Joan Norris, born to Rosemary Sims. All living: names only.
