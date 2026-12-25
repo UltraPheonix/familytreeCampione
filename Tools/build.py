@@ -136,6 +136,15 @@ def main():
     mfile = ROOT / 'Tools' / 'map.json'
     if mfile.exists():
         data = dict(data, Map=json.loads(mfile.read_text(encoding='utf-8')))
+    # Living people appear by name only, so research questions about them stay out of the public page.
+    living = {r['id']: r['name'] for r in data['People'] if r['privacy'] == 'living'}
+    names = [n for n in living.values() if len(n.split()) > 1]
+    def about_living(q):
+        text = ' '.join([q['question'], q['next_search'], q['notes']])
+        return any(i in living for i in q['person_ids']) or any(i in living for i in re.findall(r'P\d{3,5}', text)) or any(n in text for n in names)
+    kept = [q for q in data['Questions'] if not about_living(q)]
+    print(f"Left out {len(data['Questions']) - len(kept)} questions that mention living people")
+    data = dict(data, Questions=kept)
     raw = json.dumps(data, ensure_ascii=True).replace("<",r"\u003c").replace(">",r"\u003e").replace("&",r"\u0026")
     out = ROOT / "Results" / "Family tree.html"
     out.parent.mkdir(exist_ok=True)

@@ -558,3 +558,4 @@ No new people or records. Every screen was reviewed at phone size and the weak o
 - **Sources** is a plain list; each record has its own page with what it says, the full citation and everyone it is used for.
 - **Search** says why a married or alternate name matched, and offers the people looked at last. It no longer stays open over the next page.
 - **Front page** explains the circles, the question mark and the small red numbers.
+- **Living people:** open research questions that mention a living relative were showing on public pages. The build now leaves them out of the site (37 questions). They are still in `Tables/Questions.csv`.
