@@ -1985,4 +1985,10 @@ E13941,P264,Death,12 July 1944,1944,"Eloise, Wayne County, Michigan",supported,S
 E13942,P264,Burial,1944,1944,"Toledo, Cumberland County, Illinois",supported,S4620,
 E13943,P264,Residence,1930,1930,"Ecorse, Wayne County, Michigan",supported,S4620,The same town where his sister Hazel and her family were living in 1930.
 E13944,P265|P8057,Marriage,15 January 1913,1913,"Decatur, Macon County, Illinois",supported,S4621,
-E13950,P14012,Birth,August 1886,1886,Connecticut,supported,S4622,
+E13950,P1810,Birth,August 1886,1886,Connecticut,supported,S4622,
+E13960,P14013,Birth,7 December 1916,1916,"Rochester, Monroe County, New York",supported,S4631,
+E13961,P14013,Military service,22 March 1943,1943,"Rochester, New York (army enlistment)",supported,S4631,
+E13962,P14013,Death,11 July 1999,1999,"Webster, Monroe County, New York",supported,S4631,
+E13963,P14013,Burial,1999,1999,"Mount Hope Cemetery, Rochester, New York",supported,S4631,
+E13964,P9704|P14013|P14016|P14017,Census,11 April 1950,1950,"Rochester, Monroe County, New York",supported,S4630,
+E13965,P250,Burial,20 April 1938,1938,"Hurricane Cemetery, Hutton Township, Coles County, Illinois",supported,S4610,The certificate names the cemetery as Hurricane.

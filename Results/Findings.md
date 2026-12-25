@@ -406,3 +406,16 @@ Work aimed at the relatives closest to Joseph: everyone within about six steps w
 - No marriage record for Antonino Papa and Isabella Laviano, and no parents for either, in the Catania civil or Acireale church indexes. They appear only as parents in their children's records.
 - No Bridgeport record names Abigail Segerson's parents. The parish marriage register for 22 June 1882 is still the only route.
 - Two traces of a Robert Janes born 7 January 1937 (one at Harford, Pennsylvania, one as a boy in a Rochester household), with nothing yet linking them. Filed as a question.
+
+## Verification pass and corrections (25 Dec 2026)
+Went back to the records behind this session's bigger claims and read each one in full rather than from a search snippet.
+
+**Verified**
+- **Catherine Loretta Caldwell = Loretta Clinch.** The Connecticut death entry gives her age as 93, her death as 17 October 1985 at Hartford, her home as Farmington, her father's surname as Caldwell and her husband as Harold, and FamilySearch itself has attached the record to Catherine Loretta Caldwell.
+- **George R. Gillespie's death certificate** confirms everything and adds more: the cemetery is Hurricane, in Hutton Township; his wife is named Margaret V.; he was a farmer; certificate number 56.
+- **Harry Bidle's Social Security application** (December 1936) names Henry Bidle and Sarah E. Ingram exactly as reported.
+
+**Corrected**
+- **George Gunther (born 1886) was already in the tree** as P1810. I had added him a second time; the duplicate is merged away and the new census source folded into the original row. A sweep now shows no duplicate names anywhere in the tree and nobody unconnected.
+- **Virginia Papa's married name is Gliottone, not Glittone.** That one letter is why the earlier search found nothing. Her husband was **Samuel (Salvatore) Anthony Gliottone**, born 7 December 1916 at Rochester, a piano polisher, who enlisted in 1943 and died on 11 July 1999 at Webster. His parents were **Charles Gliottoni and Pauline Loegata**. In 1950 he and Virginia had two small daughters, the younger named Carmella after Virginia's own mother.
+- **Isabelle Josephine Papa also married.** Her Social Security record carries the name Isabelle Papa Draicchio and gives her last home as East Rochester, though she is buried at Fairport under Papa alone. The husband has not been found, and the only Draicchios in the New York indexes belong to another family in Erie County. Filed as a question.
