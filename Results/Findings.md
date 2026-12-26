@@ -580,3 +580,13 @@ The 1853 marriage act of Ambrogio Mugavero and Caterina Gianforte was read from 
 - **Correction:** an index of their daughter's 1873 marriage gives Ambrogio's surname as "Borgese". That was his trade, not a surname.
 - **Not certain:** the day of the civil promise in late June reads as 21 or 29.
 - **Not found yet:** the marriages of Luigi Sottile and Sebastiana di Sano, Giuseppe Lauria and Agata Trovato, and Giuseppe Gianforte and Gaetana Guarrera. The years already ruled out and the next ones to read are in Q1980.
+
+## A new Tree view, and the site as an app (26 December 2026)
+
+No new people or records.
+
+- **The Tree view was replaced.** It is now a chart to drag and zoom. Children are on the left and ancestors on the right, each generation in its own column, with a couple on one card. Choosing someone no longer rearranges it. Buttons on the cards open more parents, children, or brothers and sisters.
+- "Line to Joseph" shows only the people between Joseph and the person chosen. "Centre here" rebuilds the tree around them. The options turn the chart upright and set the number of generations.
+- **The site can be installed** on a phone or computer, and works offline. It can also be downloaded as one file.
+- The fonts are now part of the site, so it no longer loads anything from Google.
+- Checked by drawing the tree for all 1,981 people, in both directions, with unproven people shown and hidden, at phone and desktop sizes.

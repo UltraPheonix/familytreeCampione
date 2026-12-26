@@ -1,5 +1,6 @@
 """Validate the project and rebuild the private offline viewer. Python 3.9+, standard library only."""
 import csv, sys
+import hashlib
 import json
 import os
 import re
@@ -105,6 +106,20 @@ def read_tables():
     check(not errors, "\n".join(errors))
     return data
 
+def build_app(page):
+    """Write sw.js, which lets the site be installed and opened offline. Its version is a
+    fingerprint of every file it keeps, so any change to the site reaches installed copies."""
+    keep = [page, ROOT / "index.html", ROOT / "manifest.webmanifest"]
+    keep += sorted(p for p in (ROOT / "App").rglob("*") if p.suffix in {".png", ".svg", ".woff2"} and not p.name.startswith("screen-"))
+    source = (ROOT / "Tools" / "sw.js").read_text(encoding="utf-8")
+    digest = hashlib.sha256(source.encode())
+    for f in keep:
+        digest.update(f.read_bytes())
+    files = ["./"] + [quote(f.relative_to(ROOT).as_posix()) for f in keep]
+    text = source.replace("__VERSION__", digest.hexdigest()[:12]).replace("__FILES__", json.dumps(files))
+    (ROOT / "sw.js").write_text(text, encoding="utf-8")
+    print("Built sw.js", digest.hexdigest()[:12], len(files), "files")
+
 def main():
     sys.path.insert(0, str(ROOT / "Tools"))
     data = read_tables()
@@ -152,6 +167,7 @@ def main():
         tmp.write(template.replace("__TABLES__",raw))
     os.replace(tmp.name, out)
     print("Built Results/Family tree.html", counts)
+    build_app(out)
 
 if __name__ == "__main__":
     try:

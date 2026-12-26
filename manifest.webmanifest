@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "Campione & Smith family tree",
+  "short_name": "Family Tree",
+  "description": "The Campione and Smith families, traced through records from Sicily, Ireland, England, New England and Kentucky.",
+  "lang": "en",
+  "start_url": "Results/Family%20tree.html#/",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F1F3F6",
+  "theme_color": "#FBFCFD",
+  "categories": ["education", "lifestyle"],
+  "icons": [
+    {"src": "App/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "App/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "App/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "People", "url": "Results/Family%20tree.html#/people"},
+    {"name": "Connections", "url": "Results/Family%20tree.html#/path/"},
+    {"name": "Places", "url": "Results/Family%20tree.html#/places"}
+  ],
+  "screenshots": [
+    {"src": "App/screen-phone.png", "sizes": "780x1688", "type": "image/png", "form_factor": "narrow", "label": "The family tree on a phone"},
+    {"src": "App/screen-wide.png", "sizes": "1360x850", "type": "image/png", "form_factor": "wide", "label": "The family tree on a computer"}
+  ]
+}
